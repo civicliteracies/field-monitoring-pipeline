@@ -11,21 +11,6 @@ that decides something adds its entry here, in the same pull request.
 
 ## 0. Pending decisions
 
-### When is the key for the reading step set?
-
-**Situation.** The reading step sends the text of a stored item to a language model, and that request
-needs a key.
-
-**Question.** Is the key set before the daily run reads, or after the first card has been produced
-by hand?
-
-**Status quo.** No key is set in the repository. The reading step is built and is run by hand, with
-a key kept outside the repository. Collecting and storing need no secret key. The cost is that the
-daily run collects and stores without reading, so the archive grows while the cards do not.
-
-**Technical detail.** The key is never written into a file of this repository. A run reads it from
-the repository's settings, in a form chosen when the key is set.
-
 ### Who builds the page that searches the whole archive?
 
 **Situation.** The cards are plain files with a stable shape, which a searchable page can read
@@ -34,15 +19,17 @@ directly.
 **Question.** Is that page built here, or elsewhere by whoever wants it?
 
 **Status quo.** There is no such page. Stored calls are browsed as folders on github.com, on the
-`data` branch, and cards will be browsed the same way. The cost is that finding an old call means
+`data` branch, and cards are browsed the same way. The cost is that finding an old call means
 knowing roughly where to look.
 
-**Technical detail.** Whoever builds it reads the card files and builds an index outside this
-repository. Nothing here changes for that, provided the card keeps its shape.
+**Technical detail.** Whoever builds it reads the card files, the topics in each card's record
+included, and builds an index outside this repository. Nothing here changes for that, provided the
+card keeps its shape.
 
 ### When are urgent calls floated to the top of the feed?
 
-**Situation.** The feed carries new cards in the order they are found.
+**Situation.** The feed carries every card it can read back, in the order of the cards' names: by
+the day each call was found, then by title.
 
 **Question.** When should a call that closes soon be ordered above one that closes later?
 
@@ -50,8 +37,12 @@ repository. Nothing here changes for that, provided the card keeps its shape.
 ordering changes nothing a reader would notice. The cost is that once the feed is longer than a
 screen, a call closing this week can sit below one closing in six months.
 
-**Technical detail.** The decision is taken when the feed change is planned, and it needs the
-deadline, which every dated call carries.
+**Technical detail.** The feed is built with its entries in the order of the cards' names, and no
+ordering by urgency. Ordering by urgency needs only the deadline, which every dated call carries.
+Two other orders wait for this decision: a call CLI cannot apply for moved down the feed, and the
+calls that state clearly the work, the pay and the deadline put first. Judging whether CLI can apply
+means reading the sentence on who can apply by new rules, and a wrong judgement could bury a real
+call.
 
 ### When does the reading step move to a paid model?
 
@@ -79,9 +70,18 @@ derived from what was kept.
 A run takes each item through seven steps, in order. Reach the sources on the watch list and bring
 back what they published. Write down each item collected, once and whole, together with where it
 came from. Give each item a stable name of its own. Read the facts the item states: copy those the
-source gives in its own fields, and name the rest with one language model call. Check what was read
-against what was stored. Write the card. Save the cards and
-build the feed.
+source gives in its own fields, give it the topics its source names and those its titles and
+text show on the topic list, setting aside an item with none, and name the rest with a
+language model. The model is asked once more when its answer
+cannot be used or a sentence it quotes is not found. Check what was read against what was stored.
+Write the card. Save the cards and, for calls, build the feed. Each kind of item, calls or reports,
+has its own run, and the command's first word names it.
+
+The code keeps these steps in two layers, with the command above both. The data layer does the first
+five: it reaches the sources, keeps what they published, each under a stable name of its own, reads
+and checks it, and holds the shape of each kind of item. The presentation layer writes the half of
+each card for people and builds the feed, and the data layer's one writer saves them, with each
+card's record half, which it also reads back.
 
 Three things stay apart inside every step: the data, declared in files a person can read; the
 behaviour, plain functions that act on it; and the coordination, a single command that calls the
@@ -90,19 +90,25 @@ about the items themselves.
 
 ## 3. Sources
 
-### Which source goes on the watch list first?
+### Which sources are on the watch list, and how is each reached?
 
-**Situation.** Fieldbook reads only the sources named on its watch list, and the first had to
-publish funding calls in a form a program can read.
+**Situation.** Fieldbook reads only the sources named on its watch list, and each had to publish
+funding calls in a form a program can read.
 
-**Decision.** The EU Funding and Tenders Portal, reached through its public search service, which
-answers in JSON. Fieldbook asks it, in English, for the grant topics that match each search word,
-open or announced, and leaves out any call whose last closing date has passed. Each call's web page
-is fetched as the portal serves it.
+**Decision.** Two sources of calls. The first is the EU Funding and Tenders Portal, reached through its public
+search service, which answers in JSON. Fieldbook asks it, in English, for the grant topics that match
+each search word, open or announced, and leaves out any call whose last closing date has passed. The
+second is the consultancy opportunities page of the Extractive Industries Transparency Initiative
+(EITI). Fieldbook reads the page's one list of current calls and takes every call on it. Each source
+names its route on the watch list, `eu-search` or `eiti-page`, and the route picks the code that
+reaches it. Each call's web page is fetched as the source serves it. A search that fails, or a list
+that cannot be read, is that source's failed run: it is written in the log and printed, the next
+source is searched, the saved calls are read and the feed is built, and the run ends with a failure.
 
-**Rationale.** Of the sources on CLI's list, it is the one that publishes open and announced calls a
-program can read, each with its full text; the others publish news and essays, or grants already
-given. Only grant topics are read for now, because the portal's other kinds each need their own
+**Rationale.** Of the sources on CLI's list, the portal is the one that serves open and announced
+calls as data a program can read, each with its full text; most of the others publish news and
+essays, or grants already given. Only grant topics are read for now, because the portal's other
+kinds each need their own
 design: EU aid calls keep their details in attached documents, and cascade calls share identifiers
 with other calls. Announced calls are kept because an application takes months to prepare; each is
 captured once, as it stood on the day it was saved, and not updated. Closed calls are left out by
@@ -112,15 +118,72 @@ portal redirecting a call's page to a page that no longer exists, and its search
 answering with an error. When asked again, the portal served the page normally, so the next run asks
 again. A call whose page fails is skipped and written in the log of calls with the error. Its record
 is not kept without its page, because the search sends the record again on the next run. The other
-calls are saved, and the run ends with a failure. A search that fails is written in the log too, and
-stops the run. Nothing more is built for a failure until the log shows what is needed. The page is
-kept whole, so the stored copy is the page itself and not a reading of it. For this portal the page
-is a frame that the browser fills from the record, so the record carries the text. What it gives up:
-a call published only in a language other than English is not seen. A call whose page fails on every
-run until it closes is never saved.
+calls are saved, and the run ends with a failure. Nothing more is built for a failure until the log
+shows what is needed. The page is kept whole, so the stored copy is the page itself and not a reading
+of it. For this portal the page is a frame that the browser fills from the record, so the record
+carries the text. What it gives up: a call published only in a language other than English is not
+seen. A call whose page fails on every run until it closes is never saved.
+
+EITI is on CLI's list of organisations to watch, and its page lists its current calls, each on a
+page of its own that holds the call's text; it offers no feed and no data service. CLI counts any
+opportunity it can act on as a call, so EITI's consultations, calls for views on its validations, are
+kept with its calls for proposals. Each route is named for the site it reads, because EITI's reader
+keys on EITI's own markup: a second site read from its page needs its own reader in code. A source
+that fails is kept visible rather than skipped without notice, so while one source cannot be
+reached, every morning ends with a failure and the other sources' calls still arrive. A fault of any
+other kind in a source's reader stops the run, as a fault of any other kind on a call's page does;
+none has been seen. Both are departures from the principle that a broken source is skipped quietly and
+is never fatal. What it gives up: only EITI's current list is read, so a call it lists and takes down
+between two mornings is not seen, and the document a call links to is not downloaded.
 
 **Technical detail.** Each search word is its own search, because the portal's search mishandles
-several phrases in one query.
+several phrases in one query. EITI's list is the page's one element marked `view-id-offers`, holding
+calls or its own empty mark; a page with no such list or two of them, a list holding both calls and
+its empty mark or neither, a call without exactly one title and a link under `/call-for-proposals/`,
+a list page that is not UTF-8, or a refused request is that source's failed run, naming what was
+found. An EITI call's identifier is its full address. An EITI call's deadline is the one date tag on
+its page; a page with none, or more than one, fails its reading.
+
+### Which reports are collected, and how is each source reached?
+
+**Situation.** CLI wants to see who is active in its field, on what and where, and organisations say
+that in the reports they publish about their own work. They publish them in many ways: as posts on a
+WordPress site, in a feed, as links on a list page, or as single files.
+
+**Decision.** A report source says `kind = "reports"` on the watch list, and only the weekly reports
+run reads it, every Monday evening. Its route is one of four: a WordPress site's address, which gives
+its posts with their labels and dates; a feed; a list page, whose links one level below a given path
+are each one report; or a list of single links, each one file. The two dated routes take a first day,
+and an item dated before it is left out; a link carries no date, so each new one is read once. The
+first two sources are data.org's stories and data.org's reports, both through their WordPress address,
+from 30 November 2024. A report has one of four types, named by the model: a project results report,
+an evaluation, an annual report, or a research or case study. The model names six facts, each with its
+sentence: the organisation that did the work, who it was for, the method, the results, how long it ran
+and where. The weekly run also reads each call already held, once, for the reports it names.
+
+**Rationale.** The first day is 24 months before a source's first run, the period in which the
+quarterly map counts an organisation as active, and it never changes after that run. The run is set
+for Monday evening because two runs that push to the `data` branch at once lose the work of the one
+whose push is refused, and the morning run has started as late as 16:12 UTC. Each kind looks for its
+items in every document already held as well as at its sources, so a call that names a report brings
+it in; each call is read once for reports, because a reading costs a request and a call never changes
+once saved. What it gives up: a
+report found inside a call has no date, since the call gives none for it; a report named in two calls
+can get a card from each, and each carries its call's link; and the linked PDF of a
+data.org report is not read, since the page's own text is the report. Reports are not in the feed.
+
+**Technical detail.** A downloaded file's kind is told by its first bytes, never by its address or its
+label, because the records of one publisher label 125 new Word files with the old format's name. A PDF
+is read with PDFium, which found 5 of 5 sentences in a data.org PDF where another reader found 1,
+because that PDF's font writes a space before every full stop. A Word file is read by its paragraphs
+and then its table cells, and a spreadsheet by every filled cell, as the values last saved in it. An
+old Word or Excel file is not read: reading it would need a library of its own, and each one is a
+failed row naming the format, so the log shows how often one is met. A file that cannot be read, a
+PDF with no text, which is how a scanned one reads, and a packed file that holds neither a Word
+document nor a workbook are failed rows with the reason, and the run carries on. No limit is set on a
+file's size. A single link has no title of its own, so it takes its page's or file's own title when
+it is saved, or is named by its address; a feed entry with no title and a list page's link with no
+words do the same.
 
 ## 4. Storage
 
@@ -129,31 +192,54 @@ several phrases in one query.
 **Situation.** The system has to keep every item it collects, for years, on free services, and stay
 readable without specialist tools.
 
-**Decision.** Plain files in this repository. Each source has a folder, which holds every call's web
-page and the source's record of it. One log beside the folders has a row for each call the run tried
-and a row for each source, saying how the run ended for it. No server, no database engine, no
-committed index. Anything derived is rebuilt from the files and never stored beside them.
+**Decision.** Plain files in this repository. Each source has a folder, which holds every item's web
+page or file and, where the source gives one, its record of it, and each kind has one folder holding
+a card for each item read. One log beside the folders has a row for each item the run tried, for
+each answer the model gave while reading an item, and for each item it checked: set aside, card
+written or failed. A call read once more for reports has its own rows, each naming the kind, and so
+does each report found in it. It also has a row for each source, saying how the run ended for it,
+and a row for each card left out of the feed. No server, no database engine, no committed index. The cards are derived from the stored files
+and kept beside them, because a reading costs a request to the model and may not come out the same
+twice. The answer each card was made from (the second answer when it can be used, otherwise the
+first; for a report found in a call, that call's answer for reports) is kept in the log, so a card
+can be checked against it, or made again from what was stored
+for the call and that answer while the instructions, the model, the topic list, the topics its
+source names and the way the text is made stay the same. The feed is rebuilt from the cards on every
+run that reaches its end, and kept beside them so a feed reader can fetch it. Nothing else derived
+is kept.
 
 **Rationale.** The history of the repository becomes the audit log, its permissions become the
-access control, and nothing in it can be withdrawn by a supplier. The log of calls is one table,
-written as it happens: where each call came from, when it was collected and whether it was saved. It
-takes the place of a note beside each call. It is not a derived index. The identifier, title and
-link it repeats are copied from the source's record when a row is written, and never updated. The
-run's row for a source holds one of three words: `successful`, `failed` or `nothing new`. It also
-holds the numbers the run counted: how many calls were fetched, how many were new and how many
-failed. When the search itself failed, the row holds the error. The store writes it once, when the
-run is done with that source, and never updates it. The log is never rebuilt from the files. A
-call's files are named by a code made from its identifier, not by the identifier itself. Some
-identifiers cannot be file names (web addresses, or names that carry slashes), and a name cannot
-change once a call is saved. The log pairs each code with the call's identifier, title and link, so
-a person can find a call's files there. What plain files give up is querying: there is no way to ask
-the store a question except by reading files, which is why searching the whole archive belongs to a
-separate page that reads the same files. A row for every finished run gives up one thing. The log
-grows on a day that brought no new call, so the archive's history does not show by itself which days
-brought one. The numbers in the run's row show it.
+access control, and nothing in it can be withdrawn by a supplier. The log is one table,
+written as it happens: where each call came from, when it was collected, whether it was saved and,
+once read, each answer the model gave and whether its card was written. It takes the place of a note
+beside each call. It is not a derived index. Each answer is a row of its own, written the moment it
+arrives, before the reading judges it: the word `first answer` or `second answer`, and the answer
+exactly as the model sent it, in the last column. A reading that then fails keeps its answers too. A
+person can read the model's own reasoning behind each fact, or why a reading failed. An answer is the
+model's own output, which cannot be made again, so keeping it is not keeping a copy of derived data.
+The identifier, title and link the log repeats are taken from what the source sent when a row is
+written, and never updated. A source's row holds its search address as the link, and the row of a
+card left out of the feed holds the card's web address. The run's row for a source holds one of
+three words:
+`successful`, `failed` or `nothing new`. It also holds the numbers the run counted: how many calls
+were fetched, how many were new and how many failed. When the source itself could not be read, the
+row holds the error. The store writes it once, when the run is done with that source, and never
+updates it. The log is never rebuilt from the files. A call's files are named by a code made from
+its identifier, not by the identifier itself. Some identifiers cannot be file names (web addresses,
+or names that carry slashes), and a name cannot change once a call is saved. The log pairs each code
+with the call's identifier, title and link, so a person can find a call's files there. What plain
+files give up is querying: there is no way to ask the store a question except by reading files,
+which is why searching the whole archive belongs to a separate page that reads the same files. A row
+for every finished run gives up one thing. The log grows on a day that brought no new call, so the
+archive's history does not show by itself which days brought one. The numbers in the run's row show
+it. Keeping every answer gives up two things. The log grows faster: with answers of the length seen
+so far, it passes 512 KB, the size up to which GitHub shows a file as a table, about a month after
+the daily reading starts. And the file the run reads to know which calls are stored also carries the
+answers.
 
-**Technical detail.** Collected items and cards live on the `data` branch, which shares no history
-with the code. One module writes everything under the data folder and owns every path there.
+**Technical detail.** Collected items, cards and the feed live on the `data` branch, which shares no
+history with the code. One module of the data layer writes everything under the data folder, the
+cards and the feed included, and owns every path there.
 
 ### Is a page read before or after it is stored?
 
@@ -162,7 +248,8 @@ together, a change to the reading means going back to the source, and the source
 gone.
 
 **Decision.** Write what a source served to disk before the reading step sees it: the call's web
-page, exactly as downloaded, and the source's record of the call, every value as sent. Every later
+page, exactly as downloaded, and, where the source gives one, its record of the call, every value as
+sent. Every later
 step works from that copy. The log holds where each call came from, its link and the time it was
 collected.
 
@@ -171,17 +258,90 @@ really served, and once a call is saved its page is never asked for again. What 
 space, and it means the stored copy may hold contact details that a page published. Those stay in
 the copy, where they are useful for applying, and never appear on a card.
 
-**Technical detail.** A call's files are written first and its row in the log last, and a call
-counts as stored once it has a `saved` row. A run that stops partway therefore never leaves a call
+**Technical detail.** An item's files are written first and its row in the log last, and an item
+counts as stored once it has its kind's saved row, `saved` for a call and `report saved` for a
+report, so one kind's run never takes another's items. A run that stops partway therefore never leaves a call
 marked as saved with a file missing, and the next run does that call again. A run stores a call only
-when it has no `saved` row, so a run with nothing new and nothing failing rewrites nothing. It adds
-the run's row for each source, and every other stored byte stays as it was. BUG-002 in the bug
-history is where that rule came from. A call that keeps failing adds one row each run. That is
-deliberate: recording each try, and how each run ended, is what the log is for. The fetch may leave
-out a whole call, by its identifier or its closing date, but never changes one: each saved call is
-stored whole, as the source served it. The record is its own file because, for the first source, the
-page holds none of the call's text. It is not kept inside the log. The records of 33 calls came to
-1.2 MB, and GitHub shows a log as a table only up to 512 KB.
+when it has no `saved` row, and checks and reads it only when it has neither a card nor a
+`set aside` row. So a run with nothing new, nothing failing and nothing left to read rewrites
+nothing but the feed, which comes out byte for byte the same. It adds the run's row for each source,
+and every other stored byte stays as it was. BUG-002 in the bug history is where that rule came
+from. A call that keeps failing adds its rows each run: the answers the model gave, if any, then its
+failed row. That is deliberate: recording each try, and how each run ended, is what the log is for.
+The fetch may leave out a whole call, by its identifier or its closing date, but never changes one:
+each saved call is stored whole, as the source served it. The record is its own file because, for
+the EU portal, the page holds none of the call's text. It is not kept inside the log. An EITI call
+keeps its page alone, because its page holds its text. A saved call is read from what was stored for
+it: its record when it has one, otherwise its page. With one source read from its page, a page alone
+means EITI's reading; a second such source would need its route stored with each call. A report's
+record is stored under the name of its form, a WordPress item or a feed entry, so its reading needs
+no route. The records
+of 33 calls came to 1.2 MB, and GitHub shows a log as a table only up to 512 KB. An answer is about
+4 KB, against about 43 KB for a record, which is why the answers are kept in the log and the records
+are not. Three rare cases of an answer, none seen, show in the log this way. An answer longer than
+131,072 characters, the most the log's reader takes in one value, is written whole; its reading ends
+as usual, and every later run then stops when it reads the log, before collecting anything, until
+the code changes. A reply with no text at all leaves an empty `first answer` or `second answer` row,
+and the run stops at that call or report every run, as it did before answers were kept; for a call read
+for reports, the next run takes the empty row as the first answer and asks once more. An answer holding
+a character that cannot be written as UTF-8 text is not written, and the reading is logged as failed
+with that error.
+
+### What does a card hold, and how is it named?
+
+**Situation.** A card has two readers: a person on github.com, and the code that reads cards back.
+
+**Decision.** A card is one Markdown file. On top, between two `---` lines, sits the record, one
+field per line, each value written in JSON. A field that holds a sentence is written over several
+lines, its parts indented under it, and so is the funder's name with its mark. The record also holds
+the call's topics, each with its mark, which the half for people leaves out. Below is the half for
+people: the title, then each fact. The publisher's own sentence sits under the summary, who can
+apply and where, and the source's own line under the dates and the budget. A sentence or a funder's
+name not found has a warning under it, and an empty field says "not stated". The link and the
+model and instructions that read it come last. A report's card holds its title, its type and the
+day it was posted, then its six facts, each with its sentence. A card is named by the day the item
+was saved, its title made into a short name, and the first ten characters of the item's code; a
+report found in a call is named by the day of that reading. Each kind's cards sit in one folder,
+and an item with a card is never read again.
+
+**Rationale.** The block on top is what GitHub shows as a table and what the code reads back.
+Written in JSON, a colon or a quotation mark in a value cannot break it. The day saved puts the
+cards in the order the calls were found. The title gives a name a person can recognise, and the code
+keeps two calls with the same title apart. What it gives up: a card is never updated. A call changed
+at its source keeps the card of the day it was read, as its stored copy keeps the page of the day it
+was saved.
+
+**Technical detail.** Each fact and its line are set apart by a blank line, because github.com joins
+lines that touch and takes a line after a quote into the quote. A card counts as written once its
+file exists, and its row in the log follows it. Only small letters, digits and hyphens reach a
+card's name.
+
+### How is the feed built?
+
+**Situation.** A feed reader collects a feed by itself, and shows as new any entry it has not seen
+before.
+
+**Decision.** One RSS 2.0 file, `data/feed.xml`, rebuilt on each calls run from every call's card it
+can read back, with one entry per card in the order of the cards' names. Each entry holds the title and the
+closing date, a link to the card on github.com, the summary, a category for each of the call's
+topics and for each mark they carry, primary before secondary, and the call's code as its identity.
+The feed holds no date of the build, and no entry is marked closed. A reader fetches it from its raw
+address on the `data` branch. A card that cannot be read back is left out of the feed and gets a row
+in the log, `left out of the feed`, with the card's web address and the reason. The feed is built
+from the other cards, and the run ends with a failure once its work is done.
+
+**Rationale.** With no date of the build and a fixed order, the same cards give the same file, so a
+morning with no new card changes nothing. The code never changes, so a reader shows each call once.
+If a reader refuses the raw address, GitHub's own page hosting can serve the same file. What it
+gives up: a closed call stays in the feed, and urgent calls are not floated to the top. An entry
+shows the summary without its sentence or its warning; the card it links to shows both. One card
+that cannot be read back no longer costs the whole feed. The card is not repaired or rewritten, so
+it stays out, and its row is written again, on every run until it is fixed by hand.
+
+**Technical detail.** The feed is built last, so a run stopped by an error leaves it as it was until
+the next run that reaches its end. Python's own XML tree writer writes the file. The project's
+checker refuses that module by name, because its readers are unsafe on XML from outside; one line
+allows it in the module that only writes.
 
 ## 5. Reading with a model
 
@@ -190,17 +350,42 @@ page holds none of the call's text. It is not kept inside the log. The records o
 **Situation.** Turning a page of prose into fields needs judgement that plain rules cannot supply.
 Everything else the system does is mechanical.
 
-**Decision.** One language model call, in the reading step. No second call, no agent framework, and
-no model anywhere else, including the tagging of cards and the quarterly reading.
+**Decision.** One step uses a language model: the reading. It asks the model once, and once more
+when the answer cannot be used or a sentence it quotes is not in the stored text. Reading a call
+already held for the reports it names is the same step: one reading, at most two requests, one
+command line for each report found. No agent
+framework, and no model anywhere else, including the tagging of cards and the quarterly reading.
 
-**Rationale.** One call is cheap, repeatable and easy to reason about, and every other step then
-gives the same answer every time it runs. What it gives up is convenience: the places where a model
-would be quicker, such as sorting items into topics, are done by rules instead.
+**Rationale.** One step with at most two requests is cheap and easy to reason about, and every other
+step then gives the same answer every time it runs. The second request is the same conversation: the
+instructions and the text, the model's first answer, and a message the code writes naming each
+problem and its rule. The message holds no text of the call, so the model's job does not change: it
+answers the same instructions again. What it gives up is convenience: the places where a model would
+be quicker, such as sorting items into topics, are done by rules instead.
 
-**Technical detail.** The call sends one stored item as plain text under one fixed instruction, kept
-in its own file and versioned, and the card records which version and which model read it. The model
-is asked once, and a failed request is raised as it is. While the reading is run by hand, the person
-running it sees the failure; a second try returns once a reading is lost in the daily run.
+**Technical detail.** The first request sends one stored item as plain text under fixed
+instructions, kept in their own file and versioned, and the record notes which version and which
+model read it. A request the model service turns away is raised as it is and not sent again. A
+request that fails in a run is written in the log as a failed reading, and the item is read
+again the next run. Nothing tries a failed request again within a run; that is brought back once
+the log shows readings lost to a dropped connection.
+
+### When is the key for the reading step set?
+
+**Situation.** The reading step sends the text of a stored item to a language model, and that
+request needs a key.
+
+**Decision.** The key is saved as a repository secret only after the reading gives each card its
+topics and checks the funder's name.
+
+**Rationale.** A card is never updated, and a card without its topics or without the funder's mark
+cannot be read back, so one such card would be left out of the feed on every later run. What it
+gives up: until the secret is saved, every reading in a run fails and is written in the
+log, and the run ends with a failure. Collecting and storing go on.
+
+**Technical detail.** The key is never written into a file of this repository. Each run's workflow
+hands it to the command from the secret `GEMINI_API_KEY`, in the step that runs the command, and
+nowhere else.
 
 ### What has to travel with a value read from a page?
 
@@ -208,15 +393,18 @@ running it sees the failure; a second try returns once a reading is lost in the 
 on a funding card is worse than no card at all.
 
 **Decision.** Each value read from the prose travels with the sentence it was read from, and that
-sentence must appear word for word in the stored copy. A value whose sentence cannot be found is
-refused rather than repaired: the reason goes back once, and a second failure writes nothing. A date
-or the budget that the source gives in a labelled field is copied rather than read, and its sentence
-is that field written out as one line.
+sentence is looked for in the stored copy. The funder's name has no sentence, so the name itself is
+looked for the same way. A sentence that cannot be found goes back to the model once. If it is still
+not found, it stays with its value, marked as not found, and is never repaired. A name that cannot
+be found stays as given, marked, and does not go back to the model. A date or the budget that the
+source gives in a labelled field is copied rather than read, and its sentence is that field written
+out as one line.
 
 **Rationale.** It makes a card checkable in seconds by a person who has never seen the tool. What it
-gives up: the title, the type, the funder's name and the link are taken as given, because they are
-not read out of a sentence, and the check proves that a sentence is present. It cannot prove that
-the sentence supports the value beside it.
+gives up: the title, the type and the link are taken as given, because they are not read out of a
+sentence; the type is one word from a fixed list. The check shows whether a sentence, or the
+funder's name, is in the stored copy. It cannot show that the sentence supports the value beside
+it, or that the call names that party as the one offering it.
 
 No check yet requires a figure in the budget to appear in the budget's own sentence. A check of that
 kind, tried in earlier work, refused honest summaries on real pages, and the only fault it ever caught
@@ -227,6 +415,36 @@ are written together from that field.
 **Technical detail.** The comparison is made after whitespace is collapsed, against the text taken
 from the stored copy rather than the live page, so a page edited after collection cannot change the
 result.
+
+### What happens when the reading meets a fault?
+
+**Situation.** A model can quote a sentence that is not in the stored text, write an answer the code
+cannot read, or leave a field empty. Refusing such a record would hide the fault: nothing would
+reach the card, and nobody would see what went wrong.
+
+**Decision.** A fault is marked and noted, never hidden by refusing the record. A sentence not found
+after the second try stays on the record, marked as not found, and so does a funder's name not
+found. The reading writes a note for each problem in either answer and for each sentence and name
+not found. Each empty field among the funder, who can apply and where, and each empty fact of a
+report, gets a note saying what the answer did: the model marked it not stated, did not mention it, or, for the funder, gave no
+name. An opening date or a budget that the source's page has no field for gets a note saying so. A
+call whose record has no description is read from its conditions alone, and gets a note saying
+so. Three faults make no record. Two are an answer that cannot be used on either try and a request
+the model service turns away; the error names the problems of each answer already received. The
+third is an EITI call page that cannot be read, which fails its reading before any request, as the
+sources entry says.
+
+**Rationale.** A marked fault can be seen and judged by the person reading the card; a refused
+record cannot. A name not found is not sent back to the model, so the model's job stays the one
+reading; the warning lets the person reading the card judge the name. What it gives up: a card can
+carry a sentence the source never wrote, or a funder's name it never gave, with its warning beside
+it. The notes say only what the code saw, never why the model chose it; the model's answer, kept in
+the log, shows its own reasoning beside its choice.
+
+**Technical detail.** Each sentence, and the funder's name, carries a mark, `found`, and a quote
+with no words is never found. The notes are
+plain lines written by the code. Each problem note names the answer it came from, first or second,
+so a fault the second answer put right reads differently from one kept on the record.
 
 ### How does a card hold the dates of a call?
 
@@ -255,7 +473,8 @@ block empty when the source gives no opening date.
 fields of its own record, and states them in a sentence only now and then: of 33 calls the portal
 served, the prose states an opening date in 5, a deadline in 6 and the call's own budget in none.
 In trials, a model asked to name these facts copied them wrongly or wrote flags its instructions
-never offered.
+never offered. EITI's list gives each call's title, and its page gives the call's closing date in
+one date tag; neither gives an opening date or a budget.
 
 **Decision.** The code copies the title, the two dates and the budget from the record's fields, and
 writes each date and the budget out as one plain line that serves as its sentence. The model names
@@ -263,15 +482,76 @@ the rest: the type, the funder, the summary, who can apply and where. Where the 
 date, the field's value and line are kept. The budget names the call's whole amount, then in
 brackets what one winning project can get, with the euro sign after each amount. Where the topics
 of one call share one amount, the portal gives each topic's line the whole of it, and the budget
-says it is shared and by how many topics.
+says it is shared and by how many topics. For an EITI call the title comes from its list and the
+deadline from its page, and the opening date and the budget are written as not stated and left
+empty.
 
 **Rationale.** A fact the source already gives in a field needs no judgement, so copying it cannot
 misread it. What it gives up: where the prose and the field disagree, the card shows the field and
 says nothing of the prose. The euro sign is not in the stored record: the portal's own page prints
-it beside each amount. It is the one thing on a card that is not derived from what was kept.
+it beside each amount.
 
-**Technical detail.** The four lines come first in the text the model reads, so the check of
-sentences finds each line in that text like any other sentence.
+**Technical detail.** The four lines come first in the text the model reads. Those that carry a
+sentence, the two dates and the budget, or for a call read from its page the deadline alone, are
+checked like any other sentence, and are always found. For a call read from its page, the four lines
+are followed by all the page's visible text, its menus included, and not the contents of its scripts
+and styles.
+
+### How does a card get its topics?
+
+**Situation.** CLI keeps its own list of topics, each marked primary, a field it works in to win
+revenue, or secondary, one it watches for intelligence, so that the feed can be filtered by them.
+The EU portal's search words bring back many calls outside CLI's field, each of which would cost a
+request to the model and add a card no one at CLI needs.
+
+**Decision.** Before any request to the model, the code checks each item against the topic list and
+gives it its topics, by the same rule for calls and reports. A report's titles are its title and its
+labels, and its description is its own text; a report found in a call is checked on its title and
+the sentences quoted for it. The rule for a call follows. A call gets every topic its source names on the watch list; every topic whose
+name, or one of the words listed with it, appears as a whole phrase in the call's title or the title
+of the call it belongs to; and the topics of two different phrases standing within ten words of each
+other in its description. A weak word counts in the titles only. A cancelling name, such as
+"democratic republic", is taken out before matching wherever it appears, its plural included. A
+title that names another sector, such as tourism, and holds no phrase of the list outside a
+cancelling name cancels the matches in the titles. A call with no topic is set aside: it gets a
+`set aside` row in the log with the reason, what its titles gave and that its description held no
+two phrases near each other, and no card. A call set aside is never checked again. The topics come
+in the list's order, each once, and the card's record keeps each with the mark the list gave it that
+day. The feed carries each topic and each mark as an RSS category, and does not change the order of
+the entries.
+
+**Rationale.** The rule was measured on 235 EU calls, 230 of them judged by hand as in CLI's field,
+borderline, or not. It keeps 44: 14 in the field, 24 borderline and 6 not, so 86% of what it keeps
+is in the field or borderline. It finds 14 of the 15 calls in the field, and 38 of the 59 in the
+field or borderline. A rule anyone can check does this work, and the model's job does not change.
+Both sides are compared in one form, so a title and a topic cannot miss each other by how they are
+written. A card is never updated, so it keeps the marks of its day, and its record and its entry in
+the feed agree. The list is read after the calls are collected, so a list that cannot be read costs
+that morning's cards and never what was collected. What it gives up: on the judged calls, one call
+in CLI's field in fifteen is set aside, 20 of the 44 borderline calls are set aside, and about one
+card in seven is for a call outside it. A change to the list reaches only the calls checked after
+it: a call set aside stays set aside, and cards made before and after a change carry topics from
+different lists. "democracy" is both one of the words for civic-space and a search word on the watch
+list, so the number of calls given civic-space moves with the watch list. An EITI call is checked on
+its list's title alone, and every EITI card carries extractives-eiti because EITI is on the watch
+list, not because the call says so; counted across cards, that topic shows the watch list rather
+than movement in the sector. On data.org's 44 stories and 14 reports, the same rule kept 3 of the 10
+items of the last 24 months and set aside 7; a report's labels and its text added no item its title
+did not already keep.
+
+**Technical detail.** The list is `config/tags.toml`: four lists the check reads (the weak words,
+the cancelling names, the other sectors and the names not matched as phrases, such as "governance"),
+then one table per topic with its mark and, for most topics, its words. It is read whole, and a
+missing list, a mark other than primary or secondary or a key it does not know is refused, naming
+where. A topic a source names that is not on the list, a weak word that is not a phrase of the list
+and a name not matched that is not a topic's name are refused when the list is read, after the calls
+are collected. In the one form, case is ignored, a hyphen (the non-breaking hyphen too) is read as a
+space and a run of spacing as one space. A whole phrase has no letter or digit just before or after
+it, so "fact checking" is found in "fact-checking" but not inside a longer word. Two phrases are
+different when their forms differ and they stand at different places, neither inside a longer phrase
+found there, so one mention of "investigative journalism" counts once. For an EU call, the title of
+the call it belongs to is the record's `callTitle`, and the description is its `descriptionByte`. In
+the feed, each category's `domain` says whether it names a topic or a mark.
 
 ### Why does the model answer with one command line?
 
@@ -284,8 +564,8 @@ template.
 
 **Rationale.** The record's shape lives in this repository, so any model that can write a line can
 be used. What it gives up: the code reads that one line and nothing else, and a line it cannot read
-is refused rather than repaired.
+goes back to the model once, with the rule it broke, and is never repaired by the code.
 
-**Technical detail.** Each free-text value is written as a JSON string, so a funder's own quotation
+**Technical detail.** Each free-text value is written as a JSON string, so a publisher's own quotation
 marks reach the record unbroken. A flag the instructions never offered, a flag given twice and a flag
 with no value are refused.
