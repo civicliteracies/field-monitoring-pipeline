@@ -1,0 +1,8 @@
+<?xml version='1.0' encoding='utf-8'?>
+<rss version="2.0">
+  <channel>
+    <title>Fieldbook</title>
+    <link>https://github.com/civicliteracies/field-monitoring-pipeline/tree/data</link>
+    <description>Funding calls Fieldbook has found, one entry per card</description>
+  </channel>
+</rss>
