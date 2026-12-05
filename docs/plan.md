@@ -141,8 +141,8 @@ run by hand, and quarterly reports.
       Fieldbook collects the strategies organisations publish on their own sites, whether for the
       whole organisation, a country, a sector or a theme. Each strategy in CLI's field is kept as a
       record in a dedicated folder, for the quarterly map and the quarterly sector report.
-- [ ] **22. `feat(projects): collect funded projects`**
-      Fieldbook collects the projects that the funders CLI watches publish to open registries, and
+- [x] **22. `feat(projects): collect funded projects`**
+      Fieldbook collects the projects that the funders CLI watches publish openly to IATI, and
       each project in CLI's field is kept as a record in a dedicated folder. This brings in many
       funders, and the organisations doing the work, beyond the first sources of calls.
 - [ ] **23. `feat(events): collect events as cards`**

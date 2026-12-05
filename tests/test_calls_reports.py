@@ -17,13 +17,13 @@ from field_monitoring_pipeline.calls import run
 from field_monitoring_pipeline.data import extract, reports
 from field_monitoring_pipeline.data.fetch import NO_RECORD, Fetched
 from field_monitoring_pipeline.data.reading import ADDRESS
+from field_monitoring_pipeline.data.record import read_card
 from field_monitoring_pipeline.data.store import (
     Saved,
     cards,
     earlier,
     found_item,
     item_key,
-    read_card,
     saved,
     store,
     store_card,
@@ -340,7 +340,7 @@ def test_a_held_reading_that_fails_has_its_failed_row_and_is_read_afresh_next_ru
         ("failed for reports", f"ValueError: first answer: {NOTHING_READ}; second answer: {NOTHING_READ}"),
     ]
     # A failed reading leaves no earlier answer; a stopped one leaves those after the last failed row.
-    assert earlier(data, "reports", document) == ()
+    assert earlier(data, "reports").get((document.source, document.identifier), ()) == ()
     store_held_answer(data, "reports", document, FETCHED, "first answer", MISQUOTED)
     with service(asked) as client:
         assert run("reports", data, *lists, client, FETCHED, KEY) == 0

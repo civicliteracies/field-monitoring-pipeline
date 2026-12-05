@@ -5,13 +5,24 @@ import pytest
 from pydantic import BaseModel, ValidationError
 
 from field_monitoring_pipeline.data.models import (
+    Activity,
+    Budget,
     Call,
+    Commitment,
+    Dated,
     Deadline,
+    Description,
+    Document,
+    FoundProject,
+    IatiProject,
     Named,
     Opening,
+    Organisation,
     Period,
+    Place,
     Quoted,
     Report,
+    Sector,
     Strategy,
     Topic,
 )
@@ -70,6 +81,36 @@ STRATEGY: dict[str, Any] = {
     "model": "gemini-3.5-flash-lite",
     "instructions": "strategies-v1",
 }
+# A funded project's record and each of its parts, as IATI's record gives them and as a held document names one.
+PROJECT_PARTS: list[tuple[type[BaseModel], dict[str, Any]]] = [
+    (Description, {"line": "description", "type": "general", "text": "A grant."}),
+    (Dated, {"line": "activity-date", "date": "2025-01-01"}),
+    (Place, {"line": "recipient-country", "kind": "country", "code": "KE", "name": None, "percentage": "100"}),
+    (Sector, {"line": "sector", "vocabulary": "1", "code": "15153", "name": None}),
+    (Organisation, {"line": "participating-org", "name": "Org", "reference": None, "roles": ["funding"]}),
+    (Commitment, {"line": "transaction", "kind": "outgoing", "value": "5", "date": "2025-01-01", "currency": "EUR"}),
+    (
+        Budget,
+        {"line": "budget", "kind": None, "status": None, "value": "5", "currency": "EUR", "start": None, "end": None},
+    ),
+    (Document, {"line": "document-link", "url": LINK, "category": "A08", "title": None}),
+]
+EMPTY = ("descriptions", "places", "sectors", "organisations", "commitments", "budgets", "documents")
+ACTIVITY: dict[str, Any] = {
+    "title": "A grant",
+    "status": "implementation",
+    **dict.fromkeys(("planned_start", "actual_start", "planned_end", "actual_end")),
+    **{name: [] for name in EMPTY},
+}
+FOUND_PROJECT: dict[str, Any] = {
+    "title": "A project",
+    **dict.fromkeys(("organisations", "places", "amount", "start", "end")),
+    "topics": [TOPIC],
+    "link": LINK,
+    "identifier": LINK,
+    "model": "gemini-3.5-flash-lite",
+    "instructions": "projects-held-v1",
+}
 KNOWN: list[tuple[type[BaseModel], dict[str, Any]]] = [
     (Quoted, {"value": "v", "quote": "q", "found": True}),
     (Opening, OPENING),
@@ -80,6 +121,10 @@ KNOWN: list[tuple[type[BaseModel], dict[str, Any]]] = [
     (Report, REPORT),
     (Period, PERIOD),
     (Strategy, STRATEGY),
+    *PROJECT_PARTS,
+    (Activity, ACTIVITY),
+    (IatiProject, ACTIVITY | {"grade": "sure", "topics": [TOPIC], "link": LINK, "identifier": "XM-1-0001"}),
+    (FoundProject, FOUND_PROJECT),
 ]
 
 

@@ -46,11 +46,14 @@ def log(data: Path) -> list[list[str]]:
         return list(csv.reader(file))
 
 
-# A small topic list for the tests, with one entry in each of the four lists the check reads.
+# A small topic list for the tests, with one entry in each of the seven lists the check reads.
 LISTS = """weak_words = ["civil society organisations"]
 cancelling_names = ["democratic republic"]
 other_sectors = ["farmers"]
 names_not_matched = ["governance"]
+general_words = ["democracy"]
+field_prefixes = ["151"]
+codes_not_named = ["15150"]
 """
 TOPIC_LIST = (
     LISTS

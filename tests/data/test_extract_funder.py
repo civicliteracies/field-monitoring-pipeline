@@ -2,7 +2,7 @@ import pytest
 
 from field_monitoring_pipeline.data.extract import build, text
 from field_monitoring_pipeline.data.models import Named
-from field_monitoring_pipeline.data.store import read_card
+from field_monitoring_pipeline.data.record import read_card
 from field_monitoring_pipeline.presentation.write import card
 from tests.samples import AGAIN, FUNDER, GIVEN, LINE, REPLY, reading, stored
 

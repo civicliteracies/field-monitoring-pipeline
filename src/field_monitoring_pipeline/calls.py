@@ -1,26 +1,32 @@
-"""Run the steps in order for one kind, calls, reports or strategies, for every source of that kind on the watch list.
+"""Run the steps in order for one kind, for every source of that kind on the watch list.
 
-The command's first word names the kind. Reads the watch list into its typed entries and keeps the sources of
-that kind. Fetches each source's items by its route, skips those already saved, and downloads and stores the
-rest; an item its source gives no title is titled from its file when it is saved. An item whose page fails is
-written in the log and the run carries on. A search that fails is written in the log and printed as that
-source's failed run, and the next source is searched. When a source's items are done, writes one row for it in
-the log: failed if any item failed, successful if none failed and at least one was new, nothing new otherwise.
-The row holds how many items were fetched, how many were new and how many failed. Then reads the topic list,
-which stops the run if it cannot be read or breaks one of its rules, and takes each saved item of the kind
-that has neither its card or record nor a set aside row, in a fixed order. Checks it against the topic list,
-from what was stored for it and the topics its source names, before any request: an item with no topic gets a
-set aside row with the check's reason and is never read. An item with topics is read with them, and a row is
-written for each answer the model gives, as it arrives. Writes the item's card, or a strategy's record, and a
-row with the reading's notes, or a failed row with the reason, so the next run checks and reads it again. A
-calls run then builds the feed from every card it can read back; a card it cannot read back is left out of the
-feed and written in the log with the reason. A reports run then reads each call already held, once, for the
-reports it names, and a strategies run each call and each report already held, once, for the strategies it
-names. Each answer is written in the log as it arrives, so a reading that stopped goes on from the answers it
-left. Each item found is checked against the topic list on what its line gives, then gets its card or record,
-or its set aside row; the held document's own row, read or failed for the run's kind, comes last. Prints the
-numbers for each source, for the reading and for the feed or the held documents, and then each failure. Once
-its work is done, the run ends with a failure if a page, a search, a reading or a card failed.
+The command's first word names the kind: calls, reports, strategies or projects. Reads the watch list into its
+typed entries and keeps the sources of that kind. Fetches each source's items by its route, skips those
+already saved, and downloads and stores the rest; an item its source gives no title is titled from its file
+when it is saved. An item whose page fails is written in the log and the run carries on. A search that fails
+is written in the log and printed as that source's failed run, and the next source is searched. When a
+source's items are done, writes one row for it in the log: failed if any item failed, successful if none
+failed and at least one was new, nothing new otherwise. The row holds how many items were fetched, how many
+were new and how many failed. Then reads the topic list, which stops the run if it cannot be read or breaks
+one of its rules, and reads the kind's own saved items by the loops in `loops.py`. A calls run then builds the
+feed from every card it can read back; a card it cannot read back is left out of the feed and written in the
+log with the reason. A reports run then reads each call already held, once, for the reports it names, and a
+strategies run each call and each report already held, once, for the strategies it names. A projects run reads
+the topic list first, since its phrases choose the projects taken, then IATI's list of open files; a list that
+cannot be had is each funder's failed run, and the run goes on to the projects already saved and the documents
+already held. For each funder it stores the projects it takes that are not yet saved and writes the funder's
+row: failed if a file failed, successful if none failed and at least one project was new, nothing new
+otherwise, with how many projects were taken, how many were new and how many files failed, then each file that
+failed and each file IATI holds no copy of. Each saved project not yet read is checked against the topic list
+from its record, with no request: one with no topic gets a set aside row, and each other gets its record,
+copied by our code, and a row with its notes. Then each result and evaluation linked by a project taken this
+run that has its record, not yet saved, is downloaded and saved as a report, with IATI's record of it beside
+its file; a download that fails, the file too large to keep among them, is written in the log with the project
+that links it, and tried again on the next run. A project taken this run whose copy cannot be read for its
+linked reports gets a failed row. Last it reads each call, report and strategy already held, once, for the
+projects it names, as the reports and strategies runs do. Prints the numbers for each source, for the reading
+and for the feed, the linked reports or the held documents, and then each failure. Once its work is done, the
+run ends with a failure if a page, a search, a file, a download, a reading or a card failed.
 """
 
 import datetime as dt
@@ -28,45 +34,49 @@ import functools
 import os
 import sys
 import tomllib
-from collections.abc import Callable
+from collections.abc import Mapping
 from pathlib import Path
 from typing import TYPE_CHECKING, get_args
 
 import httpx2
 
-from field_monitoring_pipeline.data import extract, reports, strategies
-from field_monitoring_pipeline.data.fetch import fetch, fetch_page, new_client
-from field_monitoring_pipeline.data.models import Held, Kind, Topic
-from field_monitoring_pipeline.data.reading import Found, Prepared, read
-from field_monitoring_pipeline.data.settings import TopicList, WatchList
+from field_monitoring_pipeline.data import extract, iati, projects, reports, strategies
+from field_monitoring_pipeline.data.fetch import (
+    DOWNLOAD_FAILURES,
+    NO_RECORD,
+    Fetched,
+    fetch,
+    fetch_page,
+    kept_size,
+    new_client,
+)
+from field_monitoring_pipeline.data.models import Activity, Kind, Paged
+from field_monitoring_pipeline.data.record import read_card, record_text
+from field_monitoring_pipeline.data.settings import IatiFunder, Route, TopicList, WatchList
 from field_monitoring_pipeline.data.store import (
+    Outcome,
     Saved,
+    already,
+    card_key,
     carded,
     cards,
-    earlier,
-    ended,
-    found_item,
-    held_read,
     item_key,
     layout,
-    read_card,
     reason_of,
-    record_text,
-    saved,
     store,
-    store_answer,
     store_card,
     store_failure,
     store_feed,
-    store_held,
-    store_held_answer,
     store_left_out,
+    store_linked,
+    store_project,
     store_reading,
     store_run,
     stored,
     unread,
 )
-from field_monitoring_pipeline.data.tags import Kept, SetAside, Subject, check, read_topic_list
+from field_monitoring_pipeline.data.tags import Kept, SetAside, check, read_sectors, read_topic_list
+from field_monitoring_pipeline.loops import check_first, print_read, read_held_documents, read_own
 from field_monitoring_pipeline.presentation.publish import CARDS, feed
 from field_monitoring_pipeline.presentation.write import card, report_card
 
@@ -75,133 +85,13 @@ if TYPE_CHECKING:
 
 # The command's first word, checked against the kinds themselves.
 KINDS: tuple[Kind, ...] = get_args(Kind.__value__)
+# IATI's sector list, kept beside the topic list.
+SECTORS = "iati-sectors.json"
 
 
-def _checked[K, R](
-    listed: TopicList,
-    own: Callable[[Saved], tuple[str, ...]],
-    subject: Callable[[Saved, K], Subject],
-    prepare: Callable[[Saved, K, tuple[Topic, ...]], Prepared[R]],
-) -> Callable[[Saved, K], Prepared[R] | SetAside]:
-    # An item's topic check, made before its reading: the reader gives the subject, the check decides,
-    # and the reader prepares the reading with the topics the check made.
-    def checked(item: Saved, kept: K) -> Prepared[R] | SetAside:
-        match check(listed, subject(item, kept), own(item)):
-            case SetAside() as aside:
-                return aside
-            case Kept(topics=found):
-                return prepare(item, kept, found)
-
-    return checked
-
-
-def _own[K, R](
-    data: Path,
-    kind: Kind,
-    client: httpx2.Client,
-    fetched: dt.datetime,
-    key: str,
-    load: Callable[[Saved], K],
-    prepare: Callable[[Saved, K], Prepared[R] | SetAside],
-    card: Callable[[R], str],
-) -> int:
-    items = unread(data, kind)
-    words = layout(kind)
-    written = 0
-    aside = 0
-    failures: list[str] = []
-    for item in items:
-        # Outside the item's try: a stored copy that cannot be read at all is our own fault and stops the run.
-        kept = load(item)
-        keep = functools.partial(store_answer, data, item, fetched)
-        try:
-            match prepare(item, kept):
-                case SetAside(reason=reason):
-                    store_reading(data, item, fetched, "set aside", reason)
-                    aside += 1
-                    continue
-                case prepared:
-                    made, notes = read(prepared, key, client, keep)
-        except (ValueError, httpx2.HTTPError) as error:
-            reason = reason_of(error)
-            store_reading(data, item, fetched, "failed", reason)
-            failures.append(f"{item.identifier}: {reason}")
-            continue
-        store_card(data, kind, item, item_key(item), card(made))
-        store_reading(data, item, fetched, words.written, "; ".join(notes))
-        written += 1
-    print(f"Read: {len(items)} {kind}, {written} {words.printed}, {aside} set aside, {len(failures)} failed")
-    for failure in failures:
-        print(failure)
-    return len(failures)
-
-
-def _document(data: Path, kind: Held, document: Saved) -> Callable[[], str]:
-    # A held document's text is its own kind's reader's to give. Its stored copy is read now, outside the
-    # document's try, as an own item's is; its text is made inside it.
-    match kind:
-        case "calls":
-            kept = stored(data, "calls", document)
-            return lambda: extract.held_text(kept)
-        case "reports":
-            copy = stored(data, "reports", document)
-            return lambda: reports.held_text(document, copy)
-
-
-def _held[R](
-    data: Path,
-    kind: Kind,
-    listed: TopicList,
-    client: httpx2.Client,
-    fetched: dt.datetime,
-    key: str,
-    prepare: Callable[[str, tuple[str, ...]], Prepared[list[Found[R]]]],
-    card: Callable[[R], str],
-) -> int:
-    read_before = held_read(data, kind)
-    words = layout(kind)
-    documents: list[tuple[Held, Saved]] = [
-        (holds, document)
-        for holds in words.holds
-        for document in sorted(saved(data, holds), key=lambda document: (document.source, document.identifier))
-        if (document.source, document.identifier) not in read_before
-    ]
-    written = 0
-    failures: list[str] = []
-    for holds, document in documents:
-        text = _document(data, holds, document)
-        keep = functools.partial(store_held_answer, data, kind, document, fetched)
-        try:
-            found, notes = read(prepare(text(), earlier(data, kind, document)), key, client, keep)
-        except (ValueError, httpx2.HTTPError) as error:
-            reason = reason_of(error)
-            store_held(data, kind, document, fetched, "failed", reason)
-            failures.append(f"{document.identifier}: {reason}")
-            continue
-        done = ended(data)
-        for each in found:
-            item = found_item(document, kind, each.order, each.subject.title, fetched.date())
-            # After a stop the same answers give the same items: an item already given its row gets nothing more,
-            # and one whose file was written before its row gets that row and no second file.
-            if item.identifier in done:
-                continue
-            if carded(data, kind, item_key(item)):
-                store_reading(data, item, fetched, words.written, "; ".join(each.notes))
-                continue
-            # A found item exists only in the reading's answer, so its topic check comes after the reading.
-            match check(listed, each.subject, ()):
-                case SetAside(reason=reason):
-                    store_reading(data, item, fetched, "set aside", reason)
-                case Kept(topics=topics):
-                    store_card(data, kind, item, item_key(item), card(each.record(item, topics)))
-                    store_reading(data, item, fetched, words.written, "; ".join(each.notes))
-                    written += 1
-        # The document's own row comes after its items' cards and rows, so a run that stops between them reads it again.
-        store_held(data, kind, document, fetched, "read", "; ".join([f"{len(found)} found", *notes]))
-    print(f"Held documents: {len(documents) - len(failures)} read, {written} {words.printed}, {len(failures)} failed")
-    for failure in failures:
-        print(failure)
-    return len(failures)
+def _outcome(failures: int, new: int) -> Outcome:
+    # How a run ended for a source: failed if anything failed, successful if something was new, nothing new otherwise.
+    return "failed" if failures else "successful" if new else "nothing new"
 
 
 def _publish(data: Path, fetched: dt.datetime) -> int:
@@ -221,19 +111,173 @@ def _publish(data: Path, fetched: dt.datetime) -> int:
     return len(failures)
 
 
+def _linked(
+    data: Path,
+    source_id: str,
+    project: str,
+    record: Activity,
+    done: set[tuple[str, str]],
+    client: httpx2.Client,
+    fetched: dt.datetime,
+) -> list[str]:
+    # Each result or evaluation a project taken links, not yet saved, saved as a report with IATI's record of it.
+    failures: list[str] = []
+    for document in iati.reports(record):
+        if (source_id, document.url) in done:
+            continue
+        item = Fetched(document.url, document.url, document.title, NO_RECORD)
+        try:
+            page = kept_size(client.get(iati.download(document.url), follow_redirects=True).raise_for_status().content)
+        except DOWNLOAD_FAILURES as error:
+            error.add_note(f"linked by {project}")
+            reason = reason_of(error)
+            store_failure(data, source_id, item, fetched, reason)
+            failures.append(f"{document.url}: {reason}")
+            continue
+        store_linked(data, source_id, reports.titled(item, page), page, document, fetched)
+        done.add((source_id, document.url))
+    return failures
+
+
+def _projects(
+    data: Path, watch: WatchList, topic_list: Path, client: httpx2.Client, fetched: dt.datetime, key: str
+) -> int:
+    # The topic list is read first, since the phrases choose the projects taken from IATI's files.
+    funders = watch.funders()
+    listed = read_topic_list(topic_list, ())
+    names = read_sectors(topic_list.parent / SECTORS)
+    failed, chosen = _funders(data, funders, [phrase.text for phrase in listed.phrases()], client, fetched)
+    failed += _copied(data, listed, names, fetched)
+    failed += _linked_reports(data, chosen, client, fetched)
+    held = read_held_documents(
+        data, "projects", listed, client, fetched, key, projects.prepare_held, record_text, funders
+    )
+    return failed + held
+
+
+def _project_item(each: iati.Chosen) -> Fetched:
+    return Fetched(each.identifier, iati.link(each.identifier), each.title, NO_RECORD)
+
+
+def _funders(
+    data: Path, funders: Mapping[str, IatiFunder], phrases: list[str], client: httpx2.Client, fetched: dt.datetime
+) -> tuple[int, list[tuple[str, iati.Chosen]]]:
+    # Each funder's projects taken, stored when not yet saved, then the funder's row.
+    try:
+        files = iati.listed(client)
+    except (*DOWNLOAD_FAILURES, ValueError) as error:
+        reason = reason_of(error)
+        for source_id in funders:
+            store_run(data, source_id, iati.FILES, fetched, "failed", reason)
+        print(f"IATI's list of files: {reason}")
+        return len(funders), []
+    done = already(data, "projects")
+    failed = 0
+    chosen: list[tuple[str, iati.Chosen]] = []
+    for source_id, funder in funders.items():
+        answer = iati.projects(funder, files, phrases, client, fetched.date())
+        new = 0
+        for each in answer.projects:
+            chosen.append((source_id, each))
+            if (source_id, each.identifier) not in done:
+                store_project(data, source_id, _project_item(each), each.record, fetched)
+                new += 1
+        failures = [f"{address}: {reason_of(error)}" for address, error in answer.failed]
+        lines = [*failures, *(f"{name}: IATI holds no copy, so it is not read" for name in answer.no_copy)]
+        counts = f"{len(answer.projects)} projects, {new} new, {len(failures)} files failed"
+        store_run(data, source_id, iati.FILES, fetched, _outcome(len(failures), new), "; ".join([counts, *lines]))
+        print(f"{funder.name}: {counts}")
+        for line in lines:
+            print(line)
+        failed += len(failures)
+    return failed, chosen
+
+
+def _linked_reports(
+    data: Path, chosen: list[tuple[str, iati.Chosen]], client: httpx2.Client, fetched: dt.datetime
+) -> int:
+    # The reports the week's projects taken link come after the run rows and the records, so a failed download
+    # changes no funder's row.
+    done = already(data, "projects")
+    has = carded(data, "projects")
+    linked: list[str] = []
+    unreadable = 0
+    for source_id, each in chosen:
+        if not has(card_key(each.identifier)):
+            continue
+        # The copy taken this week is read again: in the week a project is saved it was read just before, so only a
+        # copy changed since an earlier week's record can fail here.
+        try:
+            record = iati.activity(each.record)
+        except ValueError as error:
+            error.add_note("read for its linked reports")
+            reason = reason_of(error)
+            store_failure(data, source_id, _project_item(each), fetched, reason)
+            print(f"{each.identifier}: {reason}")
+            unreadable += 1
+            continue
+        linked += _linked(data, source_id, each.identifier, record, done, client, fetched)
+    print(f"Linked reports: {len(linked)} failed")
+    for failure in linked:
+        print(failure)
+    return unreadable + len(linked)
+
+
+def _copied(data: Path, listed: TopicList, names: Mapping[str, str], fetched: dt.datetime) -> int:
+    # Each saved project not yet read: its record copied by our code, checked, then its record written or set aside.
+    items = unread(data, "projects")
+    words = layout("projects")
+    written = 0
+    aside = 0
+    failures: list[str] = []
+    for item in items:
+        try:
+            record = iati.activity(stored(data, "projects", item))
+        except ValueError as error:
+            reason = reason_of(error)
+            store_reading(data, item, fetched, "failed", reason)
+            failures.append(f"{item.identifier}: {reason}")
+            continue
+        match check(listed, projects.subject(record, listed, names), ()):
+            case SetAside(reason=reason):
+                store_reading(data, item, fetched, "set aside", reason)
+                aside += 1
+            case Kept(topics=topics):
+                made = projects.project(record, item, listed, topics)
+                store_card(data, "projects", item, item_key(item), record_text(made))
+                store_reading(data, item, fetched, words.written, "; ".join(projects.notes(made, listed, names)))
+                written += 1
+    return print_read("projects", len(items), written, aside, failures)
+
+
 def run(
     kind: Kind, data: Path, watch_list: Path, topic_list: Path, client: httpx2.Client, fetched: dt.datetime, key: str
 ) -> int:
     with watch_list.open("rb") as file:
-        watched = WatchList.model_validate(tomllib.load(file)).source
-    sources = {source_id: source for source_id, source in watched.items() if source.kind == kind}
-    done = {(item.source, item.identifier) for item in saved(data, kind)}
+        watch = WatchList.model_validate(tomllib.load(file))
+    match kind:
+        case "projects":
+            return _projects(data, watch, topic_list, client, fetched, key)
+        case "calls" | "reports" | "strategies":
+            return _collected(kind, data, watch.routes(kind), topic_list, client, fetched, key)
+
+
+def _collected(
+    kind: Paged,
+    data: Path,
+    sources: Mapping[str, Route],
+    topic_list: Path,
+    client: httpx2.Client,
+    fetched: dt.datetime,
+    key: str,
+) -> int:
+    done = already(data, kind)
     failed = 0
     for source_id, source in sources.items():
         name, url = source.name, source.url
         try:
             items = fetch(source, client, fetched.date())
-        except (httpx2.HTTPError, httpx2.InvalidURL, ValueError) as error:
+        except (*DOWNLOAD_FAILURES, ValueError) as error:
             # A request that failed names the address it asked; a reply that could not be read names the source's.
             link = str(error.request.url) if isinstance(error, httpx2.HTTPError) else url
             reason = reason_of(error)
@@ -248,7 +292,7 @@ def run(
                 continue
             try:
                 page = fetch_page(source, item.link, client)
-            except (httpx2.HTTPError, httpx2.InvalidURL, UnicodeEncodeError) as error:
+            except DOWNLOAD_FAILURES as error:
                 reason = reason_of(error)
                 store_failure(data, source_id, item, fetched, reason)
                 failures.append(f"{item.identifier}: {reason}")
@@ -256,8 +300,7 @@ def run(
             store(data, kind, source_id, reports.titled(item, page), page, fetched)
             new += 1
         counts = f"{len(items)} {kind}, {new} new, {len(failures)} failed"
-        outcome = "failed" if failures else "successful" if new else "nothing new"
-        store_run(data, source_id, url, fetched, outcome, counts)
+        store_run(data, source_id, url, fetched, _outcome(len(failures), new), counts)
         print(f"{name}: {counts}")
         for failure in failures:
             print(failure)
@@ -274,19 +317,25 @@ def run(
     # the run's test holds it, by reading the run's files back as strategies.
     match kind:
         case "calls":
-            checked = _checked(listed, own, extract.subject, extract.prepare)
-            failed += _own(data, kind, client, fetched, key, lambda item: stored(data, "calls", item), checked, card)
+            checked = check_first(listed, own, extract.subject, extract.prepare)
+            failed += read_own(
+                data, kind, client, fetched, key, lambda item: stored(data, "calls", item), checked, card
+            )
             failed += _publish(data, fetched)
         case "reports":
-            checked = _checked(listed, own, reports.subject, reports.prepare)
+            checked = check_first(listed, own, reports.subject, reports.prepare)
             load = functools.partial(stored, data, "reports")
-            failed += _own(data, kind, client, fetched, key, load, checked, report_card)
-            failed += _held(data, kind, listed, client, fetched, key, reports.prepare_held, report_card)
+            failed += read_own(data, kind, client, fetched, key, load, checked, report_card)
+            failed += read_held_documents(
+                data, kind, listed, client, fetched, key, reports.prepare_held, report_card, sources
+            )
         case "strategies":
-            checked = _checked(listed, own, reports.subject, strategies.prepare)
+            checked = check_first(listed, own, reports.subject, strategies.prepare)
             load = functools.partial(stored, data, "strategies")
-            failed += _own(data, kind, client, fetched, key, load, checked, record_text)
-            failed += _held(data, kind, listed, client, fetched, key, strategies.prepare_held, record_text)
+            failed += read_own(data, kind, client, fetched, key, load, checked, record_text)
+            failed += read_held_documents(
+                data, kind, listed, client, fetched, key, strategies.prepare_held, record_text, sources
+            )
     return failed
 
 

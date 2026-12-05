@@ -1,0 +1,53 @@
+<iati-activities version="2.03"><iati-activity default-currency="USD" xml:lang="en">
+    <iati-identifier>US-EIN-82-3941326-1561</iati-identifier>
+    <reporting-org ref="US-EIN-82-3941326" type="60">
+      <narrative>Luminate Foundation</narrative>
+    </reporting-org>
+    <title>
+      <narrative>The Markup 2022 Renewal Grant</narrative>
+    </title>
+    <description>
+      <narrative>The Markup undertakes data driven investigations of tech and how it influences society.</narrative>
+    </description>
+    <participating-org ref="US-EIN-82-3941326" role="1" type="60">
+      <narrative>Luminate Foundation</narrative>
+    </participating-org>
+    <participating-org ref="84-3438375" role="4">
+      <narrative>The Markup News, Inc.</narrative>
+    </participating-org>
+    <activity-status code="2" />
+    <activity-date iso-date="2022-12-01" type="2" />
+    <activity-date iso-date="2024-12-01" type="3" />
+    <activity-scope code="1" />
+    <recipient-region code="998" percentage="100" />
+    <sector code="151" vocabulary="2" />
+    <collaboration-type code="1" />
+    <default-flow-type code="10" />
+    <default-finance-type code="110" />
+    <default-aid-type code="B01" />
+    <default-tied-status code="5" />
+    <transaction>
+      <transaction-type code="2" />
+      <transaction-date iso-date="2022-12-01" />
+      <value value-date="2022-12-01">900000</value>
+      <provider-org ref="US-EIN-82-3941326">
+        <narrative>Luminate Foundation</narrative>
+      </provider-org>
+      <receiver-org ref="84-3438375">
+        <narrative>The Markup News, Inc.</narrative>
+      </receiver-org>
+      <disbursement-channel code="2" />
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2022-12-09" />
+      <value value-date="2022-12-09">450000</value>
+      <provider-org ref="US-EIN-82-3941326">
+        <narrative>Luminate Foundation</narrative>
+      </provider-org>
+      <receiver-org>
+        <narrative>The Markup</narrative>
+      </receiver-org>
+      <disbursement-channel code="2" />
+    </transaction>
+  </iati-activity></iati-activities>

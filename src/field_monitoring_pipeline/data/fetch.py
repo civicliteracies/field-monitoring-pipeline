@@ -18,7 +18,9 @@ source's path, titled by its words where it first appears, or by its file when i
 source when it finds none, or when the page holds a link that cannot be read. The single links route asks
 nothing: each link is one item, with the title written for it on the watch list, or none until its file
 gives one. A file listed by its address is read where its site forwards that address; every other page
-is read at the address its source gave, and a forward fails it.
+is read at the address its source gave, and a forward fails it. A page or file larger than 100 MiB, the largest
+file GitHub keeps, is refused naming its size. A download fails when its request fails, its address cannot be
+asked or cannot be written, or its file is too large to keep.
 """
 
 import datetime as dt
@@ -32,7 +34,7 @@ from typing import Any, Literal, cast, override
 import feedparser
 import httpx2
 
-from field_monitoring_pipeline.data.settings import EitiPage, EuSearch, Feed, Links, ListPage, Source, WordpressPosts
+from field_monitoring_pipeline.data.settings import EitiPage, EuSearch, Feed, Links, ListPage, Route, WordpressPosts
 
 type JSON = dict[str, JSON] | list[JSON] | str | int | float | bool | None
 
@@ -296,7 +298,7 @@ def search_page(source: ListPage, client: httpx2.Client) -> list[Fetched]:
     return list(found.values())
 
 
-def fetch(source: Source, client: httpx2.Client, today: dt.date) -> list[Fetched]:
+def fetch(source: Route, client: httpx2.Client, today: dt.date) -> list[Fetched]:
     match source:
         case EuSearch():
             return search_eu(source, client, today)
@@ -316,6 +318,25 @@ def fetch(source: Source, client: httpx2.Client, today: dt.date) -> list[Fetched
             return list(found.values())
 
 
-def fetch_page(source: Source, link: str, client: httpx2.Client) -> bytes:
+# The largest file GitHub keeps: a page or file saved for an item is kept in the repository.
+LARGEST = 100 * 2**20
+
+
+class TooLargeError(Exception):
+    pass
+
+
+# What a download failure is: an error of the request, an address that cannot be asked, an address that cannot be
+# written, and a file too large to keep.
+DOWNLOAD_FAILURES = (httpx2.HTTPError, httpx2.InvalidURL, UnicodeEncodeError, TooLargeError)
+
+
+def kept_size(content: bytes) -> bytes:
+    if len(content) > LARGEST:
+        raise TooLargeError(f"the file is {len(content)} bytes, larger than the {LARGEST} bytes GitHub keeps")
+    return content
+
+
+def fetch_page(source: Route, link: str, client: httpx2.Client) -> bytes:
     listed = isinstance(source, Links)
-    return client.get(link, follow_redirects=listed).raise_for_status().content
+    return kept_size(client.get(link, follow_redirects=listed).raise_for_status().content)

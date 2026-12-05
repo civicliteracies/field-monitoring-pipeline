@@ -1,4 +1,4 @@
-"""Define the typed shapes the run passes from step to step: a funding call, a report and a strategy.
+"""Define the typed shapes the run passes from step to step: a funding call, a report, a strategy and a funded project.
 
 A call has a title, a type, a funder, an opening date, a deadline, a budget, a summary, who can
 apply, where, its topics, and a link, and it names the call's identifier, as the source gives it or
@@ -25,12 +25,25 @@ it will work on, where, for whom, how, with whom and what changed since the last
 sentence beside the value. The period it covers is a first and a last year with one sentence, and a year
 is a whole number of four digits. Each is empty when the strategy does not give it. A strategy holds the
 same rules as a call.
+
+A funded project is one of two records. A project from IATI holds what its record gives as fields: its
+title and its status as they are, then each other fact with the field written out as one plain line beside
+it: each description with its type, its planned and actual start and end, each place, each sector, each
+organisation once with every role it holds, each commitment with its kind, value, date and currency, each
+budget when it gives no outgoing commitment, and each document it links with its category; then its grade,
+its topics, its link and its identifier. A project found in a document already held holds what the model found
+there, each with its sentence and its mark: the organisations, the places, the amount, and the start and end dates;
+then its topics, its link, its identifier, and the model and the instructions that read it. Only a
+project from IATI has a grade. A name or a description's text is never empty, the word "None" or the
+words "not stated"; a fact the source does not give has no value. A project holds the same rules as a
+call.
 """
 
 import datetime as dt
+from decimal import Decimal
 from typing import Annotated, Literal
 
-from pydantic import BaseModel, ConfigDict, Field
+from pydantic import AfterValidator, BaseModel, ConfigDict, Field
 
 type CallType = Literal[
     "grant", "tender", "rfp", "eoi", "framework", "fellowship", "prize", "training", "post", "other"
@@ -38,9 +51,11 @@ type CallType = Literal[
 # The feed gives a card's marks in this order.
 type Mark = Literal["primary", "secondary"]
 # The kinds of item the run collects: the command's word, its folder's name, and a source's kind on the watch list.
-type Kind = Literal["calls", "reports", "strategies"]
+type Kind = Literal["calls", "reports", "strategies", "projects"]
 # The kinds whose documents a later kind's run reads once more.
-type Held = Literal["calls", "reports"]
+type Held = Literal["calls", "reports", "strategies"]
+# The kinds whose items are stored as a downloaded page or file: every kind but funded projects.
+type Paged = Literal["calls", "reports", "strategies"]
 # What a reading's text and a card say for a fact the source does not give.
 NOT_STATED = "not stated"
 
@@ -156,3 +171,122 @@ class Strategy(BaseModel):
     identifier: str
     model: str
     instructions: str
+
+
+def _stated(text: str) -> str:
+    if not text.strip() or text.strip() in {"None", NOT_STATED}:
+        raise ValueError(f"a stated text cannot be {text!r}")
+    return text
+
+
+# A text a source gave: never empty, the word "None" or the words "not stated".
+type Stated = Annotated[str, AfterValidator(_stated)]
+type ProjectStatus = Literal["implementation", "finalisation", "closed"]
+type DescriptionType = Literal["general", "objectives", "target groups", "other"]
+type Role = Literal["funding", "accountable", "extending", "implementing"]
+type CommitmentKind = Literal["outgoing", "incoming"]
+type BudgetKind = Literal["original", "revised"]
+type BudgetStatus = Literal["indicative", "committed"]
+type Grade = Literal["sure", "likely"]
+
+
+class _Fact(BaseModel):
+    model_config = ConfigDict(extra="forbid", frozen=True)
+
+    # The field it was copied from, written out as one plain line.
+    line: str
+
+
+class Description(_Fact):
+    type: DescriptionType | None
+    text: Stated
+
+
+class Dated(_Fact):
+    date: dt.date
+
+
+class Place(_Fact):
+    kind: Literal["country", "region"]
+    code: str
+    name: Stated | None
+    percentage: Decimal | None
+
+
+class Sector(_Fact):
+    vocabulary: str | None
+    code: str
+    name: Stated | None
+
+
+class Organisation(_Fact):
+    name: Stated | None
+    reference: str | None
+    roles: Annotated[tuple[Role, ...], Field(min_length=1)]
+
+
+class Commitment(_Fact):
+    kind: CommitmentKind
+    value: Decimal
+    date: dt.date
+    currency: str
+
+
+class Budget(_Fact):
+    kind: BudgetKind | None
+    status: BudgetStatus | None
+    value: Decimal
+    currency: str
+    start: dt.date | None
+    end: dt.date | None
+
+
+class Document(_Fact):
+    url: str
+    category: str
+    title: Stated | None
+
+
+class Activity(BaseModel):
+    # What a project's IATI record gives, read before its topics and grade are known.
+    model_config = ConfigDict(extra="forbid", frozen=True)
+
+    title: str
+    descriptions: tuple[Description, ...]
+    status: ProjectStatus
+    planned_start: Dated | None
+    actual_start: Dated | None
+    planned_end: Dated | None
+    actual_end: Dated | None
+    places: tuple[Place, ...]
+    sectors: tuple[Sector, ...]
+    organisations: tuple[Organisation, ...]
+    commitments: tuple[Commitment, ...]
+    budgets: tuple[Budget, ...]
+    documents: tuple[Document, ...]
+
+
+class IatiProject(Activity):
+    grade: Grade
+    topics: Annotated[tuple[Topic, ...], Field(min_length=1)]
+    link: str
+    identifier: str
+
+
+class FoundProject(BaseModel):
+    model_config = ConfigDict(extra="forbid", frozen=True)
+
+    title: str
+    organisations: Quoted | None
+    places: Quoted | None
+    amount: Quoted | None
+    start: Opening | None
+    end: Opening | None
+    topics: Annotated[tuple[Topic, ...], Field(min_length=1)]
+    link: str
+    identifier: str
+    model: str
+    instructions: str
+
+
+type Project = IatiProject | FoundProject

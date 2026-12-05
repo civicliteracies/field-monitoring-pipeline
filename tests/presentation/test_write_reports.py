@@ -3,8 +3,8 @@ from itertools import pairwise
 import pytest
 
 from field_monitoring_pipeline.data.models import Report
+from field_monitoring_pipeline.data.record import read_card
 from field_monitoring_pipeline.data.reports import FACTS
-from field_monitoring_pipeline.data.store import read_card
 from field_monitoring_pipeline.presentation.write import report_card
 from tests.samples import ARK_LINK, REPORT
 

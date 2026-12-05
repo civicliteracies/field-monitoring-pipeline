@@ -18,12 +18,11 @@ from field_monitoring_pipeline.data import extract, strategies
 from field_monitoring_pipeline.data.fetch import NO_RECORD, Fetched
 from field_monitoring_pipeline.data.models import Topic
 from field_monitoring_pipeline.data.reading import ADDRESS
+from field_monitoring_pipeline.data.record import read_card, record_text
 from field_monitoring_pipeline.data.store import (
     cards,
     found_item,
     item_key,
-    read_card,
-    record_text,
     saved,
     store,
     store_card,

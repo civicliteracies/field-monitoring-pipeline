@@ -8,7 +8,8 @@ from typing import get_args
 import pytest
 
 from field_monitoring_pipeline.data.fetch import JSON, NO_RECORD, Fetched, Posted
-from field_monitoring_pipeline.data.models import Kind, Quoted, Report, Topic
+from field_monitoring_pipeline.data.models import Kind, Paged, Quoted, Report, Topic
+from field_monitoring_pipeline.data.record import read_card, record_block
 from field_monitoring_pipeline.data.store import (
     COLUMNS,
     Downloaded,
@@ -22,8 +23,6 @@ from field_monitoring_pipeline.data.store import (
     code,
     item_key,
     layout,
-    read_card,
-    record_block,
     saved,
     store,
     store_answer,
@@ -98,10 +97,21 @@ def test_saved_holds_each_stored_call_with_the_day_it_was_saved(tmp_path: Path) 
 
 
 def test_each_kind_has_its_saved_word_the_kinds_its_run_reads_once_more_and_what_a_read_item_leaves() -> None:
+    held = ("calls", "reports", "strategies")
     assert {kind: layout(kind) for kind in get_args(Kind.__value__)} == {
-        "calls": Layout("saved", (), "card written", "cards written"),
-        "reports": Layout("report saved", ("calls",), "card written", "cards written"),
-        "strategies": Layout("strategy saved", ("calls", "reports"), "record written", "records written"),
+        "calls": Layout("saved", ("calls",), (), "card written", "cards written", by_source=False),
+        "reports": Layout("report saved", ("reports",), ("calls",), "card written", "cards written", by_source=False),
+        "strategies": Layout(
+            "strategy saved",
+            ("strategies",),
+            ("calls", "reports"),
+            "record written",
+            "records written",
+            by_source=False,
+        ),
+        "projects": Layout(
+            "project saved", ("projects", "reports"), held, "record written", "records written", by_source=True
+        ),
     }
 
 
@@ -131,12 +141,14 @@ def test_a_report_s_download_is_named_by_the_kind_its_first_bytes_show(
     link = "https://example.org/report.doc"
     store(tmp_path, "reports", "links", Fetched(link, link, link, NO_RECORD), content, FETCHED)
     assert [path.name for path in (tmp_path / "raw" / "links").iterdir()] == [f"{code(link)}.{kind}"]
-    assert stored(tmp_path, "reports", Saved("links", link, link, link, FETCHED.date())) == Downloaded(kind, content)
+    assert stored(tmp_path, "reports", Saved("links", link, link, link, FETCHED.date())) == Downloaded(
+        kind, content, None
+    )
 
 
 @pytest.mark.parametrize(("kind", "word"), [("reports", "report saved"), ("strategies", "strategy saved")])
 def test_a_saved_item_is_never_one_of_another_kind_and_its_file_is_in_its_own_folder(
-    tmp_path: Path, kind: Kind, word: str
+    tmp_path: Path, kind: Paged, word: str
 ) -> None:
     store(tmp_path, kind, SOURCE, CALL, PAGE, FETCHED)
     others = [other for other in get_args(Kind.__value__) if other != kind]
@@ -144,8 +156,8 @@ def test_a_saved_item_is_never_one_of_another_kind_and_its_file_is_in_its_own_fo
     assert saved(tmp_path, kind) == [SAVED]
     assert log(tmp_path)[1][6] == word
     store_card(tmp_path, kind, SAVED, item_key(SAVED), "one")
-    assert carded(tmp_path, kind, item_key(SAVED))
-    assert not any(carded(tmp_path, other, item_key(SAVED)) for other in others)
+    assert carded(tmp_path, kind)(item_key(SAVED))
+    assert not any(carded(tmp_path, other)(item_key(SAVED)) for other in others)
     assert [path for path, _ in cards(tmp_path, kind)] == [
         f"{kind}/{card_name(SAVED.day, SAVED.title, item_key(SAVED))}"
     ]
@@ -262,13 +274,13 @@ def test_an_item_s_card_key_is_its_identifier() -> None:
 
 def test_a_card_is_written_and_found_by_its_card_key(tmp_path: Path) -> None:
     text = '---\ntitle: "Tourism \\u201cfor all\\u201d"\n---\n\n# Tourism “for all”\n'
-    assert not carded(tmp_path, "calls", item_key(SAVED))
+    assert not carded(tmp_path, "calls")(item_key(SAVED))
     store_card(tmp_path, "calls", SAVED, item_key(SAVED), text)
     card = tmp_path / "calls" / "2026-09-27-tourism-for-all-b710c74df0.md"
     assert card.read_bytes() == text.encode()
     assert b"\r" not in card.read_bytes()
-    assert carded(tmp_path, "calls", item_key(SAVED))
-    assert not carded(tmp_path, "calls", item_key(OTHER_SAVED))
+    assert carded(tmp_path, "calls")(item_key(SAVED))
+    assert not carded(tmp_path, "calls")(item_key(OTHER_SAVED))
 
 
 def test_the_cards_are_listed_with_their_paths_in_the_order_of_their_names(tmp_path: Path) -> None:

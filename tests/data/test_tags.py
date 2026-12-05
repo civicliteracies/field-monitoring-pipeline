@@ -185,3 +185,19 @@ def test_a_source_s_own_topics_keep_an_item_and_join_the_head_s_in_the_list_s_or
 def test_the_real_topic_list_reads_through_the_reader() -> None:
     # The list is data CLI edits, so the test holds its shape and not its topics.
     assert read_topic_list(ROOT / "config" / "tags.toml", ()).topics
+
+
+def test_a_second_subject_checked_makes_no_pattern_again(monkeypatch: pytest.MonkeyPatch) -> None:
+    body = "AI for journalism in civic tech"
+    _head("Young farmers", "AI", body=body)
+    made: list[str] = []
+    compile_pattern = re.compile
+
+    def counted(pattern: str) -> re.Pattern[str]:
+        made.append(pattern)
+        return compile_pattern(pattern)
+
+    monkeypatch.setattr(re, "compile", counted)
+    # Each phrase's pattern is made once and kept: the same phrases checked again make none.
+    _head("Young farmers of the Democratic Republic", "AI", body=body)
+    assert made == []

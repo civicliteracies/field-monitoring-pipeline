@@ -7,7 +7,9 @@ text the model reads is a labelled title line, then that text. The record takes 
 the model names, each fact a value with its sentence, the day the item or entry was posted, and the
 topics the check made, with the link, the identifier and the names of the model and the instructions. Each
 sentence is marked found or not found, and a note names each one not found, each fact left empty and why,
-and a report with no date.
+and a report with no date. A report a project links takes its type from the category of IATI's record kept
+beside its file, a results document a project results report and an evaluation an evaluation, in place of
+the model's; a category of another kind fails the report.
 
 A document of another kind already held is read once more for the reports it names, with instructions of
 its own: one command line per report, or the one line that says none. Each line gives a report its title,
@@ -40,6 +42,7 @@ import pypdfium2 as pdfium
 from pydantic import TypeAdapter, ValidationError
 
 from field_monitoring_pipeline.data.fetch import Fetched, Form, Posted, posted_day
+from field_monitoring_pipeline.data.iati import report_type
 from field_monitoring_pipeline.data.models import Quoted, Report, ReportType, Topic
 from field_monitoring_pipeline.data.reading import (
     AGAIN,
@@ -161,7 +164,7 @@ def titled(item: Fetched, page: bytes) -> Fetched:
     if item.title is not None:
         return item
     try:
-        title = _own_title(Downloaded(file_type(page), page))
+        title = _own_title(Downloaded(file_type(page), page, None))
     except ValueError:
         # A file that cannot be read is still saved, named by its address; its reading gives the reason.
         title = None
@@ -211,6 +214,8 @@ class Stored:
     published: dt.date | None
     link: str
     identifier: str
+    # The type IATI's category gives a report a project links, which our code writes in place of the model's.
+    type: ReportType | None
 
     @property
     def text(self) -> str:
@@ -246,9 +251,11 @@ def stored_copy(item: Saved, kept: Posted | Downloaded) -> Stored:
         case Posted(form=form, body=body):
             fields = cast("dict[str, Any]", body)
             labels, text, published = _labels(fields, form), _posted_text(fields, form), posted_day(kept)
-        case Downloaded():
+            kind = None
+        case Downloaded(linked=linked):
             labels, text, published = (), file_text(kept), None
-    return Stored(item.title, labels, text, published, item.link, item.identifier)
+            kind = None if linked is None else report_type(linked.category)
+    return Stored(item.title, labels, text, published, item.link, item.identifier, kind)
 
 
 REPORT_PARTS = Parts(head="title or labels", body="text")
@@ -265,7 +272,7 @@ def _build(stored: Stored, found: tuple[Topic, ...], reply: str) -> tuple[Report
     given = flags(line(reply), alone=ALONE, quoted=QUOTED, plain_words=frozenset())
     report = Report.model_validate({
         "title": stored.title,
-        "type": given.get("type"),
+        "type": given.get("type") if stored.type is None else stored.type,
         **{fact: pair(given, fact, stored.words) for fact in FACTS},
         "published": stored.published,
         "topics": found,

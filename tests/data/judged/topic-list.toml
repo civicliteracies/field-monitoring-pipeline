@@ -42,6 +42,24 @@ other_sectors = [
 ]
 # A topic's name that is never matched as a phrase on its own; its words still count.
 names_not_matched = ["governance"]
+# Added 29 November 2026, when the list gained three entries read for funded projects only; the
+# check of a call reads none of them, so no judged call's answer changes.
+general_words = [
+    "transparency",
+    "accountable",
+    "accountability",
+    "democracy",
+    "democratic",
+    "privacy",
+    "inclusive governance",
+    "gender data",
+    "journalists",
+    "journalism",
+    "corruption",
+    "data governance",
+]
+field_prefixes = ["151", "16062", "220"]
+codes_not_named = ["15150"]
 
 [topics.transparency]
 mark = "primary"

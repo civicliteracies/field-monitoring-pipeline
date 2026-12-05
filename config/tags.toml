@@ -9,11 +9,19 @@
 # title and labels and its own text. An item with no topic is set aside: it gets no card or record, and its row in the
 # log says why: what its titles gave, and that its text held no two such phrases near each other. A
 # card or record keeps the topics and marks of the day it was made; a change here reaches later items only.
-# A run's reading stops when a topic a source names is not on this list, when one of the four
-# lists below is missing, when a weak word is not a phrase of this list, or when a name not matched
-# is not a topic's name.
+# A funded project is taken from IATI's files when its title, a description or a sector's label holds
+# a phrase of this list, or it carries one of its funder's codes in the five-digit sector code list, so a
+# phrase changed here also changes which projects are taken. Its titles are its title, its funder's own
+# sector labels and the names of its five-digit sector codes; its text is its descriptions, read whole: a
+# phrase anywhere in them counts, a weak word only beside a phrase there that is not weak or a phrase in its
+# titles, and a general word by its rule below. A project's title that names another sector cancels all its
+# matches, unless the title itself holds a phrase of this list.
+# A run's reading stops when a topic a source names is not on this list, when one of the seven
+# lists below is missing, when a weak word or a general word is not a phrase of this list, or when a
+# name not matched is not a topic's name.
 
-# A weak word counts in an item's titles only; in its text it never counts.
+# A weak word counts in an item's titles only; in its text it never counts, but in a funded project's
+# as above.
 weak_words = [
     "civil society organizations",
     "civil society organisations",
@@ -40,6 +48,26 @@ other_sectors = [
 ]
 # A topic's name that is never matched as a phrase on its own; its words still count.
 names_not_matched = ["governance"]
+# Read for a funded project only. A general word in its descriptions alone, on a project with sector
+# codes, none of them in CLI's field, needs a second phrase there that is not weak.
+general_words = [
+    "transparency",
+    "accountable",
+    "accountability",
+    "democracy",
+    "democratic",
+    "privacy",
+    "inclusive governance",
+    "gender data",
+    "journalists",
+    "journalism",
+    "corruption",
+    "data governance",
+]
+# The starts of the five-digit sector codes in CLI's field.
+field_prefixes = ["151", "16062", "220"]
+# The sector codes whose names are not read with a project's title.
+codes_not_named = ["15150"]
 
 [topics.transparency]
 mark = "primary"

@@ -12,7 +12,7 @@ import pytest
 
 from field_monitoring_pipeline.data import reading
 from field_monitoring_pipeline.data.fetch import JSON, NO_RECORD, Fetched, Posted
-from field_monitoring_pipeline.data.models import Quoted, Report, Topic
+from field_monitoring_pipeline.data.models import Document, Quoted, Report, ReportType, Topic
 from field_monitoring_pipeline.data.reading import MODEL, Refused, Usable
 from field_monitoring_pipeline.data.reports import (
     ALONE,
@@ -65,7 +65,7 @@ def packed(*names: str) -> bytes:
 
 
 def read(content: bytes) -> str:
-    return file_text(Downloaded(file_type(content), content))
+    return file_text(Downloaded(file_type(content), content, None))
 
 
 @pytest.mark.parametrize(
@@ -323,7 +323,7 @@ def test_a_feed_entry_is_read_by_its_full_text_its_tags_and_its_date() -> None:
 
 def test_a_downloaded_report_has_no_date_and_says_why() -> None:
     item = Saved("links", LINK, "Annual report 2025", LINK, TODAY)
-    used = prepare(item, Downloaded("pdf", pdf("It reached 1 200 schools.")), FOUND).use(
+    used = prepare(item, Downloaded("pdf", pdf("It reached 1 200 schools."), None), FOUND).use(
         'fieldbook --type "annual report"'
     )
     assert isinstance(used, Usable)
@@ -331,10 +331,32 @@ def test_a_downloaded_report_has_no_date_and_says_why() -> None:
     assert used.notes[-1] == "published: empty, because this source gives no date"
 
 
+@pytest.mark.parametrize(("category", "kind"), [("A08", "project results report"), ("A07", "evaluation")])
+def test_a_report_a_project_links_takes_its_type_from_iati_s_category_in_place_of_the_model_s(
+    category: str, kind: ReportType
+) -> None:
+    item = Saved("hivos", LINK, "Final results", LINK, TODAY)
+    linked = Document(line="", url=LINK, category=category, title=None)
+    used = prepare(item, Downloaded("pdf", pdf("It reached 1 200 schools."), linked), FOUND).use(
+        'fieldbook --type "annual report"'
+    )
+    assert isinstance(used, Usable)
+    assert used.record.type == kind
+
+
+def test_a_report_a_project_links_under_a_category_of_another_kind_is_refused_naming_it() -> None:
+    item = Saved("hivos", LINK, "Country plan", LINK, TODAY)
+    linked = Document(line="", url=LINK, category="B01", title=None)
+    with pytest.raises(ValueError, match="'B01'"):
+        prepare(item, Downloaded("pdf", pdf("It reached 1 200 schools."), linked), FOUND).use(
+            'fieldbook --type "annual report"'
+        )
+
+
 def test_a_file_that_cannot_be_read_fails_the_report_before_any_request() -> None:
     item = Saved("links", LINK, LINK, LINK, TODAY)
     with pytest.raises(ValueError, match="no text: a scanned PDF"):
-        prepare(item, Downloaded("pdf", pdf()), FOUND)
+        prepare(item, Downloaded("pdf", pdf(), None), FOUND)
 
 
 @pytest.mark.parametrize(
