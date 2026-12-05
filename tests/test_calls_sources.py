@@ -208,7 +208,7 @@ def test_a_calls_run_never_asks_a_report_source_and_writes_no_row_for_it(
     with watch_list.open("a", encoding="utf-8") as file:
         file.write(
             '\n[source.reports]\nname = "Reports"\nurl = "https://example.org/"\nhow = "report-links"\n'
-            'kind = "reports"\nlinks = ["https://example.org/a.pdf"]\n'
+            'kind = "reports"\nlinks = [{ url = "https://example.org/a.pdf" }]\n'
         )
     seen: list[str] = []
 

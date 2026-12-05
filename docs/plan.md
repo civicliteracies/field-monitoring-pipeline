@@ -137,13 +137,13 @@ run by hand, and quarterly reports.
       feeds, PDF files, Word documents and spreadsheets.
       A report's activity, the kind of work it describes, joins its card when Candid's full list of
       activities arrives.
-- [ ] **21. `feat(strategies): collect strategies as cards`**
+- [x] **21. `feat(strategies): collect strategies`**
       Fieldbook collects the strategies organisations publish on their own sites, whether for the
-      whole organisation, a country, a sector or a theme. Each strategy in CLI's field becomes its
-      own card in a dedicated folder.
-- [ ] **22. `feat(projects): collect funded projects as cards`**
+      whole organisation, a country, a sector or a theme. Each strategy in CLI's field is kept as a
+      record in a dedicated folder, for the quarterly map and the quarterly sector report.
+- [ ] **22. `feat(projects): collect funded projects`**
       Fieldbook collects the projects that the funders CLI watches publish to open registries, and
-      each project in CLI's field becomes its own card in a dedicated folder. This brings in many
+      each project in CLI's field is kept as a record in a dedicated folder. This brings in many
       funders, and the organisations doing the work, beyond the first sources of calls.
 - [ ] **23. `feat(events): collect events as cards`**
       Once a week, Fieldbook looks for conferences, workshops, webinars, hackathons and calls for

@@ -15,8 +15,9 @@ its type and its six facts, each sentence searched for in that document; a repor
 its line's title and the sentences its line quotes, and has no date. Its notes speak of the document it
 was found in.
 
-An item its source gives no title, as a single link always is, takes one when it is downloaded: its page's
-title, or the PDF's, Word file's or spreadsheet's own, and with none of these it is named by its address.
+An item its source gives no title, as a single link is when the watch list writes none for it, takes one
+when it is downloaded: its page's title, or the PDF's, Word file's or spreadsheet's own, and with none of these it
+is named by its address.
 
 A report's download is read by the kind of file its stored name gives: a web page by its words, a PDF page
 by page, a Word file by its paragraphs and then its table cells, and a spreadsheet by every filled cell of
@@ -26,10 +27,10 @@ workbook, and a PDF with no text, which is how a scanned one reads, are each ref
 the report gets a failed row and the run carries on.
 """
 
+import contextlib
 import datetime as dt
 import io
 from dataclasses import dataclass, replace
-from functools import partial
 from html.parser import HTMLParser
 from typing import Any, cast, override
 
@@ -42,23 +43,20 @@ from field_monitoring_pipeline.data.fetch import Fetched, Form, Posted, posted_d
 from field_monitoring_pipeline.data.models import Quoted, Report, ReportType, Topic
 from field_monitoring_pipeline.data.reading import (
     AGAIN,
-    AGAIN_LINES,
-    MARKED_NOT_STATED,
     MODEL,
-    NOT_MENTIONED,
     Answer,
     Found,
     Prepared,
     Refused,
     Usable,
+    fact_notes,
     flags,
     line,
-    miss,
-    not_found,
     pair,
     plain,
+    prepare_found,
     refusals,
-    several,
+    sentence_misses,
     tidy,
 )
 from field_monitoring_pipeline.data.store import Downloaded, Saved, file_type
@@ -70,9 +68,8 @@ from field_monitoring_pipeline.data.tags import Parts, Subject
 
 def _pdf(content: bytes) -> str:
     try:
-        document = pdfium.PdfDocument(content)
-        pages = [page.get_textpage().get_text_bounded() for page in document]
-        document.close()
+        with contextlib.closing(pdfium.PdfDocument(content)) as document:
+            pages = [page.get_textpage().get_text_bounded() for page in document]
     except Exception as error:
         raise ValueError(f"the PDF cannot be read: {error!r}") from error
     words = "\n".join(pages)
@@ -93,15 +90,14 @@ def _word(content: bytes) -> str:
 
 def _spreadsheet(content: bytes) -> str:
     try:
-        book = openpyxl.load_workbook(io.BytesIO(content), read_only=True, data_only=True)
-        values = [
-            str(value)
-            for sheet in book.worksheets
-            for row in sheet.iter_rows(values_only=True)
-            for value in row
-            if value is not None
-        ]
-        book.close()
+        with contextlib.closing(openpyxl.load_workbook(io.BytesIO(content), read_only=True, data_only=True)) as book:
+            values = [
+                str(value)
+                for sheet in book.worksheets
+                for row in sheet.iter_rows(values_only=True)
+                for value in row
+                if value is not None
+            ]
     except Exception as error:
         raise ValueError(f"the spreadsheet cannot be read: {error!r}") from error
     return "\n".join(values)
@@ -208,7 +204,7 @@ NAMES = {
 
 
 @dataclass(frozen=True)
-class _Stored:
+class Stored:
     title: str
     labels: tuple[str, ...]
     body: str
@@ -244,14 +240,15 @@ def _posted_text(body: dict[str, Any], form: Form) -> str:
             return plain(body["content"][0]["value"] if "content" in body else body.get("summary", ""))
 
 
-def _stored(item: Saved, kept: Posted | Downloaded) -> _Stored:
+def stored_copy(item: Saved, kept: Posted | Downloaded) -> Stored:
+    """What was stored for an item that came by a report route: its title, labels, text, day and link."""
     match kept:
         case Posted(form=form, body=body):
             fields = cast("dict[str, Any]", body)
             labels, text, published = _labels(fields, form), _posted_text(fields, form), posted_day(kept)
         case Downloaded():
             labels, text, published = (), file_text(kept), None
-    return _Stored(item.title, labels, text, published, item.link, item.identifier)
+    return Stored(item.title, labels, text, published, item.link, item.identifier)
 
 
 REPORT_PARTS = Parts(head="title or labels", body="text")
@@ -260,25 +257,11 @@ NO_DATE = "published: empty, because this source gives no date"
 FOUND_NO_DATE = "published: empty, because the document it was found in gives no date for it"
 
 
-def _notes(facts: dict[str, Quoted | None], given: dict[str, object], noun: str) -> list[str]:
-    # The noun names the text that was searched: the report, or the document a report was found in.
-    notes: list[str] = []
-    for name, label in NAMES.items():
-        box = facts[name]
-        if box is not None and not box.found:
-            notes.append(not_found(label, noun, box.quote))
-        elif box is None and f"{name}-not-stated" in given:
-            notes.append(f"{label}: {MARKED_NOT_STATED}")
-        elif box is None:
-            notes.append(f"{label}: {NOT_MENTIONED}")
-    return notes
-
-
 def _facts(report: Report) -> dict[str, Quoted | None]:
     return {name: getattr(report, name) for name in FACTS}
 
 
-def _build(stored: _Stored, found: tuple[Topic, ...], reply: str) -> tuple[Report, list[str]]:
+def _build(stored: Stored, found: tuple[Topic, ...], reply: str) -> tuple[Report, list[str]]:
     given = flags(line(reply), alone=ALONE, quoted=QUOTED, plain_words=frozenset())
     report = Report.model_validate({
         "title": stored.title,
@@ -292,32 +275,37 @@ def _build(stored: _Stored, found: tuple[Topic, ...], reply: str) -> tuple[Repor
         "instructions": INSTRUCTIONS,
     })
     undated = [NO_DATE] if report.published is None else []
-    return report, _notes(_facts(report), given, "report") + undated
+    return report, fact_notes(NAMES, _facts(report), given, "report") + undated
 
 
-def _use(stored: _Stored, found: tuple[Topic, ...], reply: str) -> Answer[Report]:
+def _use(stored: Stored, found: tuple[Topic, ...], reply: str) -> Answer[Report]:
     try:
         report, notes = _build(stored, found, reply)
     except ValidationError as error:
         return Refused(refusals(error))
     except ValueError as error:
         return Refused([str(error)])
-    misses = [miss(f"{fact}-quote") for fact in FACTS if (box := getattr(report, fact)) is not None and not box.found]
+    misses = sentence_misses(_facts(report))
     return Usable(record=report, notes=notes, misses=misses)
 
 
 def subject(item: Saved, kept: Posted | Downloaded) -> Subject:
     # The head is the title and the labels by name; the body is the report's own text.
-    stored = _stored(item, kept)
+    stored = stored_copy(item, kept)
     return Subject(title=stored.title, other_titles=stored.labels, body=stored.body, parts=REPORT_PARTS)
 
 
 def prepare(item: Saved, kept: Posted | Downloaded, found: tuple[Topic, ...]) -> Prepared[Report]:
     # The text is made first, so a file that cannot be read fails the report before any request.
-    stored = _stored(item, kept)
+    stored = stored_copy(item, kept)
     return Prepared(
         text=stored.text, instructions=INSTRUCTIONS, again=AGAIN, use=lambda reply: _use(stored, found, reply)
     )
+
+
+def held_text(item: Saved, kept: Posted | Downloaded) -> str:
+    # A held report's text for a later kind's reading: the text its own reading is given.
+    return stored_copy(item, kept).text
 
 
 HELD = "reports-held-v1"
@@ -355,17 +343,11 @@ def _found(document: str, order: int, command: str) -> tuple[Found[Report], list
         # A found report is checked on its line's title, and on the sentences its line quotes as its body.
         subject=Subject(title=tidy(title), other_titles=(), body=quoted, parts=FOUND_PARTS),
         record=record,
-        notes=[*_notes(facts, given, "document it was found in"), FOUND_NO_DATE],
+        notes=[*fact_notes(NAMES, facts, given, "document it was found in"), FOUND_NO_DATE],
     )
-    return item, [miss(f"{fact}-quote") for fact, box in facts.items() if box is not None and not box.found]
+    return item, sentence_misses(facts)
 
 
 def prepare_held(text: str, earlier: tuple[str, ...]) -> Prepared[list[Found[Report]]]:
     # The reports a document of another kind names, one per command line of the answer.
-    return Prepared(
-        text=text,
-        instructions=HELD,
-        again=AGAIN_LINES,
-        use=partial(several, partial(_found, tidy(text))),
-        earlier=earlier,
-    )
+    return prepare_found(text, earlier, HELD, _found)

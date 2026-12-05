@@ -97,10 +97,11 @@ def test_saved_holds_each_stored_call_with_the_day_it_was_saved(tmp_path: Path) 
     assert saved(tmp_path, "calls") == [SAVED, OTHER_SAVED]
 
 
-def test_each_kind_has_its_saved_word_and_the_kinds_its_run_reads_once_more() -> None:
+def test_each_kind_has_its_saved_word_the_kinds_its_run_reads_once_more_and_what_a_read_item_leaves() -> None:
     assert {kind: layout(kind) for kind in get_args(Kind.__value__)} == {
-        "calls": Layout("saved", ()),
-        "reports": Layout("report saved", ("calls",)),
+        "calls": Layout("saved", (), "card written", "cards written"),
+        "reports": Layout("report saved", ("calls",), "card written", "cards written"),
+        "strategies": Layout("strategy saved", ("calls", "reports"), "record written", "records written"),
     }
 
 
@@ -133,17 +134,20 @@ def test_a_report_s_download_is_named_by_the_kind_its_first_bytes_show(
     assert stored(tmp_path, "reports", Saved("links", link, link, link, FETCHED.date())) == Downloaded(kind, content)
 
 
-def test_a_saved_report_is_never_a_saved_call_and_its_card_is_in_its_own_folder(tmp_path: Path) -> None:
-    store(tmp_path, "reports", SOURCE, CALL, PAGE, FETCHED)
-    assert saved(tmp_path, "calls") == []
-    assert unread(tmp_path, "calls") == []
-    assert saved(tmp_path, "reports") == [SAVED]
-    assert log(tmp_path)[1][6] == "report saved"
-    store_card(tmp_path, "reports", SAVED, item_key(SAVED), "one")
-    assert carded(tmp_path, "reports", item_key(SAVED))
-    assert not carded(tmp_path, "calls", item_key(SAVED))
-    assert [path for path, _ in cards(tmp_path, "reports")] == [
-        f"reports/{card_name(SAVED.day, SAVED.title, item_key(SAVED))}"
+@pytest.mark.parametrize(("kind", "word"), [("reports", "report saved"), ("strategies", "strategy saved")])
+def test_a_saved_item_is_never_one_of_another_kind_and_its_file_is_in_its_own_folder(
+    tmp_path: Path, kind: Kind, word: str
+) -> None:
+    store(tmp_path, kind, SOURCE, CALL, PAGE, FETCHED)
+    others = [other for other in get_args(Kind.__value__) if other != kind]
+    assert [(saved(tmp_path, other), unread(tmp_path, other)) for other in others] == [([], [])] * len(others)
+    assert saved(tmp_path, kind) == [SAVED]
+    assert log(tmp_path)[1][6] == word
+    store_card(tmp_path, kind, SAVED, item_key(SAVED), "one")
+    assert carded(tmp_path, kind, item_key(SAVED))
+    assert not any(carded(tmp_path, other, item_key(SAVED)) for other in others)
+    assert [path for path, _ in cards(tmp_path, kind)] == [
+        f"{kind}/{card_name(SAVED.day, SAVED.title, item_key(SAVED))}"
     ]
 
 

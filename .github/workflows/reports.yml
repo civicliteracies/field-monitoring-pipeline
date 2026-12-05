@@ -9,7 +9,7 @@
 # log for each source it finishes, so a week with no new report still leaves a
 # commit.
 # This file is a copy of calls.yml: a change to the steps or to an action's
-# pinned version is made in both.
+# pinned version is made in calls.yml, strategies.yml and this file.
 name: Weekly reports run
 on:
   schedule:

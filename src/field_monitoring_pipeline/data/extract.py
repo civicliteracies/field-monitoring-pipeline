@@ -42,11 +42,11 @@ from field_monitoring_pipeline.data.reading import (
     flags,
     found,
     line,
-    miss,
     not_found,
     pair,
     plain,
     refusals,
+    sentence_misses,
     tidy,
 )
 from field_monitoring_pipeline.data.store import Saved
@@ -266,9 +266,8 @@ def build(record: JSON, found: tuple[Topic, ...], reply: str) -> tuple[Call, lis
 
 
 def _misses(call: Call) -> list[str]:
-    # The sentences the model gave, each named by the flag it wrote.
-    sentences = {"summary-quote": call.summary, "eligibility-quote": call.eligibility, "area-quote": call.area}
-    return [miss(flag) for flag, fact in sentences.items() if fact is not None and not fact.found]
+    # The sentences the model gave, each named by its fact.
+    return sentence_misses({"summary": call.summary, "eligibility": call.eligibility, "area": call.area})
 
 
 def _use(stored: _Stored, found: tuple[Topic, ...], reply: str) -> Answer[Call]:

@@ -8,11 +8,12 @@ name, however the list is made. Its phrases are each topic's name and words, wit
 matched, each with its topic and whether it is weak.
 
 The watch list maps each source's id to its entry: its name, its address, its route, the kind of item
-its route serves and the topics it names. The EU route takes its search words; the reports' WordPress
-and feed routes take the first day an item may be dated; the reports' list page route takes the path
-its report links start with, and the links route takes its addresses. It refuses an entry with a
-required field missing, a field added, a route it does not know or a kind its route does not serve;
-the topics may be left out, and a call source's kind, `calls`, need not be written.
+its route serves and the topics it names. The EU route takes its search words. The four report routes
+serve reports or strategies, and each entry says which: the WordPress and feed routes take the first
+day an item may be dated; the list page route takes the path its links start with; and the links route
+takes its links, each an address with, when one is written, the title its card or record carries. It refuses an
+entry with a required field missing, a field added, a route it does not know or a kind its route does
+not serve; the topics may be left out, and a call source's kind, `calls`, need not be written.
 """
 
 import datetime as dt
@@ -80,26 +81,34 @@ class EitiPage(_Entry):
 
 class WordpressPosts(_Entry):
     how: Literal["report-wordpress"]
-    kind: Literal["reports"]
+    kind: Literal["reports", "strategies"]
     since: dt.date
 
 
 class Feed(_Entry):
     how: Literal["report-feed"]
-    kind: Literal["reports"]
+    kind: Literal["reports", "strategies"]
     since: dt.date
 
 
 class ListPage(_Entry):
     how: Literal["report-page"]
-    kind: Literal["reports"]
+    kind: Literal["reports", "strategies"]
     path: str
+
+
+class Link(BaseModel):
+    model_config = ConfigDict(extra="forbid", frozen=True)
+
+    url: str
+    # Written by hand when the file's own title is not its real one; left out, the file gives it.
+    title: str | None = None
 
 
 class Links(_Entry):
     how: Literal["report-links"]
-    kind: Literal["reports"]
-    links: tuple[str, ...]
+    kind: Literal["reports", "strategies"]
+    links: tuple[Link, ...]
 
 
 type Source = Annotated[EuSearch | EitiPage | WordpressPosts | Feed | ListPage | Links, Field(discriminator="how")]

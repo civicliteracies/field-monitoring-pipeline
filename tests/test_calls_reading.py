@@ -54,9 +54,12 @@ CURRENT = {
 }
 
 
-def reading_of(identifier: str, answer: httpx2.Response) -> Answer:
+def reading_of(identifier: str, answer: httpx2.Response | Exception) -> Answer:
+    # The model's reply to one call's reading, or the error its request meets.
     def special(request: httpx2.Request) -> httpx2.Response | None:
         if str(request.url) == ADDRESS and f"Title: {CURRENT[identifier]}".encode() in request.read():
+            if isinstance(answer, Exception):
+                raise answer
             return answer
         return None
 
@@ -197,10 +200,11 @@ def test_any_other_error_in_a_reading_stops_the_run_and_keeps_what_was_written(
     tmp_path: Path, watch_list: Path, topic_list: Path
 ) -> None:
     data = tmp_path / "data"
-    no_choices = httpx2.Response(200, json={"choices": []})
+    # An error the loops do not catch, as a connection's own fault would be, met by one call's request.
+    reset = OSError("the connection was reset")
     with (
-        portal(reading_of("HORIZON-CL2-2027-02-DEMOCRACY-09-two-stage", no_choices)) as client,
-        pytest.raises(IndexError),
+        portal(reading_of("HORIZON-CL2-2027-02-DEMOCRACY-09-two-stage", reset)) as client,
+        pytest.raises(OSError, match="reset"),
     ):
         run("calls", data, watch_list, topic_list, client, FETCHED, KEY)
     rows = log(data)
@@ -251,21 +255,32 @@ def test_the_calls_are_read_by_source_then_identifier(tmp_path: Path, watch_list
     ]
 
 
-def test_a_reply_with_no_content_leaves_its_empty_answer_row_before_the_run_stops(
-    tmp_path: Path, watch_list: Path, topic_list: Path
+@pytest.mark.parametrize(
+    ("reply", "lacked"),
+    [
+        ({"choices": []}, "the reply held no choice"),
+        ({"choices": [{"message": {"content": None}}]}, "the reply's message held no text"),
+    ],
+    ids=["no choice", "no content"],
+)
+def test_a_reply_with_no_text_twice_is_two_empty_answers_then_a_failed_row_and_the_run_goes_on(
+    tmp_path: Path, watch_list: Path, topic_list: Path, reply: dict[str, object], lacked: str
 ) -> None:
     data = tmp_path / "data"
     democracy = "HORIZON-CL2-2027-02-DEMOCRACY-09-two-stage"
-    no_content = httpx2.Response(200, json={"choices": [{"message": {"content": None}}]})
-    # A reply with no text cannot be judged, so the run stops there, as before; its empty answer row is already written.
-    with portal(reading_of(democracy, no_content)) as client, pytest.raises(AttributeError):
-        run("calls", data, watch_list, topic_list, client, FETCHED, KEY)
-    rows = log(data)
-    assert [row[STATUS] for row in rows if row[2] == democracy] == ["saved", "first answer"]
-    assert rows[-1][2] == democracy
-    assert rows[-1][STATUS] == "first answer"
-    assert rows[-1][REASON] == ""
-    assert "feed.xml" not in files(data)
+    with portal(reading_of(democracy, httpx2.Response(200, json=reply))) as client:
+        assert run("calls", data, watch_list, topic_list, client, FETCHED, KEY) == 1
+    rows = [row for row in log(data) if row[2] == democracy]
+    assert [(row[STATUS], row[REASON]) for row in rows[1:5]] == [
+        ("no text", lacked),
+        ("first answer", ""),
+        ("no text", lacked),
+        ("second answer", ""),
+    ]
+    assert [row[STATUS] for row in rows] == ["saved", "no text", "first answer", "no text", "second answer", "failed"]
+    assert rows[-1][REASON].startswith("ValueError: first answer: ")
+    assert len([name for name in files(data) if name.startswith("calls/")]) == 3
+    assert "feed.xml" in files(data)
 
 
 def test_a_call_with_no_topic_is_set_aside_once_unread_and_counted(

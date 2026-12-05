@@ -1,5 +1,6 @@
 import datetime as dt
 import json
+from dataclasses import replace
 from pathlib import Path
 
 import httpx2
@@ -7,8 +8,8 @@ import pytest
 
 from field_monitoring_pipeline.data.extract import build, prepare, text
 from field_monitoring_pipeline.data.models import Call, Deadline, Named, Quoted
-from field_monitoring_pipeline.data.reading import read
-from field_monitoring_pipeline.data.store import AnswerWord
+from field_monitoring_pipeline.data.reading import Answer, Prepared, read
+from field_monitoring_pipeline.data.store import RequestWord
 from tests.samples import (
     AGAIN,
     BOARD,
@@ -326,7 +327,7 @@ def test_the_instructions_hold_what_the_code_writes_and_their_example_builds() -
 
 
 def test_a_clean_first_answer_is_handed_on_as_sent() -> None:
-    kept: list[tuple[AnswerWord, int, str]] = []
+    kept: list[tuple[RequestWord, int, str]] = []
     seen: list[httpx2.Request] = []
     with model(REPLY, seen=seen) as client:
         read(prepare(EU, stored(), GIVEN), "the key", client, keeping(kept, seen))
@@ -334,7 +335,7 @@ def test_a_clean_first_answer_is_handed_on_as_sent() -> None:
 
 
 def test_both_answers_are_handed_on_after_a_second_try() -> None:
-    kept: list[tuple[AnswerWord, int, str]] = []
+    kept: list[tuple[RequestWord, int, str]] = []
     seen: list[httpx2.Request] = []
     with model(DROPPED, REPLY, seen=seen) as client:
         read(prepare(EU, stored(), GIVEN), "the key", client, keeping(kept, seen))
@@ -342,7 +343,7 @@ def test_both_answers_are_handed_on_after_a_second_try() -> None:
 
 
 def test_both_answers_are_handed_on_when_the_reading_fails() -> None:
-    kept: list[tuple[AnswerWord, int, str]] = []
+    kept: list[tuple[RequestWord, int, str]] = []
     seen: list[httpx2.Request] = []
     with model("I could not decide.", LINE + "\n" + LINE, seen=seen) as client, pytest.raises(ValueError):
         read(prepare(EU, stored(), GIVEN), "the key", client, keeping(kept, seen))
@@ -350,7 +351,7 @@ def test_both_answers_are_handed_on_when_the_reading_fails() -> None:
 
 
 def test_the_first_answer_is_handed_on_when_the_second_request_fails() -> None:
-    kept: list[tuple[AnswerWord, int, str]] = []
+    kept: list[tuple[RequestWord, int, str]] = []
     seen: list[httpx2.Request] = []
     with model(DROPPED, httpx2.Response(503), seen=seen) as client, pytest.raises(httpx2.HTTPStatusError):
         read(prepare(EU, stored(), GIVEN), "the key", client, keeping(kept, seen))
@@ -358,7 +359,7 @@ def test_the_first_answer_is_handed_on_when_the_second_request_fails() -> None:
 
 
 def test_each_answer_is_handed_on_exactly_as_sent() -> None:
-    kept: list[tuple[AnswerWord, int, str]] = []
+    kept: list[tuple[RequestWord, int, str]] = []
     seen: list[httpx2.Request] = []
     first, second = f"\r\n {DROPPED}\n\n", f"  {REPLY}\r\n"
     with model(first, second, seen=seen) as client:
@@ -366,31 +367,68 @@ def test_each_answer_is_handed_on_exactly_as_sent() -> None:
     assert kept == [("first answer", 1, first), ("second answer", 2, second)]
 
 
+class JudgedError(Exception):
+    pass
+
+
+def judged_until(reply: str) -> Prepared[Call]:
+    # The call's reading, whose judging raises at the given reply, so a test sees what was handed on before it.
+    prepared = prepare(EU, stored(), GIVEN)
+
+    def use(answer: str) -> Answer[Call]:
+        if answer == reply:
+            raise JudgedError(answer)
+        return prepared.use(answer)
+
+    return replace(prepared, use=use)
+
+
 def test_the_first_answer_is_handed_on_before_it_is_judged() -> None:
-    kept: list[tuple[AnswerWord, int, str]] = []
+    kept: list[tuple[RequestWord, int, str]] = []
     seen: list[httpx2.Request] = []
-    no_text = httpx2.Response(200, json={"choices": [{"message": {"content": None}}]})
-    # A reply with no text cannot be judged, so the reading stops there, as before; the answer is already handed on.
-    with model(no_text, seen=seen) as client, pytest.raises(AttributeError):
-        read(prepare(EU, stored(), GIVEN), "the key", client, keeping(kept, seen))
+    with model(REPLY, seen=seen) as client, pytest.raises(JudgedError):
+        read(judged_until(REPLY), "the key", client, keeping(kept, seen))
     assert [(word, sent) for word, sent, _ in kept] == [("first answer", 1)]
 
 
 def test_the_second_answer_is_handed_on_before_it_is_judged() -> None:
-    kept: list[tuple[AnswerWord, int, str]] = []
+    kept: list[tuple[RequestWord, int, str]] = []
     seen: list[httpx2.Request] = []
-    no_text = httpx2.Response(200, json={"choices": [{"message": {"content": None}}]})
-    # A reply with no text cannot be judged, so the reading stops there, as before; the answer is already handed on.
-    with model(DROPPED, no_text, seen=seen) as client, pytest.raises(AttributeError):
-        read(prepare(EU, stored(), GIVEN), "the key", client, keeping(kept, seen))
+    with model(DROPPED, REPLY, seen=seen) as client, pytest.raises(JudgedError):
+        read(judged_until(REPLY), "the key", client, keeping(kept, seen))
     assert [(word, sent) for word, sent, _ in kept] == [("first answer", 1), ("second answer", 2)]
 
 
+def test_a_reply_with_no_text_is_an_empty_answer_with_its_row_and_is_asked_once_more() -> None:
+    kept: list[tuple[RequestWord, int, str]] = []
+    seen: list[httpx2.Request] = []
+    no_text = httpx2.Response(200, json={"choices": [{"message": {"content": None}}]})
+    with model(no_text, REPLY, seen=seen) as client:
+        read(prepare(EU, stored(), GIVEN), "the key", client, keeping(kept, seen))
+    assert kept == [
+        ("no text", 1, "the reply's message held no text"),
+        ("first answer", 1, ""),
+        ("second answer", 2, REPLY),
+    ]
+
+
+def test_an_own_item_s_request_turned_away_is_sent_once_more_after_a_minute() -> None:
+    kept: list[tuple[RequestWord, int, str]] = []
+    seen: list[httpx2.Request] = []
+    waits: list[float] = []
+    with model(httpx2.Response(429), REPLY, seen=seen) as client:
+        read(prepare(EU, stored(), GIVEN), "the key", client, keeping(kept, seen), waits.append)
+    assert [(word, sent) for word, sent, _ in kept] == [("turned away", 1), ("first answer", 2)]
+    assert kept[0][2].startswith("httpx2.HTTPStatusError: Client error '429 Too Many Requests'")
+    assert waits == [60.0]
+    assert seen[0].read() == seen[1].read()
+
+
 def test_a_fault_keeping_the_second_answer_carries_no_notes() -> None:
-    kept: list[tuple[AnswerWord, int, str]] = []
+    kept: list[tuple[RequestWord, int, str]] = []
     seen: list[httpx2.Request] = []
 
-    def keep(word: AnswerWord, answer: str) -> None:
+    def keep(word: RequestWord, answer: str) -> None:
         if word == "second answer":
             raise ValueError("the second answer cannot be kept")
         kept.append((word, len(seen), answer))

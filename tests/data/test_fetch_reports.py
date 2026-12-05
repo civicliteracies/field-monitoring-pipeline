@@ -8,8 +8,8 @@ from pydantic import ValidationError
 
 from field_monitoring_pipeline.data.fetch import NO_RECORD, Fetched, Posted, fetch, on_or_after, posted_day
 from field_monitoring_pipeline.data.reports import titled
-from field_monitoring_pipeline.data.settings import Feed, Links, ListPage, WatchList, WordpressPosts
-from tests.samples import REPLIES
+from field_monitoring_pipeline.data.settings import Feed, Link, Links, ListPage, WatchList, WordpressPosts
+from tests.samples import REPLIES, pdf
 
 TODAY = dt.date(2026, 11, 26)
 STORIES = "https://data.org/wp-json/wp/v2/story"
@@ -210,13 +210,14 @@ def test_a_link_with_no_words_where_it_first_appears_has_no_title_so_its_file_gi
 
 
 def test_a_list_page_with_no_report_link_is_the_source_s_failed_run() -> None:
-    with served(LIST) as client, pytest.raises(ValueError, match="no report link under /papers/"):
+    with served(LIST) as client, pytest.raises(ValueError, match="no link under /papers/"):
         fetch(page("/papers/"), client, TODAY)
 
 
 def test_each_single_link_is_one_report_once_with_no_title_and_no_request() -> None:
     one, two = "https://example.org/a.pdf", "https://example.org/b.docx"
-    links = Links(name="Links", url="https://example.org/", how="report-links", kind="reports", links=(one, two, one))
+    listed = tuple(Link(url=link) for link in (one, two, one))
+    links = Links(name="Links", url="https://example.org/", how="report-links", kind="reports", links=listed)
 
     def refuse(_: httpx2.Request) -> httpx2.Response:
         raise AssertionError("no request is made")
@@ -225,11 +226,27 @@ def test_each_single_link_is_one_report_once_with_no_title_and_no_request() -> N
         assert fetch(links, client, TODAY) == [Fetched(one, one, None, NO_RECORD), Fetched(two, two, None, NO_RECORD)]
 
 
+def test_a_link_with_a_title_written_for_it_carries_that_title_and_its_file_s_own_is_not_taken() -> None:
+    link = "https://example.org/strategy.pdf"
+    written = Link(url=link, title="Example Trust Strategy 2025-2029")
+    links = Links(name="Links", url=link, how="report-links", kind="strategies", links=(written,))
+    with httpx2.Client(transport=httpx2.MockTransport(lambda _: httpx2.Response(500))) as client:
+        [found] = fetch(links, client, TODAY)
+    assert found == Fetched(link, link, "Example Trust Strategy 2025-2029", NO_RECORD)
+    # The design program's leftover title inside the file does not replace the one written by hand.
+    assert titled(found, pdf("A strategy.", title="Layout 1")) == found
+
+
 @pytest.mark.parametrize(
     "entry",
     [
         pytest.param({"how": "report-links", "links": []}, id="a report route without its kind"),
         pytest.param({"how": "report-links", "links": [], "kind": "calls"}, id="a report route marked calls"),
+        pytest.param({"how": "eu-search", "words": [], "kind": "strategies"}, id="a call route marked strategies"),
+        pytest.param(
+            {"how": "report-links", "kind": "strategies", "links": ["https://example.org/a.pdf"]},
+            id="a link written as a bare address",
+        ),
         pytest.param({"how": "eiti-page", "kind": "reports"}, id="a call route marked reports"),
         pytest.param({"how": "report-page", "kind": "reports"}, id="a list page without its path"),
         pytest.param({"how": "report-feed", "kind": "reports"}, id="a feed without its start"),

@@ -7,6 +7,7 @@ from pathlib import Path
 
 import docx
 import openpyxl
+import pypdfium2 as pdfium
 import pytest
 
 from field_monitoring_pipeline.data import reading
@@ -114,6 +115,55 @@ def test_a_file_that_cannot_be_read_is_refused_with_its_reason(content: bytes, r
     with pytest.raises(ValueError) as raised:
         read(content)
     assert str(raised.value).startswith(reason)
+
+
+SHEET = "xl/worksheets/sheet1.xml"
+
+
+def sheet_damaged() -> bytes:
+    # A workbook whose first sheet is whole up to its rows and cut inside them: the sheet's size, read while the
+    # workbook opens, is there, so the workbook opens and fails only when its rows are read.
+    buffer = io.BytesIO()
+    with zipfile.ZipFile(io.BytesIO(spreadsheet())) as whole, zipfile.ZipFile(buffer, "w") as damaged:
+        sheet = whole.read(SHEET).decode()
+        cut = sheet[: sheet.index("<sheetData>") + len("<sheetData>")] + "<row r="
+        for name in whole.namelist():
+            damaged.writestr(name, cut if name == SHEET else whole.read(name))
+    return buffer.getvalue()
+
+
+@pytest.mark.parametrize(
+    ("content", "library", "reason"),
+    [
+        pytest.param(
+            pdf("Text.").replace(b"/Count 1", b"/Count 2"),
+            pdfium.PdfDocument,
+            "the PDF cannot be read: ",
+            id="a PDF whose page count is wrong",
+        ),
+        pytest.param(
+            sheet_damaged(),
+            openpyxl.Workbook,
+            "the spreadsheet cannot be read: ",
+            id="a spreadsheet that opens and fails on its rows",
+        ),
+    ],
+)
+def test_a_file_that_fails_after_it_opens_is_refused_and_closed_once(
+    content: bytes, library: type[pdfium.PdfDocument | openpyxl.Workbook], reason: str, monkeypatch: pytest.MonkeyPatch
+) -> None:
+    closed: list[object] = []
+    close = library.close
+
+    def counted(self: pdfium.PdfDocument | openpyxl.Workbook) -> None:
+        closed.append(self)
+        close(self)  # pyright: ignore[reportArgumentType]
+
+    monkeypatch.setattr(library, "close", counted)
+    with pytest.raises(ValueError) as raised:
+        read(content)
+    assert str(raised.value).startswith(reason)
+    assert len(closed) == 1
 
 
 @pytest.mark.parametrize(

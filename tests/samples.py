@@ -5,22 +5,23 @@ import datetime as dt
 import json
 import tomllib
 from collections.abc import Callable
-from pathlib import Path
+from pathlib import Path, PurePosixPath
 from typing import Any
 
 import httpx2
 
 from field_monitoring_pipeline.data.extract import CALL_PARTS, build, prepare
-from field_monitoring_pipeline.data.models import Call, Quoted, Report, Topic
-from field_monitoring_pipeline.data.reading import ADDRESS, read
+from field_monitoring_pipeline.data.models import Call, Kind, Period, Quoted, Report, Strategy, Topic
+from field_monitoring_pipeline.data.reading import ADDRESS, Found, Prepared, Usable, read
 from field_monitoring_pipeline.data.settings import TopicList
 from field_monitoring_pipeline.data.store import (
     COLUMNS,
-    AnswerWord,
+    RequestWord,
     Saved,
+    cards,
     code,
 )
-from field_monitoring_pipeline.data.tags import no_title_match, not_near
+from field_monitoring_pipeline.data.tags import Kept, SetAside, check, no_title_match, not_near, read_topic_list
 
 ROOT = Path(__file__).parent.parent
 REPLIES = Path(__file__).parent / "replies"
@@ -121,12 +122,12 @@ def model(*answers: str | httpx2.Response, seen: list[httpx2.Request]) -> httpx2
         answer = answers[len(seen) - 1]
         if isinstance(answer, httpx2.Response):
             return answer
-        return httpx2.Response(200, json={"choices": [{"message": {"content": answer}}]})
+        return model_answer(answer)
 
     return httpx2.Client(transport=httpx2.MockTransport(handler))
 
 
-def keeping(kept: list[tuple[AnswerWord, int, str]], seen: list[httpx2.Request]) -> Callable[[AnswerWord, str], None]:
+def keeping(kept: list[tuple[RequestWord, int, str]], seen: list[httpx2.Request]) -> Callable[[RequestWord, str], None]:
     # Each answer is kept with its word and how many requests had been sent when it was handed on.
     return lambda word, answer: kept.append((word, len(seen), answer))
 
@@ -153,7 +154,7 @@ EITI_TOPICS = TOPIC_LIST + '\n[topics.extractives-eiti]\nmark = "primary"\n'
 def eiti(listing: bytes) -> Callable[[httpx2.Request], httpx2.Response | None]:
     def special(request: httpx2.Request) -> httpx2.Response | None:
         if str(request.url) == ADDRESS and b"Budget: not stated" in request.read():
-            return httpx2.Response(200, json={"choices": [{"message": {"content": EITI_REPLY}}]})
+            return model_answer(EITI_REPLY)
         if request.url.host != "eiti.org":
             return None
         if request.url.path == "/consultancy-opportunities":
@@ -213,17 +214,27 @@ def model_answer(content: str) -> httpx2.Response:
     return httpx2.Response(200, json={"choices": [{"message": {"content": content}}]})
 
 
+class Unscripted(BaseException):
+    # A request no test scripted. It is not an Exception, so no handler in the run can catch it: the test fails.
+    pass
+
+
 def portal(special: Answer | None = None) -> httpx2.Client:
     def handler(request: httpx2.Request) -> httpx2.Response:
         if special is not None and (answer := special(request)) is not None:
             return answer
         if str(request.url) == ADDRESS:
+            assert request.method == "POST"
             # The model service answers only the key the tests hand to the run.
             if request.headers["Authorization"] != f"Bearer {KEY}":
                 return httpx2.Response(401)
             return model_answer(REPLY)
+        # The model's key goes to the model alone.
+        assert "Authorization" not in request.headers
         if request.method == "POST":
             return httpx2.Response(200, json=reply(request))
+        # Every page asked for is answered with the one recorded page, by design.
+        assert request.method == "GET"
         return httpx2.Response(200, content=(REPLIES / "page.html").read_bytes())
 
     return httpx2.Client(transport=httpx2.MockTransport(handler))
@@ -244,6 +255,43 @@ def server_error(request: httpx2.Request) -> httpx2.Response:
 
 def files(data: Path) -> dict[str, bytes]:
     return {path.relative_to(data).as_posix(): path.read_bytes() for path in data.rglob("*") if path.is_file()}
+
+
+def found_record[R](reading: Prepared[list[Found[R]]], reply: str, item: Saved, topic_list: Path) -> R:
+    # A found item's own record, made by its kind's reader from the answer and checked on the topic list, as a run
+    # makes it before it writes the item's file; the item's order picks its line.
+    answer = reading.use(reply)
+    assert isinstance(answer, Usable)
+    found = next(each for each in answer.record if item.identifier.endswith(f"-{each.order}"))
+    match check(read_topic_list(topic_list, ()), found.subject, ()):
+        case Kept(topics=topics):
+            return found.record(item, topics)
+        case SetAside(reason=reason):
+            raise AssertionError(reason)
+
+
+def card_codes(data: Path, kind: Kind) -> list[str]:
+    # The code of its item's key that each file of a kind ends its name with, one for each file.
+    return [PurePosixPath(path).stem.rsplit("-", 1)[1] for path, _ in cards(data, kind)]
+
+
+def kept(data: Path) -> dict[str, bytes]:
+    # Every file but the log, which each run adds its rows to.
+    return {name: content for name, content in files(data).items() if name != LOG}
+
+
+def rows(data: Path, start: int) -> list[tuple[str, str, str]]:
+    # The log's rows from the given one on, each by its identifier, its status and its reason.
+    return [(row[2], row[6], row[7]) for row in log(data)[start:]]
+
+
+def binary(content: bytes) -> bytes:
+    # A real PDF holds bytes that are not UTF-8 text; four of them after the file's end leave its pages readable.
+    return content + b"%\xe2\xe3\xcf\xd3\n"
+
+
+def empty(*labels: str) -> str:
+    return "; ".join(f"{label}: empty, because the model marked it not stated" for label in labels)
 
 
 CALL, _ = build(stored(), GIVEN, REPLY)
@@ -324,4 +372,28 @@ REPORT = Report(
     identifier=ARK_LINK,
     model="gemini-3.5-flash-lite",
     instructions="reports-v1",
+)
+
+STRATEGY_LINK = "https://example.org/strategy.pdf"
+
+# A strategy read in full, its facts in the words of a funder's governance strategy.
+STRATEGY = Strategy(
+    title="Example Trust Strategy 2025-2029",
+    type="thematic",
+    organisation=_quoted("Example Trust", "The Example Trust is a private foundation."),
+    period=Period(start=2025, end=2029, quote="This strategy guides our work from 2025 to 2029.", found=True),
+    aims=_quoted("governments that answer to people", "Our goal is to make government more responsive."),
+    work=_quoted(
+        "budget transparency and independent media", "We will fund budget transparency and independent media."
+    ),
+    area=_quoted("Ghana and Kenya", "Our priority countries are Ghana and Kenya."),
+    audience=_quoted("women and youth", "We will prioritize the interests of women and youth."),
+    approach=_quoted("grants to national organisations", "We will make grants to national organisations."),
+    partners=None,
+    changes=_quoted("less global work", "We chose to move away from investing in global norm creation."),
+    topics=(Topic(name="transparency", mark="primary"),),
+    link=STRATEGY_LINK,
+    identifier=STRATEGY_LINK,
+    model="gemini-3.5-flash-lite",
+    instructions="strategies-v1",
 )
