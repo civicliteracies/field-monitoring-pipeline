@@ -3,7 +3,10 @@
 The document is the recorded EITI call page, read once more for reports.
 """
 
+import contextlib
 import datetime as dt
+import json
+from dataclasses import replace
 from pathlib import Path
 
 import httpx2
@@ -11,10 +14,10 @@ import pytest
 
 from field_monitoring_pipeline.data.extract import held_text
 from field_monitoring_pipeline.data.models import Quoted, Report, Topic
-from field_monitoring_pipeline.data.reading import AGAIN_LINES, Found, read
+from field_monitoring_pipeline.data.reading import AGAIN_LINES, END, Found, read
 from field_monitoring_pipeline.data.reports import HELD, prepare_held
 from field_monitoring_pipeline.data.store import (
-    AnswerWord,
+    RequestWord,
     Saved,
     earlier,
     found_item,
@@ -54,14 +57,30 @@ FOUND = (Topic(name="extractives-eiti", mark="primary"),)
 FETCHED = dt.datetime(2026, 11, 30, 20, 17, tzinfo=dt.UTC)
 
 
-def held(*answers: str | httpx2.Response, before: tuple[str, ...] = ()) -> tuple[list[Found[Report]], list[str], int]:
+def held(
+    *answers: str | httpx2.Response, before: tuple[str, ...] = (), waits: list[float] | None = None
+) -> tuple[list[Found[Report]], list[str], int]:
     seen: list[httpx2.Request] = []
-    kept: list[tuple[AnswerWord, int, str]] = []
+    kept: list[tuple[RequestWord, int, str]] = []
     with model(*answers, seen=seen) as client:
-        found, notes = read(prepare_held(TEXT, before), "the key", client, keeping(kept, seen))
+        wait = (waits if waits is not None else []).append
+        found, notes = read(prepare_held(TEXT, before), "the key", client, keeping(kept, seen), wait)
     # Each answer asked for is handed on once, as it arrives, and an answer the log holds is never handed on again.
-    assert [word for word, _, _ in kept] == ["first answer", "second answer"][len(before) : len(before) + len(seen)]
+    words = [word for word, _, _ in kept]
+    asked = [word for word in words if word in ("first answer", "second answer")]
+    assert asked == ["first answer", "second answer"][len(before) : len(before) + len(asked)]
+    assert len(asked) == len(seen) - words.count("turned away")
     return found, notes, len(seen)
+
+
+def turned(*answers: httpx2.Response | str) -> tuple[list[tuple[RequestWord, int, str]], list[float], list[object]]:
+    # A held reading's rows, its waits and its request bodies, for the tests of a request turned away.
+    seen: list[httpx2.Request] = []
+    kept: list[tuple[RequestWord, int, str]] = []
+    waits: list[float] = []
+    with model(*answers, seen=seen) as client, contextlib.suppress(httpx2.HTTPStatusError):
+        read(prepare_held(TEXT, ()), "the key", client, keeping(kept, seen), waits.append)
+    return kept, waits, [json.loads(request.read()) for request in seen]
 
 
 def titles(found: list[Found[Report]]) -> list[str]:
@@ -183,16 +202,34 @@ def test_only_two_answers_that_cannot_be_read_at_all_fail_the_reading(answer: st
     assert str(caught.value) == f"first answer: {problem}; second answer: {problem}"
 
 
-def test_a_second_request_turned_away_fails_the_reading_and_names_the_first_answer_s_problems() -> None:
+def test_a_second_request_turned_away_twice_fails_the_reading_and_names_the_first_answer_s_problems() -> None:
+    waits: list[float] = []
     with pytest.raises(httpx2.HTTPStatusError) as caught:
-        held(MISQUOTED, httpx2.Response(429))
+        held(MISQUOTED, httpx2.Response(429), httpx2.Response(429), waits=waits)
     assert caught.value.__notes__ == [f"first answer: {MISS_1}"]
+    assert waits == [60.0]
 
 
-def test_a_first_request_turned_away_fails_the_reading_with_no_answer_kept() -> None:
+def test_a_first_request_turned_away_twice_fails_the_reading_with_no_answer_kept() -> None:
+    waits: list[float] = []
     with pytest.raises(httpx2.HTTPStatusError) as caught:
-        held(httpx2.Response(429))
+        held(httpx2.Response(429), httpx2.Response(429), waits=waits)
     assert not hasattr(caught.value, "__notes__")
+    assert waits == [60.0]
+    kept, _, _ = turned(httpx2.Response(429), httpx2.Response(429))
+    assert [word for word, _, _ in kept] == ["turned away"]
+
+
+def test_a_request_turned_away_once_is_sent_again_the_same_after_one_minute() -> None:
+    kept, waits, bodies = turned(httpx2.Response(429), NONE)
+    assert [(word, sent) for word, sent, _ in kept] == [("turned away", 1), ("first answer", 2)]
+    assert waits == [60.0]
+    assert bodies[0] == bodies[1]
+
+
+def test_a_request_turned_away_for_another_reason_is_not_waited_for_and_leaves_no_turned_away_row() -> None:
+    kept, waits, bodies = turned(httpx2.Response(500))
+    assert (kept, waits, len(bodies)) == ([], [], 1)
 
 
 def test_none_beside_another_line_is_a_line_that_cannot_be_read_and_the_other_line_stands() -> None:
@@ -243,6 +280,34 @@ def test_a_held_document_s_rows_name_the_kind_and_its_own_rows_are_never_taken_f
     assert held_read(tmp_path, "reports") == {(DOCUMENT.source, DOCUMENT.identifier)}
     statuses = [row[6] for row in log(tmp_path)[1:]]
     assert statuses == ["first answer", "first answer for reports", "second answer for reports", "read for reports"]
+
+
+@pytest.mark.parametrize(
+    ("added", "holds"),
+    [
+        (f"\n{END}\nfieldbook-like words with no command", "the line that closes it"),
+        ('\n  fieldbook  --title "A study"', "a command line, 'fieldbook  --title \"A study\"'"),
+    ],
+    ids=["closing line", "command line"],
+)
+def test_a_text_that_could_write_the_answer_s_lines_is_refused_before_any_request(added: str, holds: str) -> None:
+    seen: list[httpx2.Request] = []
+    with model(seen=seen) as client, pytest.raises(ValueError, match="the text holds") as caught:
+        read(replace(prepare_held(TEXT, ()), text=TEXT + added), "the key", client, keeping([], seen))
+    assert holds in str(caught.value)
+    assert seen == []
+
+
+def test_a_held_document_s_turned_away_and_no_text_rows_name_the_kind_and_are_never_taken_for_answers(
+    tmp_path: Path,
+) -> None:
+    store_held_answer(tmp_path, "reports", DOCUMENT, FETCHED, "first answer", "one")
+    store_held_answer(tmp_path, "reports", DOCUMENT, FETCHED, "turned away", "the service's refusal")
+    store_held_answer(tmp_path, "reports", DOCUMENT, FETCHED, "no text", "the reply held no choice")
+    store_held_answer(tmp_path, "reports", DOCUMENT, FETCHED, "second answer", "two")
+    assert earlier(tmp_path, "reports", DOCUMENT) == ("one", "two")
+    statuses = [row[6] for row in log(tmp_path)[1:]]
+    assert statuses[1:3] == ["turned away for reports", "no text for reports"]
 
 
 def test_a_failed_reading_leaves_no_answer_for_the_next_run(tmp_path: Path) -> None:

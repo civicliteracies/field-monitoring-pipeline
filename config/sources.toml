@@ -1,12 +1,16 @@
 # The watch list: the sources Fieldbook reads, one table per source, named by its id. The id names the source's
 # folder in the archive and its rows in the log. Never change it once items are saved. The route, how, says how the
 # source is reached: eu-search asks the EU portal for the words, which can be edited freely; eiti-page reads EITI's
-# list of current calls and takes no words. A source may name topics that every one of its calls carries.
+# list of current calls and takes no words. A source may name topics that every one of its items carries.
 # Each must be on the topic list, config/tags.toml, or a run's reading stops.
-# A report source says kind = "reports", and only the weekly reports run reads it. Its route is one of four:
+# A report source says kind = "reports", and only the weekly reports run reads it; a strategy source says
+# kind = "strategies", and only the weekly strategies run reads it. Both use the same four routes:
 # report-wordpress asks a WordPress site's address for its posts; report-feed reads a feed; report-page takes the
-# links one level below a path on a list page; report-links reads the links listed. The two dated routes take
-# since, the first day read: 24 months before the source's first run, and never changed after it.
+# links one level below a path on a list page; report-links reads the links listed, each with its address and,
+# when the file does not hold its real title, the title its card or record carries. The two dated routes take since, the
+# first day read: 24 months before the source's first run, and never changed after it.
+# A strategy is renewed every few years, so each organisation's strategy is one link, and a new one is added as
+# a link.
 [source.eu-funding-tenders]
 name = "EU Funding and Tenders Portal"
 url = "https://api.tech.ec.europa.eu/search-api/prod/rest/search?apiKey=SEDIA"
@@ -41,3 +45,42 @@ url = "https://data.org/wp-json/wp/v2/report"
 how = "report-wordpress"
 kind = "reports"
 since = "2024-11-30"
+
+[source.idrc-strategy]
+name = "IDRC strategy"
+url = "https://idrc-crdi.ca/sites/default/files/sp/strategy2030.pdf"
+how = "report-links"
+kind = "strategies"
+links = [
+    { url = "https://idrc-crdi.ca/sites/default/files/sp/strategy2030.pdf", title = "IDRC Strategy 2030: A more sustainable and inclusive world" },
+]
+
+# The framework speaks of participatory governance, a phrase the topic list does not hold, so its
+# two topics are named here.
+[source.tai-strategy]
+name = "TAI strategic framework"
+url = "https://api.transparency-initiative.org/uploads/Strategic_Framework_Final_dcda60f41f.pdf"
+how = "report-links"
+kind = "strategies"
+topics = ["accountability", "governance"]
+links = [
+    { url = "https://api.transparency-initiative.org/uploads/Strategic_Framework_Final_dcda60f41f.pdf", title = "TAI Strategic Framework 2025-2029" },
+]
+
+[source.hewlett-strategy]
+name = "Hewlett Foundation inclusive governance strategy"
+url = "https://hewlett.org/wp-content/uploads/2022/04/Inclusive-Governance-Strategy-ENG.pdf"
+how = "report-links"
+kind = "strategies"
+links = [
+    { url = "https://hewlett.org/wp-content/uploads/2022/04/Inclusive-Governance-Strategy-ENG.pdf", title = "Hewlett Foundation Inclusive Governance Strategy 2022-2027" },
+]
+
+[source.publish-what-you-fund-strategy]
+name = "Publish What You Fund strategy"
+url = "https://www.publishwhatyoufund.org/download/publish-what-you-fund-strategy-2025-2030"
+how = "report-links"
+kind = "strategies"
+links = [
+    { url = "https://www.publishwhatyoufund.org/download/publish-what-you-fund-strategy-2025-2030", title = "Publish What You Fund Strategy 2025-2030" },
+]

@@ -4,7 +4,17 @@ from typing import Any
 import pytest
 from pydantic import BaseModel, ValidationError
 
-from field_monitoring_pipeline.data.models import Call, Deadline, Named, Opening, Quoted, Report, Topic
+from field_monitoring_pipeline.data.models import (
+    Call,
+    Deadline,
+    Named,
+    Opening,
+    Period,
+    Quoted,
+    Report,
+    Strategy,
+    Topic,
+)
 
 LINK = "https://Example.org/Calls/One"
 CALL: dict[str, Any] = {
@@ -41,6 +51,25 @@ REPORT: dict[str, Any] = {
     "model": "gemini-3.5-flash-lite",
     "instructions": "reports-v1",
 }
+PERIOD: dict[str, Any] = {"start": 2025, "end": 2029, "quote": "Our work from 2025 to 2029.", "found": True}
+STRATEGY: dict[str, Any] = {
+    "title": "Example Trust Strategy 2025-2029",
+    "type": "institutional",
+    "organisation": None,
+    "period": PERIOD,
+    "aims": None,
+    "work": {"value": "budget transparency", "quote": "We fund budget transparency.", "found": True},
+    "area": None,
+    "audience": None,
+    "approach": None,
+    "partners": None,
+    "changes": None,
+    "topics": [TOPIC],
+    "link": LINK,
+    "identifier": LINK,
+    "model": "gemini-3.5-flash-lite",
+    "instructions": "strategies-v1",
+}
 KNOWN: list[tuple[type[BaseModel], dict[str, Any]]] = [
     (Quoted, {"value": "v", "quote": "q", "found": True}),
     (Opening, OPENING),
@@ -49,6 +78,8 @@ KNOWN: list[tuple[type[BaseModel], dict[str, Any]]] = [
     (Call, CALL),
     (Topic, TOPIC),
     (Report, REPORT),
+    (Period, PERIOD),
+    (Strategy, STRATEGY),
 ]
 
 
@@ -95,13 +126,33 @@ def test_a_report_with_a_field_left_out_is_refused(field: str) -> None:
         Report.model_validate({name: value for name, value in REPORT.items() if name != field})
 
 
+@pytest.mark.parametrize("field", list(STRATEGY))
+def test_a_strategy_with_a_field_left_out_is_refused(field: str) -> None:
+    with pytest.raises(ValidationError, match=field):
+        Strategy.model_validate({name: value for name, value in STRATEGY.items() if name != field})
+
+
+def test_a_strategy_builds_with_its_years_and_needs_a_topic() -> None:
+    period = Strategy.model_validate(STRATEGY).period
+    assert period is not None
+    assert (period.start, period.end) == (2025, 2029)
+    with pytest.raises(ValidationError, match="topics"):
+        Strategy.model_validate(STRATEGY | {"topics": []})
+
+
+@pytest.mark.parametrize("year", [999, 10000, "soon"], ids=["three digits", "five digits", "a word"])
+def test_a_year_that_is_not_four_digits_is_refused(year: object) -> None:
+    with pytest.raises(ValidationError, match="start"):
+        Period.model_validate(PERIOD | {"start": year})
+
+
 def test_a_report_builds_with_its_day_and_needs_a_topic() -> None:
     assert Report.model_validate(REPORT).published == dt.date(2026, 9, 8)
     with pytest.raises(ValidationError, match="topics"):
         Report.model_validate(REPORT | {"topics": []})
 
 
-@pytest.mark.parametrize(("shape", "known"), KNOWN[:4])
+@pytest.mark.parametrize(("shape", "known"), [*KNOWN[:4], (Period, PERIOD)])
 @pytest.mark.parametrize("mark", [{}, {"found": None}], ids=["left out", "empty"])
 def test_a_checked_value_without_its_mark_is_refused(
     shape: type[BaseModel], known: dict[str, Any], mark: dict[str, Any]

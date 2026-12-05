@@ -7,8 +7,8 @@
 # error, so what was already written is kept. It commits only when something
 # changed. A run adds one row to the log for each source it finishes, so a
 # morning with no new call still leaves a commit.
-# reports.yml is a copy of this file: a change to the steps or to an action's
-# pinned version is made in both.
+# reports.yml and strategies.yml are copies of this file: a change to the steps
+# or to an action's pinned version is made in all three.
 name: Daily run
 on:
   schedule:

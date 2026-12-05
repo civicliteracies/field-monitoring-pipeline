@@ -1,29 +1,26 @@
-"""Run the steps in order for one kind, calls or reports, for every source of that kind on the watch list.
+"""Run the steps in order for one kind, calls, reports or strategies, for every source of that kind on the watch list.
 
-The command's first word names the kind. Reads the watch list into its typed entries and keeps the
-sources of that kind. Fetches each source's items by its route, skips those already saved, and
-downloads and stores the rest; an item its source gives no title is titled from its file when it is
-saved. An item whose page fails is written in the log and the run carries on. A search that fails is
-written in the log and
-printed as that source's failed run, and the next source is searched. When a source's items are done,
-writes one row for it in the log: failed if any item failed, successful if none failed and at least
-one was new, nothing new otherwise. The row holds how many items were fetched, how many were new and
-how many failed. Then reads the topic list, which stops the run if it cannot be read or breaks one of
-its rules, and takes each saved item of the kind that has neither a card nor a set aside row, in a
-fixed order. Checks it against the topic list, from what was stored for it and the topics its source
-names, before any request: an item with no topic gets a set aside row with the check's reason and is
-never read. An item with topics is read with them, and a row is written for each answer the model
-gives, as it arrives. Writes the item's card and a row with the reading's notes, or a failed row with
-the reason, so the next run checks and reads it again.
-A calls run then builds the feed from every card it can read back; a card it cannot read back is left
-out of the feed and written in the log with the reason. A reports run then reads each call already
-held, once, for the reports it names. Each answer is written in the log as it arrives, so a reading
-that stopped goes on from the answers it left. Each report found is checked against the topic list on
-what its line gives, then gets its card or its set aside row; the call's own row, read or failed for
-reports, comes last.
-Prints the numbers for each source, for the reading and for the feed or the held documents, and then
-each failure. Once its work is done, the run ends with a failure if a page, a search, a reading or a
-card failed.
+The command's first word names the kind. Reads the watch list into its typed entries and keeps the sources of
+that kind. Fetches each source's items by its route, skips those already saved, and downloads and stores the
+rest; an item its source gives no title is titled from its file when it is saved. An item whose page fails is
+written in the log and the run carries on. A search that fails is written in the log and printed as that
+source's failed run, and the next source is searched. When a source's items are done, writes one row for it in
+the log: failed if any item failed, successful if none failed and at least one was new, nothing new otherwise.
+The row holds how many items were fetched, how many were new and how many failed. Then reads the topic list,
+which stops the run if it cannot be read or breaks one of its rules, and takes each saved item of the kind
+that has neither its card or record nor a set aside row, in a fixed order. Checks it against the topic list,
+from what was stored for it and the topics its source names, before any request: an item with no topic gets a
+set aside row with the check's reason and is never read. An item with topics is read with them, and a row is
+written for each answer the model gives, as it arrives. Writes the item's card, or a strategy's record, and a
+row with the reading's notes, or a failed row with the reason, so the next run checks and reads it again. A
+calls run then builds the feed from every card it can read back; a card it cannot read back is left out of the
+feed and written in the log with the reason. A reports run then reads each call already held, once, for the
+reports it names, and a strategies run each call and each report already held, once, for the strategies it
+names. Each answer is written in the log as it arrives, so a reading that stopped goes on from the answers it
+left. Each item found is checked against the topic list on what its line gives, then gets its card or record,
+or its set aside row; the held document's own row, read or failed for the run's kind, comes last. Prints the
+numbers for each source, for the reading and for the feed or the held documents, and then each failure. Once
+its work is done, the run ends with a failure if a page, a search, a reading or a card failed.
 """
 
 import datetime as dt
@@ -31,14 +28,13 @@ import functools
 import os
 import sys
 import tomllib
-import traceback
 from collections.abc import Callable
 from pathlib import Path
 from typing import TYPE_CHECKING, get_args
 
 import httpx2
 
-from field_monitoring_pipeline.data import extract, reports
+from field_monitoring_pipeline.data import extract, reports, strategies
 from field_monitoring_pipeline.data.fetch import fetch, fetch_page, new_client
 from field_monitoring_pipeline.data.models import Held, Kind, Topic
 from field_monitoring_pipeline.data.reading import Found, Prepared, read
@@ -54,6 +50,8 @@ from field_monitoring_pipeline.data.store import (
     item_key,
     layout,
     read_card,
+    reason_of,
+    record_text,
     saved,
     store,
     store_answer,
@@ -77,10 +75,6 @@ if TYPE_CHECKING:
 
 # The command's first word, checked against the kinds themselves.
 KINDS: tuple[Kind, ...] = get_args(Kind.__value__)
-
-
-def _reason(error: Exception) -> str:
-    return "".join(traceback.format_exception_only(error)).rstrip("\n")
 
 
 def _checked[K, R](
@@ -112,6 +106,7 @@ def _own[K, R](
     card: Callable[[R], str],
 ) -> int:
     items = unread(data, kind)
+    words = layout(kind)
     written = 0
     aside = 0
     failures: list[str] = []
@@ -128,14 +123,14 @@ def _own[K, R](
                 case prepared:
                     made, notes = read(prepared, key, client, keep)
         except (ValueError, httpx2.HTTPError) as error:
-            reason = _reason(error)
+            reason = reason_of(error)
             store_reading(data, item, fetched, "failed", reason)
             failures.append(f"{item.identifier}: {reason}")
             continue
         store_card(data, kind, item, item_key(item), card(made))
-        store_reading(data, item, fetched, "card written", "; ".join(notes))
+        store_reading(data, item, fetched, words.written, "; ".join(notes))
         written += 1
-    print(f"Read: {len(items)} {kind}, {written} cards written, {aside} set aside, {len(failures)} failed")
+    print(f"Read: {len(items)} {kind}, {written} {words.printed}, {aside} set aside, {len(failures)} failed")
     for failure in failures:
         print(failure)
     return len(failures)
@@ -148,6 +143,9 @@ def _document(data: Path, kind: Held, document: Saved) -> Callable[[], str]:
         case "calls":
             kept = stored(data, "calls", document)
             return lambda: extract.held_text(kept)
+        case "reports":
+            copy = stored(data, "reports", document)
+            return lambda: reports.held_text(document, copy)
 
 
 def _held[R](
@@ -161,9 +159,10 @@ def _held[R](
     card: Callable[[R], str],
 ) -> int:
     read_before = held_read(data, kind)
+    words = layout(kind)
     documents: list[tuple[Held, Saved]] = [
         (holds, document)
-        for holds in layout(kind).holds
+        for holds in words.holds
         for document in sorted(saved(data, holds), key=lambda document: (document.source, document.identifier))
         if (document.source, document.identifier) not in read_before
     ]
@@ -175,7 +174,7 @@ def _held[R](
         try:
             found, notes = read(prepare(text(), earlier(data, kind, document)), key, client, keep)
         except (ValueError, httpx2.HTTPError) as error:
-            reason = _reason(error)
+            reason = reason_of(error)
             store_held(data, kind, document, fetched, "failed", reason)
             failures.append(f"{document.identifier}: {reason}")
             continue
@@ -183,11 +182,11 @@ def _held[R](
         for each in found:
             item = found_item(document, kind, each.order, each.subject.title, fetched.date())
             # After a stop the same answers give the same items: an item already given its row gets nothing more,
-            # and one whose card was written before its row gets that row and no second card.
+            # and one whose file was written before its row gets that row and no second file.
             if item.identifier in done:
                 continue
             if carded(data, kind, item_key(item)):
-                store_reading(data, item, fetched, "card written", "; ".join(each.notes))
+                store_reading(data, item, fetched, words.written, "; ".join(each.notes))
                 continue
             # A found item exists only in the reading's answer, so its topic check comes after the reading.
             match check(listed, each.subject, ()):
@@ -195,11 +194,11 @@ def _held[R](
                     store_reading(data, item, fetched, "set aside", reason)
                 case Kept(topics=topics):
                     store_card(data, kind, item, item_key(item), card(each.record(item, topics)))
-                    store_reading(data, item, fetched, "card written", "; ".join(each.notes))
+                    store_reading(data, item, fetched, words.written, "; ".join(each.notes))
                     written += 1
         # The document's own row comes after its items' cards and rows, so a run that stops between them reads it again.
         store_held(data, kind, document, fetched, "read", "; ".join([f"{len(found)} found", *notes]))
-    print(f"Held documents: {len(documents)} read, {written} cards written, {len(failures)} failed")
+    print(f"Held documents: {len(documents) - len(failures)} read, {written} {words.printed}, {len(failures)} failed")
     for failure in failures:
         print(failure)
     return len(failures)
@@ -212,7 +211,7 @@ def _publish(data: Path, fetched: dt.datetime) -> int:
         try:
             readable.append((path, read_card("calls", text)))
         except ValueError as error:
-            reason = _reason(error)
+            reason = reason_of(error)
             store_left_out(data, CARDS + path, fetched, reason)
             failures.append(f"{path}: {reason}")
     store_feed(data, feed(readable))
@@ -237,7 +236,7 @@ def run(
         except (httpx2.HTTPError, httpx2.InvalidURL, ValueError) as error:
             # A request that failed names the address it asked; a reply that could not be read names the source's.
             link = str(error.request.url) if isinstance(error, httpx2.HTTPError) else url
-            reason = _reason(error)
+            reason = reason_of(error)
             store_run(data, source_id, link, fetched, "failed", reason)
             print(f"{name}: {reason}")
             failed += 1
@@ -248,9 +247,9 @@ def run(
             if (source_id, item.identifier) in done:
                 continue
             try:
-                page = fetch_page(item.link, client)
+                page = fetch_page(source, item.link, client)
             except (httpx2.HTTPError, httpx2.InvalidURL, UnicodeEncodeError) as error:
-                reason = _reason(error)
+                reason = reason_of(error)
                 store_failure(data, source_id, item, fetched, reason)
                 failures.append(f"{item.identifier}: {reason}")
                 continue
@@ -269,8 +268,10 @@ def run(
         # A saved item whose source has left the watch list is still checked, with no topics of its source.
         return sources[item.source].topics if item.source in sources else ()
 
-    # Each arm hands its kind's reader and card writer to the shared loops, which are generic over what a
-    # reading gives, so the type check holds each arm's reader and card writer together.
+    # Each arm hands its kind's reader and the function that makes its file's text to the shared loops, which
+    # are generic over what a reading gives. For a kind with a card the type check holds the reader and the card
+    # writer together; a strategy's file is its record alone, written by a function that takes any record, so
+    # the run's test holds it, by reading the run's files back as strategies.
     match kind:
         case "calls":
             checked = _checked(listed, own, extract.subject, extract.prepare)
@@ -281,6 +282,11 @@ def run(
             load = functools.partial(stored, data, "reports")
             failed += _own(data, kind, client, fetched, key, load, checked, report_card)
             failed += _held(data, kind, listed, client, fetched, key, reports.prepare_held, report_card)
+        case "strategies":
+            checked = _checked(listed, own, reports.subject, strategies.prepare)
+            load = functools.partial(stored, data, "strategies")
+            failed += _own(data, kind, client, fetched, key, load, checked, record_text)
+            failed += _held(data, kind, listed, client, fetched, key, strategies.prepare_held, record_text)
     return failed
 
 

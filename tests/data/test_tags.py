@@ -7,7 +7,7 @@ from pydantic import ValidationError
 from field_monitoring_pipeline.data.extract import CALL_PARTS
 from field_monitoring_pipeline.data.models import Topic
 from field_monitoring_pipeline.data.phrases import Phrase
-from field_monitoring_pipeline.data.settings import TopicEntry
+from field_monitoring_pipeline.data.settings import TopicEntry, TopicList
 from field_monitoring_pipeline.data.tags import Kept, SetAside, Subject, check, read_topic_list
 from tests.samples import AI, CIVIC_TECH, JOURNALISM, LISTS, NO_MATCH, NOT_NEAR, TOPIC_LIST, TOPICS
 
@@ -50,7 +50,9 @@ def test_the_topic_list_is_read_whole_in_its_order(tmp_path: Path) -> None:
             pytest.param(
                 "\n".join(line for line in TOPIC_LIST.splitlines() if not line.startswith(key)), f"{key}\n", id=key
             )
-            for key in ("weak_words", "cancelling_names", "other_sectors", "names_not_matched")
+            # Every list the topic list holds, taken from the record itself.
+            for key in TopicList.model_fields
+            if key != "topics"
         ),
     ],
 )

@@ -1,4 +1,4 @@
-"""Fetch the calls or reports of a source on the watch list, by the source's route.
+"""Fetch the calls, reports or strategies of a source on the watch list, by the source's route.
 
 The EU route asks the EU Funding and Tenders Portal's public search service, in English, for the grant
 topics that match each of the source's search words, reading every page. Each call is kept once, by its
@@ -9,14 +9,16 @@ heading gives, and no record. A list page that holds no such list or two of them
 both calls and its empty mark or neither, or a call without exactly one title and a link under
 /call-for-proposals/, fails the source. A call's web page can be fetched as the site serves it.
 
-The four report routes keep each report once, by its address. The WordPress route asks every page of
-the site's posts with their labels, and the feed route reads every entry; both leave out an item dated
-before the source's start, and keep each item's record as received, marked by its form. A reply that is
-not a feed, or an entry with no date or no link, fails the source; an entry with no title has none until
+The four report routes serve reports and strategies alike, and keep each item once, by its address. The WordPress
+route asks every page of the site's posts with their labels, and the feed route reads every entry; both leave out
+an item dated before the source's start, and keep each item's record as received, marked by its form. A reply that
+is not a feed, or an entry with no date or no link, fails the source; an entry with no title has none until
 its file gives one. The list page route keeps each link on the same site exactly one level below the
 source's path, titled by its words where it first appears, or by its file when it has none, and fails the
 source when it finds none, or when the page holds a link that cannot be read. The single links route asks
-nothing: each link is one report, with no title until its file gives one.
+nothing: each link is one item, with the title written for it on the watch list, or none until its file
+gives one. A file listed by its address is read where its site forwards that address; every other page
+is read at the address its source gave, and a forward fails it.
 """
 
 import datetime as dt
@@ -62,13 +64,13 @@ class NoRecord:
 NO_RECORD = NoRecord()
 
 
-# The two forms of a report source's own record of an item, each read by its own rule.
+# The two forms of a report route's own record of an item, each read by its own rule.
 type Form = Literal["wordpress", "feed"]
 
 
 @dataclass(frozen=True)
 class Posted:
-    """A report source's record of an item, with the form its route gives it in."""
+    """A report route's record of an item, with the form the route gives it in."""
 
     form: Form
     body: JSON
@@ -284,13 +286,13 @@ def search_page(source: ListPage, client: httpx2.Client) -> list[Fetched]:
     for href, words in anchors.links:
         address = site.join(href).copy_with(fragment=None)
         rest = address.path.removeprefix(source.path)
-        # A report is one level below the path, on the same site; a link that appears twice keeps its first
+        # An item is one level below the path, on the same site; a link that appears twice keeps its first
         # appearance, and one with no words there has no title, so its file gives it.
         if address.host == site.host and rest != address.path and rest.strip("/") and "/" not in rest.strip("/"):
             link = str(address)
             found.setdefault(link, Fetched(link, link, " ".join("".join(words).split()) or None, NO_RECORD))
     if not found:
-        raise ValueError(f"the page holds no report link under {source.path}")
+        raise ValueError(f"the page holds no link under {source.path}")
     return list(found.values())
 
 
@@ -307,8 +309,13 @@ def fetch(source: Source, client: httpx2.Client, today: dt.date) -> list[Fetched
         case ListPage():
             return search_page(source, client)
         case Links():
-            return [Fetched(link, link, None, NO_RECORD) for link in dict.fromkeys(source.links)]
+            # A link listed twice is one item, with the title of its first appearance.
+            found: dict[str, Fetched] = {}
+            for link in source.links:
+                found.setdefault(link.url, Fetched(link.url, link.url, link.title, NO_RECORD))
+            return list(found.values())
 
 
-def fetch_page(link: str, client: httpx2.Client) -> bytes:
-    return client.get(link).raise_for_status().content
+def fetch_page(source: Source, link: str, client: httpx2.Client) -> bytes:
+    listed = isinstance(source, Links)
+    return client.get(link, follow_redirects=listed).raise_for_status().content

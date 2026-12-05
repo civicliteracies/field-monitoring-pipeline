@@ -11,13 +11,18 @@ on as it arrives, and asks once more, in the same conversation, when the first a
 a line that cannot be read, or quotes a sentence that is not in the text. An answer the log already holds
 stands in place of its request. It keeps the second answer when that can be used, unless the second lost a
 line and the first lost none; keeps a usable first answer when the second is refused; and fails only when
-both are refused.
+both are refused. A text that holds the line closing it, or a command line, is refused before any request.
+A request the model service turns away for too many requests is written in the log as `turned away` and
+sent once more, the same, after one full minute; turned away again, or for any other reason, it is raised as
+it is. A reply with no text is written in the log as `no text`, naming what it lacked, and is an empty answer.
 """
 
 import json
 import re
-from collections.abc import Callable
+import time
+from collections.abc import Callable, Mapping
 from dataclasses import dataclass, field
+from functools import partial
 from html.parser import HTMLParser
 from pathlib import Path
 from typing import Literal, TypedDict, override
@@ -25,8 +30,8 @@ from typing import Literal, TypedDict, override
 import httpx2
 from pydantic import ValidationError
 
-from field_monitoring_pipeline.data.models import Topic
-from field_monitoring_pipeline.data.store import AnswerWord, Saved
+from field_monitoring_pipeline.data.models import Period, Quoted, Topic
+from field_monitoring_pipeline.data.store import AnswerWord, NoText, RequestWord, Saved, TurnedAway, reason_of
 from field_monitoring_pipeline.data.tags import Subject
 
 MODEL = "gemini-3.5-flash-lite"
@@ -44,6 +49,10 @@ AGAIN_LINES = "This answer cannot be used as it is. Write every command line aga
 NONE = "--none"
 FIRST_ANSWER: AnswerWord = "first answer"
 SECOND_ANSWER: AnswerWord = "second answer"
+TURNED_AWAY: TurnedAway = "turned away"
+NO_TEXT: NoText = "no text"
+TOO_MANY_REQUESTS = 429
+MINUTE = 60.0
 _FLAG = re.compile(r"\s*--([a-z-]+)\s*")
 _WORD = re.compile(r"[^\s\"]+")
 
@@ -137,10 +146,38 @@ def found(quote: object, words: str) -> bool:
     return isinstance(quote, str) and bool(tidy(quote)) and tidy(quote) in words
 
 
-def ask(messages: list[Message], key: str, client: httpx2.Client) -> str:
+def _post(messages: list[Message], key: str, client: httpx2.Client) -> httpx2.Response:
     body = {"model": MODEL, "messages": messages}
-    response = client.post(ADDRESS, json=body, headers={"Authorization": f"Bearer {key}"}, timeout=180)
-    return response.raise_for_status().json()["choices"][0]["message"]["content"]
+    return client.post(ADDRESS, json=body, headers={"Authorization": f"Bearer {key}"}, timeout=180)
+
+
+def ask(
+    messages: list[Message],
+    key: str,
+    client: httpx2.Client,
+    keep: Callable[[RequestWord, str], None],
+    wait: Callable[[float], None],
+) -> str:
+    response = _post(messages, key, client)
+    # The free service counts requests by the minute, so a request turned away for too many is sent once more, the
+    # same request, after a full minute; turned away again, the limit is longer than a minute, and it is raised.
+    if response.status_code == TOO_MANY_REQUESTS:
+        try:
+            response.raise_for_status()
+        except httpx2.HTTPStatusError as error:
+            keep(TURNED_AWAY, reason_of(error))
+        wait(MINUTE)
+        response = _post(messages, key, client)
+    choices = response.raise_for_status().json()["choices"]
+    # A reply with no text is an empty answer, and its row says what the reply lacked.
+    if not choices:
+        keep(NO_TEXT, "the reply held no choice")
+        return ""
+    content = choices[0]["message"].get("content")
+    if not content:
+        keep(NO_TEXT, "the reply's message held no text")
+        return ""
+    return content
 
 
 def _lines(reply: str) -> list[str]:
@@ -181,6 +218,20 @@ def several[R](one: Callable[[int, str], tuple[Found[R], list[str]]], reply: str
     return Usable(record=items, notes=[], misses=misses, unread=unread)
 
 
+def prepare_found[R](
+    text: str, earlier: tuple[str, ...], instructions: str, one: Callable[[str, int, str], tuple[Found[R], list[str]]]
+) -> Prepared[list[Found[R]]]:
+    # The items of one kind that a document of another kind names, one per command line of the answer; the kind gives
+    # its instructions and its function from the document's words, a line's number and the line to its item.
+    return Prepared(
+        text=text,
+        instructions=instructions,
+        again=AGAIN_LINES,
+        use=partial(several, partial(one, tidy(text))),
+        earlier=earlier,
+    )
+
+
 def flags(
     command: str, *, alone: frozenset[str], quoted: frozenset[str], plain_words: frozenset[str]
 ) -> dict[str, object]:
@@ -215,9 +266,31 @@ def not_found(label: str, noun: str, quote: str) -> str:
     return f"{label}: this sentence was not found in the {noun}: {quote}"
 
 
+def fact_notes(
+    names: Mapping[str, str], facts: Mapping[str, Quoted | Period | None], given: Mapping[str, object], noun: str
+) -> list[str]:
+    # One note for each fact whose sentence was not found, and for each fact left empty and why, in the
+    # order of the names; the noun names the text that was searched.
+    notes: list[str] = []
+    for name, label in names.items():
+        box = facts[name]
+        if box is not None and not box.found:
+            notes.append(not_found(label, noun, box.quote))
+        elif box is None and f"{name}-not-stated" in given:
+            notes.append(f"{label}: {MARKED_NOT_STATED}")
+        elif box is None:
+            notes.append(f"{label}: {NOT_MENTIONED}")
+    return notes
+
+
 def miss(flag: str) -> str:
     # What a second try is told of a sentence it quoted that is not in the text.
     return f"--{flag}: the sentence must be in the text word for word"
+
+
+def sentence_misses(facts: Mapping[str, Quoted | Period | None]) -> list[str]:
+    # What a second try is told of each fact whose quoted sentence is not in the text, named by the flag it wrote.
+    return [miss(f"{name}-quote") for name, box in facts.items() if box is not None and not box.found]
 
 
 def pair(given: dict[str, object], name: str, words: str) -> dict[str, object] | None:
@@ -236,15 +309,25 @@ def _problems[R](answer: Answer[R]) -> list[str]:
 
 
 def read[R](
-    reading: Prepared[R], key: str, client: httpx2.Client, keep: Callable[[AnswerWord, str], None]
+    reading: Prepared[R],
+    key: str,
+    client: httpx2.Client,
+    keep: Callable[[RequestWord, str], None],
+    wait: Callable[[float], None] = time.sleep,
 ) -> tuple[R, list[str]]:
+    # A text that holds the line closing it, or a line the parser takes for a command, could write the answer's
+    # lines itself, so it is not sent.
+    if END in reading.text:
+        raise ValueError(f"the text holds the line that closes it, {END}, so it is not read")
+    if commands := _lines(reading.text):
+        raise ValueError(f"the text holds a command line, {commands[0]!r}, so it is not read")
     instructions = (Path(__file__).parent / "instructions" / f"{reading.instructions}.md").read_text(encoding="utf-8")
     messages: list[Message] = [{"role": "user", "content": f"{instructions}\n{BEGIN}\n{reading.text}\n{END}"}]
     # An answer the log already holds stands in place of a request; only an answer asked for is handed on.
     earlier = iter(reading.earlier)
     reply = next(earlier, None)
     if reply is None:
-        reply = ask(messages, key, client)
+        reply = ask(messages, key, client, keep, wait)
         keep(FIRST_ANSWER, reply)
     first = reading.use(reply)
     if isinstance(first, Usable) and not _problems(first):
@@ -257,7 +340,7 @@ def read[R](
     again = next(earlier, None)
     if again is None:
         try:
-            again = ask(messages, key, client)
+            again = ask(messages, key, client, keep, wait)
         except Exception as error:
             error.add_note("; ".join(noted))
             raise

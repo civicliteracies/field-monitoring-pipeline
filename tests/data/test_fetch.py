@@ -7,7 +7,7 @@ import httpx2
 import pytest
 
 from field_monitoring_pipeline.data.fetch import NO_RECORD, Fetched, fetch, fetch_page, new_client, search_eu
-from field_monitoring_pipeline.data.settings import EitiPage, EuSearch, WatchList
+from field_monitoring_pipeline.data.settings import EitiPage, EuSearch, Link, Links, WatchList
 from field_monitoring_pipeline.data.tags import read_topic_list
 from tests.samples import REPLIES, ROOT, STUDY, URL, VIEWS
 
@@ -217,7 +217,7 @@ def test_page_is_kept_whole() -> None:
         return httpx2.Response(200, content=page)
 
     with httpx2.Client(transport=httpx2.MockTransport(handler)) as client:
-        fetched = fetch_page(link, client)
+        fetched = fetch_page(eu(), link, client)
     assert fetched == page
     assert asked == [link]
 
@@ -232,9 +232,26 @@ def test_the_client_names_itself_and_waits_thirty_seconds(monkeypatch: pytest.Mo
         assert not client.follow_redirects
 
 
-def test_a_redirect_stops_the_fetch() -> None:
+def test_a_redirect_stops_the_fetch_of_a_call_s_page() -> None:
     def handler(request: httpx2.Request) -> httpx2.Response:
         return httpx2.Response(301, headers={"Location": "https://example.org/gone"})
 
     with httpx2.Client(transport=httpx2.MockTransport(handler)) as client, pytest.raises(httpx2.HTTPStatusError):
-        fetch_page("https://example.org/calls/one", client)
+        fetch_page(eu(), "https://example.org/calls/one", client)
+
+
+def test_a_file_listed_by_its_address_is_read_where_its_site_forwards_it() -> None:
+    listed = "https://example.org/download/strategy"
+    moved = "https://example.org/uploads/strategy.pdf"
+    asked: list[str] = []
+
+    def handler(request: httpx2.Request) -> httpx2.Response:
+        asked.append(str(request.url))
+        if str(request.url) == listed:
+            return httpx2.Response(302, headers={"Location": moved})
+        return httpx2.Response(200, content=b"%PDF-1.7 the file")
+
+    links = Links(name="Links", url=listed, how="report-links", kind="strategies", links=(Link(url=listed),))
+    with httpx2.Client(transport=httpx2.MockTransport(handler)) as client:
+        assert fetch_page(links, listed, client) == b"%PDF-1.7 the file"
+    assert asked == [listed, moved]

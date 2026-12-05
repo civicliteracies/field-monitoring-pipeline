@@ -8,7 +8,8 @@ from pydantic import BaseModel, ValidationError
 from field_monitoring_pipeline.data.settings import EuSearch, TopicEntry, TopicList, WatchList
 
 ENTRY: dict[str, Any] = {"mark": "primary", "words": ["AI"]}
-LISTS: dict[str, Any] = {"weak_words": [], "cancelling_names": [], "other_sectors": [], "names_not_matched": []}
+# Every list the topic list holds, each empty, taken from the record itself.
+LISTS: dict[str, Any] = {name: [] for name in TopicList.model_fields if name != "topics"}
 
 
 @pytest.mark.parametrize(
