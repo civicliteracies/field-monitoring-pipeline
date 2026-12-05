@@ -20,18 +20,18 @@ from pydantic import TypeAdapter
 from field_monitoring_pipeline.data.iati import in_dac, link
 from field_monitoring_pipeline.data.models import Activity, FoundProject, IatiProject, Opening, Quoted, Topic
 from field_monitoring_pipeline.data.reading import (
+    FOUND_IN,
     MODEL,
     Found,
     Prepared,
+    dated,
     fact_notes,
     flags,
-    found,
+    found_line,
+    found_title,
     pair,
     prepare_found,
-    sentence_misses,
-    tidy,
 )
-from field_monitoring_pipeline.data.reports import FOUND_PARTS
 from field_monitoring_pipeline.data.settings import TopicList
 from field_monitoring_pipeline.data.store import Saved
 from field_monitoring_pipeline.data.tags import Parts, Subject, grade
@@ -94,7 +94,6 @@ def notes(made: IatiProject, listed: TopicList, names: Mapping[str, str]) -> lis
 
 HELD = "projects-held-v1"
 # The facts the model names as a value with its sentence, and the two dates, in the record's own order.
-FACTS = ("organisations", "places", "amount")
 DATES = ("start", "end")
 NAMES = {
     "organisations": "organisations",
@@ -103,31 +102,23 @@ NAMES = {
     "start": "start date",
     "end": "end date",
 }
+FACTS = tuple(name for name in NAMES if name not in DATES)
 QUOTED = frozenset({"title", *FACTS, *DATES, *(f"{name}-quote" for name in (*FACTS, *DATES))})
 ALONE = frozenset(f"{name}-not-stated" for name in (*FACTS, *DATES))
 _QUOTED: TypeAdapter[dict[str, Quoted | None]] = TypeAdapter(dict[str, Quoted | None])
 _DATED: TypeAdapter[dict[str, Opening | None]] = TypeAdapter(dict[str, Opening | None])
 
 
-def _dated(given: dict[str, object], name: str, words: str) -> dict[str, object] | None:
-    if name not in given:
-        return None
-    quote = given.get(f"{name}-quote")
-    return {"date": given[name], "quote": quote, "found": found(quote, words)}
-
-
 def _found(document: str, order: int, command: str) -> tuple[Found[FoundProject], list[str]]:
-    given = flags(command, alone=ALONE, quoted=QUOTED, plain_words=frozenset())
-    title = given.get("title")
-    if not isinstance(title, str) or not tidy(title):
-        raise ValueError("--title must give the project's title")
+    given = flags(command, alone=ALONE, quoted=QUOTED)
+    title = found_title(given, "project")
     quoted = _QUOTED.validate_python({fact: pair(given, fact, document) for fact in FACTS})
-    dated = _DATED.validate_python({name: _dated(given, name, document) for name in DATES})
-    facts: dict[str, Quoted | Opening | None] = {**quoted, **dated}
+    dates = _DATED.validate_python({name: dated(given, name, document) for name in DATES})
+    facts: dict[str, Quoted | Opening | None] = {**quoted, **dates}
 
     def record(item: Saved, topics: tuple[Topic, ...]) -> FoundProject:
         return FoundProject.model_validate({
-            "title": tidy(title),
+            "title": title,
             **facts,
             "topics": topics,
             "link": item.link,
@@ -136,17 +127,8 @@ def _found(document: str, order: int, command: str) -> tuple[Found[FoundProject]
             "instructions": HELD,
         })
 
-    boxes = [box for name in NAMES if (box := facts[name]) is not None]
-    item = Found(
-        order=order,
-        # A found project is checked on its line's title, and on the sentences its line quotes as its body.
-        subject=Subject(
-            title=tidy(title), other_titles=(), body=" ".join(box.quote for box in boxes), parts=FOUND_PARTS
-        ),
-        record=record,
-        notes=fact_notes(NAMES, facts, given, "document it was found in"),
-    )
-    return item, sentence_misses({name: facts[name] for name in NAMES})
+    ordered = {name: facts[name] for name in NAMES}
+    return found_line(order, title, ordered, record, fact_notes(NAMES, facts, given, FOUND_IN))
 
 
 def prepare_held(text: str, earlier: tuple[str, ...]) -> Prepared[list[Found[FoundProject]]]:

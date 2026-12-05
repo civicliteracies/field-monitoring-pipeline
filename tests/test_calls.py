@@ -7,9 +7,9 @@ import pytest
 from pydantic import ValidationError
 
 from field_monitoring_pipeline.calls import main, run
+from field_monitoring_pipeline.data.fetch import code
 from field_monitoring_pipeline.data.models import Kind
 from field_monitoring_pipeline.data.reading import ADDRESS
-from field_monitoring_pipeline.data.store import code
 from tests.samples import (
     CODE,
     FETCHED,
@@ -128,7 +128,7 @@ def test_a_failed_page_is_logged_and_tried_again(
     with portal() as client:
         assert run("calls", data, watch_list, topic_list, client, FETCHED, KEY) == 0
     assert capsys.readouterr().out == (
-        "EU Funding and Tenders Portal: 4 calls, 1 new, 0 failed\nRead: 1 calls, 1 cards written, 0 set aside, 0 failed\n"
+        "EU Funding and Tenders Portal: 4 calls, 1 new, 0 failed\nRead: 1 call, 1 card written, 0 set aside, 0 failed\n"
         "Feed: 4 cards, 0 left out\n"
     )
     assert log(data)[-4:] == [
@@ -322,7 +322,7 @@ def test_a_first_word_that_names_no_kind_stops_the_command_before_any_request(mo
     monkeypatch.setattr("field_monitoring_pipeline.calls.new_client", no_client)
     with pytest.raises(SystemExit) as caught:
         main()
-    assert caught.value.code == "the first word must be one of: calls, reports, strategies, projects"
+    assert caught.value.code == "the first word must be one of: calls, reports, strategies, projects, events"
 
 
 @pytest.mark.usefixtures("watch_list", "topic_list")

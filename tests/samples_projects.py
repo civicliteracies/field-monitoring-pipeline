@@ -14,7 +14,7 @@ from pathlib import Path
 import httpx2
 
 from field_monitoring_pipeline.calls import SECTORS
-from field_monitoring_pipeline.data import iati
+from field_monitoring_pipeline.data import iati, projects, reports
 from field_monitoring_pipeline.data.fetch import NO_RECORD, Fetched
 from field_monitoring_pipeline.data.reading import ADDRESS
 from field_monitoring_pipeline.data.settings import WatchList
@@ -30,6 +30,7 @@ from tests.samples import (
     binary,
     empty,
     model_answer,
+    opens_with,
     pdf,
 )
 
@@ -134,6 +135,7 @@ KEPT_PROJECT = (
     f'<iati-activity xml:lang="en"><iati-identifier>{KEPT}</iati-identifier>'
     '<reporting-org ref="XM-1"/><title><narrative>Data journalism for county budgets</narrative></title>'
     f'<description type="1"><narrative>{BUDGETS}</narrative></description><activity-status code="2"/>'
+    '<activity-date type="2" iso-date="2025-01-15"/>'
     + document(RESULTS, "A08", RESULTS_TITLE)
     + document(EVALUATION, "A07", "Mid-term evaluation")
     # A country strategy the project links is not a report.
@@ -200,22 +202,20 @@ OWN_REPORT = (
     'fieldbook --type "annual report" --organisation-not-stated --audience-not-stated --methodology-not-stated '
     "--results-not-stated --duration-not-stated --area-not-stated"
 )
-# The projects' instructions for a held document, by words on one of their lines.
-HELD_PROJECTS = "and report each funded project it names"
 
 
 def answer(content: str) -> str:
     # The model's scripted answer, by the instructions the request opens with and the text it holds.
     if content.startswith("You read one report"):
         return OWN_REPORT
-    if HELD_PROJECTS in content:
+    if opens_with(content, projects.HELD):
         if GRANT in content:
             return FOUND
         # The held report and the held strategy name no project; any other text is one no test scripted.
         assert TRAINED in content or PLANNED in content
         return NONE
     # A reports run reads the held call for reports.
-    assert content.startswith("You read one document") and GRANT in content
+    assert opens_with(content, reports.HELD) and GRANT in content
     return NONE
 
 

@@ -1,6 +1,6 @@
 """Read one item's text with the model, the same way for every kind.
 
-Holds what every kind's reader needs: the words a reader sees on a page, the quote check, the request,
+Holds what every kind's reader needs: the quote check, the request,
 the one command line and its flags, the several lines of a held document's answer, and the two tries. A
 kind's reader gives a Prepared: the text, the name of its instructions, the words that open a second try,
 its function from a reply to an answer, and, for a held document whose reading stopped, the answers the
@@ -23,26 +23,22 @@ import time
 from collections.abc import Callable, Mapping
 from dataclasses import dataclass, field
 from functools import partial
-from html.parser import HTMLParser
 from pathlib import Path
-from typing import Literal, TypedDict, override
+from typing import Literal, TypedDict
 
 import httpx2
 from pydantic import ValidationError
 
+from field_monitoring_pipeline.data.fetch import tidy
 from field_monitoring_pipeline.data.models import Opening, Period, Quoted, Topic
 from field_monitoring_pipeline.data.store import AnswerWord, NoText, RequestWord, Saved, TurnedAway, reason_of
-from field_monitoring_pipeline.data.tags import Subject
+from field_monitoring_pipeline.data.tags import Parts, Subject
 
 MODEL = "gemini-3.5-flash-lite"
 ADDRESS = "https://generativelanguage.googleapis.com/v1beta/openai/chat/completions"
 COMMAND = "fieldbook"
 BEGIN = "-----BEGIN SOURCE TEXT-----"
 END = "-----END SOURCE TEXT-----"
-# A space only where a block begins or ends, so a link or a bold word inside a sentence leaves no space before its stop.
-BLOCKS = frozenset({"p", "div", "h4", "li", "ul", "ol", "br"})
-# The contents of these tags are not text a reader sees.
-HIDDEN = frozenset({"script", "style"})
 AGAIN = "This answer cannot be used as it is. Write the one command line again, with each problem below put right:"
 AGAIN_LINES = "This answer cannot be used as it is. Write every command line again, with each problem below put right:"
 # The one line of a held document's answer that says it names no item.
@@ -54,7 +50,6 @@ NO_TEXT: NoText = "no text"
 TOO_MANY_REQUESTS = 429
 MINUTE = 60.0
 _FLAG = re.compile(r"\s*--([a-z-]+)\s*")
-_WORD = re.compile(r"[^\s\"]+")
 
 
 class Message(TypedDict):
@@ -102,41 +97,6 @@ class Prepared[R]:
     use: Callable[[str], Answer[R]]
     # The answers the log already holds for a held document whose reading stopped; an own item gives none.
     earlier: tuple[str, ...] = ()
-
-
-class Words(HTMLParser):
-    def __init__(self) -> None:
-        super().__init__()
-        self.pieces: list[str] = []
-        self.hidden = False
-
-    @override
-    def handle_starttag(self, tag: str, attrs: list[tuple[str, str | None]]) -> None:
-        self.hidden = self.hidden or tag in HIDDEN
-        if tag in BLOCKS:
-            self.pieces.append(" ")
-
-    @override
-    def handle_endtag(self, tag: str) -> None:
-        self.hidden = self.hidden and tag not in HIDDEN
-        if tag in BLOCKS:
-            self.pieces.append(" ")
-
-    @override
-    def handle_data(self, data: str) -> None:
-        if not self.hidden:
-            self.pieces.append(data)
-
-
-def tidy(words: str) -> str:
-    return " ".join(words.split())
-
-
-def plain(markup: str) -> str:
-    parser = Words()
-    parser.feed(markup)
-    parser.close()
-    return tidy("".join(parser.pieces))
 
 
 def found(quote: object, words: str) -> bool:
@@ -195,6 +155,16 @@ def refusals(error: ValidationError) -> list[str]:
     return [f"{'.'.join(map(str, problem['loc']))}: {problem['msg']}" for problem in error.errors()]
 
 
+def answered[R](use: Callable[[], Usable[R]]) -> Answer[R]:
+    # A kind's reading of one answer: what it gives, or refused with the problems the reading raised.
+    try:
+        return use()
+    except ValidationError as error:
+        return Refused(refusals(error))
+    except ValueError as error:
+        return Refused([str(error)])
+
+
 def several[R](one: Callable[[int, str], tuple[Found[R], list[str]]], reply: str) -> Answer[list[Found[R]]]:
     # Given the kind's function from a line's number and the line to its item and its sentences not found.
     lines = _lines(reply)
@@ -232,9 +202,7 @@ def prepare_found[R](
     )
 
 
-def flags(
-    command: str, *, alone: frozenset[str], quoted: frozenset[str], plain_words: frozenset[str]
-) -> dict[str, object]:
+def flags(command: str, *, alone: frozenset[str], quoted: frozenset[str]) -> dict[str, object]:
     given: dict[str, object] = {}
     at = len(COMMAND)
     while at < len(command):
@@ -248,12 +216,8 @@ def flags(
             given[name] = ""
         elif name in quoted:
             given[name], at = json.JSONDecoder().raw_decode(command, at)
-        elif name not in plain_words:
-            raise ValueError(f"--{name} is not a flag the instructions offer")
-        elif word := _WORD.match(command, at):
-            given[name], at = word[0], word.end()
         else:
-            raise ValueError(f"--{name} has no value")
+            raise ValueError(f"--{name} is not a flag the instructions offer")
     return given
 
 
@@ -301,6 +265,45 @@ def pair(given: dict[str, object], name: str, words: str) -> dict[str, object] |
         return None
     quote = given.get(f"{name}-quote")
     return {"value": given[name], "quote": quote, "found": found(quote, words)}
+
+
+def dated(given: dict[str, object], name: str, words: str) -> dict[str, object] | None:
+    # A date with its sentence: the same box as a value's, its value named as the date.
+    if (box := pair(given, name, words)) is None:
+        return None
+    return {"date": box["value"], "quote": box["quote"], "found": box["found"]}
+
+
+# What the topic check reads of an item found in a held document, and the text its notes say was searched.
+FOUND_PARTS = Parts(head="title", body="quoted sentences")
+FOUND_IN = "document it was found in"
+
+
+def found_title(given: Mapping[str, object], kind: str) -> str:
+    # A found item's title is its line's, since the document gives none of its own.
+    title = given.get("title")
+    if not isinstance(title, str) or not tidy(title):
+        raise ValueError(f"--title must give the {kind}'s title")
+    return tidy(title)
+
+
+def found_line[R](
+    order: int,
+    title: str,
+    facts: Mapping[str, Quoted | Period | Opening | None],
+    record: Callable[[Saved, tuple[Topic, ...]], R],
+    notes: list[str],
+) -> tuple[Found[R], list[str]]:
+    # A found item is checked on its line's title, and on the sentences its line quotes, in the facts' order, as its
+    # body; it is given back with its sentences not found.
+    body = " ".join(box.quote for box in facts.values() if box is not None)
+    item = Found(
+        order=order,
+        subject=Subject(title=title, other_titles=(), body=body, parts=FOUND_PARTS),
+        record=record,
+        notes=notes,
+    )
+    return item, sentence_misses(facts)
 
 
 def _problems[R](answer: Answer[R]) -> list[str]:

@@ -138,3 +138,58 @@ how = "iati-bulk"
 references = ["BD-NAB-1301", "GB-CHC-1112842", "AU-ABN-23068075525", "KE-RCO-84486", "XM-DAC-21033"]
 publishers = ["tib", "ti-uk", "tia", "ti_kenya", "transparency-international"]
 codes = ["15153", "15113"]
+# Only the weekly events run reads an event source. A list of events says kind = "events" and uses the reports'
+# list page route, report-page, with the path its event links start with; each event is named as its list names it.
+# A page that shows one event at a time uses event-page: it keeps one address for every edition, so it is fetched
+# every run, and its line writes the event's name, as title, once, since the page's own title is the site's.
+[source.eiti-events]
+name = "EITI events"
+url = "https://eiti.org/events"
+how = "report-page"
+kind = "events"
+path = "/events/"
+
+[source.ogp-events]
+name = "Open Government Partnership events"
+url = "https://www.opengovpartnership.org/events/"
+how = "report-page"
+kind = "events"
+path = "/events/"
+
+[source.iacc]
+name = "International Anti-Corruption Conference website"
+url = "https://iaccseries.org/"
+how = "event-page"
+title = "International Anti-Corruption Conference"
+
+[source.gijc]
+name = "Global Investigative Journalism Conference page"
+url = "https://gijn.org/global-conferences/"
+how = "event-page"
+title = "Global Investigative Journalism Conference"
+
+[source.mozfest]
+name = "Mozilla Festival page"
+url = "https://www.mozillafoundation.org/en/festival/"
+how = "event-page"
+title = "Mozilla Festival"
+
+# The page lists each edition's place and dates and nothing more, so its two topics are named here.
+[source.state-of-the-map]
+name = "State of the Map website"
+url = "https://stateofthemap.org/"
+how = "event-page"
+title = "State of the Map"
+topics = ["geospatial", "open-data"]
+
+[source.tictec]
+name = "TICTeC website"
+url = "https://tictec.mysociety.org/"
+how = "event-page"
+title = "TICTeC"
+
+[source.dataharvest]
+name = "Dataharvest website"
+url = "https://dataharvest.eu/"
+how = "event-page"
+title = "Dataharvest"

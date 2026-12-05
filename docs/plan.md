@@ -145,40 +145,50 @@ run by hand, and quarterly reports.
       Fieldbook collects the projects that the funders CLI watches publish openly to IATI, and
       each project in CLI's field is kept as a record in a dedicated folder. This brings in many
       funders, and the organisations doing the work, beyond the first sources of calls.
-- [ ] **23. `feat(events): collect events as cards`**
-      Once a week, Fieldbook looks for conferences, workshops, webinars, hackathons and calls for
-      papers related to CLI's work, on the pages that list events and inside every document it holds,
-      so they are known well in advance. Each event in CLI's field becomes its own card in a
-      dedicated folder.
-- [ ] **24. `feat(work): show the available work`**
+- [x] **23. `feat(events): collect events as cards`**
+      Once a week, Fieldbook looks for conferences, workshops, webinars and hackathons related to
+      CLI's work, on the pages that list events, on the pages of single events, and inside every call,
+      report and strategy it holds, so they are known well in advance. Each event in CLI's field that
+      has not yet ended becomes its own card in a dedicated folder. A call for papers is a call, and
+      the calls' reading names it.
+- [ ] **24. `ci(runs): let the runs save one at a time`**
+      Each run brings in the latest saved data before it saves its own, and no two runs save at the
+      same time, so one run's results never stop another's.
+- [ ] **25. `chore(types): state the type of every value`**
+      The code check also refuses a value whose type is not stated, and the 69 places in the code
+      without one are given their type.
+- [ ] **26. `test(docs): check the public documents against the code`**
+      A test reads the project's public documents and fails when the kinds, runs or instruction
+      versions they list differ from the code's.
+- [ ] **27. `feat(work): show the available work`**
       The first analysis reads the funding call cards and shows the work CLI could apply for.
-- [ ] **25. `feat(map): write the quarterly map of the field`**
+- [ ] **28. `feat(map): write the quarterly map of the field`**
       Once every quarter, with no artificial intelligence, Fieldbook writes a page with two tables:
       the funders, what they fund and where, and the organisations doing the work, what they work on
       and where. Each row links to its sources. Only those active in the last 24 months are listed,
       and those new this quarter are marked. The news feed gets one entry for each page.
-- [ ] **26. `feat(direction): generate the quarterly sector report`**
+- [ ] **29. `feat(direction): generate the quarterly sector report`**
       Once every quarter, Fieldbook runs a completely offline script without using artificial
       intelligence. The code analyses the stored calls, reports, strategies and funded projects by
       funder and by topic, producing a quarterly summary with statistics and charts. This report
       highlights topics that attracted interest from three or more funders, shows which topics grew
       or declined compared to the previous quarter, and points to the quarterly map for the funders
       and organisations new this quarter.
-- [ ] **27. `feat(networking): point out networking opportunities`**
+- [ ] **30. `feat(networking): point out networking opportunities`**
       Once a week, Fieldbook reads the event cards and points out the events worth attending, well
       before each one takes place.
-- [ ] **28. `feat(present): define what each analysis hands on`**
+- [ ] **31. `feat(present): define what each analysis hands on`**
       Each analysis hands its result to the news feed and the dashboard in one agreed shape, with one
       rule: nothing is shown twice. Results point to the quarterly map instead of listing its funders
       and organisations again.
-- [ ] **29. `feat(dashboard): add the dashboard`**
+- [ ] **32. `feat(dashboard): add the dashboard`**
       A second way to see the results, beside the news feed, within the free tier.
-- [ ] **30. `feat(discover): suggest new funders to watch`**
+- [ ] **33. `feat(discover): suggest new funders to watch`**
       This introduces an on-demand tool that a person can run by hand. The script compares our
       existing archive against a public registry to find funding organisations we have not
       encountered yet. It produces a list of suggested funders along with an explanation for why
       each one might be relevant, without altering the active watch list automatically.
-- [ ] **31. `docs: add a guide for adding a source`**
+- [ ] **34. `docs: add a guide for adding a source`**
       A new, straightforward guide added to the project documentation explains step by step how to
       add a new source to the watch list, along with the specific quality checks to perform
       before adding it.

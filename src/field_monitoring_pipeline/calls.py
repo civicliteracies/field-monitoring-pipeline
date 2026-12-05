@@ -1,32 +1,35 @@
 """Run the steps in order for one kind, for every source of that kind on the watch list.
 
-The command's first word names the kind: calls, reports, strategies or projects. Reads the watch list into its
-typed entries and keeps the sources of that kind. Fetches each source's items by its route, skips those
-already saved, and downloads and stores the rest; an item its source gives no title is titled from its file
-when it is saved. An item whose page fails is written in the log and the run carries on. A search that fails
-is written in the log and printed as that source's failed run, and the next source is searched. When a
+The command's first word names the kind: calls, reports, strategies, projects or events. Reads the watch list
+into its typed entries and keeps the sources of that kind. Fetches each source's items by its route, skips
+those already saved, and downloads and stores the rest; an item its source gives no title is titled from its
+file when it is saved. An item whose page fails is written in the log and the run carries on. A search that
+fails is written in the log and printed as that source's failed run, and the next source is searched. When a
 source's items are done, writes one row for it in the log: failed if any item failed, successful if none
 failed and at least one was new, nothing new otherwise. The row holds how many items were fetched, how many
 were new and how many failed. Then reads the topic list, which stops the run if it cannot be read or breaks
 one of its rules, and reads the kind's own saved items by the loops in `loops.py`. A calls run then builds the
 feed from every card it can read back; a card it cannot read back is left out of the feed and written in the
 log with the reason. A reports run then reads each call already held, once, for the reports it names, and a
-strategies run each call and each report already held, once, for the strategies it names. A projects run reads
+strategies run each call and each report already held, once, for the strategies it names. An events run
+fetches a page that shows one event at a time on every run, and saves it again only when its words change; it
+then reads each call, report and strategy already held, once, for the events it names. A projects run reads
 the topic list first, since its phrases choose the projects taken, then IATI's list of open files; a list that
 cannot be had is each funder's failed run, and the run goes on to the projects already saved and the documents
 already held. For each funder it stores the projects it takes that are not yet saved and writes the funder's
 row: failed if a file failed, successful if none failed and at least one project was new, nothing new
 otherwise, with how many projects were taken, how many were new and how many files failed, then each file that
 failed and each file IATI holds no copy of. Each saved project not yet read is checked against the topic list
-from its record, with no request: one with no topic gets a set aside row, and each other gets its record,
-copied by our code, and a row with its notes. Then each result and evaluation linked by a project taken this
-run that has its record, not yet saved, is downloaded and saved as a report, with IATI's record of it beside
-its file; a download that fails, the file too large to keep among them, is written in the log with the project
-that links it, and tried again on the next run. A project taken this run whose copy cannot be read for its
-linked reports gets a failed row. Last it reads each call, report and strategy already held, once, for the
-projects it names, as the reports and strategies runs do. Prints the numbers for each source, for the reading
-and for the feed, the linked reports or the held documents, and then each failure. Once its work is done, the
-run ends with a failure if a page, a search, a file, a download, a reading or a card failed.
+from its record, with no request: one with no topic gets a set aside row, one that gives no end and did not
+start within the 24 months gets a no date stated row with the reason, and each other gets its record, copied
+by our code, and a row with its notes. Then each result and evaluation linked by a project taken this run that
+has its record, not yet saved, is downloaded and saved as a report, with IATI's record of it beside its file;
+a download that fails, the file too large to keep among them, is written in the log with the project that
+links it, and tried again on the next run. A project taken this run whose copy cannot be read for its linked
+reports gets a failed row. Last it reads each call, report and strategy already held, once, for the projects
+it names, as the reports and strategies runs do. Prints the numbers for each source, for the reading and for
+the feed, the linked reports or the held documents, and then each failure. Once its work is done, the run ends
+with a failure if a page, a search, a file, a download, a reading or a card failed.
 """
 
 import datetime as dt
@@ -34,13 +37,14 @@ import functools
 import os
 import sys
 import tomllib
+from collections import Counter
 from collections.abc import Mapping
 from pathlib import Path
 from typing import TYPE_CHECKING, get_args
 
 import httpx2
 
-from field_monitoring_pipeline.data import extract, iati, projects, reports, strategies
+from field_monitoring_pipeline.data import events, extract, iati, projects, reports, strategies
 from field_monitoring_pipeline.data.fetch import (
     DOWNLOAD_FAILURES,
     NO_RECORD,
@@ -52,14 +56,17 @@ from field_monitoring_pipeline.data.fetch import (
 )
 from field_monitoring_pipeline.data.models import Activity, Kind, Paged
 from field_monitoring_pipeline.data.record import read_card, record_text
-from field_monitoring_pipeline.data.settings import IatiFunder, Route, TopicList, WatchList
+from field_monitoring_pipeline.data.settings import EventPage, IatiFunder, Route, TopicList, WatchList
 from field_monitoring_pipeline.data.store import (
+    Finished,
     Outcome,
     Saved,
+    Written,
     already,
     card_key,
     carded,
     cards,
+    counted,
     item_key,
     layout,
     reason_of,
@@ -76,9 +83,16 @@ from field_monitoring_pipeline.data.store import (
     unread,
 )
 from field_monitoring_pipeline.data.tags import Kept, SetAside, check, read_sectors, read_topic_list
-from field_monitoring_pipeline.loops import check_first, print_read, read_held_documents, read_own
+from field_monitoring_pipeline.loops import (
+    check_first,
+    event_end,
+    print_read,
+    read_held_documents,
+    read_own,
+    writes,
+)
 from field_monitoring_pipeline.presentation.publish import CARDS, feed
-from field_monitoring_pipeline.presentation.write import card, report_card
+from field_monitoring_pipeline.presentation.write import card, event_card, report_card
 
 if TYPE_CHECKING:
     from field_monitoring_pipeline.data.models import Call
@@ -149,9 +163,8 @@ def _projects(
     failed, chosen = _funders(data, funders, [phrase.text for phrase in listed.phrases()], client, fetched)
     failed += _copied(data, listed, names, fetched)
     failed += _linked_reports(data, chosen, client, fetched)
-    held = read_held_documents(
-        data, "projects", listed, client, fetched, key, projects.prepare_held, record_text, funders
-    )
+    end = writes(data, "projects", fetched, record_text)
+    held = read_held_documents(data, "projects", listed, client, fetched, key, projects.prepare_held, end, funders)
     return failed + held
 
 
@@ -227,8 +240,8 @@ def _copied(data: Path, listed: TopicList, names: Mapping[str, str], fetched: dt
     # Each saved project not yet read: its record copied by our code, checked, then its record written or set aside.
     items = unread(data, "projects")
     words = layout("projects")
-    written = 0
     aside = 0
+    ends: Counter[Written | Finished] = Counter()
     failures: list[str] = []
     for item in items:
         try:
@@ -242,12 +255,15 @@ def _copied(data: Path, listed: TopicList, names: Mapping[str, str], fetched: dt
             case SetAside(reason=reason):
                 store_reading(data, item, fetched, "set aside", reason)
                 aside += 1
+            case Kept() if (reason := iati.undated(record, fetched.date())) is not None:
+                store_reading(data, item, fetched, "no date stated", reason)
+                ends["no date stated"] += 1
             case Kept(topics=topics):
                 made = projects.project(record, item, listed, topics)
                 store_card(data, "projects", item, item_key(item), record_text(made))
                 store_reading(data, item, fetched, words.written, "; ".join(projects.notes(made, listed, names)))
-                written += 1
-    return print_read("projects", len(items), written, aside, failures)
+                ends[words.written] += 1
+    return print_read("projects", len(items), ends, aside, failures)
 
 
 def run(
@@ -258,7 +274,7 @@ def run(
     match kind:
         case "projects":
             return _projects(data, watch, topic_list, client, fetched, key)
-        case "calls" | "reports" | "strategies":
+        case "calls" | "reports" | "strategies" | "events":
             return _collected(kind, data, watch.routes(kind), topic_list, client, fetched, key)
 
 
@@ -291,7 +307,7 @@ def _collected(
             if (source_id, item.identifier) in done:
                 continue
             try:
-                page = fetch_page(source, item.link, client)
+                page = fetch_page(source, item, client)
             except DOWNLOAD_FAILURES as error:
                 reason = reason_of(error)
                 store_failure(data, source_id, item, fetched, reason)
@@ -299,7 +315,7 @@ def _collected(
                 continue
             store(data, kind, source_id, reports.titled(item, page), page, fetched)
             new += 1
-        counts = f"{len(items)} {kind}, {new} new, {len(failures)} failed"
+        counts = f"{counted(len(items), layout(kind).one, kind)}, {new} new, {len(failures)} failed"
         store_run(data, source_id, url, fetched, _outcome(len(failures), new), counts)
         print(f"{name}: {counts}")
         for failure in failures:
@@ -318,24 +334,32 @@ def _collected(
     match kind:
         case "calls":
             checked = check_first(listed, own, extract.subject, extract.prepare)
-            failed += read_own(
-                data, kind, client, fetched, key, lambda item: stored(data, "calls", item), checked, card
-            )
+            load = functools.partial(stored, data, "calls")
+            failed += read_own(data, kind, client, fetched, key, load, checked, writes(data, kind, fetched, card))
             failed += _publish(data, fetched)
         case "reports":
             checked = check_first(listed, own, reports.subject, reports.prepare)
             load = functools.partial(stored, data, "reports")
-            failed += read_own(data, kind, client, fetched, key, load, checked, report_card)
-            failed += read_held_documents(
-                data, kind, listed, client, fetched, key, reports.prepare_held, report_card, sources
-            )
+            end = writes(data, kind, fetched, report_card)
+            failed += read_own(data, kind, client, fetched, key, load, checked, end)
+            failed += read_held_documents(data, kind, listed, client, fetched, key, reports.prepare_held, end, sources)
         case "strategies":
             checked = check_first(listed, own, reports.subject, strategies.prepare)
             load = functools.partial(stored, data, "strategies")
-            failed += read_own(data, kind, client, fetched, key, load, checked, record_text)
+            end = writes(data, kind, fetched, record_text)
+            failed += read_own(data, kind, client, fetched, key, load, checked, end)
             failed += read_held_documents(
-                data, kind, listed, client, fetched, key, strategies.prepare_held, record_text, sources
+                data, kind, listed, client, fetched, key, strategies.prepare_held, end, sources
             )
+        case "events":
+            # A page that shows one event at a time is known by its source's route; its edition gets the card.
+            today = fetched.date()
+            checked = check_first(listed, own, events.subject, functools.partial(events.prepare, today))
+            load = functools.partial(stored, data, "events")
+            ending = event_end(data, fetched, event_card, lambda item: isinstance(sources.get(item.source), EventPage))
+            failed += read_own(data, kind, client, fetched, key, load, checked, ending)
+            held_events = functools.partial(events.prepare_held, today)
+            failed += read_held_documents(data, kind, listed, client, fetched, key, held_events, ending, sources)
     return failed
 
 

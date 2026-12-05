@@ -5,10 +5,13 @@ own copy. A funder's files are those listed under its short names, read in the o
 holds no copy of is not read, and its funder's row names it; a short name of the funder under which IATI lists no
 file fails its funder's row. A project is taken when its reporting organisation is one of the funder's references
 and it is in implementation, finalisation or closed (status 2, 3 or 4); when its actual end, else its planned end,
-is no more than 24 months before the run's day, or it gives no end and is not closed; and when its title, a
+is no more than 24 months before the run's day, or it gives no end; and when its title, a
 description or a sector's label holds a phrase of the topic list, matched as the topic check matches it, or it
 carries one of the funder's sector codes in the five-digit sector code list, the one a sector is in when it names
-none. An end that cannot be read as a date does not leave the project out, and its record's reading fails it. Of
+none. An end that cannot be read as a date does not leave the project out, and its record's reading fails it. A
+project taken that gives no end is placed by its actual start, else its planned start: one that started no more
+than 24 months before the run's day ended within them, since a project ends after it starts; any other is given
+its reason, an end date not stated, with its start or with a start date not stated too. Of
 the copies of one identifier in the files read, the one its publisher updated last decides, by its own update time,
 and of copies updated at the same time, the first. Each project taken is its record as the file writes it, its
 text unchanged. A file that fails to download or to read is kept with its address and its error, and the projects
@@ -69,7 +72,6 @@ LANG = "{http://www.w3.org/XML/1998/namespace}lang"
 # The first version of the XML reader's engine that refuses the attacks on outside XML.
 SAFE_EXPAT = (2, 7, 2)
 STATUSES: dict[str, ProjectStatus] = {"2": "implementation", "3": "finalisation", "4": "closed"}
-CLOSED = "4"
 # The five-digit sector code list, the one a sector is in when it names none.
 DAC = "1"
 DESCRIPTIONS: dict[str, DescriptionType] = {"1": "general", "2": "objectives", "3": "target groups", "4": "other"}
@@ -154,6 +156,19 @@ def _end(activity: ET.Element) -> dt.date | None:
     return _date(dates.get("4")) or _date(dates.get("3"))
 
 
+def undated(record: Activity, today: dt.date) -> str | None:
+    # The reason a project that gives no end cannot be placed in the 24 months, or none when it can: by its end, or,
+    # with none, by its start, since a project ends after it starts.
+    if record.actual_end is not None or record.planned_end is not None:
+        return None
+    start = record.actual_start or record.planned_start
+    if start is None:
+        return "not stated: an end date; not stated: a start date"
+    if on_or_after(start.date, _window(today)):
+        return None
+    return f"not stated: an end date; its start, {start.date}, is more than 24 months before the run's day"
+
+
 def in_dac(vocabulary: str | None) -> bool:
     return (vocabulary or DAC) == DAC
 
@@ -182,7 +197,7 @@ def _kept(
         # An end that cannot be read keeps the project: its record's reading, which reads the same date, fails it.
         pass
     else:
-        if (end is None and code == CLOSED) or (end is not None and not on_or_after(end, _window(today))):
+        if end is not None and not on_or_after(end, _window(today)):
             return None
     title = _text(activity.find("title"), activity.get(LANG)) or identifier
     # Python's writer leaves a carriage return in a text as it is, which a reader takes for a line feed; written as
@@ -378,6 +393,7 @@ def activity(record: str) -> Activity:
                 "a document with no category",
                 each,
             ),
+            format=each.get("format"),
             title=_text(each.find("title"), lang),
         )
         for each in root.findall("document-link")
@@ -409,8 +425,15 @@ def link(identifier: str) -> str:
 
 
 def reports(record: Activity) -> tuple[Document, ...]:
-    # The results and evaluations a project links, each once.
-    return tuple({each.url: each for each in record.documents if each.category in REPORTS}.values())
+    # The results and evaluations a project links, each once. A link the record declares a picture, such as an
+    # organisation's logo, is not a report; a link that declares no format is kept.
+    return tuple(
+        {
+            each.url: each
+            for each in record.documents
+            if each.category in REPORTS and not (each.format or "").startswith("image/")
+        }.values()
+    )
 
 
 def report_type(category: str) -> ReportType:

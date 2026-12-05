@@ -7,7 +7,7 @@ from typing import get_args
 
 import pytest
 
-from field_monitoring_pipeline.data import reading
+from field_monitoring_pipeline.data import reading, strategies
 from field_monitoring_pipeline.data.models import Period, Quoted, Strategy, StrategyType, Topic
 from field_monitoring_pipeline.data.reading import Refused, Usable
 from field_monitoring_pipeline.data.record import read_card, record_text
@@ -15,6 +15,7 @@ from field_monitoring_pipeline.data.reports import subject
 from field_monitoring_pipeline.data.store import (
     Downloaded,
     Saved,
+    found_item,
 )
 from field_monitoring_pipeline.data.strategies import (
     ALONE,
@@ -161,6 +162,9 @@ def test_a_file_that_cannot_be_read_fails_the_strategy_before_any_request() -> N
 
 
 DOCUMENT = f"The trust announced a new plan. {IS} {YEARS} {GOAL}"
+# The first strategy found in a held call, named as the run names it.
+CALL = "https://example.org/call"
+FIRST = found_item(Saved("eiti", CALL, "A call", CALL, TODAY), "strategies", 1, "Example Trust strategy", TODAY)
 FOUND = (
     f'fieldbook --title "Example Trust strategy" --type "institutional" --organisation "Example Trust" '
     f'--organisation-quote "{IS}" {PERIOD} --aims "a responsive government" --aims-quote "{GOAL}" '
@@ -178,13 +182,12 @@ def test_a_strategy_found_in_a_held_document_is_checked_on_its_title_and_its_quo
         "quoted sentences",
     )
     assert found.subject.body == f"{IS} {YEARS} {GOAL}"
-    document = Saved("eiti", "https://example.org/call", "A call", "https://example.org/call", TODAY)
-    made = found.record(Saved("eiti", f"{document.identifier}#strategies-1", "x", document.link, TODAY), TOPICS)
+    made = found.record(FIRST, TOPICS)
     assert (made.title, made.type, made.instructions, made.identifier) == (
         "Example Trust strategy",
         "institutional",
-        "strategies-held-v1",
-        "https://example.org/call#strategies-1",
+        HELD,
+        FIRST.identifier,
     )
     assert made.period == Period(start=2025, end=2029, quote=YEARS, found=True)
     assert found.notes == ["what it will work on: empty, because the model marked it not stated", *EMPTY]
@@ -205,8 +208,7 @@ def test_a_held_line_with_one_year_and_a_sentence_not_in_the_document_keeps_both
     answer = prepare_held(DOCUMENT, ()).use(f"{line}\n")
     assert isinstance(answer, Usable)
     [found] = answer.record
-    document = Saved("eiti", "https://example.org/call#strategies-1", "x", "https://example.org/call", TODAY)
-    assert found.record(document, TOPICS).period == Period(start=None, end=2029, quote=invented, found=False)
+    assert found.record(FIRST, TOPICS).period == Period(start=None, end=2029, quote=invented, found=False)
     assert found.notes == [
         f"period: this sentence was not found in the document it was found in: {invented}",
         "what it will work on: empty, because the model marked it not stated",
@@ -254,12 +256,28 @@ def test_the_strategy_instructions_write_only_flags_the_code_offers_and_their_ex
     text = (Path(reading.__file__).parent / "instructions" / f"{name}.md").read_text(encoding="utf-8")
     assert f"`{reading.BEGIN}`" in text
     assert f"`{reading.END}`" in text
-    # Every flag the instructions write out is one the code offers, and each fact's own "not stated" flag is written.
-    written = set(re.findall(r"`(?:fieldbook )?--([a-z-]+)`", text))
+    # Every flag the text writes, in its prose and in its example line, is one the code offers, and each fact's own
+    # "not stated" flag is written.
+    written = set(re.findall(r"--([a-z][a-z-]*)", text))
     assert ALONE <= written <= offered
+    # The fields table names the facts the code reads, the period as its two years, and its list of types is the
+    # type's own members.
+    fields = set(re.findall(r"^\| ([a-z-]+) \|", text, re.MULTILINE))
+    years = {f"{strategies.PERIOD}-{year}" for year in strategies.YEARS}
+    facts = set(strategies.NAMES) - {strategies.PERIOD}
+    assert fields == {*facts, *years, "type", *(["title"] if name == HELD else [])}
+    [types] = re.findall(r"\| One of: (.+?) \|", text)
+    assert set(re.findall(r'"([^"]+)"', types)) == set(get_args(StrategyType.__value__))
     [example] = [line for line in text.splitlines() if line.startswith("fieldbook ")]
     prepared = prepare(ITEM, FILE, TOPICS) if name == INSTRUCTIONS else prepare_held("Any text.", ())
     assert isinstance(prepared.use(example), Usable)
+
+
+def test_a_strategy_s_facts_are_one_list_its_reading_and_its_record_share() -> None:
+    # Every named fact but the period is a value with its sentence; the record adds the type and what our code gives.
+    assert set(strategies.FACTS) == set(strategies.NAMES) - {strategies.PERIOD}
+    ours = {"title", "topics", "link", "identifier", "model", "instructions"}
+    assert set(Strategy.model_fields) == {*strategies.NAMES, "type"} | ours
 
 
 NO_FACTS = STRATEGY.model_copy(update=dict.fromkeys(NAMES))

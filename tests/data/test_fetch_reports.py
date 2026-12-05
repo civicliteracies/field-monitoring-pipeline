@@ -6,9 +6,25 @@ import httpx2
 import pytest
 from pydantic import ValidationError
 
-from field_monitoring_pipeline.data.fetch import NO_RECORD, Fetched, Posted, fetch, on_or_after, posted_day
+from field_monitoring_pipeline.data.fetch import (
+    NO_RECORD,
+    Fetched,
+    Posted,
+    fetch,
+    fetch_page,
+    on_or_after,
+    posted_day,
+)
 from field_monitoring_pipeline.data.reports import titled
-from field_monitoring_pipeline.data.settings import Feed, Link, Links, ListPage, WatchList, WordpressPosts
+from field_monitoring_pipeline.data.settings import (
+    EventPage,
+    Feed,
+    Link,
+    Links,
+    ListPage,
+    WatchList,
+    WordpressPosts,
+)
 from tests.samples import REPLIES, pdf
 
 TODAY = dt.date(2026, 11, 26)
@@ -199,13 +215,121 @@ def test_each_link_one_level_below_the_path_on_the_same_site_is_one_report_title
     ]
 
 
-def test_a_link_with_no_words_where_it_first_appears_has_no_title_so_its_file_gives_it() -> None:
+def test_a_link_with_no_words_where_it_first_appears_takes_the_words_of_a_later_appearance() -> None:
+    # A picture link often comes first; the link with words beside it names the item.
     listing = (
         b'<html><a href="/reports/first/"><img src="cover.png"></a><a href="/reports/first/">First report</a></html>'
     )
     with served(listing) as client:
         [found] = fetch(page(), client, TODAY)
-    assert found == Fetched("https://example.org/reports/first/", "https://example.org/reports/first/", None, NO_RECORD)
+    link = "https://example.org/reports/first/"
+    assert found == Fetched(link, link, "First report", NO_RECORD)
+
+
+def test_a_link_s_title_attribute_names_it_before_its_words() -> None:
+    listing = b'<html><a href="/reports/first/" title="The full name">Read more</a></html>'
+    with served(listing) as client:
+        [found] = fetch(page(), client, TODAY)
+    assert found.title == "The full name"
+
+
+def test_a_link_with_a_heading_is_named_by_its_first_heading_not_by_a_hidden_copy_beside_it() -> None:
+    # OGP's list gives each event's name in a heading, then a hidden copy in another language.
+    listing = (
+        '<html><a href="/reports/first/"><h2>America Abierta</h2><h2 class="hidden">América Abierta</h2>'
+        "<p>Four days in November.</p></a></html>"
+    ).encode()
+    with served(listing) as client:
+        [found] = fetch(page(), client, TODAY)
+    assert found.title == "America Abierta"
+
+
+EITI = "https://eiti.org/events/"
+OGP = "https://www.opengovpartnership.org/events/"
+
+
+@pytest.mark.parametrize(
+    ("saved", "url", "named"),
+    [
+        pytest.param(
+            "eiti_events.html",
+            "https://eiti.org/events",
+            [
+                ("eiti-imarc-2026", "EITI at IMARC 2026"),
+                ("68th-eiti-board-meeting", "68th EITI Board meeting"),
+                ("7th-eiti-members-meeting", "7th EITI Members' Meeting"),
+                ("67th-eiti-board-meeting", "67th EITI Board meeting"),
+                ("66th-eiti-board-meeting", "66th EITI Board meeting"),
+                (
+                    "strengthening-communication-and-community-engagement-eiti-implementation",
+                    "Strengthening communication and community engagement in EITI implementation",
+                ),
+                (
+                    "role-eiti-and-ogp-strengthening-governance-address-corruption-risks-asia-and-eurasia",
+                    (
+                        "The role of EITI and OGP in strengthening governance to address corruption risks in Asia "
+                        "and Eurasia"
+                    ),
+                ),
+                (
+                    "lobito-corridor-frontier-transition-mineral-partnerships-africa",
+                    "The Lobito Corridor: A frontier for transition mineral partnerships in Africa",
+                ),
+                (
+                    "eiti-oecd-global-anti-corruption-integrity-forum-2026",
+                    "EITI at the OECD Global Anti-Corruption & Integrity Forum",
+                ),
+                ("65th-eiti-board-meeting", "65th EITI Board meeting"),
+            ],
+            id="EITI",
+        ),
+        pytest.param(
+            "ogp_events.html",
+            OGP,
+            [
+                (
+                    "ogp-at-the-international-anti-corruption-conference-2026/",
+                    "OGP at the International Anti-Corruption Conference 2026",
+                ),
+                ("europe-dialogues/", "Europe Dialogues"),
+                (
+                    "making-transparency-meaningful-a-civil-society-consultation-on-proactive-disclosure/",
+                    "Making Transparency Meaningful. A Civil Society Consultation on Proactive Disclosure",
+                ),
+                (
+                    "data-center-governance-from-transparency-to-power/",
+                    "Data Center Governance: From Transparency to Power",
+                ),
+                ("2025-ogp-global-summit/", "2025 OGP Global Summit"),
+                ("open-gov-week-2025/", "Open Gov Week 2025"),
+                (
+                    "2025-ogp-africa-and-middle-east-regional-meeting/",
+                    "2025 OGP Africa and Middle East Regional Meeting",
+                ),
+                ("2025-community-session/", "2025 Community Sessions"),
+                ("2025-ogp-asia-and-pacific-regional-meeting/", "2025 OGP Asia and the Pacific Regional Meeting"),
+                ("america-abierta/", "America Abierta"),
+            ],
+            id="OGP",
+        ),
+    ],
+)
+def test_the_eiti_and_ogp_event_lists_give_their_ten_events_by_name(
+    saved: str, url: str, named: list[tuple[str, str]]
+) -> None:
+    # Each list page as it was on 30 November 2026, cut to its list of events.
+    events = ListPage(name="Events", url=url, how="report-page", kind="events", path="/events/")
+    with served((REPLIES / saved).read_bytes()) as client:
+        found = fetch(events, client, TODAY)
+    base = EITI if saved.startswith("eiti") else OGP
+    assert [(each.link, each.title) for each in found] == [(base + path, title) for path, title in named]
+
+
+def test_a_link_with_no_words_anywhere_has_no_title_so_its_file_gives_it() -> None:
+    listing = b'<html><a href="/reports/first/"><img src="cover.png"></a></html>'
+    with served(listing) as client:
+        [found] = fetch(page(), client, TODAY)
+    assert found.title is None
     assert titled(found, b"<html><head><title>From the file</title></head></html>").title == "From the file"
 
 
@@ -250,6 +374,12 @@ def test_a_link_with_a_title_written_for_it_carries_that_title_and_its_file_s_ow
         pytest.param({"how": "eiti-page", "kind": "reports"}, id="a call route marked reports"),
         pytest.param({"how": "report-page", "kind": "reports"}, id="a list page without its path"),
         pytest.param({"how": "report-feed", "kind": "reports"}, id="a feed without its start"),
+        pytest.param(
+            {"how": "event-page", "title": "A summit", "kind": "reports"}, id="a one-event page marked another kind"
+        ),
+        pytest.param(
+            {"how": "report-links", "links": [], "kind": "events"}, id="a route of another kind marked events"
+        ),
     ],
 )
 def test_a_source_s_kind_is_one_its_route_serves(entry: dict[str, Any]) -> None:
@@ -262,3 +392,23 @@ def test_a_call_source_s_kind_need_not_be_written() -> None:
         "source": {"one": {"name": "One", "url": "https://example.org/", "how": "eiti-page"}}
     })
     assert watch.source["one"].kind == "calls"
+
+
+SUMMIT = EventPage(name="Summit page", url="https://example.org/summit/", how="event-page", title="Example Summit")
+
+
+def test_a_page_that_shows_one_event_is_one_item_named_by_the_watch_list_and_keyed_by_its_words() -> None:
+    one = b"<html><head><title>The site</title></head><body><p>The summit is on 1 June 2027.</p></body></html>"
+    with served(one) as client:
+        [found] = fetch(SUMMIT, client, TODAY)
+    assert (found.link, found.title, found.record) == (SUMMIT.url, "Example Summit", NO_RECORD)
+    assert found.page == one
+    assert found.identifier.startswith(f"{SUMMIT.url}#")
+    # The page fetched for the item is the one kept, with no second request.
+    with httpx2.Client(transport=httpx2.MockTransport(lambda _: pytest.fail("no request is made"))) as client:
+        assert fetch_page(SUMMIT, found, client) == one
+    # Only the page's visible words make its key: a change in its markup alone is not a new item.
+    with served(one.replace(b"<p>", b'<p class="lead">')) as client:
+        assert fetch(SUMMIT, client, TODAY)[0].identifier == found.identifier
+    with served(one.replace(b"1 June", b"7 June")) as client:
+        assert fetch(SUMMIT, client, TODAY)[0].identifier != found.identifier

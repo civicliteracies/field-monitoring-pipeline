@@ -10,8 +10,8 @@ its identity. No date of the build goes in, so the same cards give the same file
 import xml.etree.ElementTree as ET  # noqa: S405
 from typing import get_args
 
+from field_monitoring_pipeline.data.fetch import code
 from field_monitoring_pipeline.data.models import Call, Mark
-from field_monitoring_pipeline.data.store import code
 from field_monitoring_pipeline.presentation.write import STAYS_OPEN, day
 
 TITLE = "Fieldbook"

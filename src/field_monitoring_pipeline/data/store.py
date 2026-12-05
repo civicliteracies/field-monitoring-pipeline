@@ -1,33 +1,36 @@
 """Store what the run collected and wrote, under the data folder.
 
-An item is a call, a report, a strategy or a funded project, and each kind has its own word. Each saved item
-has its web page as downloaded in its source's folder and, when the source gives one, the source's record of
-it. Both are named by a code made from the item's identifier. A call's page ends in `.html`; a report's or a
-strategy's download ends in the kind of file its first bytes show; a file that is none of these kinds, such as
-an image, ends in `.html`. Its record ends in the form it came in. A funded project has no page: its stored
-copy is IATI's record of it, ending in `.xml`. A report a project links has IATI's record of the document
-beside its file, ending in `.iati.json`. A saved item's row holds its kind's saved word, so a kind's run finds
-only its own items. A saved item is given back as its record, or as its page when it has no record. Each item
-read has a card in its kind's folder, or for a strategy or a funded project the record of what was read from
-it and nothing below, one folder for all sources, and for funded projects one for each source, the file named
-by the day it was saved, its title and the first ten characters of the code of its card key, which is the
-item's identifier. One log beside the folders has a row for each item the run tried, saved or failed; for each
-answer the model gave while reading an item, first or second, with the answer as it came; for each request the
-model service turned away for too many requests, with the reason; for each reply with no text, naming what it
-lacked; and for each item checked, set aside, card written, record written or failed. A document already held,
-read once more for a later kind, has the same rows, each naming that kind: its answers, then read or failed;
-an item found in it has its document's identifier, the kind and its order, and its own rows, as an item does.
-It also has a row for each source, which says how the run ended for it, and a row for each card the feed could
-not read back, which was left out of the feed. Every row's reason for an error is written by one function, the
-error's type first and each note on its own line. What a step produced is written before the row that says the
-step is done. The feed, built from the cards, sits beside them and is written again on every run that reaches
-its end. A card's day is read back from its file name. An item counts as stored once it has its kind's saved
-row, and as read once it has its card or record, or a set aside row.
+An item is a call, a report, a strategy, a funded project or an event, and each kind has its own word. Each
+saved item has its web page as downloaded in its source's folder and, when the source gives one, the source's
+record of it. Both are named by a code made from the item's identifier. A call's or an event's page ends in
+`.html`; a report's or a strategy's download ends in the kind of file its first bytes show; a file that is
+none of these kinds, such as an image, ends in `.html`. Its record ends in the form it came in. A funded
+project has no page: its stored copy is IATI's record of it, ending in `.xml`. A report a project links has
+IATI's record of the document beside its file, ending in `.iati.json`. A saved item's row holds its kind's
+saved word, so a kind's run finds only its own items. A saved item is given back as its record, or as its page
+when it has no record. Each item read has a card in its kind's folder, or for a strategy or a funded project
+the record of what was read from it and nothing below, one folder for all sources, and for funded projects one
+for each source, the file named by the day it was saved, its title and the first ten characters of the code of
+its card key, which is the item's identifier, or, for an edition of a page that shows one event at a time, the
+page's address and the edition's start date. One log beside the folders has a row for each item the run tried,
+saved or failed; for each answer the model gave while reading an item, first or second, with the answer as it
+came; for each request the model service turned away for too many requests, with the reason; for each reply
+with no text, naming what it lacked; and for each item checked, set aside, card written, record written or
+failed, or, for an event, ended, no date stated, or its edition carded now or before, or, for a funded
+project, no date stated. A document already held, read once more for a later kind, has the same rows, each
+naming that kind: its answers, then read or failed; an item found in it has its document's identifier, the
+kind and its order, and its own rows, as an item does. It also has a row for each source, which says how the
+run ended for it, and a row for each card the feed could not read back, which was left out of the feed. Every
+row's reason for an error is written by one function, the error's type first and each note on its own line.
+What a step produced is written before the row that says the step is done. The feed, built from the cards,
+sits beside them and is written again on every run that reaches its end. A card's day is read back from its
+file name. An item counts as stored once it has its kind's saved row, and as read once it has its card or
+record, or a set aside row; an event also once it has an ended, no date stated, edition carded or edition
+already carded row, and a funded project once it has a no date stated row.
 """
 
 import csv
 import datetime as dt
-import hashlib
 import io
 import json
 import re
@@ -38,7 +41,7 @@ from dataclasses import dataclass
 from pathlib import Path, PurePosixPath
 from typing import Literal, NewType, get_args, overload
 
-from field_monitoring_pipeline.data.fetch import JSON, Fetched, Form, NoRecord, Posted
+from field_monitoring_pipeline.data.fetch import JSON, Fetched, Form, NoRecord, Posted, code
 from field_monitoring_pipeline.data.models import Document, Held, Kind, Paged
 
 FORMS: tuple[Form, ...] = get_args(Form.__value__)
@@ -47,14 +50,17 @@ COLUMNS = ("code", "source", "identifier", "title", "link", "fetched", "status",
 SHORT_TITLE = 60
 SHORT_CODE = 10
 # The word a saved item's row holds, one for each kind.
-type SavedWord = Literal["saved", "report saved", "strategy saved", "project saved"]
+type SavedWord = Literal["saved", "report saved", "strategy saved", "project saved", "event saved"]
 type Status = SavedWord | Literal["failed"]
-# The word a read item's row holds: a card for a call or a report, a record for a strategy or a funded project.
+# The word a read item's row holds: a card for a call, a report or an event, a record for a strategy or a funded
+# project.
 type Written = Literal["card written", "record written"]
 # The same, as the run's printed lines count it.
 type Printed = Literal["cards written", "records written"]
-# The rows that say an item was read with no file written.
-type Finished = Literal["set aside"]
+# The rows that say an item was read with no file written: set aside by the topic check; for an event, ended,
+# with no start date stated, or, for a page that shows one event at a time, its edition carded by this reading
+# or by an earlier one; for a funded project, giving no end and no start within the 24 months.
+type Finished = Literal["set aside", "ended", "no date stated", "edition carded", "edition already carded"]
 type Reading = Written | Literal["failed"] | Finished
 type AnswerWord = Literal["first answer", "second answer"]
 # The rows a request writes beside its answers: one turned away for too many requests, and a reply with no text.
@@ -84,7 +90,8 @@ class Layout:
 
     The word its saved items' rows hold, the kinds its run saves items as, the kinds whose documents its run
     reads once more, what a read item of the kind leaves, a card or a record: the word its row holds and the
-    word the printed lines count, and whether its files sit in one folder per source.
+    word the printed lines count, the word for one item of the kind, whether its files sit in one folder per
+    source, and the ends with no file that its run's printed line counts beside the items set aside.
     """
 
     saved: SavedWord
@@ -92,25 +99,56 @@ class Layout:
     holds: tuple[Held, ...]
     written: Written
     printed: Printed
+    one: str
     by_source: bool
+    ends: tuple[Finished, ...] = ()
 
 
 def layout(kind: Kind) -> Layout:
     match kind:
         case "calls":
-            return Layout("saved", ("calls",), (), "card written", "cards written", by_source=False)
+            return Layout("saved", ("calls",), (), "card written", "cards written", "call", by_source=False)
         case "reports":
-            return Layout("report saved", ("reports",), ("calls",), "card written", "cards written", by_source=False)
+            held: tuple[Held, ...] = ("calls",)
+            return Layout(
+                "report saved", ("reports",), held, "card written", "cards written", "report", by_source=False
+            )
         case "strategies":
-            held: tuple[Held, ...] = ("calls", "reports")
-            return Layout("strategy saved", ("strategies",), held, "record written", "records written", by_source=False)
+            held = ("calls", "reports")
+            return Layout(
+                "strategy saved",
+                ("strategies",),
+                held,
+                "record written",
+                "records written",
+                "strategy",
+                by_source=False,
+            )
         # A funder's projects pass the 1,000 entries a folder's web page lists, so each funder has its own folder;
         # its run also saves the reports its projects link.
         case "projects":
             held = ("calls", "reports", "strategies")
             return Layout(
-                "project saved", ("projects", "reports"), held, "record written", "records written", by_source=True
+                "project saved",
+                ("projects", "reports"),
+                held,
+                "record written",
+                "records written",
+                "project",
+                by_source=True,
+                ends=("no date stated",),
             )
+        case "events":
+            held = ("calls", "reports", "strategies")
+            ends: tuple[Finished, ...] = ("ended", "no date stated", "edition already carded")
+            return Layout(
+                "event saved", ("events",), held, "card written", "cards written", "event", by_source=False, ends=ends
+            )
+
+
+def counted(number: int, one: str, many: str) -> str:
+    # A count as the printed lines and the run rows give it: one item in the singular, any other number in the plural.
+    return f"{number} {one if number == 1 else many}"
 
 
 # The suffix of IATI's record of a document a project links, saved beside the document.
@@ -153,7 +191,7 @@ def file_type(content: bytes) -> FileType:
 
 def _download_type(kind: Paged, page: bytes) -> FileType:
     match kind:
-        case "calls":
+        case "calls" | "events":
             return "html"
         case "reports" | "strategies":
             return file_type(page)
@@ -171,8 +209,10 @@ def item_key(item: Saved) -> CardKey:
     return card_key(item.identifier)
 
 
-def code(text: str) -> str:
-    return hashlib.sha256(text.encode("utf-8")).hexdigest()
+def edition_key(address: str, start: dt.date) -> CardKey:
+    # A page that shows one event at a time keeps one address for every edition: each edition's card is keyed by its
+    # address and its start.
+    return card_key(f"{address}#{start.isoformat()}")
 
 
 def _raw(data: Path) -> Path:
@@ -308,6 +348,8 @@ def stored(data: Path, kind: Literal["calls"], item: Saved) -> JSON | bytes: ...
 def stored(data: Path, kind: Literal["reports", "strategies"], item: Saved) -> Posted | Downloaded: ...
 @overload
 def stored(data: Path, kind: Literal["projects"], item: Saved) -> str: ...
+@overload
+def stored(data: Path, kind: Literal["events"], item: Saved) -> bytes: ...
 def stored(data: Path, kind: Kind, item: Saved) -> JSON | Posted | Downloaded | bytes | str:
     folder = _raw(data) / item.source
     name = code(item.identifier)
@@ -327,6 +369,8 @@ def stored(data: Path, kind: Kind, item: Saved) -> JSON | Posted | Downloaded | 
             return Downloaded(kept, (folder / f"{name}.{kept}").read_bytes(), linked)
         case "projects":
             return (folder / f"{name}.xml").read_text(encoding="utf-8")
+        case "events":
+            return (folder / f"{name}.html").read_bytes()
 
 
 def _card_code(key: CardKey) -> str:

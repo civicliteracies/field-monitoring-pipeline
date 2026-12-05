@@ -8,17 +8,19 @@ required. It refuses any other mark and any key it does not know, a weak or gene
 of its phrases and a name not matched that is not a topic's name, however the list is made. Its phrases are
 each topic's name and words, without the names not matched, each with its topic and whether it is weak.
 
-The watch list maps each source's id to its entry: its name, its address, its route, the kind of item
-its route serves and the topics it names; a funder's entry has no address and no topics, since IATI lists every
-funder's files at one address. The EU route takes its search words. The four report routes
-serve reports or strategies, and each entry says which: the WordPress and feed routes take the first
-day an item may be dated; the list page route takes the path its links start with; and the links route
-takes its links, each an address with, when one is written, the title its card or record carries. IATI's route
+The watch list maps each source's id to its entry: its name, its address, its route, the kind of item its
+route serves and the topics it names; a funder's entry has no address and no topics, since IATI lists every
+funder's files at one address. The EU route takes its search words. The four report routes serve reports or
+strategies, and each entry says which: the WordPress and feed routes take the first day an item may be dated;
+the list page route, which also serves events, takes the path its links start with; and the links route takes
+its links, each an address with, when one is written, the title its card or record carries. The one-event
+route serves events, from a page that shows one event at a time, and takes the event's name. IATI's route
 serves funded projects and takes the funder's references, the short names its files are listed under and the
-sector codes for which a project with no phrase of the topic list is still taken and checked. Each run is given the
-entries of its kind, typed by their route. It refuses an entry with a required field missing, a field added, a
-route it does not know or a kind its route does not serve; the topics may be left out, and a call source's kind,
-`calls`, need not be written.
+sector codes for which a project with no phrase of the topic list is still taken and checked. Each run is
+given the entries of its kind, typed by their route. It refuses an entry with a required field missing, a
+field added, a route it does not know or a kind its route does not serve; the topics may be left out, and the
+kind need not be written for a route that serves one kind only: a call source, a page that shows one event at
+a time and an IATI funder.
 """
 
 import datetime as dt
@@ -105,7 +107,7 @@ class Feed(_Entry):
 
 class ListPage(_Entry):
     how: Literal["report-page"]
-    kind: Literal["reports", "strategies"]
+    kind: Literal["reports", "strategies", "events"]
     path: str
 
 
@@ -121,6 +123,14 @@ class Links(_Entry):
     how: Literal["report-links"]
     kind: Literal["reports", "strategies"]
     links: tuple[Link, ...]
+
+
+class EventPage(_Entry):
+    # A page that shows one event at a time, under one address for every edition.
+    how: Literal["event-page"]
+    kind: Literal["events"] = "events"
+    # The event's name, written once: the page's own title is the site's, not the event's.
+    title: str
 
 
 class IatiFunder(BaseModel):
@@ -139,7 +149,7 @@ class IatiFunder(BaseModel):
 
 
 # The entries read by a route that gives each item's link: every route but IATI's.
-type Route = EuSearch | EitiPage | WordpressPosts | Feed | ListPage | Links
+type Route = EuSearch | EitiPage | WordpressPosts | Feed | ListPage | Links | EventPage
 type Source = Annotated[Route | IatiFunder, Field(discriminator="how")]
 
 

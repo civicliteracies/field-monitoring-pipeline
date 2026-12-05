@@ -211,6 +211,11 @@ def test_request_is_right() -> None:
     assert b'["en"]' in body
 
 
+def item(link: str) -> Fetched:
+    # An item whose route gave no page, so its page is fetched at its link.
+    return Fetched(link, link, None, NO_RECORD)
+
+
 def test_page_is_kept_whole() -> None:
     link = "https://example.org/calls/one"
     page = (REPLIES / "page.html").read_bytes()
@@ -222,7 +227,7 @@ def test_page_is_kept_whole() -> None:
         return httpx2.Response(200, content=page)
 
     with httpx2.Client(transport=httpx2.MockTransport(handler)) as client:
-        fetched = fetch_page(eu(), link, client)
+        fetched = fetch_page(eu(), item(link), client)
     assert fetched == page
     assert asked == [link]
 
@@ -242,7 +247,7 @@ def test_a_redirect_stops_the_fetch_of_a_call_s_page() -> None:
         return httpx2.Response(301, headers={"Location": "https://example.org/gone"})
 
     with httpx2.Client(transport=httpx2.MockTransport(handler)) as client, pytest.raises(httpx2.HTTPStatusError):
-        fetch_page(eu(), "https://example.org/calls/one", client)
+        fetch_page(eu(), item("https://example.org/calls/one"), client)
 
 
 def test_a_file_listed_by_its_address_is_read_where_its_site_forwards_it() -> None:
@@ -258,7 +263,7 @@ def test_a_file_listed_by_its_address_is_read_where_its_site_forwards_it() -> No
 
     links = Links(name="Links", url=listed, how="report-links", kind="strategies", links=(Link(url=listed),))
     with httpx2.Client(transport=httpx2.MockTransport(handler)) as client:
-        assert fetch_page(links, listed, client) == b"%PDF-1.7 the file"
+        assert fetch_page(links, item(listed), client) == b"%PDF-1.7 the file"
     assert asked == [listed, moved]
 
 
@@ -272,10 +277,10 @@ def sized(size: int) -> httpx2.Client:
 def test_a_page_of_the_largest_size_github_keeps_comes_back_whole(monkeypatch: pytest.MonkeyPatch) -> None:
     monkeypatch.setattr(fetching, "LARGEST", 4)
     with sized(4) as client:
-        assert fetch_page(eu(), "https://example.org/calls/one", client) == b"xxxx"
+        assert fetch_page(eu(), item("https://example.org/calls/one"), client) == b"xxxx"
 
 
 def test_a_page_larger_than_github_keeps_is_refused_naming_its_size(monkeypatch: pytest.MonkeyPatch) -> None:
     monkeypatch.setattr(fetching, "LARGEST", 4)
     with sized(5) as client, pytest.raises(fetching.TooLargeError, match="5 bytes"):
-        fetch_page(eu(), "https://example.org/calls/one", client)
+        fetch_page(eu(), item("https://example.org/calls/one"), client)

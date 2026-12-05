@@ -11,16 +11,11 @@ from typing import Any
 import httpx2
 
 from field_monitoring_pipeline.data.extract import CALL_PARTS, build, prepare
+from field_monitoring_pipeline.data.fetch import code
 from field_monitoring_pipeline.data.models import Call, Kind, Period, Quoted, Report, Strategy, Topic
 from field_monitoring_pipeline.data.reading import ADDRESS, Found, Prepared, Usable, read
 from field_monitoring_pipeline.data.settings import TopicList
-from field_monitoring_pipeline.data.store import (
-    COLUMNS,
-    RequestWord,
-    Saved,
-    cards,
-    code,
-)
+from field_monitoring_pipeline.data.store import COLUMNS, RequestWord, Saved, cards
 from field_monitoring_pipeline.data.tags import Kept, SetAside, check, no_title_match, not_near, read_topic_list
 
 ROOT = Path(__file__).parent.parent
@@ -86,7 +81,7 @@ CIVIC_TECH = Topic(name="civic-tech", mark="primary")
 REPLY = (REPLIES / "model_reply.txt").read_text(encoding="utf-8")
 GUIDE = "See the information in the Horizon Europe Programme Guide."
 
-LINE = f'fieldbook --type grant --summary "Funds news media." --summary-quote "{GUIDE}"'
+LINE = f'fieldbook --type "grant" --summary "Funds news media." --summary-quote "{GUIDE}"'
 
 AGAIN = "This answer cannot be used as it is. Write the one command line again, with each problem below put right:"
 
@@ -97,7 +92,7 @@ EITI_CALL = Saved("eiti", VIEWS, "Example 2027 EITI Validation: call for views o
 OFFER = (REPLIES / "eiti_offer.html").read_bytes()
 BOARD = "The EITI Board asks for views on how stakeholders take part in EITI implementation in the example country."
 EITI_REPLY = (
-    f'fieldbook --type other --funder "EITI Board" --summary "Asks for views." --summary-quote "{BOARD}" '
+    f'fieldbook --type "other" --funder "EITI Board" --summary "Asks for views." --summary-quote "{BOARD}" '
     "--eligibility-not-stated --area-not-stated"
 )
 # Topics given by hand to the recorded EU call, and the topic an EITI call takes from its source.
@@ -341,6 +336,14 @@ FOUND_ACCOUNTS = found_line("Annual accounts", SEND, "annual report")
 MISQUOTED = found_line(STUDY_TITLE, INVENTED)
 NO_LINE = "The document names two reports, but I cannot tell them apart."
 NONE = "fieldbook --none"
+INSTRUCTIONS_FOLDER = Path(__file__).parent.parent / "src" / "field_monitoring_pipeline" / "data" / "instructions"
+
+
+def opens_with(content: str, instructions: str) -> bool:
+    # A request opens with its instructions file's own text, then the line that opens the text it reads.
+    return content.startswith((INSTRUCTIONS_FOLDER / f"{instructions}.md").read_text(encoding="utf-8") + "\n")
+
+
 MISS_1 = "line 1: --organisation-quote: the sentence must be in the text word for word"
 NOTHING_READ = "the answer must hold a line beginning with fieldbook for each item; it holds none"
 # The notes of a report found with only its organisation stated.

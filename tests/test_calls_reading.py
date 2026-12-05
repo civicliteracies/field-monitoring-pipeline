@@ -8,13 +8,10 @@ import pytest
 from pydantic import ValidationError
 
 from field_monitoring_pipeline.calls import run
-from field_monitoring_pipeline.data.fetch import Fetched
+from field_monitoring_pipeline.data.fetch import Fetched, code
 from field_monitoring_pipeline.data.reading import ADDRESS
 from field_monitoring_pipeline.data.record import read_card
-from field_monitoring_pipeline.data.store import (
-    code,
-    store,
-)
+from field_monitoring_pipeline.data.store import store
 from field_monitoring_pipeline.presentation.publish import CARDS
 from tests.samples import (
     CODE,
@@ -194,7 +191,7 @@ def test_a_reading_that_fails_is_logged_counted_and_read_again_the_next_run(
     with portal() as client:
         assert run("calls", data, watch_list, topic_list, client, FETCHED + dt.timedelta(days=1), KEY) == 0
     assert capsys.readouterr().out.endswith(
-        "\nRead: 1 calls, 1 cards written, 0 set aside, 0 failed\nFeed: 4 cards, 0 left out\n"
+        "\nRead: 1 call, 1 card written, 0 set aside, 0 failed\nFeed: 4 cards, 0 left out\n"
     )
     assert log(data)[-1] == [*ROW[:5], NEXT_DAY, "card written", NOTE]
     assert HERITAGE_CARD in files(data)

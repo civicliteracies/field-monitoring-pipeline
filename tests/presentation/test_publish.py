@@ -3,8 +3,8 @@ import xml.etree.ElementTree as ET
 
 import pytest
 
+from field_monitoring_pipeline.data.fetch import code
 from field_monitoring_pipeline.data.models import Call, Topic
-from field_monitoring_pipeline.data.store import code
 from field_monitoring_pipeline.presentation.publish import feed
 from tests.samples import AI, CALL, CIVIC_TECH, JOURNALISM
 

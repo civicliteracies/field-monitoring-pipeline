@@ -4,7 +4,7 @@ import pytest
 
 from field_monitoring_pipeline.data.models import Report
 from field_monitoring_pipeline.data.record import read_card
-from field_monitoring_pipeline.data.reports import FACTS
+from field_monitoring_pipeline.data.reports import FACTS, HELD
 from field_monitoring_pipeline.presentation.write import report_card
 from tests.samples import ARK_LINK, REPORT
 
@@ -54,6 +54,13 @@ def test_a_warning_naming_the_report_sits_under_each_sentence_not_found() -> Non
         assert f"\n\n> {getattr(MISSED, name).quote}\n\n{WARNING}\n\n" in text
     assert text.count(WARNING) == len(FACTS)
     assert "found in the call" not in text
+
+
+def test_a_found_report_s_warning_names_the_document_it_was_found_in() -> None:
+    # The card's word follows from the instructions that read the report, as its notes' word does.
+    text = half(MISSED.model_copy(update={"instructions": HELD}))
+    assert text.count("This sentence was not found in the document it was found in.") == len(FACTS)
+    assert WARNING not in text
 
 
 def test_an_empty_fact_and_no_date_say_not_stated() -> None:

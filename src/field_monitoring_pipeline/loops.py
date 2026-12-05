@@ -1,5 +1,5 @@
-"""The reading loops the runs share: a kind's own saved items, read by the calls, reports and strategies runs, and the
-documents already held, read by the reports, strategies and projects runs.
+"""The reading loops the runs share: a kind's own saved items, read by the calls, reports, strategies and events runs,
+and the documents already held, read by the reports, strategies, projects and events runs.
 
 Takes each saved item of the kind that has neither its card or record nor a set aside row, in a fixed order. Checks it
 against the topic list, from what was stored for it and the topics its source names, before any request: an item with
@@ -10,23 +10,33 @@ For a held document, each answer is written in the log as it arrives, so its rea
 answers it left. Each item found is checked against the topic list on what its line gives, then gets its card or
 record, or its set aside row; the held document's own row, read or failed for the run's kind, comes last. A document
 the kind's own sources gave is not read for that kind: a report a project links is read by reports.
+An event's reading ends in its card, or in a row with no card: ended, when its last day is before the run's
+day, or no date stated. A page that shows one event at a time gives its edition's card, keyed by the page's
+address and the edition's start, with the card's own row; the page's row then says whether this reading carded
+the edition or an earlier one had, with the edition's key and this reading's notes.
 """
 
 import datetime as dt
 import functools
+from collections import Counter
 from collections.abc import Callable, Collection
 from pathlib import Path
 
 import httpx2
 
 from field_monitoring_pipeline.data import extract, reports
-from field_monitoring_pipeline.data.models import Held, Kind, Topic
+from field_monitoring_pipeline.data.events import Ended, Ending, NoDate
+from field_monitoring_pipeline.data.models import Event, Held, Kind, Topic
 from field_monitoring_pipeline.data.reading import Found, Prepared, read
 from field_monitoring_pipeline.data.settings import TopicList
 from field_monitoring_pipeline.data.store import (
+    Finished,
     Saved,
+    Written,
     carded,
+    counted,
     earlier,
+    edition_key,
     ended,
     found_item,
     held_read,
@@ -71,11 +81,10 @@ def read_own[K, R](
     key: str,
     load: Callable[[Saved], K],
     prepare: Callable[[Saved, K], Prepared[R] | SetAside],
-    card: Callable[[R], str],
+    end: Callable[[Saved, R, list[str]], Written | Finished],
 ) -> int:
     items = unread(data, kind)
-    words = layout(kind)
-    written = 0
+    ends: Counter[Written | Finished] = Counter()
     aside = 0
     failures: list[str] = []
     for item in items:
@@ -95,15 +104,18 @@ def read_own[K, R](
             store_reading(data, item, fetched, "failed", reason)
             failures.append(f"{item.identifier}: {reason}")
             continue
-        store_card(data, kind, item, item_key(item), card(made))
-        store_reading(data, item, fetched, words.written, "; ".join(notes))
-        written += 1
-    return print_read(kind, len(items), written, aside, failures)
+        ends[end(item, made, notes)] += 1
+    return print_read(kind, len(items), ends, aside, failures)
 
 
-def print_read(kind: Kind, items: int, written: int, aside: int, failures: list[str]) -> int:
+def print_read(kind: Kind, items: int, ends: Counter[Written | Finished], aside: int, failures: list[str]) -> int:
     # A run's account of its own items, then each failure; the failures are what the run counts.
-    print(f"Read: {items} {kind}, {written} {layout(kind).printed}, {aside} set aside, {len(failures)} failed")
+    words = layout(kind)
+    others = "".join(f", {ends[each]} {each}" for each in words.ends)
+    print(
+        f"Read: {counted(items, words.one, kind)}, {counted(ends[words.written], words.written, words.printed)}, "
+        f"{aside} set aside{others}, {len(failures)} failed"
+    )
     for failure in failures:
         print(failure)
     return len(failures)
@@ -130,7 +142,7 @@ def read_held_documents[R](
     fetched: dt.datetime,
     key: str,
     prepare: Callable[[str, tuple[str, ...]], Prepared[list[Found[R]]]],
-    card: Callable[[R], str],
+    end: Callable[[Saved, R, list[str]], Written | Finished],
     sources: Collection[str],
 ) -> int:
     read_before = held_read(data, kind)
@@ -170,12 +182,63 @@ def read_held_documents[R](
                 case SetAside(reason=reason):
                     store_reading(data, item, fetched, "set aside", reason)
                 case Kept(topics=topics):
-                    store_card(data, kind, item, item_key(item), card(each.record(item, topics)))
-                    store_reading(data, item, fetched, words.written, "; ".join(each.notes))
-                    written += 1
+                    if end(item, each.record(item, topics), each.notes) == words.written:
+                        written += 1
         # The document's own row comes after its items' cards and rows, so a run that stops between them reads it again.
         store_held(data, kind, document, fetched, "read", "; ".join([f"{len(found)} found", *notes]))
-    print(f"Held documents: {len(documents) - len(failures)} read, {written} {words.printed}, {len(failures)} failed")
+    cards = counted(written, words.written, words.printed)
+    print(f"Held documents: {len(documents) - len(failures)} read, {cards}, {len(failures)} failed")
     for failure in failures:
         print(failure)
     return len(failures)
+
+
+def writes[R](
+    data: Path, kind: Kind, fetched: dt.datetime, card: Callable[[R], str]
+) -> Callable[[Saved, R, list[str]], Written | Finished]:
+    # The end of a reading that always gives a file: the item's card or record, then its row with the notes.
+    words = layout(kind)
+
+    def end(item: Saved, made: R, notes: list[str]) -> Written | Finished:
+        store_card(data, kind, item, item_key(item), card(made))
+        store_reading(data, item, fetched, words.written, "; ".join(notes))
+        return words.written
+
+    return end
+
+
+def event_end(
+    data: Path, fetched: dt.datetime, card: Callable[[Event], str], one_event: Callable[[Saved], bool]
+) -> Callable[[Saved, Ending, list[str]], Written | Finished]:
+    # An event's reading ends in a card, or in a row with no card: ended, or no date stated. An event from a page
+    # that shows one event at a time gets its edition's card, keyed by its address and start, with the card's own
+    # row; then the page's row says its edition was carded, by this reading or by an earlier one that stopped, with
+    # the edition's key and this reading's notes. The word given back is the one the printed line counts, so a page
+    # whose edition this reading carded counts as a card written.
+    def end(item: Saved, made: Ending, notes: list[str]) -> Written | Finished:
+        reason = "; ".join(notes)
+        match made:
+            case Ended(last=last):
+                store_reading(data, item, fetched, "ended", "; ".join([f"its last day, {last}, has passed", *notes]))
+                return "ended"
+            case NoDate():
+                store_reading(data, item, fetched, "no date stated", reason)
+                return "no date stated"
+            case Event() if not one_event(item):
+                store_card(data, "events", item, item_key(item), card(made))
+                store_reading(data, item, fetched, "card written", reason)
+                return "card written"
+            case Event():
+                key = edition_key(item.link, made.start.date)
+                edition = Saved(item.source, key, item.title, item.link, item.day)
+                if carded(data, "events")(key):
+                    if key not in ended(data):
+                        store_reading(data, edition, fetched, "card written", reason)
+                    store_reading(data, item, fetched, "edition already carded", "; ".join([key, *notes]))
+                    return "edition already carded"
+                store_card(data, "events", edition, key, card(made.model_copy(update={"identifier": key})))
+                store_reading(data, edition, fetched, "card written", reason)
+                store_reading(data, item, fetched, "edition carded", "; ".join([key, *notes]))
+                return "card written"
+
+    return end

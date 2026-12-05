@@ -11,7 +11,8 @@
 # one row to the log for each funder it finishes, so a week with no new project
 # still leaves a commit.
 # This file is a copy of calls.yml: a change to the steps or to an action's
-# pinned version is made in calls.yml, reports.yml, strategies.yml and this file.
+# pinned version is made in calls.yml, reports.yml, strategies.yml,
+# events.yml and this file.
 name: Weekly projects run
 on:
   schedule:

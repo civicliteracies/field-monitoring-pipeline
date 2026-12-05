@@ -25,9 +25,7 @@ import json
 from dataclasses import dataclass
 from typing import Any, cast, override
 
-from pydantic import ValidationError
-
-from field_monitoring_pipeline.data.fetch import JSON
+from field_monitoring_pipeline.data.fetch import JSON, Words, page_words, plain, read_words, tidy
 from field_monitoring_pipeline.data.models import NOT_STATED, Call, Deadline, Named, Opening, Quoted, Topic
 from field_monitoring_pipeline.data.reading import (
     AGAIN,
@@ -36,26 +34,30 @@ from field_monitoring_pipeline.data.reading import (
     NOT_MENTIONED,
     Answer,
     Prepared,
-    Refused,
     Usable,
-    Words,
+    answered,
     flags,
     found,
     line,
     not_found,
     pair,
-    plain,
-    refusals,
     sentence_misses,
-    tidy,
 )
 from field_monitoring_pipeline.data.store import Saved
 from field_monitoring_pipeline.data.tags import Parts, Subject
 
-INSTRUCTIONS = "v3"
+INSTRUCTIONS = "v4"
 LABELS = ("Title", "Opening date", "Deadline", "Budget")
-QUOTED = frozenset({"funder", "summary", "summary-quote", "eligibility", "eligibility-quote", "area", "area-quote"})
-PLAIN = frozenset({"type"})
+QUOTED = frozenset({
+    "type",
+    "funder",
+    "summary",
+    "summary-quote",
+    "eligibility",
+    "eligibility-quote",
+    "area",
+    "area-quote",
+})
 ALONE = frozenset({"funder-not-stated", "eligibility-not-stated", "area-not-stated"})
 # The boxes our code copies from a field of the record; a call stored as its page alone has no such field.
 COPIED = frozenset({"opening", "budget"})
@@ -172,8 +174,7 @@ def _stored(record: JSON) -> _Stored:
 
 def _eiti_page(call: Saved, page: bytes) -> _Stored:
     parser = _EitiCallPage()
-    parser.feed(page.decode("utf-8"))
-    parser.close()
+    body = read_words(parser, page.decode("utf-8"))
     if len(parser.times) != 1:
         raise ValueError(f"the page must hold exactly one closing date; it holds {len(parser.times)}")
     [when] = parser.times
@@ -183,7 +184,7 @@ def _eiti_page(call: Saved, page: bytes) -> _Stored:
         raise ValueError(f"the page's closing date cannot be read: {when!r}") from error
     deadline_line = f"{LABELS[2]}: {deadline}"
     lines = [f"{LABELS[0]}: {tidy(call.title)}", f"{LABELS[1]}: {NOT_STATED}", deadline_line]
-    joined = "\n".join([*lines, f"{LABELS[3]}: {NOT_STATED}", tidy("".join(parser.pieces))])
+    joined = "\n".join([*lines, f"{LABELS[3]}: {NOT_STATED}", body])
     words = tidy(joined)
     return _Stored(
         text=joined,
@@ -205,7 +206,7 @@ def text(record: JSON) -> str:
 def held_text(kept: JSON | bytes) -> str:
     # A held call's text for a later kind's reading: its record's text, or its page's words without the
     # check of one closing date, which is a call's rule.
-    return plain(kept.decode("utf-8")) if isinstance(kept, bytes) else text(kept)
+    return page_words(kept) if isinstance(kept, bytes) else text(kept)
 
 
 def _funder(given: dict[str, object], words: str) -> dict[str, object] | None:
@@ -241,7 +242,7 @@ def _notes(call: Call, given: dict[str, object], *, described: bool) -> list[str
 
 
 def _build(stored: _Stored, found: tuple[Topic, ...], reply: str) -> tuple[Call, list[str]]:
-    given = flags(line(reply), alone=ALONE, quoted=QUOTED, plain_words=PLAIN)
+    given = flags(line(reply), alone=ALONE, quoted=QUOTED)
     call = Call.model_validate({
         "title": stored.title,
         "type": given.get("type"),
@@ -271,13 +272,11 @@ def _misses(call: Call) -> list[str]:
 
 
 def _use(stored: _Stored, found: tuple[Topic, ...], reply: str) -> Answer[Call]:
-    try:
+    def use() -> Usable[Call]:
         call, notes = _build(stored, found, reply)
-    except ValidationError as error:
-        return Refused(refusals(error))
-    except ValueError as error:
-        return Refused([str(error)])
-    return Usable(record=call, notes=notes, misses=_misses(call))
+        return Usable(record=call, notes=notes, misses=_misses(call))
+
+    return answered(use)
 
 
 CALL_PARTS = Parts(head="titles", body="description")

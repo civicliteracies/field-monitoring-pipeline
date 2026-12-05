@@ -9,7 +9,7 @@ from typing import Literal, cast, overload
 
 from pydantic import BaseModel, TypeAdapter
 
-from field_monitoring_pipeline.data.models import Call, Kind, Project, Report, Strategy
+from field_monitoring_pipeline.data.models import Call, Event, Kind, Project, Report, Strategy
 
 # The line above and below a card's record.
 FENCE = "---"
@@ -51,6 +51,7 @@ _CALL: TypeAdapter[Call] = TypeAdapter(Call)
 _REPORT: TypeAdapter[Report] = TypeAdapter(Report)
 _STRATEGY: TypeAdapter[Strategy] = TypeAdapter(Strategy)
 _PROJECT: TypeAdapter[Project] = TypeAdapter(Project)
+_EVENT: TypeAdapter[Event] = TypeAdapter(Event)
 
 
 @overload
@@ -61,7 +62,9 @@ def read_card(kind: Literal["reports"], text: str) -> Report: ...
 def read_card(kind: Literal["strategies"], text: str) -> Strategy: ...
 @overload
 def read_card(kind: Literal["projects"], text: str) -> Project: ...
-def read_card(kind: Kind, text: str) -> Call | Report | Strategy | Project:
+@overload
+def read_card(kind: Literal["events"], text: str) -> Event: ...
+def read_card(kind: Kind, text: str) -> Call | Report | Strategy | Project | Event:
     fields = _fields(text)
     match kind:
         case "calls":
@@ -72,3 +75,5 @@ def read_card(kind: Kind, text: str) -> Call | Report | Strategy | Project:
             return _STRATEGY.validate_python(fields)
         case "projects":
             return _PROJECT.validate_python(fields)
+        case "events":
+            return _EVENT.validate_python(fields)

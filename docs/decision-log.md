@@ -75,7 +75,7 @@ text show on the topic list, setting aside an item with none, and name the rest 
 language model. The model is asked once more when its answer
 cannot be used or a sentence it quotes is not found. Check what was read against what was stored.
 Write the card, or for a strategy or a funded project its record alone. Save them and, for calls, build the
-feed. Each kind of item, calls, reports, strategies or funded projects, has its own run, and the command's first
+feed. Each kind of item, calls, reports, strategies, funded projects or events, has its own run, and the command's first
 word names it. A funded project from IATI has every fact copied from its record's fields, so no model reads it.
 
 The code keeps these steps in two layers, with the command above both. The data layer does the first
@@ -234,30 +234,37 @@ Foundation, IDRC, the Hewlett Foundation, Luminate, Hivos, IREX, and Transparenc
 and four of its chapters. Each run reads IATI's list of open files, then each funder's files. A project is taken
 when its reporting organisation is one of the funder's references and it is in implementation, finalisation or
 closed (status 2, 3 or 4); when its actual end, else its planned end, is no more than 24 months before the run's
-day, or it gives no end and is not closed; and when its title, a description or a sector's label holds a phrase of
+day, or it gives no end; and when its title, a description or a sector's label holds a phrase of
 the topic list, matched as the topic check matches it, or it carries one of the funder's sector codes in the
 five-digit sector code list, the one a sector is in when it names none. An end that cannot be read as a date does
 not leave the project out, and its record's reading fails it. Each funder's codes are 15153 (media and free flow
 of information) and 15113 (anti-corruption organisations and institutions). Each project taken is stored as its
 record before it is checked. No model reads a project from IATI: the code copies every fact from its record's
-fields and checks it against the topic list by a rule of its own. A project in CLI's field is kept as a record
-with no card, graded sure or likely. The results and evaluations a project links are saved as reports, which the
-reports run reads. The weekly run also reads each call, report and strategy already held, once, for the projects
-it names.
+fields and checks it against the topic list by a rule of its own. A project that gives no end is placed by its
+actual start, else its planned start; one that started before the 24 months, or gives no start, gets no record: its
+row says `no date stated`, with the reason. A project in CLI's field is kept as a record
+with no card, graded sure or likely. The results and evaluations a project links that IATI does not declare a
+picture are saved as reports, which the reports run reads. The weekly run also reads each call, report and strategy
+already held, once, for the projects it names.
 
 **Rationale.** IATI publishes its files openly, so no account, key or new library is needed: Python's own XML
 reader reads them. Projects are chosen by funder, not by sector, because the sector codes of CLI's field kept 4
 of 3,453 projects of the Hewlett Foundation, Luminate and Hivos. Measured on the funders' downloaded files, the
 phrases and the two codes leave out none that the topic check keeps, and each of the two codes finds projects the
-check keeps that no phrase finds. On the files of 29 November 2026 they take 893 projects, of which the check
-keeps 568. The 24 months are the
+check keeps that no phrase finds. On the files of 4 December 2026 they take 890 projects, of which the check
+keeps 565; 551 of them are kept as records, and the other 14 give no end and started in 2017 or 2019. The 24
+months are the
 period in which the quarterly map counts an organisation as active, as for reports, and a project that gives no
-actual end is dated by its planned end. A project's facts are fields, so copying them cannot misread them, as a
+actual end is dated by its planned end. A project that gives no end and started within the 24 months ended within
+them, since a project ends after it starts, so it is kept, whatever its status. One that started before them, or
+gives no start, cannot be placed in the 24 months, so it is left out, and its row in the log says why, as an event
+with no date is. A project's facts are fields, so copying them cannot misread them, as a
 call's dates and budget are copied. The rule for projects was measured on 1,034 projects of these funders, judged
 by hand as in CLI's field, borderline, or not. On the last 150, judged before any score was run, it keeps 110, of
 which 106 are in the field or borderline (96.4%): 95 of the 96 it grades sure, and 11 of the 14 it grades likely.
 Nothing is dropped by the grade. A project is a record, not a card, because the quarterly map reads it and no one
-reads it as a card. The results and evaluations a project links are its own reports; the other documents projects
+reads it as a card. The results and evaluations a project links that IATI does not declare a picture are its own
+reports; the other documents projects
 link are general pages, such as the same 17 web pages the Gates Foundation links to every project. A report saved
 from a funder is read by the reports run and not for projects, since reading a project's own results for projects
 would find that project a second time. The run is set for Wednesday so that no two weekly runs push to the `data`
@@ -290,6 +297,45 @@ fails, the file too large to keep among them, is written in the log with the pro
 on the next run. A project found in a held document has no grade, since the grade was measured on IATI's records
 only.
 
+### Which events are collected, and how is each source reached?
+
+**Situation.** CLI wants to know well in advance the gatherings of its field, where it can meet the organisations
+it works with or take part itself. An event is a gathering with a set date, in person, online or both, that people
+outside its organiser can attend or take part in. Some organisations list their events on one page; a conference
+often has a site of its own, which shows its next edition at the same address every year.
+
+**Decision.** An event source is marked for events on the watch list, a list of events by `kind = "events"` and a
+page that shows one event at a time by its route alone. Only the weekly events run reads it, every Thursday
+evening. Two lists of events, EITI's and the Open Government Partnership's, use the reports' list page route, with
+the path `/events/`. Six pages that each show one event at a time use the one-event route: the International
+Anti-Corruption Conference, the Global Investigative Journalism Conference, the Mozilla Festival, State of the Map,
+TICTeC and Dataharvest, each with the event's name written on the watch list. State of the Map's entry names the
+topics geospatial and open data. An event has one of four types, named by the model: conference, workshop or
+training, webinar or talk, a report launch included, or hackathon. The model also names how it is held, online, in
+person or mixed, and seven facts, each with its sentence: its start, its end, its place, its organiser, the last
+day to register, the last day to propose a session and a summary. A page that states no start date gives no event
+yet, and an event whose last day, its end or else its start, has passed when it is read is left out; neither gets a
+card, and each gets a row saying why. A call for papers is a call, with its own type among the calls' types, and
+the gathering it leads to, when there is one, is an event. The weekly run also reads each call, report and strategy
+already held, once, for the events it names. IATI's project records are not read for events.
+
+**Rationale.** A list gives each event its own address, so each event is read once. A conference's own site keeps
+one address for every edition, so its page is fetched every week and named by a code of its visible words: a page
+whose words have not changed is not read again, and one whose words changed is read again, for its next edition.
+Each edition's card is keyed by the page's address and the edition's start date, so a page read again for the same
+edition gets no second card. A page's own title is its site's name, so the event's name is written on the watch
+list. The events are those CLI named to watch, with TICTeC; the EITI Global Conference and the Open Government
+Partnership Summit are on their organisations' lists, and Dataharvest's site shows its one event, not a list. The
+Digital Rights Asia Pacific Assembly is not read, since its pages refuse the request. None of these pages gives an
+event's facts as data, so each page is read by the model. State of the Map's page lists only each edition's place
+and dates, so its two topics are named on the watch list, as EITI's entry names its own. An event that has passed
+is left out as a closed call is, since no one can still take part. A call for papers is a call, because four of
+nine real calls for papers in CLI's field, read in November 2026, lead to a journal and no gathering, and an item is
+one kind, never two. IATI's records name grants for gatherings, such as convenings, not dated events, and each would
+cost up to two requests of the model's daily allowance. The run is set for Thursday so that no two weekly runs push
+to the `data` branch on the same day. What it gives up: an event that no watched list or page shows, and that no
+held document names, is not collected. Events are not in the feed.
+
 ## 4. Storage
 
 ### Where does everything the tool collects live?
@@ -303,18 +349,18 @@ each kind has one folder holding a card for each item read, or for a strategy or
 alone; the funded projects' folder holds one folder for each source. One log beside the folders has a row for
 each item the run tried, for each answer the model gave while reading an item, for each request the model
 service turned away for too many requests and each reply with no text, and for each item it checked: set
-aside, card written, record written or failed. A call, a report or a strategy read once more for a later kind
-has its own rows, each naming the kind, and so does each item found in it. It also has a row for each source,
-saying how the run ended for it, and a row for each card left out of the feed. No server, no database engine,
-no committed index. The cards and the records are derived from the stored files and kept beside them, because
-a reading costs a request to the model and may not come out the same twice; a funded project's record from
-IATI costs no request, and is kept for the quarterly map to read. The answer each card was made from (the
-second answer when it can be used, otherwise the first; for an item found in a document already held, that
-document's answer for the item's kind) is kept in the log, so a card can be checked against it, or made again
-from what was stored for the item and that answer while the instructions, the model, the topic list, the
-topics its source names and the way the text is made stay the same. The feed is rebuilt from the cards on
-every run that reaches its end, and kept beside them so a feed reader can fetch it. Nothing else derived is
-kept.
+aside, card written, record written or failed, or, for an event that gets no card or a funded project that
+gets no record, why. A call, a report or a strategy read once more for a later kind has its own rows, each
+naming the kind, and so does each item found in it. It also has a row for each source, saying how the run
+ended for it, and a row for each card left out of the feed. No server, no database engine, no committed
+index. The cards and the records are derived from the stored files and kept beside them, because a reading
+costs a request to the model and may not come out the same twice; a funded project's record from IATI costs
+no request, and is kept for the quarterly map to read. The answer each card was made from (the second answer
+when it can be used, otherwise the first; for an item found in a document already held, that document's
+answer for the item's kind) is kept in the log, so a card can be checked against it, or made again from what
+was stored for the item and that answer while the instructions, the model, the topic list, the topics its
+source names and the way the text is made stay the same. The feed is rebuilt from the cards on every run that
+reaches its end, and kept beside them so a feed reader can fetch it. Nothing else derived is kept.
 
 **Rationale.** The history of the repository becomes the audit log, its permissions become the
 access control, and nothing in it can be withdrawn by a supplier. The log is one table,
@@ -370,31 +416,31 @@ the copy, where they are useful for applying, and never appear on a card.
 
 **Technical detail.** An item's files are written first and its row in the log last, and an item
 counts as stored once it has its kind's saved row, `saved` for a call, `report saved` for a
-report, `strategy saved` for a strategy and `project saved` for a funded project, so one kind's run never takes
-another's items; a report a funded project links has the `report saved` row, so the reports run reads it. A run
-that stops partway therefore never leaves a call marked as saved with a file missing, and the next run does
-that call again. A run stores a call only when it has no `saved` row, and checks and reads it only when it has
-neither a card nor a `set aside` row. So a run with nothing new, nothing failing and nothing left to read
-rewrites nothing but the feed, which comes out byte for byte the same. It adds the run's row for each source,
-and every other stored byte stays as it was. BUG-002 in the bug history is where that rule came from. A call
-that keeps failing adds its rows each run: the answers the model gave, if any, then its failed row. That is
-deliberate: recording each try, and how each run ended, is what the log is for. The fetch may leave out a whole
-call, by its identifier or its closing date, but never changes one: each saved call is stored whole, as the
-source served it. The record is its own file because, for the EU portal, the page holds none of the call's
-text. It is not kept inside the log. An EITI call keeps its page alone, because its page holds its text. A
-saved call is read from what was stored for it: its record when it has one, otherwise its page. With one source
-read from its page, a page alone means EITI's reading; a second such source would need its route stored with
-each call. A report's record is stored under the name of its form, a WordPress item or a feed entry, so its
-reading needs no route. The records of 33 calls came to 1.2 MB, and GitHub shows a log as a table only up to
-512 KB. An answer is about 4 KB, against about 43 KB for a record, which is why the answers are kept in the log
-and the records are not. Three rare cases of an answer, none seen, show in the log this way. An answer longer
-than 131,072 characters, the most the log's reader takes in one value, is written whole; its reading ends as
-usual, and every later run then stops when it reads the log, before collecting anything, until the code
-changes. A reply with no text at all is written in the log as `no text`, with which part of the reply was
-missing, and leaves an empty `first answer` or `second answer` row; an empty first answer, like any answer that
-cannot be used, is asked once more, and when neither answer can be used the reading is logged as failed and the
-run goes on. An answer holding a character that cannot be written as UTF-8 text is not written, and the reading
-is logged as failed with that error.
+report, `strategy saved` for a strategy, `project saved` for a funded project and `event saved` for an event,
+so one kind's run never takes another's items; a report a funded project links has the `report saved` row, so
+the reports run reads it. A run that stops partway therefore never leaves a call marked as saved with a file
+missing, and the next run does that call again. A run stores a call only when it has no `saved` row, and checks
+and reads it only when it has neither a card nor a `set aside` row. So a run with nothing new, nothing failing
+and nothing left to read rewrites nothing but the feed, which comes out byte for byte the same. It adds the
+run's row for each source, and every other stored byte stays as it was. BUG-002 in the bug history is where
+that rule came from. A call that keeps failing adds its rows each run: the answers the model gave, if any, then
+its failed row. That is deliberate: recording each try, and how each run ended, is what the log is for. The
+fetch may leave out a whole call, by its identifier or its closing date, but never changes one: each saved call
+is stored whole, as the source served it. The record is its own file because, for the EU portal, the page holds
+none of the call's text. It is not kept inside the log. An EITI call keeps its page alone, because its page
+holds its text. A saved call is read from what was stored for it: its record when it has one, otherwise its
+page. With one source read from its page, a page alone means EITI's reading; a second such source would need
+its route stored with each call. A report's record is stored under the name of its form, a WordPress item or a
+feed entry, so its reading needs no route. The records of 33 calls came to 1.2 MB, and GitHub shows a log as a
+table only up to 512 KB. An answer is about 4 KB, against about 43 KB for a record, which is why the answers
+are kept in the log and the records are not. Three rare cases of an answer, none seen, show in the log this
+way. An answer longer than 131,072 characters, the most the log's reader takes in one value, is written whole;
+its reading ends as usual, and every later run then stops when it reads the log, before collecting anything,
+until the code changes. A reply with no text at all is written in the log as `no text`, with which part of the
+reply was missing, and leaves an empty `first answer` or `second answer` row; an empty first answer, like any
+answer that cannot be used, is asked once more, and when neither answer can be used the reading is logged as
+failed and the run goes on. An answer holding a character that cannot be written as UTF-8 text is not written,
+and the reading is logged as failed with that error.
 
 ### What does a card hold, and how is it named?
 
@@ -408,17 +454,18 @@ people: the title, then each fact. The publisher's own sentence sits under the s
 apply and where, and the source's own line under the dates and the budget. A sentence or a funder's
 name not found has a warning under it, and an empty field says "not stated". The link and the
 model and instructions that read it come last. A report's card holds its title, its type and the
-day it was posted, then its six facts, each with its sentence. A strategy has no card: it is read for the
-quarterly map and the quarterly sector report, never by CLI as a card, so its file holds its record alone,
-with its type, its organisation, its period and its seven facts, each with its sentence. A funded project has
-no card either, for the quarterly map: its file holds its record alone, from IATI the facts its record gives,
-its title and status as they are and each other fact with its field written out as one plain line, its grade
-and its topics, or from a document already held
-the facts the model names, each with its sentence. A card or a record is
-named by the day the item was saved, its title made into a short name, and the first ten characters
-of the item's code; an item found in a document already held is named by the day of that reading. Each kind's
-cards, or records, sit in one folder, and a funded project's record in its source's folder inside it, and an
-item with its card or record is never read again.
+day it was posted, then its six facts, each with its sentence. An event's card holds its title, its type and
+how it is held, then its four dates, its place, its organiser and its summary, each with its sentence. A strategy
+has no card: it is read for the quarterly map and the quarterly sector report, never by CLI as a card, so its file
+holds its record alone, with its type, its organisation, its period and its seven facts, each with its sentence. A
+funded project has no card either, for the quarterly map: its file holds its record alone, from IATI the facts its
+record gives, its title and status as they are and each other fact with its field written out as one plain line, its
+grade and its topics, or from a document already held the facts the model names, each with its sentence. A card or a
+record is named by the day the item was saved, its title made into a short name, and the first ten characters of the
+item's code; an item found in a document already held is named by the day of that reading, and an edition of a page
+that shows one event at a time by the code of the page's address and the edition's start date. Each kind's cards, or
+records, sit in one folder, and a funded project's record in its source's folder inside it, and an item with its
+card or record is never read again.
 
 **Rationale.** The block on top is what GitHub shows as a table and what the code reads back.
 Written in JSON, a colon or a quotation mark in a value cannot break it. The day saved puts the
@@ -472,7 +519,7 @@ Everything else the system does is mechanical.
 
 **Decision.** One step uses a language model: the reading. It asks the model once, and once more
 when the answer cannot be used or a sentence it quotes is not in the stored text. Reading a document
-already held for the reports, strategies or funded projects it names is the same step: one reading, at most
+already held for the reports, strategies, funded projects or events it names is the same step: one reading, at most
 two answers, one command line for each item found. A funded project from IATI is not read by the model. No agent
 framework, and no model anywhere else, including the tagging of cards and the quarterly reading.
 
@@ -551,7 +598,8 @@ reach the card, and nobody would see what went wrong.
 after the second try stays on the record, marked as not found, and so does a funder's name not
 found. The reading writes a note for each problem in either answer and for each sentence and name
 not found. Each empty field among the funder, who can apply and where, each empty fact of a report,
-a strategy or a funded project found in a document already held, and each year of a strategy's period left
+a strategy, an event or a funded project found in a document already held, how an event is held when the answer
+leaves it out, and each year of a strategy's period left
 empty, gets a note saying what the answer did: the model marked it not stated, did not mention it, or, for the
 funder, gave no name. A funded project's record from IATI, which no model reads, has notes of its own: its
 grade, each five-digit sector code the kept sector list does not name, and each of these facts its record does
@@ -637,9 +685,10 @@ The EU portal's search words bring back many calls outside CLI's field, each of 
 request to the model and add a card no one at CLI needs.
 
 **Decision.** Before any request to the model, the code checks each item against the topic list and
-gives it its topics, by the same rule for calls, reports and strategies, and by a rule of its own for a
+gives it its topics, by the same rule for calls, reports, strategies and events, and by a rule of its own for a
 funded project from IATI. A report's or a strategy's titles are its title and its labels, and its description
-is its own text; a report, a strategy or a funded project found in a document already held is checked on its
+is its own text; an event's title is its name and its description its page's words; a report, a strategy, a
+funded project or an event found in a document already held is checked on its
 title and the sentences quoted for it. The rule for a call follows. A call gets every topic its source names
 on the watch list; every topic whose name, or one of the words listed with it, appears as a whole phrase in
 the call's title or the title of the call it belongs to; and the topics of two different phrases standing

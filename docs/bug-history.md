@@ -45,8 +45,8 @@ down is kept even when the run does not finish.
 stored even when the run stopped with an error. Test that now fails on the old behaviour: none,
 because no test in the suite can run a workflow. What can be checked instead is the commit step's
 condition in `.github/workflows/calls.yml`, which lets it run after a step has failed. The weekly
-runs, `.github/workflows/reports.yml`, `.github/workflows/strategies.yml` and
-`.github/workflows/projects.yml`, are copies of it and keep the same condition.
+runs, `.github/workflows/reports.yml`, `.github/workflows/strategies.yml`,
+`.github/workflows/projects.yml` and `.github/workflows/events.yml`, are copies of it and keep the same condition.
 
 ### BUG-002: every day produced a commit, even when nothing had changed
 
@@ -90,8 +90,11 @@ stored only when the log has no `strategy saved` row for it, and a call or a rep
 strategies only until it has its `read for strategies` row. The projects run keeps it too: a project
 is stored only when the log has no `project saved` row for it, a report a project links only when it
 has no `report saved` row for it, and a call, a report or a strategy is read for projects only until
-it has its `read for projects` row. Test that now fails on the old behaviour: the command's test of
-a second run. It must download no page, leave every page and record as it was, keep every earlier
+it has its `read for projects` row. The events run keeps it too: an event is stored only when the log
+has no `event saved` row for it, and a call, a report or a strategy is read for events only until it
+has its `read for events` row. A page that shows one event at a time is fetched on every run and
+named by its address and a code of its visible words, so a page whose words have not changed is not
+stored again. Test that now fails on the old behaviour: the command's test of a second run. It must download no page, leave every page and record as it was, keep every earlier
 row of the log, and add only the run's row.
 
 ### BUG-003: line endings were rewritten, so a quote checked on one machine failed on another
@@ -155,8 +158,8 @@ notebook files; and serial execution, because ruff works in parallel by itself. 
 old behaviour: none, because the fault was in the hook settings, not in the code. What can be
 checked instead is that the hook settings contain no version number at all. The same kind of fault
 could return between the copies of the run's workflow, which pin the versions of the actions
-they use by hand: `reports.yml`, `strategies.yml` and `projects.yml` are copies of `calls.yml` with the
-same pinned versions, and each file names the others, so a change to one is made in all four.
+they use by hand: `reports.yml`, `strategies.yml`, `projects.yml` and `events.yml` are copies of `calls.yml`
+with the same pinned versions, and each file names the others, so a change to one is made in all five.
 
 ### BUG-005: a call whose record had no description stopped the reading
 
@@ -180,7 +183,7 @@ empty, because the source's record has none".
 by refusing the item, as the decision log's entry "What happens when the reading meets a fault?"
 says. The notes for an empty fact and a sentence not found are written in the same words for every
 kind, by the reading every kind shares, each naming the text that was searched: the call, the report,
-the strategy, or the document an item was found in.
+the strategy, the event's page, or the document an item was found in.
 
 **Technical detail.** The reading takes the description only when the record's list of descriptions
 is not empty, and the note comes from the project's own code; the model's instructions do not

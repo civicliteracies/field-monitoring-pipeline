@@ -3,6 +3,7 @@ from itertools import pairwise
 
 import pytest
 
+from field_monitoring_pipeline.data import extract
 from field_monitoring_pipeline.data.extract import build
 from field_monitoring_pipeline.data.models import Call, Deadline, Named, Opening
 from field_monitoring_pipeline.data.record import read_card
@@ -45,7 +46,7 @@ def test_the_record_sits_on_top_and_the_half_for_people_below() -> None:
 
 def test_the_model_and_the_instructions_are_in_the_block() -> None:
     block = card(CALL).split("\n---\n\n", 1)[0]
-    assert '\nmodel: "gemini-3.5-flash-lite"\ninstructions: "v3"' in block
+    assert f'\nmodel: "gemini-3.5-flash-lite"\ninstructions: "{extract.INSTRUCTIONS}"' in block
 
 
 def test_the_same_record_gives_the_same_bytes() -> None:
@@ -104,7 +105,7 @@ def test_a_day_under_10_on_both_dates(deadline: dt.date | None, line: str) -> No
 def test_the_half_for_people_ends_with_the_link_and_the_model() -> None:
     assert half(CALL).endswith(
         "\n\nLink: https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/"
-        "topic-details/HORIZON-CL2-2027-01-DEMOCRACY-06\n\nRead by gemini-3.5-flash-lite, with the instructions v3\n"
+        "topic-details/HORIZON-CL2-2027-01-DEMOCRACY-06\n\nRead by gemini-3.5-flash-lite, with the instructions v4\n"
     )
 
 
