@@ -4,5 +4,54 @@
     <title>Fieldbook</title>
     <link>https://github.com/civicliteracies/field-monitoring-pipeline/tree/data</link>
     <description>Funding calls Fieldbook has found, one entry per card</description>
+    <item>
+      <title>Identifying user-focused solutions to support news media freedom (closes 23 September 2027)</title>
+      <link>https://github.com/civicliteracies/field-monitoring-pipeline/blob/data/data/calls/2026-10-15-identifying-user-focused-solutions-to-support-news-media-8cf6b3041b.md</link>
+      <description>Grants to address data gaps, research scalable models, and test user-centric business models supporting news media independence and innovation.</description>
+      <category domain="topic">civic-space</category>
+      <category domain="topic">data-journalism</category>
+      <category domain="mark">secondary</category>
+      <guid isPermaLink="false">8cf6b3041bfacd11c0bd4895f9edde2a9fecb50464026a2f8efcd90260d0aa11</guid>
+    </item>
+    <item>
+      <title>Student and family engagement for developing a culture of democratic/civic participation (closes 23 September 2027)</title>
+      <link>https://github.com/civicliteracies/field-monitoring-pipeline/blob/data/data/calls/2026-10-15-student-and-family-engagement-for-developing-a-culture-of-0d06ebf9b2.md</link>
+      <description>Research grants for investigating student and family engagement to foster democratic culture and civic participation in schools.</description>
+      <category domain="topic">data-literacy</category>
+      <category domain="topic">civic-space</category>
+      <category domain="mark">primary</category>
+      <category domain="mark">secondary</category>
+      <guid isPermaLink="false">0d06ebf9b2fbc8a34026f1f4cac4fb848c2e9ca996095dfe7e2226a5fd8ec9c9</guid>
+    </item>
+    <item>
+      <title>The role of private companies in democracy (closes 23 September 2027)</title>
+      <link>https://github.com/civicliteracies/field-monitoring-pipeline/blob/data/data/calls/2026-10-15-the-role-of-private-companies-in-democracy-ff8678c662.md</link>
+      <description>Grants to investigate the influence of private companies, lobbying groups, and external actors on democratic processes, governance, and public interest.</description>
+      <category domain="topic">transparency</category>
+      <category domain="topic">accountability</category>
+      <category domain="topic">anti-corruption</category>
+      <category domain="topic">governance</category>
+      <category domain="topic">civic-space</category>
+      <category domain="mark">primary</category>
+      <category domain="mark">secondary</category>
+      <guid isPermaLink="false">ff8678c66253d89f319d7d6b3ef8619668b6f1694b4b97650f0400eb82000a90</guid>
+    </item>
+    <item>
+      <title>Women’s, LGBTIQ and minority rights in a context of autocracy, conflict and geopolitical shifts (closes 23 September 2027)</title>
+      <link>https://github.com/civicliteracies/field-monitoring-pipeline/blob/data/data/calls/2026-10-15-women-s-lgbtiq-and-minority-rights-in-a-context-of-autocracy-545c5d9b09.md</link>
+      <description>Research grants addressing the impacts of autocracy, conflict, and geopolitical shifts on women, LGBTIQ people, and minority rights.</description>
+      <category domain="topic">governance</category>
+      <category domain="topic">civic-space</category>
+      <category domain="mark">secondary</category>
+      <guid isPermaLink="false">545c5d9b097190dd36d591ee8a25790b5187c971a11cc971b7894c4d7791eb86</guid>
+    </item>
+    <item>
+      <title>CERV-2026-CITIZENS-VALUES (closes 24 February 2027)</title>
+      <link>https://github.com/civicliteracies/field-monitoring-pipeline/blob/data/data/calls/2026-10-27-cerv-2026-citizens-values-f24132da28.md</link>
+      <description>A call for proposals under the CERV programme featuring application deadlines in early 2027.</description>
+      <category domain="topic">civic-space</category>
+      <category domain="mark">secondary</category>
+      <guid isPermaLink="false">f24132da283ebff55adaf8a631df19a3366a243df3d88532d4ac01285e0bdfd5</guid>
+    </item>
   </channel>
 </rss>
