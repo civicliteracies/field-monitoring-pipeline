@@ -151,38 +151,38 @@ run by hand, and quarterly reports.
       report and strategy it holds, so they are known well in advance. Each event in CLI's field that
       has not yet ended becomes its own card in a dedicated folder. A call for papers is a call, and
       the calls' reading names it.
-- [ ] **24. `ci(runs): let the runs save one at a time`**
-      Each run brings in the latest saved data before it saves its own, and no two runs save at the
-      same time, so one run's results never stop another's.
-- [ ] **25. `chore(types): state the type of every value`**
-      The code check also refuses a value whose type is not stated, and the 69 places in the code
-      without one are given their type.
-- [ ] **26. `test(docs): check the public documents against the code`**
-      A test reads the project's public documents and fails when the kinds, runs or instruction
-      versions they list differ from the code's.
-- [ ] **27. `feat(work): show the available work`**
+- [ ] **24. `feat(work): show the available work`**
       The first analysis reads the funding call cards and shows the work CLI could apply for.
-- [ ] **28. `feat(map): write the quarterly map of the field`**
+- [ ] **25. `feat(map): write the quarterly map of the field`**
       Once every quarter, with no artificial intelligence, Fieldbook writes a page with two tables:
       the funders, what they fund and where, and the organisations doing the work, what they work on
       and where. Each row links to its sources. Only those active in the last 24 months are listed,
       and those new this quarter are marked. The news feed gets one entry for each page.
-- [ ] **29. `feat(direction): generate the quarterly sector report`**
+- [ ] **26. `feat(direction): generate the quarterly sector report`**
       Once every quarter, Fieldbook runs a completely offline script without using artificial
       intelligence. The code analyses the stored calls, reports, strategies and funded projects by
       funder and by topic, producing a quarterly summary with statistics and charts. This report
       highlights topics that attracted interest from three or more funders, shows which topics grew
       or declined compared to the previous quarter, and points to the quarterly map for the funders
       and organisations new this quarter.
-- [ ] **30. `feat(networking): point out networking opportunities`**
+- [ ] **27. `feat(networking): point out networking opportunities`**
       Once a week, Fieldbook reads the event cards and points out the events worth attending, well
       before each one takes place.
-- [ ] **31. `feat(present): define what each analysis hands on`**
+- [ ] **28. `feat(present): define what each analysis hands on`**
       Each analysis hands its result to the news feed and the dashboard in one agreed shape, with one
       rule: nothing is shown twice. Results point to the quarterly map instead of listing its funders
       and organisations again.
-- [ ] **32. `feat(dashboard): add the dashboard`**
+- [ ] **29. `feat(dashboard): add the dashboard`**
       A second way to see the results, beside the news feed, within the free tier.
+- [ ] **30. `ci(runs): let the runs save one at a time`**
+      Each run brings in the latest saved data before it saves its own, and no two runs save at the
+      same time, so one run's results never stop another's.
+- [ ] **31. `chore(types): state the type of every value`**
+      The code check also refuses a value whose type is not stated, and the 69 places in the code
+      without one are given their type.
+- [ ] **32. `test(docs): check the public documents against the code`**
+      A test reads the project's public documents and fails when the kinds, runs or instruction
+      versions they list differ from the code's.
 - [ ] **33. `feat(discover): suggest new funders to watch`**
       This introduces an on-demand tool that a person can run by hand. The script compares our
       existing archive against a public registry to find funding organisations we have not
