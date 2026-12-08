@@ -16,15 +16,10 @@ import pytest
 from field_monitoring_pipeline.calls import run
 from field_monitoring_pipeline.data import fetch as fetching
 from field_monitoring_pipeline.data import iati
-from field_monitoring_pipeline.data.fetch import NO_RECORD, Fetched
+from field_monitoring_pipeline.data.fetch import NO_RECORD, Fetched, code
 from field_monitoring_pipeline.data.models import FoundProject, IatiProject
 from field_monitoring_pipeline.data.record import read_card
-from field_monitoring_pipeline.data.store import (
-    cards,
-    code,
-    saved,
-    store_project,
-)
+from field_monitoring_pipeline.data.store import cards, saved, store_project
 from tests.samples import (
     FETCHED,
     KEY,
@@ -38,6 +33,7 @@ from tests.samples_projects import (
     ANSWERS,
     ASIDE,
     ASIDE_PROJECT,
+    BUDGETS,
     CALL,
     EVALUATION,
     FAILING_FILE,
@@ -117,10 +113,10 @@ def test_a_projects_run_keeps_each_funder_s_projects_saves_the_reports_they_link
         f"{FILE_FAILED}\n"
         f"{NO_COPY}\n"
         "Other funder projects: 0 projects, 0 new, 0 files failed\n"
-        "Read: 2 projects, 1 records written, 1 set aside, 0 failed\n"
+        "Read: 2 projects, 1 record written, 1 set aside, 0 no date stated, 0 failed\n"
         "Linked reports: 1 failed\n"
         f"{EVALUATION}: {DOWNLOAD_FAILED}\n"
-        "Held documents: 3 read, 1 records written, 0 failed\n"
+        "Held documents: 3 read, 1 record written, 0 failed\n"
     )
     read = [(path, read_card("projects", text)) for path, text in cards(data, "projects")]
     made = {project.identifier: (path, project) for path, project in read}
@@ -162,6 +158,61 @@ def test_a_projects_run_keeps_each_funder_s_projects_saves_the_reports_they_link
     assert kept(data) == stored
 
 
+NO_START, OLD_START, RECENT_START = "XM-1-0004", "XM-1-0005", "XM-1-0006"
+
+
+def no_end(identifier: str, status: str, dates: str) -> str:
+    # A project that gives no end, with the kept project's topics.
+    return (
+        f'<iati-activity xml:lang="en"><iati-identifier>{identifier}</iati-identifier>'
+        '<reporting-org ref="XM-1"/><title><narrative>Data journalism for county budgets</narrative></title>'
+        f'<description type="1"><narrative>{BUDGETS}</narrative></description><activity-status code="{status}"/>'
+        f"{dates}</iati-activity>"
+    )
+
+
+NO_END_PROJECTS = activities(
+    no_end(NO_START, "4", ""),
+    no_end(OLD_START, "2", '<activity-date type="2" iso-date="2017-12-01"/>'),
+    # Closed, and started within the 24 months, so it ended within them.
+    no_end(RECENT_START, "4", '<activity-date type="1" iso-date="2025-08-01"/>'),
+)
+
+
+def test_a_project_that_gives_no_end_and_did_not_start_within_24_months_gets_one_no_date_stated_row_and_no_record(
+    data: Path, lists: tuple[Path, Path], capsys: pytest.CaptureFixture[str]
+) -> None:
+    answers = {**ANSWERS, OWN_FILE: httpx2.Response(200, content=NO_END_PROJECTS)}
+    with service([], [], answers) as client:
+        assert run("projects", data, *lists, client, FETCHED, KEY) == 1
+    assert rows(data, FIRST_ROW) == [
+        (NO_START, "project saved", ""),
+        (OLD_START, "project saved", ""),
+        (RECENT_START, "project saved", ""),
+        ("", "failed", f"3 projects, 3 new, 1 files failed; {FILE_FAILED}; {NO_COPY}"),
+        ("", "nothing new", "0 projects, 0 new, 0 files failed"),
+        (NO_START, "no date stated", "not stated: an end date; not stated: a start date"),
+        (
+            OLD_START,
+            "no date stated",
+            "not stated: an end date; its start, 2017-12-01, is more than 24 months before the run's day",
+        ),
+        (RECENT_START, "record written", KEPT_NOTES),
+        *HELD_ROWS,
+    ]
+    assert "Read: 3 projects, 1 record written, 0 set aside, 2 no date stated, 0 failed\n" in capsys.readouterr().out
+    read = [read_card("projects", text) for _, text in cards(data, "projects")]
+    assert [each.identifier for each in read if isinstance(each, IatiProject)] == [RECENT_START]
+    # Run again: no project is stored or read a second time, so no row is written again.
+    before = len(log(data))
+    with service([], [], answers) as client:
+        assert run("projects", data, *lists, client, FETCHED, KEY) == 1
+    assert rows(data, before) == [
+        ("", "failed", f"3 projects, 0 new, 1 files failed; {FILE_FAILED}; {NO_COPY}"),
+        ("", "nothing new", "0 projects, 0 new, 0 files failed"),
+    ]
+
+
 def test_a_failed_iati_list_gives_each_funder_its_failed_row_and_the_saved_projects_and_held_documents_are_read(
     data: Path, lists: tuple[Path, Path], capsys: pytest.CaptureFixture[str]
 ) -> None:
@@ -188,6 +239,7 @@ def test_a_copy_changed_to_one_that_cannot_be_read_fails_its_project_and_the_nex
     third = (
         f'<iati-activity xml:lang="en"><iati-identifier>{THIRD}</iati-identifier><reporting-org ref="XM-1"/>'
         '<title><narrative>Data journalism for city councils</narrative></title><activity-status code="2"/>'
+        '<activity-date type="2" iso-date="2025-01-15"/>'
         + document(THIRD_RESULTS, "A08", "Councils results")
         + "</iati-activity>"
     )

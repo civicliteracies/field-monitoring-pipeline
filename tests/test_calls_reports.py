@@ -57,6 +57,7 @@ from tests.samples import (
     kept,
     log,
     model_answer,
+    opens_with,
     pdf,
     rows,
     stored,
@@ -110,7 +111,7 @@ def answer(content: str) -> str:
     if content.startswith("You read one report"):
         assert TRAINED in content
         return OWN_REPORT
-    assert content.startswith("You read one document")
+    assert opens_with(content, reports.HELD)
     if "Example 2027 EITI Validation" in content:
         return f"{FOUND_STUDY}\n{FOUND_ACCOUNTS}"
     if PUBLISHED in content:
@@ -206,7 +207,7 @@ def test_a_reports_run_reads_its_own_reports_and_each_held_call_once(
     assert NEWS in asked[-1]
     assert capsys.readouterr().out == (
         "Example reports: 2 reports, 2 new, 0 failed\n"
-        "Read: 2 reports, 1 cards written, 1 set aside, 0 failed\n"
+        "Read: 2 reports, 1 card written, 1 set aside, 0 failed\n"
         "Held documents: 3 read, 2 cards written, 0 failed\n"
     )
     made = [read_card("reports", text) for _, text in cards(data, "reports")]
@@ -332,7 +333,7 @@ def test_a_held_reading_that_fails_has_its_failed_row_and_is_read_afresh_next_ru
     with service(asked, unusable) as client:
         assert run("reports", data, *lists, client, FETCHED, KEY) == 1
     # The failed document is counted as failed, not as read.
-    assert "Held documents: 2 read, 1 cards written, 1 failed\n" in capsys.readouterr().out
+    assert "Held documents: 2 read, 1 card written, 1 failed\n" in capsys.readouterr().out
     document = Saved("eiti", EXAMPLE, "A call for views", EXAMPLE, FETCHED.date())
     assert [row[1:] for row in rows(data, FIRST_ROW) if row[0] == EXAMPLE] == [
         ("first answer for reports", NO_LINE),
@@ -421,7 +422,7 @@ def test_a_reports_run_reads_a_wordpress_source_and_a_pdf_and_asks_only_the_sour
         ]
         assert [(row[1], row[2]) for row in rows(data, 1) if row[1] in ("successful", "failed", "nothing new")] == [
             ("successful", "3 reports, 3 new, 0 failed"),
-            ("successful", "1 reports, 1 new, 0 failed"),
+            ("successful", "1 report, 1 new, 0 failed"),
         ]
         # The tests' topic list holds none of the three stories; the PDF is titled by its file and read by its pages.
         assert [row[1] for row in rows(data, 1) if row[1] in ("set aside", "first answer", "card written")] == [
@@ -448,7 +449,7 @@ def test_a_reports_run_reads_a_wordpress_source_and_a_pdf_and_asks_only_the_sour
     assert [url.path for url in fetched] == ["/wp-json/wp/v2/story", "/wp-json/wp/v2/story"]
     assert rows(data, before) == [
         ("", "nothing new", "3 reports, 0 new, 0 failed"),
-        ("", "nothing new", "1 reports, 0 new, 0 failed"),
+        ("", "nothing new", "1 report, 0 new, 0 failed"),
     ]
     assert (len(asked), kept(data)) == (1, held)
 

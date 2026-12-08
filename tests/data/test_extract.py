@@ -1,29 +1,26 @@
-import datetime as dt
 import json
+import re
 from dataclasses import replace
 from pathlib import Path
+from typing import get_args
 
 import httpx2
 import pytest
 
+from field_monitoring_pipeline.data import extract
 from field_monitoring_pipeline.data.extract import build, prepare, text
-from field_monitoring_pipeline.data.models import Call, Deadline, Named, Quoted
+from field_monitoring_pipeline.data.models import Call, CallType, Named, Quoted
 from field_monitoring_pipeline.data.reading import Answer, Prepared, read
 from field_monitoring_pipeline.data.store import RequestWord
 from tests.samples import (
     AGAIN,
-    BOARD,
-    EITI_CALL,
-    EITI_REPLY,
     EU,
     EXTRACTIVES,
     FUNDER,
     GIVEN,
     GUIDE,
     LINE,
-    OFFER,
     REPLY,
-    VIEWS,
     keeping,
     model,
     reading,
@@ -31,12 +28,12 @@ from tests.samples import (
 )
 
 ROOT = Path(__file__).parent.parent.parent
-INSTRUCTIONS = (ROOT / "src" / "field_monitoring_pipeline" / "data" / "instructions" / "v3.md").read_text(
-    encoding="utf-8"
-)
+INSTRUCTIONS = (
+    ROOT / "src" / "field_monitoring_pipeline" / "data" / "instructions" / f"{extract.INSTRUCTIONS}.md"
+).read_text(encoding="utf-8")
 CONSUMPTION = "Users’ consumption patterns of news are identified (online and offline)."
 # The recorded reply with words dropped from the middle of its summary's sentence.
-DROPPED = REPLY.replace("sectors at European level are addressed", "sectors are addressed")
+DROPPED = REPLY.replace("sectors, in particular by addressing", "sectors by addressing")
 MISSED = "--summary-quote: the sentence must be in the text word for word"
 
 
@@ -58,32 +55,33 @@ def test_a_recorded_reply_becomes_a_record_with_every_sentence_found() -> None:
             },
             "summary": {
                 "value": (
-                    "Grants to address data gaps and develop innovative models that support news media freedom and "
-                    "independence."
+                    "Grants to support innovation, address data gaps, and test business models that enhance the "
+                    "independence and resilience of the news media sector."
                 ),
                 "quote": (
-                    "Key data gaps affecting the news media sectors at European level are addressed and all relevant "
-                    "stakeholders dispose of an updated and comprehensive knowledge base."
+                    "Applicants are invited to contribute to enhancing innovation across the news media sectors, in "
+                    "particular by addressing data gaps, researching inspirational examples of scalable models and "
+                    "testing industrial models that can advance financial independence as well as editorial "
+                    "independence."
                 ),
                 "found": True,
             },
             "eligibility": {
-                "value": "academia, civil society organisations and news sectors representatives forming consortia",
+                "value": "academia, civil society organisations, and news sector representatives forming consortia",
                 "quote": (
                     "Consortia should: bring together academia (including from SSH disciplines), civil society "
                     "organisations and multiple news sectors representatives (including influencers and other "
                     "content creators); where applicable, leverage the data and services available through European "
                     "Research Infrastructures federated under the European Open Science Cloud (EOSC), as well as "
-                    "data from relevant Data Spaces"
+                    "data from relevant Data Spaces;"
                 ),
                 "found": True,
             },
             "area": {
                 "value": "Europe",
                 "quote": (
-                    "There are still important quantitative and qualitative data gaps at European level that can "
-                    "help the news media sectors address these concerns, including accurate diagnoses of the "
-                    "challenges and opportunities for the news sectors."
+                    "Key data gaps affecting the news media sectors at European level are addressed and all relevant "
+                    "stakeholders dispose of an updated and comprehensive knowledge base."
                 ),
                 "found": True,
             },
@@ -97,7 +95,7 @@ def test_a_recorded_reply_becomes_a_record_with_every_sentence_found() -> None:
             ),
             "identifier": "HORIZON-CL2-2027-01-DEMOCRACY-06",
             "model": "gemini-3.5-flash-lite",
-            "instructions": "v3",
+            "instructions": extract.INSTRUCTIONS,
         }),
         [FUNDER],
     )
@@ -125,15 +123,15 @@ def test_a_call_is_built_with_the_topics_it_is_given_and_makes_none_itself() -> 
 
 def test_a_value_with_no_sentence_is_refused() -> None:
     with pytest.raises(ValueError, match="quote"):
-        build(stored(), GIVEN, 'fieldbook --type grant --summary "Funds news media."')
+        build(stored(), GIVEN, 'fieldbook --type "grant" --summary "Funds news media."')
 
 
 @pytest.mark.parametrize(
     ("line", "refusal"),
     [
         (LINE + ' --title-quote "A title."', "--title-quote is not a flag the instructions offer"),
-        (LINE + " --type grant", "--type is given twice"),
-        (f'fieldbook --summary "Funds news media." --summary-quote "{GUIDE}" --type', "--type has no value"),
+        (LINE + ' --type "grant"', "--type is given twice"),
+        (f'fieldbook --summary "Funds news media." --summary-quote "{GUIDE}" --type', "Expecting value"),
     ],
 )
 def test_a_malformed_line_is_refused(line: str, refusal: str) -> None:
@@ -150,7 +148,9 @@ def test_a_sentence_in_the_text_is_found_and_the_model_asked_once() -> None:
 
 def test_a_quote_is_found_whatever_its_line_breaks_and_spaces() -> None:
     quote = GUIDE.replace("information in", "information\\n in").replace("Horizon", " Horizon")
-    call, _ = build(stored(), GIVEN, f'fieldbook --type grant --summary "Funds news media." --summary-quote "{quote}"')
+    call, _ = build(
+        stored(), GIVEN, f'fieldbook --type "grant" --summary "Funds news media." --summary-quote "{quote}"'
+    )
     assert call.summary.quote == "See the information\n in the  Horizon Europe Programme Guide."
     assert call.summary.found
 
@@ -163,14 +163,14 @@ def test_a_quote_is_found_whatever_its_line_breaks_and_spaces() -> None:
     ],
 )
 def test_a_quote_is_found_only_letter_for_letter(quote: str) -> None:
-    line = 'fieldbook --type grant --summary "Funds news media." --summary-quote "{}"'
+    line = 'fieldbook --type "grant" --summary "Funds news media." --summary-quote "{}"'
     assert build(stored(), GIVEN, line.format(CONSUMPTION))[0].summary.found
     assert not build(stored(), GIVEN, line.format(quote))[0].summary.found
 
 
 @pytest.mark.parametrize("quote", ["", "  "], ids=["empty", "only spaces"])
 def test_a_quote_with_no_words_is_not_found(quote: str) -> None:
-    line = f'fieldbook --type grant --summary "Funds news media." --summary-quote "{quote}"'
+    line = f'fieldbook --type "grant" --summary "Funds news media." --summary-quote "{quote}"'
     assert not build(stored(), GIVEN, line)[0].summary.found
 
 
@@ -189,9 +189,9 @@ def test_a_sentence_with_words_dropped_is_caught_and_asked_about_once_more() -> 
 @pytest.mark.parametrize(
     ("words", "changed", "flag"),
     [
-        ("comprehensive knowledge base", "complete knowledge base", "summary"),
+        ("inspirational examples", "good examples", "summary"),
         ("multiple news sectors", "many news sectors", "eligibility"),
-        ("accurate diagnoses", "exact diagnoses", "area"),
+        ("comprehensive knowledge base", "complete knowledge base", "area"),
     ],
 )
 def test_the_problem_line_of_a_sentence_not_found_names_its_flag(words: str, changed: str, flag: str) -> None:
@@ -205,7 +205,7 @@ def test_a_sentence_with_one_figure_changed_is_missed_twice_and_kept_marked() ->
     )
     assert sentence in text(stored())
     changed = sentence.replace("4 years", "3 years")
-    answer = f'fieldbook --type grant --funder-not-stated --summary "Funds news media." --summary-quote "{changed}"'
+    answer = f'fieldbook --type "grant" --funder-not-stated --summary "Funds news media." --summary-quote "{changed}"'
     call, notes, asked = reading(answer, answer)
     assert len(asked) == 2
     assert call.summary == Quoted(value="Funds news media.", quote=changed, found=False)
@@ -220,7 +220,9 @@ def test_a_sentence_with_one_figure_changed_is_missed_twice_and_kept_marked() ->
 
 
 def test_a_usable_second_answer_is_kept_even_when_it_misses_more() -> None:
-    first = REPLY.replace("comprehensive knowledge", "complete knowledge").replace("accurate", "exact")
+    first = REPLY.replace("inspirational examples", "good examples").replace(
+        "comprehensive knowledge", "complete knowledge"
+    )
     second = first.replace("multiple news sectors", "many news sectors")
     call, notes, asked = reading(first, second)
     expected, expected_notes = build(stored(), GIVEN, second)
@@ -269,11 +271,11 @@ def test_a_record_the_template_refuses_is_sent_back_and_noted_short() -> None:
     problems = [
         (
             "type: Input should be 'grant', 'tender', 'rfp', 'eoi', 'framework', 'fellowship', 'prize', 'training', "
-            "'post' or 'other'"
+            "'post', 'call for papers' or 'other'"
         ),
         "summary.value: Input should be a valid string",
     ]
-    _, notes, asked = reading(f'fieldbook --type gift --summary 5 --summary-quote "{GUIDE}"', REPLY)
+    _, notes, asked = reading(f'fieldbook --type "gift" --summary 5 --summary-quote "{GUIDE}"', REPLY)
     message = asked[1][-1]["content"]
     assert message == "\n".join([AGAIN, *problems])
     assert notes == [*(f"first answer: {problem}" for problem in problems), FUNDER]
@@ -317,10 +319,19 @@ def test_a_request_the_service_refuses_is_raised() -> None:
 
 
 def test_the_instructions_hold_what_the_code_writes_and_their_example_builds() -> None:
-    for words in ("`Title`", "`Opening date`", "`Deadline`", "`Budget`"):
-        assert words in INSTRUCTIONS
+    for label in extract.LABELS:
+        assert f"`{label}`" in INSTRUCTIONS
     assert "`-----BEGIN SOURCE TEXT-----`" in INSTRUCTIONS
     assert "`-----END SOURCE TEXT-----`" in INSTRUCTIONS
+    # Every flag the text writes, in its prose and in its example line, is one the code offers, and each fact's own
+    # "not stated" flag is written.
+    written = set(re.findall(r"--([a-z][a-z-]*)", INSTRUCTIONS))
+    assert extract.ALONE <= written <= extract.QUOTED | extract.ALONE
+    # The fields table names each fact the model gives, and its list of types is the type's own members.
+    fields = set(re.findall(r"^\| ([a-z-]+) \|", INSTRUCTIONS, re.MULTILINE))
+    assert fields == {flag for flag in extract.QUOTED if not flag.endswith("-quote")}
+    [types] = re.findall(r"\| One of: (.+?) \|", INSTRUCTIONS)
+    assert types.split(", ") == list(get_args(CallType.__value__))
     [example] = [line for line in INSTRUCTIONS.splitlines() if line.startswith("fieldbook ")]
     call, _ = build(stored(), GIVEN, example)
     assert call.funder == Named(name="Example Foundation", found=False)
@@ -437,54 +448,3 @@ def test_a_fault_keeping_the_second_answer_carries_no_notes() -> None:
         read(prepare(EU, stored(), GIVEN), "the key", client, keep)
     assert not hasattr(caught.value, "__notes__")
     assert kept == [("first answer", 1, DROPPED)]
-
-
-def test_an_eiti_call_is_read_from_its_page_alone_with_the_topics_it_is_given() -> None:
-    seen: list[httpx2.Request] = []
-    with model(EITI_REPLY, seen=seen) as client:
-        call, notes = read(prepare(EITI_CALL, OFFER, EXTRACTIVES), "the key", client, keeping([], seen))
-    [sent] = json.loads(seen[0].read())["messages"]
-    source = sent["content"].split("-----BEGIN SOURCE TEXT-----\n")[1]
-    assert source.startswith(
-        "Title: Example 2027 EITI Validation: call for views on stakeholder engagement\n"
-        "Opening date: not stated\n"
-        "Deadline: 2027-01-01\n"
-        "Budget: not stated\n"
-        "Example 2027 EITI Validation: call for views on stakeholder engagement | EITI Home Countries "
-    )
-    assert BOARD in source
-    assert "Subscribe to our newsletter" in source
-    assert "dataLayer" not in source
-    assert "baseUrl" not in source
-    assert "color: red" not in source
-    assert (call.identifier, call.link, call.title) == (VIEWS, VIEWS, EITI_CALL.title)
-    assert (call.opening, call.budget) == (None, None)
-    assert call.deadline == Deadline(date=dt.date(2027, 1, 1), quote="Deadline: 2027-01-01", found=True)
-    assert call.summary.found
-    assert call.topics == EXTRACTIVES
-    assert notes == [
-        "opening date: empty, because this source's page has no field for it",
-        "budget: empty, because this source's page has no field for it",
-        "who can apply: empty, because the model marked it not stated",
-        "where: empty, because the model marked it not stated",
-    ]
-
-
-@pytest.mark.parametrize(
-    ("page", "error"),
-    [
-        pytest.param(OFFER.replace(b"<time ", b"<span "), "exactly one closing date; it holds 0", id="no closing date"),
-        pytest.param(OFFER.replace(b"</dd>", b'<time datetime="2027-02-01">x</time></dd>'), "it holds 2", id="two"),
-        pytest.param(
-            OFFER.replace(b"2027-01-01T", b"1 Jan 2027T"),
-            "the page's closing date cannot be read: '1 Jan 2027T12:00:00Z'",
-            id="not a date",
-        ),
-        pytest.param(OFFER.replace(b"Example", "Exemplé".encode("latin-1")), "can't decode", id="not UTF-8"),
-    ],
-)
-def test_a_page_that_is_not_a_call_fails_its_reading_before_any_request(page: bytes, error: str) -> None:
-    seen: list[httpx2.Request] = []
-    with model(seen=seen) as client, pytest.raises(ValueError, match=error):
-        read(prepare(EITI_CALL, page, EXTRACTIVES), "the key", client, keeping([], seen))
-    assert seen == []

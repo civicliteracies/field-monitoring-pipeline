@@ -31,14 +31,14 @@ uvx pre-commit install --hook-type pre-commit --hook-type pre-push --hook-type c
 ```
 pyproject.toml   # project metadata, runtime deps, dev deps, and every tool's config
 uv.lock          # exact resolved versions — committed, never hand-edited
-config/          # the watch list: the sources Fieldbook reads, each with its route and the kind of item it gives, calls, reports, strategies or funded projects, and the words the EU portal is searched for; the topic list: CLI's topics and their marks; IATI's list of sector codes and their names
+config/          # the watch list: the sources Fieldbook reads, each with its route and the kind of item it gives, calls, reports, strategies, funded projects or events, and the words the EU portal is searched for; the topic list: CLI's topics and their marks; IATI's list of sector codes and their names
 src/field_monitoring_pipeline/   # the package
 tests/           # pytest suite, mirrors src/
 typings/         # type marks written by hand for feedparser and pypdfium2, which ship none
 docs/            # the records: the plan, the decision log, the bug history, the map of every file
 mise.toml        # task runner: setup, check, verify, lint, format, typecheck, test
 .pre-commit-config.yaml   # git hook definitions
-.github/workflows/   # the four runs of the one command, whose first word names the kind: `calls`, every morning, collects, stores and reads funding calls and builds the feed; `reports`, every Monday evening, collects, stores and reads reports; `strategies`, every Tuesday evening, collects, stores and reads strategies; `projects`, every Wednesday evening, collects, stores and reads funded projects from IATI's open files
+.github/workflows/   # the five runs of the one command, whose first word names the kind: `calls`, every morning, collects, stores and reads funding calls and builds the feed; `reports`, every Monday evening, collects, stores and reads reports; `strategies`, every Tuesday evening, collects, stores and reads strategies; `projects`, every Wednesday evening, collects, stores and reads funded projects from IATI's open files; `events`, every Thursday evening, collects, stores and reads events
 ```
 
 Everything lives in one `pyproject.toml`:
@@ -66,7 +66,7 @@ Without mise, the underlying commands are `uv run ruff check . --fix`, `uv run r
 
 ## Running one kind by hand
 
-The command takes the kind, `calls`, `reports`, `strategies` or `projects`, and the folder it writes to. Run it from the root of the checkout, since it reads the watch list and the topic list from `config/` there, and give it a folder outside the checkout, so what it stores stays out of the code:
+The command takes the kind, `calls`, `reports`, `strategies`, `projects` or `events`, and the folder it writes to. Run it from the root of the checkout, since it reads the watch list and the topic list from `config/` there, and give it a folder outside the checkout, so what it stores stays out of the code:
 
 ```sh
 export GEMINI_API_KEY=<the model's key>

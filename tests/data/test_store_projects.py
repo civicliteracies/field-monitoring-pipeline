@@ -5,7 +5,7 @@ import pytest
 from pydantic import ValidationError
 
 from field_monitoring_pipeline.data import iati
-from field_monitoring_pipeline.data.fetch import NO_RECORD, Fetched
+from field_monitoring_pipeline.data.fetch import NO_RECORD, Fetched, code
 from field_monitoring_pipeline.data.models import Description, IatiProject, Organisation, Place, Topic
 from field_monitoring_pipeline.data.record import FENCE, read_card, record_text
 from field_monitoring_pipeline.data.store import (
@@ -15,7 +15,6 @@ from field_monitoring_pipeline.data.store import (
     already,
     carded,
     cards,
-    code,
     item_key,
     saved,
     store,

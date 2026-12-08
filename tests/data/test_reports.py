@@ -4,6 +4,7 @@ import json
 import re
 import zipfile
 from pathlib import Path
+from typing import get_args
 
 import docx
 import openpyxl
@@ -16,9 +17,11 @@ from field_monitoring_pipeline.data.models import Document, Quoted, Report, Repo
 from field_monitoring_pipeline.data.reading import MODEL, Refused, Usable
 from field_monitoring_pipeline.data.reports import (
     ALONE,
+    FACTS,
     HELD,
     HELD_QUOTED,
     INSTRUCTIONS,
+    NAMES,
     QUOTED,
     file_text,
     prepare,
@@ -336,7 +339,7 @@ def test_a_report_a_project_links_takes_its_type_from_iati_s_category_in_place_o
     category: str, kind: ReportType
 ) -> None:
     item = Saved("hivos", LINK, "Final results", LINK, TODAY)
-    linked = Document(line="", url=LINK, category=category, title=None)
+    linked = Document(line="", url=LINK, category=category, format=None, title=None)
     used = prepare(item, Downloaded("pdf", pdf("It reached 1 200 schools."), linked), FOUND).use(
         'fieldbook --type "annual report"'
     )
@@ -346,7 +349,7 @@ def test_a_report_a_project_links_takes_its_type_from_iati_s_category_in_place_o
 
 def test_a_report_a_project_links_under_a_category_of_another_kind_is_refused_naming_it() -> None:
     item = Saved("hivos", LINK, "Country plan", LINK, TODAY)
-    linked = Document(line="", url=LINK, category="B01", title=None)
+    linked = Document(line="", url=LINK, category="B01", format=None, title=None)
     with pytest.raises(ValueError, match="'B01'"):
         prepare(item, Downloaded("pdf", pdf("It reached 1 200 schools."), linked), FOUND).use(
             'fieldbook --type "annual report"'
@@ -372,9 +375,22 @@ def test_the_report_instructions_write_only_flags_the_code_offers_and_their_exam
     text = (Path(reading.__file__).parent / "instructions" / f"{name}.md").read_text(encoding="utf-8")
     assert f"`{reading.BEGIN}`" in text
     assert f"`{reading.END}`" in text
-    # Every flag the instructions write out is one the code offers, and each fact's own "not stated" flag is written.
-    written = set(re.findall(r"`(?:fieldbook )?--([a-z-]+)`", text))
+    # Every flag the text writes, in its prose and in its example line, is one the code offers, and each fact's own
+    # "not stated" flag is written.
+    written = set(re.findall(r"--([a-z][a-z-]*)", text))
     assert ALONE <= written <= offered
+    # The fields table names the facts the code reads, and its list of types is the type's own members.
+    fields = set(re.findall(r"^\| ([a-z-]+) \|", text, re.MULTILINE))
+    assert fields == {*NAMES, "type", *(["title"] if name == HELD else [])}
+    [types] = re.findall(r"\| One of: (.+?) \|", text)
+    assert set(re.findall(r'"([^"]+)"', types)) == set(get_args(ReportType.__value__))
     [example] = [line for line in text.splitlines() if line.startswith("fieldbook ")]
     prepared = prepare(ARK_SAVED, ARK, FOUND) if name == INSTRUCTIONS else prepare_held("Any text.", ())
     assert isinstance(prepared.use(example), Usable)
+
+
+def test_a_report_s_facts_are_one_list_its_reading_and_its_record_share() -> None:
+    # Every named fact is a value with its sentence; the record adds the type and what our code gives.
+    assert set(FACTS) == set(NAMES)
+    ours = {"title", "published", "topics", "link", "identifier", "model", "instructions"}
+    assert set(Report.model_fields) == {*NAMES, "type"} | ours

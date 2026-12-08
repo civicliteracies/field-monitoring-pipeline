@@ -39,28 +39,28 @@ from typing import Any, cast, override
 import docx
 import openpyxl
 import pypdfium2 as pdfium
-from pydantic import TypeAdapter, ValidationError
+from pydantic import TypeAdapter
 
-from field_monitoring_pipeline.data.fetch import Fetched, Form, Posted, posted_day
+from field_monitoring_pipeline.data.fetch import Fetched, Form, Posted, page_words, plain, posted_day, tidy
 from field_monitoring_pipeline.data.iati import report_type
 from field_monitoring_pipeline.data.models import Quoted, Report, ReportType, Topic
 from field_monitoring_pipeline.data.reading import (
     AGAIN,
+    FOUND_IN,
     MODEL,
     Answer,
     Found,
     Prepared,
-    Refused,
     Usable,
+    answered,
     fact_notes,
     flags,
+    found_line,
+    found_title,
     line,
     pair,
-    plain,
     prepare_found,
-    refusals,
     sentence_misses,
-    tidy,
 )
 from field_monitoring_pipeline.data.store import Downloaded, Saved, file_type
 from field_monitoring_pipeline.data.tags import Parts, Subject
@@ -175,7 +175,7 @@ def titled(item: Fetched, page: bytes) -> Fetched:
 def file_text(file: Downloaded) -> str:
     match file.type:
         case "html":
-            return plain(file.content.decode("utf-8"))
+            return page_words(file.content)
         case "pdf":
             return _pdf(file.content)
         case "docx":
@@ -191,11 +191,10 @@ def file_text(file: Downloaded) -> str:
 
 
 INSTRUCTIONS = "reports-v1"
-# The facts the model names, each a value with its sentence, in the record's own order.
-FACTS = ("organisation", "audience", "methodology", "results", "duration", "area")
-QUOTED = frozenset({"type", *FACTS, *(f"{fact}-quote" for fact in FACTS)})
-ALONE = frozenset(f"{fact}-not-stated" for fact in FACTS)
-# How a note names each fact.
+HELD = "reports-held-v1"
+# The text a report's sentences were searched in, named by the instructions that read it, for its notes and its card.
+SEARCHED = {INSTRUCTIONS: "report", HELD: FOUND_IN}
+# How a note names each fact the model names, each a value with its sentence, in the record's own order.
 NAMES = {
     "organisation": "organisation",
     "audience": "who it was for",
@@ -204,6 +203,9 @@ NAMES = {
     "duration": "how long it ran",
     "area": "where",
 }
+FACTS = tuple(NAMES)
+QUOTED = frozenset({"type", *FACTS, *(f"{fact}-quote" for fact in FACTS)})
+ALONE = frozenset(f"{fact}-not-stated" for fact in FACTS)
 
 
 @dataclass(frozen=True)
@@ -259,9 +261,8 @@ def stored_copy(item: Saved, kept: Posted | Downloaded) -> Stored:
 
 
 REPORT_PARTS = Parts(head="title or labels", body="text")
-FOUND_PARTS = Parts(head="title", body="quoted sentences")
 NO_DATE = "published: empty, because this source gives no date"
-FOUND_NO_DATE = "published: empty, because the document it was found in gives no date for it"
+FOUND_NO_DATE = f"published: empty, because the {FOUND_IN} gives no date for it"
 
 
 def _facts(report: Report) -> dict[str, Quoted | None]:
@@ -269,7 +270,7 @@ def _facts(report: Report) -> dict[str, Quoted | None]:
 
 
 def _build(stored: Stored, found: tuple[Topic, ...], reply: str) -> tuple[Report, list[str]]:
-    given = flags(line(reply), alone=ALONE, quoted=QUOTED, plain_words=frozenset())
+    given = flags(line(reply), alone=ALONE, quoted=QUOTED)
     report = Report.model_validate({
         "title": stored.title,
         "type": given.get("type") if stored.type is None else stored.type,
@@ -282,18 +283,16 @@ def _build(stored: Stored, found: tuple[Topic, ...], reply: str) -> tuple[Report
         "instructions": INSTRUCTIONS,
     })
     undated = [NO_DATE] if report.published is None else []
-    return report, fact_notes(NAMES, _facts(report), given, "report") + undated
+    return report, fact_notes(NAMES, _facts(report), given, SEARCHED[INSTRUCTIONS]) + undated
 
 
 def _use(stored: Stored, found: tuple[Topic, ...], reply: str) -> Answer[Report]:
-    try:
+    def use() -> Usable[Report]:
         report, notes = _build(stored, found, reply)
-    except ValidationError as error:
-        return Refused(refusals(error))
-    except ValueError as error:
-        return Refused([str(error)])
-    misses = sentence_misses(_facts(report))
-    return Usable(record=report, notes=notes, misses=misses)
+        misses = sentence_misses(_facts(report))
+        return Usable(record=report, notes=notes, misses=misses)
+
+    return answered(use)
 
 
 def subject(item: Saved, kept: Posted | Downloaded) -> Subject:
@@ -315,7 +314,6 @@ def held_text(item: Saved, kept: Posted | Downloaded) -> str:
     return stored_copy(item, kept).text
 
 
-HELD = "reports-held-v1"
 # A found report's title is the model's, so only a held document's line gives one.
 HELD_QUOTED = QUOTED | {"title"}
 # What one line gives of a report is checked by the record's own types before the topic check, each by its name.
@@ -324,16 +322,14 @@ _FACTS: TypeAdapter[dict[str, Quoted | None]] = TypeAdapter(dict[str, Quoted | N
 
 
 def _found(document: str, order: int, command: str) -> tuple[Found[Report], list[str]]:
-    given = flags(command, alone=ALONE, quoted=HELD_QUOTED, plain_words=frozenset())
-    title = given.get("title")
-    if not isinstance(title, str) or not tidy(title):
-        raise ValueError("--title must give the report's title")
+    given = flags(command, alone=ALONE, quoted=HELD_QUOTED)
+    title = found_title(given, "report")
     kind = _TYPE.validate_python({"type": given.get("type")})["type"]
     facts = _FACTS.validate_python({fact: pair(given, fact, document) for fact in FACTS})
 
     def record(item: Saved, found: tuple[Topic, ...]) -> Report:
         return Report.model_validate({
-            "title": tidy(title),
+            "title": title,
             "type": kind,
             **facts,
             "published": None,
@@ -344,15 +340,7 @@ def _found(document: str, order: int, command: str) -> tuple[Found[Report], list
             "instructions": HELD,
         })
 
-    quoted = " ".join(box.quote for box in facts.values() if box is not None)
-    item = Found(
-        order=order,
-        # A found report is checked on its line's title, and on the sentences its line quotes as its body.
-        subject=Subject(title=tidy(title), other_titles=(), body=quoted, parts=FOUND_PARTS),
-        record=record,
-        notes=[*fact_notes(NAMES, facts, given, "document it was found in"), FOUND_NO_DATE],
-    )
-    return item, sentence_misses(facts)
+    return found_line(order, title, facts, record, [*fact_notes(NAMES, facts, given, SEARCHED[HELD]), FOUND_NO_DATE])
 
 
 def prepare_held(text: str, earlier: tuple[str, ...]) -> Prepared[list[Found[Report]]]:

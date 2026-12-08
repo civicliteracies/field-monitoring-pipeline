@@ -100,6 +100,25 @@ def test_a_project_s_results_and_evaluations_are_its_reports_each_once() -> None
     ]
 
 
+def test_a_link_the_record_declares_a_picture_is_not_a_report() -> None:
+    # IREX's record lists its logo among a project's results, and declares it a picture (29 November 2026). The
+    # project's record keeps the link as IATI gives it; only the reports leave it out. A link that declares no
+    # format, as four of Hivos's reports do, is still a report.
+    picture = "https://aidstream.s3.us-west-2.amazonaws.com/documents/Es-logo-20180425010437.png"
+    logo = (
+        f'<document-link url="{picture}" '
+        'format="image/png"><title><narrative xml:lang="en">Esma\'ni Logo</narrative></title>'
+        '<category code="A08"/></document-link>'
+    )
+    undeclared = '<document-link url="https://example.org/r.pdf"><category code="A08"/></document-link>'
+    record = iati.activity(project("x", more=logo + undeclared))
+    assert [(each.url, each.format) for each in record.documents] == [
+        (picture, "image/png"),
+        ("https://example.org/r.pdf", None),
+    ]
+    assert [each.url for each in iati.reports(record)] == ["https://example.org/r.pdf"]
+
+
 @pytest.mark.parametrize(
     ("narratives", "text"),
     [

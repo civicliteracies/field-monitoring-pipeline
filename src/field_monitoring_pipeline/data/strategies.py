@@ -16,48 +16,38 @@ title, its type and its facts, each sentence searched for in that document; a st
 on its line's title and the sentences its line quotes. Its notes speak of the document it was found in.
 """
 
-from pydantic import TypeAdapter, ValidationError
+from pydantic import TypeAdapter
 
 from field_monitoring_pipeline.data.fetch import Posted
 from field_monitoring_pipeline.data.models import Period, Quoted, Strategy, StrategyType, Topic
 from field_monitoring_pipeline.data.reading import (
     AGAIN,
+    FOUND_IN,
     MARKED_NOT_STATED,
     MODEL,
     NOT_MENTIONED,
     Answer,
     Found,
     Prepared,
-    Refused,
     Usable,
+    answered,
     fact_notes,
     flags,
     found,
+    found_line,
+    found_title,
     line,
     pair,
     prepare_found,
-    refusals,
     sentence_misses,
-    tidy,
 )
-from field_monitoring_pipeline.data.reports import FOUND_PARTS, Stored, stored_copy
+from field_monitoring_pipeline.data.reports import Stored, stored_copy
 from field_monitoring_pipeline.data.store import Downloaded, Saved
-from field_monitoring_pipeline.data.tags import Subject
 
 INSTRUCTIONS = "strategies-v1"
-# The facts the model names as a value with its sentence, in the record's own order.
-FACTS = ("organisation", "aims", "work", "area", "audience", "approach", "partners", "changes")
 # The period is two years with one sentence, so it has flags of its own.
 PERIOD = "period"
 YEARS = ("start", "end")
-QUOTED = frozenset({
-    "type",
-    *FACTS,
-    *(f"{fact}-quote" for fact in FACTS),
-    *(f"{PERIOD}-{year}" for year in YEARS),
-    f"{PERIOD}-quote",
-})
-ALONE = frozenset(f"{name}-not-stated" for name in (*FACTS, PERIOD, *(f"{PERIOD}-{year}" for year in YEARS)))
 # How a note names each fact, in the record's own order.
 NAMES = {
     "organisation": "organisation",
@@ -70,6 +60,16 @@ NAMES = {
     "partners": "with whom",
     "changes": "what changed since the last one",
 }
+# The facts the model names as a value with its sentence: every fact but the period.
+FACTS = tuple(name for name in NAMES if name != PERIOD)
+QUOTED = frozenset({
+    "type",
+    *FACTS,
+    *(f"{fact}-quote" for fact in FACTS),
+    *(f"{PERIOD}-{year}" for year in YEARS),
+    f"{PERIOD}-quote",
+})
+ALONE = frozenset(f"{name}-not-stated" for name in (*FACTS, PERIOD, *(f"{PERIOD}-{year}" for year in YEARS)))
 
 
 def _period(given: dict[str, object], words: str) -> dict[str, object] | None:
@@ -107,7 +107,7 @@ def _facts(strategy: Strategy) -> dict[str, Quoted | Period | None]:
 
 
 def _build(stored: Stored, topics: tuple[Topic, ...], reply: str) -> tuple[Strategy, list[str]]:
-    given = flags(line(reply), alone=ALONE, quoted=QUOTED, plain_words=frozenset())
+    given = flags(line(reply), alone=ALONE, quoted=QUOTED)
     strategy = Strategy.model_validate({
         "title": stored.title,
         **_given(given, stored.words),
@@ -121,13 +121,11 @@ def _build(stored: Stored, topics: tuple[Topic, ...], reply: str) -> tuple[Strat
 
 
 def _use(stored: Stored, topics: tuple[Topic, ...], reply: str) -> Answer[Strategy]:
-    try:
+    def use() -> Usable[Strategy]:
         strategy, notes = _build(stored, topics, reply)
-    except ValidationError as error:
-        return Refused(refusals(error))
-    except ValueError as error:
-        return Refused([str(error)])
-    return Usable(record=strategy, notes=notes, misses=sentence_misses(_facts(strategy)))
+        return Usable(record=strategy, notes=notes, misses=sentence_misses(_facts(strategy)))
+
+    return answered(use)
 
 
 def prepare(item: Saved, kept: Posted | Downloaded, topics: tuple[Topic, ...]) -> Prepared[Strategy]:
@@ -148,10 +146,8 @@ _QUOTED: TypeAdapter[dict[str, Quoted | None]] = TypeAdapter(dict[str, Quoted | 
 
 
 def _found(document: str, order: int, command: str) -> tuple[Found[Strategy], list[str]]:
-    given = flags(command, alone=ALONE, quoted=HELD_QUOTED, plain_words=frozenset())
-    title = given.get("title")
-    if not isinstance(title, str) or not tidy(title):
-        raise ValueError("--title must give the strategy's title")
+    given = flags(command, alone=ALONE, quoted=HELD_QUOTED)
+    title = found_title(given, "strategy")
     gave = _given(given, document)
     kind = _TYPE.validate_python({"type": gave["type"]})["type"]
     period = _PERIOD.validate_python({PERIOD: gave[PERIOD]})[PERIOD]
@@ -160,7 +156,7 @@ def _found(document: str, order: int, command: str) -> tuple[Found[Strategy], li
 
     def record(item: Saved, topics: tuple[Topic, ...]) -> Strategy:
         return Strategy.model_validate({
-            "title": tidy(title),
+            "title": title,
             "type": kind,
             **facts,
             "topics": topics,
@@ -170,15 +166,8 @@ def _found(document: str, order: int, command: str) -> tuple[Found[Strategy], li
             "instructions": HELD,
         })
 
-    sentences = " ".join(box.quote for name in NAMES if (box := facts[name]) is not None)
-    item = Found(
-        order=order,
-        # A found strategy is checked on its line's title, and on the sentences its line quotes as its body.
-        subject=Subject(title=tidy(title), other_titles=(), body=sentences, parts=FOUND_PARTS),
-        record=record,
-        notes=[*fact_notes(NAMES, facts, given, "document it was found in"), *_year_notes(period, given)],
-    )
-    return item, sentence_misses({name: facts[name] for name in NAMES})
+    notes = [*fact_notes(NAMES, facts, given, FOUND_IN), *_year_notes(period, given)]
+    return found_line(order, title, {name: facts[name] for name in NAMES}, record, notes)
 
 
 def prepare_held(text: str, earlier: tuple[str, ...]) -> Prepared[list[Found[Strategy]]]:

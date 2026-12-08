@@ -1,4 +1,4 @@
-"""Fetch the calls, reports or strategies of a source on the watch list, by the source's route.
+"""Fetch the calls, reports, strategies or events of a source on the watch list, by the source's route.
 
 The EU route asks the EU Funding and Tenders Portal's public search service, in English, for the grant
 topics that match each of the source's search words, reading every page. Each call is kept once, by its
@@ -9,21 +9,26 @@ heading gives, and no record. A list page that holds no such list or two of them
 both calls and its empty mark or neither, or a call without exactly one title and a link under
 /call-for-proposals/, fails the source. A call's web page can be fetched as the site serves it.
 
-The four report routes serve reports and strategies alike, and keep each item once, by its address. The WordPress
-route asks every page of the site's posts with their labels, and the feed route reads every entry; both leave out
-an item dated before the source's start, and keep each item's record as received, marked by its form. A reply that
-is not a feed, or an entry with no date or no link, fails the source; an entry with no title has none until
-its file gives one. The list page route keeps each link on the same site exactly one level below the
-source's path, titled by its words where it first appears, or by its file when it has none, and fails the
-source when it finds none, or when the page holds a link that cannot be read. The single links route asks
-nothing: each link is one item, with the title written for it on the watch list, or none until its file
-gives one. A file listed by its address is read where its site forwards that address; every other page
-is read at the address its source gave, and a forward fails it. A page or file larger than 100 MiB, the largest
-file GitHub keeps, is refused naming its size. A download fails when its request fails, its address cannot be
-asked or cannot be written, or its file is too large to keep.
+The four report routes serve reports and strategies alike, and the list page route events too, and keep
+each item once, by its address. The WordPress route asks every page of the site's posts with their labels,
+and the feed route reads every entry; both leave out an item dated before the source's start, and keep
+each item's record as received, marked by its form. A reply that is not a feed, or an entry with no date or
+no link, fails the source; an entry with no title has none until its file gives one. The list page route
+keeps each link on the same site exactly one level below the source's path, titled by its link's own title,
+else by the words of the link's first heading, else by its words, at the first appearance that gives one,
+or by its file when none does, and fails the source when it finds none, or when the page holds a link that
+cannot be read. The single links route asks nothing: each link is one item, with the title written for it
+on the watch list, or none until its file gives one. The one-event route fetches a page that shows one event
+at a time, every run, and gives it as one item named by its address and a code of its visible words, with
+the event's name written for it on the watch list, and the page itself, so the page is not fetched again. A
+file listed by its address is read where its site forwards that address; every other page is read at the
+address its source gave, and a forward fails it. A page or file larger than 100 MiB, the largest file GitHub
+keeps, is refused naming its size. A download fails when its request fails, its address cannot be asked or
+cannot be written, or its file is too large to keep.
 """
 
 import datetime as dt
+import hashlib
 import html
 import json
 import time
@@ -34,7 +39,16 @@ from typing import Any, Literal, cast, override
 import feedparser
 import httpx2
 
-from field_monitoring_pipeline.data.settings import EitiPage, EuSearch, Feed, Links, ListPage, Route, WordpressPosts
+from field_monitoring_pipeline.data.settings import (
+    EitiPage,
+    EuSearch,
+    EventPage,
+    Feed,
+    Links,
+    ListPage,
+    Route,
+    WordpressPosts,
+)
 
 type JSON = dict[str, JSON] | list[JSON] | str | int | float | bool | None
 
@@ -54,6 +68,10 @@ CARD = "c-card"
 HEADING = "c-card__heading"
 # The path that the link of each current call starts with: the address of EITI's call pages.
 OFFERS = "/call-for-proposals/"
+# A space only where a block begins or ends, so a link or a bold word inside a sentence leaves no space before its stop.
+BLOCKS = frozenset({"p", "div", "h4", "li", "ul", "ol", "br"})
+# The contents of these tags are not text a reader sees.
+HIDDEN = frozenset({"script", "style"})
 # Tags that have no closing tag, so they never count in the depth of the list.
 VOID = frozenset({"area", "base", "br", "col", "embed", "hr", "img", "input", "link", "meta", "source", "track", "wbr"})
 
@@ -85,6 +103,57 @@ class Fetched:
     # None when the source gives no title: only the item's file can give one, once it is downloaded.
     title: str | None
     record: JSON | Posted | NoRecord
+    # The page, when its route fetched it to name the item, so it is fetched once.
+    page: bytes | None = None
+
+
+def code(text: str) -> str:
+    return hashlib.sha256(text.encode("utf-8")).hexdigest()
+
+
+class Words(HTMLParser):
+    def __init__(self) -> None:
+        super().__init__()
+        self.pieces: list[str] = []
+        self.hidden = False
+
+    @override
+    def handle_starttag(self, tag: str, attrs: list[tuple[str, str | None]]) -> None:
+        self.hidden = self.hidden or tag in HIDDEN
+        if tag in BLOCKS:
+            self.pieces.append(" ")
+
+    @override
+    def handle_endtag(self, tag: str) -> None:
+        self.hidden = self.hidden and tag not in HIDDEN
+        if tag in BLOCKS:
+            self.pieces.append(" ")
+
+    @override
+    def handle_data(self, data: str) -> None:
+        if not self.hidden:
+            self.pieces.append(data)
+
+
+def tidy(words: str) -> str:
+    return " ".join(words.split())
+
+
+def read_words(parser: Words, markup: str) -> str:
+    # The visible words of a piece of markup, as the parser given reads them; a parser that collects more as it
+    # reads, such as a page's dates, holds that once this returns.
+    parser.feed(markup)
+    parser.close()
+    return tidy("".join(parser.pieces))
+
+
+def plain(markup: str) -> str:
+    return read_words(Words(), markup)
+
+
+def page_words(page: bytes) -> str:
+    # A web page's visible words, from its bytes: the words that name a one-event page and the words it is read by.
+    return plain(page.decode("utf-8"))
 
 
 def on_or_after(date: dt.date, day: dt.date) -> bool:
@@ -255,28 +324,40 @@ def posted_day(posted: Posted) -> dt.date:
             return dt.date.fromisoformat(when[:10])
 
 
+_HEADINGS = frozenset({"h1", "h2", "h3", "h4", "h5", "h6"})
+
+
 class _Anchors(HTMLParser):
-    # Each link on a page, with the words inside it.
+    # Each link on a page, with its title, when it has one, the words inside it and the words of its first heading.
     def __init__(self) -> None:
         super().__init__()
-        self.links: list[tuple[str, list[str]]] = []
+        self.links: list[tuple[str, str, list[str], list[str]]] = []
         self.open = False
+        # Within the open link: no heading yet, inside its first heading, or past it.
+        self.heading: Literal["before", "inside", "after"] = "before"
 
     @override
     def handle_starttag(self, tag: str, attrs: list[tuple[str, str | None]]) -> None:
         if tag == "a":
-            self.links.append((dict(attrs).get("href") or "", []))
-            self.open = True
+            found = dict(attrs)
+            self.links.append((found.get("href") or "", found.get("title") or "", [], []))
+            self.open, self.heading = True, "before"
+        elif self.open and tag in _HEADINGS and self.heading == "before":
+            self.heading = "inside"
 
     @override
     def handle_endtag(self, tag: str) -> None:
         if tag == "a":
             self.open = False
+        elif self.open and tag in _HEADINGS and self.heading == "inside":
+            self.heading = "after"
 
     @override
     def handle_data(self, data: str) -> None:
         if self.open:
-            self.links[-1][1].append(data)
+            self.links[-1][2].append(data)
+            if self.heading == "inside":
+                self.links[-1][3].append(data)
 
 
 def search_page(source: ListPage, client: httpx2.Client) -> list[Fetched]:
@@ -285,17 +366,30 @@ def search_page(source: ListPage, client: httpx2.Client) -> list[Fetched]:
     anchors.close()
     site = httpx2.URL(source.url)
     found: dict[str, Fetched] = {}
-    for href, words in anchors.links:
+    for href, named, words, heading in anchors.links:
         address = site.join(href).copy_with(fragment=None)
         rest = address.path.removeprefix(source.path)
-        # An item is one level below the path, on the same site; a link that appears twice keeps its first
-        # appearance, and one with no words there has no title, so its file gives it.
+        # An item is one level below the path, on the same site. Its title is its link's own title, else the words of
+        # the link's first heading, which leaves out a copy of the name in another language a site keeps beside it,
+        # else the link's words: the first appearance that gives one, since a list may link an item by its picture
+        # first. A link with none has no title, so its file gives it.
         if address.host == site.host and rest != address.path and rest.strip("/") and "/" not in rest.strip("/"):
             link = str(address)
-            found.setdefault(link, Fetched(link, link, " ".join("".join(words).split()) or None, NO_RECORD))
+            title = tidy(named) or tidy("".join(heading)) or tidy("".join(words)) or None
+            if link not in found or found[link].title is None:
+                found[link] = Fetched(link, link, title, NO_RECORD)
     if not found:
         raise ValueError(f"the page holds no link under {source.path}")
     return list(found.values())
+
+
+def one_event(source: EventPage, client: httpx2.Client) -> Fetched:
+    # The page keeps one address for every edition, so it is fetched every run and named by its address and the
+    # code of its words: an unchanged page is skipped as saved, and a changed one is a new item. Its words, not its
+    # bytes, since a page can change its bytes on every request and keep its words.
+    page = kept_size(client.get(source.url).raise_for_status().content)
+    words = page_words(page)
+    return Fetched(f"{source.url}#{code(words)}", source.url, source.title, NO_RECORD, page)
 
 
 def fetch(source: Route, client: httpx2.Client, today: dt.date) -> list[Fetched]:
@@ -310,6 +404,8 @@ def fetch(source: Route, client: httpx2.Client, today: dt.date) -> list[Fetched]
             return search_feed(source, client)
         case ListPage():
             return search_page(source, client)
+        case EventPage():
+            return [one_event(source, client)]
         case Links():
             # A link listed twice is one item, with the title of its first appearance.
             found: dict[str, Fetched] = {}
@@ -337,6 +433,8 @@ def kept_size(content: bytes) -> bytes:
     return content
 
 
-def fetch_page(source: Route, link: str, client: httpx2.Client) -> bytes:
+def fetch_page(source: Route, item: Fetched, client: httpx2.Client) -> bytes:
+    if item.page is not None:
+        return item.page
     listed = isinstance(source, Links)
-    return kept_size(client.get(link, follow_redirects=listed).raise_for_status().content)
+    return kept_size(client.get(item.link, follow_redirects=listed).raise_for_status().content)

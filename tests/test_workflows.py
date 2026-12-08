@@ -60,3 +60,20 @@ def test_the_projects_workflow_differs_from_the_strategies_one_only_in_the_five_
             'git diff --staged --quiet || git commit -m "chore(data): store the projects run of $(date -u +%Y-%m-%d)"',
         ),
     ]
+
+
+def test_the_events_workflow_differs_from_the_projects_one_only_in_the_five_lines_that_name_its_run() -> None:
+    projects, events = steps("projects.yml"), steps("events.yml")
+    assert [pair for pair in zip(projects, events, strict=True) if pair[0] != pair[1]] == [
+        ("name: Weekly projects run", "name: Weekly events run"),
+        ('- cron: "17 20 * * 3"', '- cron: "17 20 * * 4"'),
+        ("projects:", "events:"),
+        (
+            "run: uv run --locked --no-dev python -m field_monitoring_pipeline.calls projects .archive/data",
+            "run: uv run --locked --no-dev python -m field_monitoring_pipeline.calls events .archive/data",
+        ),
+        (
+            'git diff --staged --quiet || git commit -m "chore(data): store the projects run of $(date -u +%Y-%m-%d)"',
+            'git diff --staged --quiet || git commit -m "chore(data): store the events run of $(date -u +%Y-%m-%d)"',
+        ),
+    ]

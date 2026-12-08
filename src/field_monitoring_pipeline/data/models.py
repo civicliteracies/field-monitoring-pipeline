@@ -1,4 +1,5 @@
-"""Define the typed shapes the run passes from step to step: a funding call, a report, a strategy and a funded project.
+"""Define the typed shapes the run passes from step to step: a funding call, a report, a strategy, a funded project and
+an event.
 
 A call has a title, a type, a funder, an opening date, a deadline, a budget, a summary, who can
 apply, where, its topics, and a link, and it names the call's identifier, as the source gives it or
@@ -26,17 +27,23 @@ sentence beside the value. The period it covers is a first and a last year with 
 is a whole number of four digits. Each is empty when the strategy does not give it. A strategy holds the
 same rules as a call.
 
-A funded project is one of two records. A project from IATI holds what its record gives as fields: its
-title and its status as they are, then each other fact with the field written out as one plain line beside
-it: each description with its type, its planned and actual start and end, each place, each sector, each
-organisation once with every role it holds, each commitment with its kind, value, date and currency, each
-budget when it gives no outgoing commitment, and each document it links with its category; then its grade,
-its topics, its link and its identifier. A project found in a document already held holds what the model found
-there, each with its sentence and its mark: the organisations, the places, the amount, and the start and end dates;
-then its topics, its link, its identifier, and the model and the instructions that read it. Only a
-project from IATI has a grade. A name or a description's text is never empty, the word "None" or the
-words "not stated"; a fact the source does not give has no value. A project holds the same rules as a
+A funded project is one of two records. A project from IATI holds what its record gives as fields: its title
+and its status as they are, then each other fact with the field written out as one plain line beside it: each
+description with its type, its planned and actual start and end, each place, each sector, each organisation
+once with every role it holds, each commitment with its kind, value, date and currency, each budget when it
+gives no outgoing commitment, and each document it links with its category and the format it declares; then
+its grade, its topics, its link and its identifier. A project found in a document already held holds what the
+model found there, each with its sentence and its mark: the organisations, the places, the amount, and the
+start and end dates; then its topics, its link, its identifier, and the model and the instructions that read
+it. Only a project from IATI has a grade. A name or a description's text is never empty, the word "None" or
+the words "not stated"; a fact the source does not give has no value. A project holds the same rules as a
 call.
+
+An event has a title, a type and its start date, and may say how it is held: online, in person or mixed. Its
+end date, its place, its organiser, the deadline to register, the deadline to propose a session and its
+summary each carry a sentence beside the value, and each is empty when its page does not give it. It has its
+topics and a link, and it names its identifier and the model and the instructions that read it. An event
+holds the same rules as a call.
 """
 
 import datetime as dt
@@ -46,16 +53,16 @@ from typing import Annotated, Literal
 from pydantic import AfterValidator, BaseModel, ConfigDict, Field
 
 type CallType = Literal[
-    "grant", "tender", "rfp", "eoi", "framework", "fellowship", "prize", "training", "post", "other"
+    "grant", "tender", "rfp", "eoi", "framework", "fellowship", "prize", "training", "post", "call for papers", "other"
 ]
 # The feed gives a card's marks in this order.
 type Mark = Literal["primary", "secondary"]
 # The kinds of item the run collects: the command's word, its folder's name, and a source's kind on the watch list.
-type Kind = Literal["calls", "reports", "strategies", "projects"]
+type Kind = Literal["calls", "reports", "strategies", "projects", "events"]
 # The kinds whose documents a later kind's run reads once more.
 type Held = Literal["calls", "reports", "strategies"]
 # The kinds whose items are stored as a downloaded page or file: every kind but funded projects.
-type Paged = Literal["calls", "reports", "strategies"]
+type Paged = Literal["calls", "reports", "strategies", "events"]
 # What a reading's text and a card say for a fact the source does not give.
 NOT_STATED = "not stated"
 
@@ -244,6 +251,7 @@ class Budget(_Fact):
 class Document(_Fact):
     url: str
     category: str
+    format: str | None
     title: Stated | None
 
 
@@ -290,3 +298,28 @@ class FoundProject(BaseModel):
 
 
 type Project = IatiProject | FoundProject
+
+
+type EventType = Literal["conference", "workshop or training", "webinar or talk", "hackathon"]
+# How an event is held.
+type Attendance = Literal["online", "in person", "mixed"]
+
+
+class Event(BaseModel):
+    model_config = ConfigDict(extra="forbid", frozen=True)
+
+    title: str
+    type: EventType
+    attendance: Attendance | None
+    start: Opening
+    end: Opening | None
+    place: Quoted | None
+    organiser: Quoted | None
+    registration: Opening | None
+    proposal: Opening | None
+    summary: Quoted | None
+    topics: Annotated[tuple[Topic, ...], Field(min_length=1)]
+    link: str
+    identifier: str
+    model: str
+    instructions: str

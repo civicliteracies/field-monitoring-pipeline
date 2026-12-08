@@ -5,7 +5,7 @@ from typing import Any
 import pytest
 from pydantic import BaseModel, ValidationError
 
-from field_monitoring_pipeline.data.settings import EuSearch, TopicEntry, TopicList, WatchList
+from field_monitoring_pipeline.data.settings import EuSearch, EventPage, TopicEntry, TopicList, WatchList
 
 ENTRY: dict[str, Any] = {"mark": "primary", "words": ["AI"]}
 # Every list the topic list holds, each empty, taken from the record itself.
@@ -136,3 +136,15 @@ def test_the_watch_list_keeps_its_order_and_a_source_written_twice_is_refused() 
     assert watch.source["second"] == EuSearch.model_validate(SOURCE)
     with pytest.raises(tomllib.TOMLDecodeError, match="eu-funding-tenders"):
         tomllib.loads(WATCH + WATCH)
+
+
+EVENT_PAGE: dict[str, Any] = {"name": "Summit page", "url": "https://example.org/summit/", "how": "event-page"}
+
+
+def test_an_event_page_entry_is_an_events_source_and_needs_the_event_s_name() -> None:
+    # The page's own title is the site's, so the watch list names the event.
+    [source] = WatchList.model_validate({"source": {"summit": EVENT_PAGE | {"title": "Summit"}}}).source.values()
+    assert isinstance(source, EventPage)
+    assert (source.kind, source.title) == ("events", "Summit")
+    with pytest.raises(ValidationError, match="title"):
+        WatchList.model_validate({"source": {"summit": EVENT_PAGE}})

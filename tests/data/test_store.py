@@ -7,20 +7,20 @@ from typing import get_args
 
 import pytest
 
-from field_monitoring_pipeline.data.fetch import JSON, NO_RECORD, Fetched, Posted
+from field_monitoring_pipeline.data.fetch import JSON, NO_RECORD, Fetched, Posted, code
 from field_monitoring_pipeline.data.models import Kind, Paged, Quoted, Report, Topic
 from field_monitoring_pipeline.data.record import read_card, record_block
 from field_monitoring_pipeline.data.store import (
     COLUMNS,
     Downloaded,
     FileType,
+    Finished,
     Layout,
     Saved,
     card_day,
     card_name,
     carded,
     cards,
-    code,
     item_key,
     layout,
     saved,
@@ -47,7 +47,7 @@ SAVED = Saved(SOURCE, IDENTIFIER, "Tourism “for all”", CALL.link, dt.date(20
 OTHER_SAVED = Saved(SOURCE, OTHER.identifier, "Two", OTHER.link, dt.date(2026, 9, 28))
 
 
-def test_code_is_the_sha256_of_the_identifier() -> None:
+def test_code_is_the_sha256_of_the_text_it_is_given() -> None:
     assert code(IDENTIFIER) == "b710c74df0c35d264045756f5cb89193914419912ed41939c80b9a8fb155d25f"
     assert code("é") == "4a99557e4033c3539de2eb65472017cad5f9557f7a0625a09f1c3f6e2ba69c4c"
     name = code(OTHER.identifier)
@@ -99,20 +99,47 @@ def test_saved_holds_each_stored_call_with_the_day_it_was_saved(tmp_path: Path) 
 def test_each_kind_has_its_saved_word_the_kinds_its_run_reads_once_more_and_what_a_read_item_leaves() -> None:
     held = ("calls", "reports", "strategies")
     assert {kind: layout(kind) for kind in get_args(Kind.__value__)} == {
-        "calls": Layout("saved", ("calls",), (), "card written", "cards written", by_source=False),
-        "reports": Layout("report saved", ("reports",), ("calls",), "card written", "cards written", by_source=False),
+        "calls": Layout("saved", ("calls",), (), "card written", "cards written", "call", by_source=False),
+        "reports": Layout(
+            "report saved", ("reports",), ("calls",), "card written", "cards written", "report", by_source=False
+        ),
         "strategies": Layout(
             "strategy saved",
             ("strategies",),
             ("calls", "reports"),
             "record written",
             "records written",
+            "strategy",
             by_source=False,
         ),
         "projects": Layout(
-            "project saved", ("projects", "reports"), held, "record written", "records written", by_source=True
+            "project saved",
+            ("projects", "reports"),
+            held,
+            "record written",
+            "records written",
+            "project",
+            by_source=True,
+            ends=("no date stated",),
+        ),
+        "events": Layout(
+            "event saved",
+            ("events",),
+            held,
+            "card written",
+            "cards written",
+            "event",
+            by_source=False,
+            ends=("ended", "no date stated", "edition already carded"),
         ),
     }
+
+
+def test_every_word_a_reading_ends_with_and_no_file_is_counted_on_a_printed_line() -> None:
+    # A kind's printed line counts its own ends; "set aside" has its count on every line, and "edition carded" counts
+    # as a card written.
+    printed = {word for kind in get_args(Kind.__value__) for word in layout(kind).ends}
+    assert set(get_args(Finished.__value__)) == printed | {"set aside", "edition carded"}
 
 
 def packed(*names: str) -> bytes:
@@ -146,7 +173,9 @@ def test_a_report_s_download_is_named_by_the_kind_its_first_bytes_show(
     )
 
 
-@pytest.mark.parametrize(("kind", "word"), [("reports", "report saved"), ("strategies", "strategy saved")])
+@pytest.mark.parametrize(
+    ("kind", "word"), [("reports", "report saved"), ("strategies", "strategy saved"), ("events", "event saved")]
+)
 def test_a_saved_item_is_never_one_of_another_kind_and_its_file_is_in_its_own_folder(
     tmp_path: Path, kind: Paged, word: str
 ) -> None:

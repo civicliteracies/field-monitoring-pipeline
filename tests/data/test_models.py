@@ -4,6 +4,7 @@ from typing import Any
 import pytest
 from pydantic import BaseModel, ValidationError
 
+from field_monitoring_pipeline.data import extract
 from field_monitoring_pipeline.data.models import (
     Activity,
     Budget,
@@ -42,7 +43,7 @@ CALL: dict[str, Any] = {
     "link": LINK,
     "identifier": "CIVIC-DATA-2031-01",
     "model": "gemini-3.5-flash-lite",
-    "instructions": "v3",
+    "instructions": extract.INSTRUCTIONS,
 }
 OPENING: dict[str, Any] = {"date": "2019-03-01", "quote": "Opening for submission: 1 March 2019.", "found": True}
 TOPIC: dict[str, Any] = {"name": "AI-and-civic", "mark": "primary"}
@@ -93,7 +94,7 @@ PROJECT_PARTS: list[tuple[type[BaseModel], dict[str, Any]]] = [
         Budget,
         {"line": "budget", "kind": None, "status": None, "value": "5", "currency": "EUR", "start": None, "end": None},
     ),
-    (Document, {"line": "document-link", "url": LINK, "category": "A08", "title": None}),
+    (Document, {"line": "document-link", "url": LINK, "category": "A08", "format": None, "title": None}),
 ]
 EMPTY = ("descriptions", "places", "sectors", "organisations", "commitments", "budgets", "documents")
 ACTIVITY: dict[str, Any] = {

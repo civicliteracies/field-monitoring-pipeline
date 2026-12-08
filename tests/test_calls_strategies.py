@@ -43,6 +43,7 @@ from tests.samples import (
     kept,
     log,
     model_answer,
+    opens_with,
     pdf,
     rows,
 )
@@ -102,7 +103,7 @@ def answer(content: str) -> str:
     # The model's scripted answer, by the instructions the request opens with and the text it holds.
     if content.startswith("You read one strategy"):
         return OWN if PRESS in content else BARE
-    assert content.startswith("You read one document")
+    assert opens_with(content, strategies.HELD)
     if "The trust announced a plan." in content:
         return FOUND
     # The held report names no strategy; any other text is one no test scripted.
@@ -166,9 +167,9 @@ def test_a_strategies_run_reads_its_own_strategies_and_each_held_call_and_report
     assert fetched == [TRUST, FRAMEWORK]
     assert rows(data, FIRST_ROW) == [
         (TRUST, "strategy saved", ""),
-        ("", "successful", "1 strategies, 1 new, 0 failed"),
+        ("", "successful", "1 strategy, 1 new, 0 failed"),
         (FRAMEWORK, "strategy saved", ""),
-        ("", "successful", "1 strategies, 1 new, 0 failed"),
+        ("", "successful", "1 strategy, 1 new, 0 failed"),
         (FRAMEWORK, "first answer", BARE),
         (FRAMEWORK, "record written", empty("organisation", "period", "what it aims to achieve", WORK, *LAST)),
         (TRUST, "first answer", OWN),
@@ -182,10 +183,10 @@ def test_a_strategies_run_reads_its_own_strategies_and_each_held_call_and_report
     ]
     assert len(asked) == 4
     assert capsys.readouterr().out == (
-        "Example Trust strategy: 1 strategies, 1 new, 0 failed\n"
-        "Example framework: 1 strategies, 1 new, 0 failed\n"
+        "Example Trust strategy: 1 strategy, 1 new, 0 failed\n"
+        "Example framework: 1 strategy, 1 new, 0 failed\n"
         "Read: 2 strategies, 2 records written, 0 set aside, 0 failed\n"
-        "Held documents: 2 read, 1 records written, 0 failed\n"
+        "Held documents: 2 read, 1 record written, 0 failed\n"
     )
     read = [read_card("strategies", text) for _, text in cards(data, "strategies")]
     # Each file the run wrote is its strategy's record and nothing below it.
@@ -210,8 +211,8 @@ def test_a_strategies_run_reads_its_own_strategies_and_each_held_call_and_report
     with service(asked, fetched) as client:
         assert run("strategies", data, *lists, client, FETCHED, KEY) == 0
     assert rows(data, before) == [
-        ("", "nothing new", "1 strategies, 0 new, 0 failed"),
-        ("", "nothing new", "1 strategies, 0 new, 0 failed"),
+        ("", "nothing new", "1 strategy, 0 new, 0 failed"),
+        ("", "nothing new", "1 strategy, 0 new, 0 failed"),
     ]
     assert (len(asked), fetched) == (4, [])
     assert kept(data) == held

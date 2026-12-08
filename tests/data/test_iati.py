@@ -46,7 +46,7 @@ def kept(answers: dict[str, httpx2.Response], funder: IatiFunder = FUNDER, day: 
         return iati.projects(funder, iati.listed(client), PHRASES, client, day)
 
 
-def ended(kind: str, day: str) -> str:
+def dated(kind: str, day: str) -> str:
     return f'<activity-date type="{kind}" iso-date="{day}"/>'
 
 
@@ -65,22 +65,22 @@ def test_a_project_is_taken_by_its_funder_its_status_its_end_and_a_phrase_or_a_c
         project("cancelled", status="5", title="An open data portal"),
         project("finalising", status="3", title="An open data portal"),
         # The end is 24 months before the day at the earliest, whatever the status: the actual end, else the planned.
-        project("closed-on-the-border", status="4", title="Open data", more=ended("4", "2024-11-29")),
-        project("closed-before-it", status="4", title="Open data", more=ended("4", "2024-11-28")),
-        project("running-ended-before-it", title="Open data", more=ended("4", "2024-11-28")),
-        project("closed-planned", status="4", title="Open data", more=ended("3", "2025-01-01")),
-        project("closed-empty-actual", status="4", title="Open data", more=ended("4", "") + ended("3", "2025-01-01")),
+        project("closed-on-the-border", status="4", title="Open data", more=dated("4", "2024-11-29")),
+        project("closed-before-it", status="4", title="Open data", more=dated("4", "2024-11-28")),
+        project("running-ended-before-it", title="Open data", more=dated("4", "2024-11-28")),
+        project("closed-planned", status="4", title="Open data", more=dated("3", "2025-01-01")),
+        project("closed-empty-actual", status="4", title="Open data", more=dated("4", "") + dated("3", "2025-01-01")),
         project(
             "closed-actual-first",
             status="4",
             title="Open data",
-            more=ended("3", "2026-01-01") + ended("4", "2024-01-01"),
+            more=dated("3", "2026-01-01") + dated("4", "2024-01-01"),
         ),
-        # A project with no end is taken unless it is closed.
+        # A project with no end is taken, closed or not: the run places it by its start.
         project("running-no-end", title="Open data"),
         project("closed-no-end", status="4", title="Open data"),
         # An end that cannot be read keeps the project: its record's reading fails it.
-        project("closed-end-unreadable", status="4", title="Open data", more=ended("4", "29-11-2025")),
+        project("closed-end-unreadable", status="4", title="Open data", more=dated("4", "29-11-2025")),
     )
     found = kept({iati.FILES: listing(("pub-a", "pub", address("pub-a"))), address("pub-a"): held})
     assert [each.identifier for each in found.projects] == [
@@ -94,6 +94,7 @@ def test_a_project_is_taken_by_its_funder_its_status_its_end_and_a_phrase_or_a_c
         "closed-planned",
         "closed-empty-actual",
         "running-no-end",
+        "closed-no-end",
         "closed-end-unreadable",
     ]
     assert found.projects[0].title == "An open data portal"
@@ -105,11 +106,40 @@ def test_a_project_is_taken_by_its_funder_its_status_its_end_and_a_phrase_or_a_c
 
 @pytest.mark.parametrize(("end", "taken"), [("2026-02-28", []), ("2026-03-01", ["x"])])
 def test_a_run_on_29_february_counts_from_the_1st_of_march_two_years_before(end: str, taken: list[str]) -> None:
-    given = file(project("x", status="4", title="Open data", more=ended("4", end)))
+    given = file(project("x", status="4", title="Open data", more=dated("4", end)))
     found = kept(
         {iati.FILES: listing(("pub-a", "pub", address("pub-a"))), address("pub-a"): given}, day=dt.date(2028, 2, 29)
     )
     assert [each.identifier for each in found.projects] == taken
+
+
+OLD_START = "not stated: an end date; its start, {}, is more than 24 months before the run's day"
+
+
+@pytest.mark.parametrize(
+    ("status", "dates", "reason"),
+    [
+        # An end, actual or planned, places the project, by the rule that took it.
+        ("2", dated("4", "2025-01-01"), None),
+        ("2", dated("3", "2025-01-01"), None),
+        # With no end, the actual start places it, else the planned start, at 24 months before the day and not a day
+        # more, whatever its status.
+        ("2", dated("2", "2024-11-29"), None),
+        ("4", dated("1", "2025-08-01"), None),
+        ("2", dated("2", "2024-11-28"), OLD_START.format("2024-11-28")),
+        ("2", dated("2", "2017-12-01") + dated("1", "2025-08-01"), OLD_START.format("2017-12-01")),
+        ("4", dated("1", "2019-08-25"), OLD_START.format("2019-08-25")),
+        # An empty start is none.
+        ("2", dated("2", "") + dated("1", "2017-12-01"), OLD_START.format("2017-12-01")),
+        ("4", "", "not stated: an end date; not stated: a start date"),
+        ("2", dated("2", ""), "not stated: an end date; not stated: a start date"),
+    ],
+)
+def test_a_project_that_gives_no_end_is_placed_by_its_start_or_given_its_reason(
+    status: str, dates: str, reason: str | None
+) -> None:
+    record = iati.activity(project("x", status=status, title="Open data", more=dates))
+    assert iati.undated(record, DAY) == reason
 
 
 def test_only_the_funder_s_files_are_read_in_the_order_of_their_names_and_the_copy_updated_last_decides() -> None:
