@@ -1,0 +1,238 @@
+{
+ "id": 34664,
+ "date": "2026-02-03T15:03:45",
+ "date_gmt": "2026-02-03T20:03:45",
+ "guid": {
+  "rendered": "https://data.org/?post_type=report&#038;p=34664"
+ },
+ "modified": "2026-02-11T09:48:40",
+ "modified_gmt": "2026-02-11T14:48:40",
+ "slug": "digitisation-of-oral-data-for-nlp-of-low-resource-languages",
+ "status": "publish",
+ "type": "report",
+ "link": "https://data.org/reports/digitisation-of-oral-data-for-nlp-of-low-resource-languages/",
+ "title": {
+  "rendered": "Digitisation of Oral Data for NLP of Low-Resource Languages"
+ },
+ "content": {
+  "rendered": "\n<h2 class=\"wp-block-heading\">Introduction&nbsp;</h2>\n\n\n\n<p class=\"wp-block-paragraph\">Africa is home to over 2,000 languages<sup>1</sup> making it one of the most linguistically diverse regions in the world. Yet, despite being spoken by millions, most African languages remain underrepresented in AI and Natural Language Processing (NLP) systems<sup>2</sup>. Only a handful of languages, such as English, Mandarin, and French, have significant digital representation. This leaves low-resource languages (LRLs) in a state of digital silence, creating barriers to knowledge, connection, and inclusion.&nbsp;</p>\n\n\n\n<p class=\"wp-block-paragraph\">The challenges for African Low Resource Languages (LRLs) are multi-layered:&nbsp;</p>\n\n\n\n<ul class=\"wp-block-list\">\n<li><strong>Data scarcity: </strong>Many languages lack large text or speech datasets, limiting the ability of AI systems to learn effectively.&nbsp;</li>\n\n\n\n<li><strong>Oral tradition:</strong> Some languages are primarily spoken with little written material, making corpus creation difficult.&nbsp;</li>\n\n\n\n<li><strong>Linguistic complexity:</strong> Features such as tonal shifts (e.g., in Igbo and Yorùbá) or critical diacritics (e.g., ṣ vs. s in Yorùbá) are often lost in preprocessing, which reduces model accuracy.&nbsp;</li>\n\n\n\n<li><strong>Framework limitations:</strong> Most mainstream NLP tools assume structures and rules that do not apply to many African languages, which results in poor performance.&nbsp;</li>\n</ul>\n\n\n\n<p class=\"wp-block-paragraph\">These challenges are not just technical; they impact access and equity<sup>3</sup>. For instance, many African languages are unsupported by tools like Google Translate, Siri, or Alexa, making digital resources inaccessible to non-English or non-French speakers.&nbsp;</p>\n\n\n\n<figure class=\"wp-block-image size-large\"><img loading=\"lazy\" decoding=\"async\" width=\"1200\" height=\"900\" src=\"https://data.org/wp-content/uploads/2023/02/DSN-Nigeria-with-data-org-team-1200x900.jpg\" alt=\"Left to right: Chimaoge Esotu, Perry Hewitt, Danil Mikhailov, Aanu Oyeniran (first row), Olubayo Adekanmbi, Uyi Stewart, Chinazo Anebelundu, Oluwaseun Abdul.\" class=\"wp-image-15614\"/><figcaption class=\"wp-element-caption\">Left to right: Chimaoge Esotu, Perry Hewitt, Danil Mikhailov, Aanu Oyeniran (first row), Olubayo Adekanmbi, Uyi Stewart, Chinazo Anebelundu, Oluwaseun Abdul at the Data Scientists Network in Lagos, Nigeria. </figcaption></figure>\n\n\n\n<h2 class=\"wp-block-heading\">Explore this playbook&nbsp;</h2>\n\n\n\n<p class=\"wp-block-paragraph\">The playbook opens by setting out a deliberately ambitious and human-centred vision for the digitisation of African low-resource languages.&nbsp;&nbsp;</p>\n\n\n\n<p class=\"wp-block-paragraph\">Chapter One positions this work not as a narrow technical exercise but as a collective undertaking that sits within a broader ecosystem of human collaboration, policy reform, and technological innovation. It reframes Africa’s immense linguistic diversity—so often treated as an obstacle—as a reservoir of cultural wealth, arguing that language itself is a form of digital equity and a cultural catalyst. The chapter insists that the disappearance of a language from digital spaces is never a trivial loss of vocabulary; it is the disappearance of a worldview. The playbook is presented as a direct response to this crisis of digital exclusion.&nbsp;</p>\n\n\n\n<p class=\"wp-block-paragraph\">Chapter Two shifts the focus from vision to the technical realities of digitising African languages for Natural Language Processing tasks especially as it relates to audio (oral) data collection and processing.  It argues for a community-driven, ethical workflow for data collection and cleaning. This workflow unfolds through five stages: Foundational Readiness and Ethical Grounding, Ontology Development and Prompt Design, Participant Recruitment and Distribution Logic, Data Collection and Technical Quality Assurance, and Data Processing and Validation. The chapter makes a pointed argument for large-scale, community-led data collection efforts and contends that only through collaboration among linguists, native speakers, researchers, and technologists can African languages move from digital silence to meaningful digital presence.&nbsp;</p>\n\n\n\n<p class=\"wp-block-paragraph\">Chapter Three confronts the question that haunts most initiatives in African NLP: how can digitisation scale sustainably, rather than appearing in isolated bursts of activity? Drawing on a combined methodology of literature review and a continent-wide survey of ninety practitioners, the chapter maps current capacities, gaps, and opportunities across the ecosystem. It reveals persistent fragmentation, with many projects concentrating on single languages and regions receiving uneven attention. Anchored in a Theory of Change perspective, the chapter argues that sustainable scaling requires more than additional data and better tools. It demands participatory models, ethical frameworks, and accessible infrastructure that communities can use autonomously—without reliance on external gatekeepers.</p>\n\n\n\n<div  class=\" b-buttons\" >\n\t\t\t<a  class=\"b-buttons__button a-btn\" href=\"https://data.org/wp-content/uploads/2026/02/Digitization-of-Oral-Data-for-NLP-of-Low-Resource-Languages.pdf\">\n\tDownload playbook (9.5 MB)</a>\n\t</div>\n\n\n\n<section  class=\" c-block b-logos c-block--layout-stacked c-block--columns-3\">\n\t<div  class=\"l-container b-logos__container\">\n\n\t\t\n<header\t class=\"c-block__content-block c-block__header b-logos__header c-content-block c-content-block--layout-stacked\"\t>\n\n\t\n\t\n<h2  class=\"c-block__title b-logos__title h1-block c-content-block__title\" >\n\tPartners</h2>\n\n\t\n\t\n</header>\n\n\t\t<div class=\"b-logos__logos\">\n\t\t\t<ul  class=\"b-logos__list b-logos--count-3 b-logos--columns-3\">\n\t\t\t\t\t\t\t\t\t<li class=\"b-logo\">\n\t\t\t\t\t\t\n<figure\t class=\"b-logo__figure c-image\"\t>\n\n\t\t\t<a\n\t\t\thref=\"https://data.org/organizations/university-of-pretoria/\"\n\t\t\t class=\"b-logo__link c-image__link\"\t\t\t\t\t>\n\t\n\t\t<img decoding=\"async\"  class=\"b-logo__img c-image__image lazyload\" alt=\"up_logo\" data-expand=\"200\" data-parent-fit=\"width\" data-src=\"https://data.org/wp-content/uploads/2022/05/up_logo.png\" srcset=\"data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==\" data-sizes=\"(min-width: 1260px) 1260px, 100vw\" data-srcset=\"https://data.org/wp-content/uploads/2022/05/up_logo-122x90.png 122w 90h, \nhttps://data.org/wp-content/uploads/2022/05/up_logo-768x566.png 768w 566h\" src=\"\" />\n\t\t\t</a>\n\t\n\t\n</figure>\n\t\t\t\t\t</li>\n\t\t\t\t\t\t\t\t\t<li class=\"b-logo\">\n\t\t\t\t\t\t\n<figure\t class=\"b-logo__figure c-image\"\t>\n\n\t\t\t<a\n\t\t\thref=\"https://data.org/organizations/university-of-lagos/\"\n\t\t\t class=\"b-logo__link c-image__link\"\t\t\t\t\t>\n\t\n\t\t<img decoding=\"async\"  class=\"b-logo__img c-image__image lazyload\" alt=\"UNILAG LOGO\" data-expand=\"200\" data-parent-fit=\"width\" data-src=\"https://data.org/wp-content/uploads/2024/02/UNILAG-LOGO.png\" srcset=\"data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==\" data-sizes=\"(min-width: 1260px) 1260px, 100vw\" data-srcset=\"https://data.org/wp-content/uploads/2024/02/UNILAG-LOGO-100x90.png 100w 90h, \nhttps://data.org/wp-content/uploads/2024/02/UNILAG-LOGO-768x688.png 768w 688h\" src=\"\" />\n\t\t\t</a>\n\t\n\t\n</figure>\n\t\t\t\t\t</li>\n\t\t\t\t\t\t\t\t\t<li class=\"b-logo\">\n\t\t\t\t\t\t\n<figure\t class=\"b-logo__figure c-image\"\t>\n\n\t\t\t<a\n\t\t\thref=\"https://data.org/organizations/data-science-nigeria/\"\n\t\t\t class=\"b-logo__link c-image__link\"\t\t\t\t\t>\n\t\n\t\t<img decoding=\"async\"  class=\"b-logo__img c-image__image lazyload\" alt=\"DSN-Data-Science-Nigeria-Logo\" data-expand=\"200\" data-parent-fit=\"width\" data-src=\"https://data.org/wp-content/uploads/2021/08/DSN-Data-Science-Nigeria-Logo.png\" srcset=\"data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==\" data-sizes=\"(min-width: 1260px) 1260px, 100vw\" data-srcset=\"https://data.org/wp-content/uploads/2021/08/DSN-Data-Science-Nigeria-Logo-180x90.png 180w 90h\" src=\"\" />\n\t\t\t</a>\n\t\n\t\n</figure>\n\t\t\t\t\t</li>\n\t\t\t\t\t\t\t</ul>\n\t\t</div>\n\n\t</div>\n</section>\n\n\n\n<div  class=\" b-spacer alignfull all-screens\" ></div>\n\n\n\n<hr class=\"wp-block-separator has-alpha-channel-opacity\"/>\n\n\n\n<p class=\"wp-block-paragraph\"><sup>1</sup>&nbsp; Ethnologue &#8211; Africa https://www.ethnologue.com/region/Africa/</p>\n\n\n\n<p class=\"wp-block-paragraph\"><sup>2</sup>&nbsp; Joshi, Pratik, Sebastin Santy, Amar Budhiraja, Kalika Bali, and Monojit Choudhury. &#8220;The state and fate of linguistic diversity and inclusion in the NLP world.&#8221; arXiv preprint arXiv:2004.09095 (2020).&nbsp;</p>\n\n\n\n<p class=\"wp-block-paragraph\"><sup>3</sup>&nbsp; Adebara, Ife. AI and Language Data Flaring in Africa: Addressing the Low-Resource Challenge. Centre for International Governance Innovation, https://www.cigionline.org/publications/ai-and-language-data-flaring-in-africa-addressing-the-low-resource-challenge/. Policy Brief No. 21&nbsp;</p>\n\n\n\n<p class=\"wp-block-paragraph\"></p>\n",
+  "protected": false
+ },
+ "excerpt": {
+  "rendered": "<p>The playbook opens by setting out a deliberately ambitious and human-centred vision for the digitisation of African low-resource languages.  </p>\n",
+  "protected": false
+ },
+ "featured_media": 15614,
+ "template": "",
+ "class_list": [
+  "post-34664",
+  "report",
+  "type-report",
+  "status-publish",
+  "has-post-thumbnail",
+  "hentry"
+ ],
+ "acf": [],
+ "yoast_head": "<title>Digitisation of Oral Data for NLP of Low-Resource Languages - data.org</title>\n<meta name=\"robots\" content=\"index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1\" />\n<link rel=\"canonical\" href=\"https://data.org/reports/digitisation-of-oral-data-for-nlp-of-low-resource-languages/\" />\n<meta property=\"og:locale\" content=\"en_US\" />\n<meta property=\"og:type\" content=\"article\" />\n<meta property=\"og:title\" content=\"Digitisation of Oral Data for NLP of Low-Resource Languages - data.org\" />\n<meta property=\"og:description\" content=\"The playbook opens by setting out a deliberately ambitious and human-centred vision for the digitisation of African low-resource languages.  \" />\n<meta property=\"og:url\" content=\"https://data.org/reports/digitisation-of-oral-data-for-nlp-of-low-resource-languages/\" />\n<meta property=\"og:site_name\" content=\"data.org\" />\n<meta property=\"article:publisher\" content=\"https://www.facebook.com/datadrivesimpact/\" />\n<meta property=\"article:modified_time\" content=\"2026-02-11T14:48:40+00:00\" />\n<meta property=\"og:image\" content=\"https://data.org/wp-content/uploads/2023/02/DSN-Nigeria-with-data-org-team.jpg\" />\n\t<meta property=\"og:image:width\" content=\"2000\" />\n\t<meta property=\"og:image:height\" content=\"1500\" />\n\t<meta property=\"og:image:type\" content=\"image/jpeg\" />\n<meta name=\"twitter:card\" content=\"summary_large_image\" />\n<meta name=\"twitter:site\" content=\"@datadotorg\" />\n<meta name=\"twitter:label1\" content=\"Est. reading time\" />\n\t<meta name=\"twitter:data1\" content=\"3 minutes\" />\n<script type=\"application/ld+json\" class=\"yoast-schema-graph\">{\"@context\":\"https:\\/\\/schema.org\",\"@graph\":[{\"@type\":\"WebPage\",\"@id\":\"https:\\/\\/data.org\\/reports\\/digitisation-of-oral-data-for-nlp-of-low-resource-languages\\/\",\"url\":\"https:\\/\\/data.org\\/reports\\/digitisation-of-oral-data-for-nlp-of-low-resource-languages\\/\",\"name\":\"Digitisation of Oral Data for NLP of Low-Resource Languages - data.org\",\"isPartOf\":{\"@id\":\"https:\\/\\/data.org\\/#website\"},\"primaryImageOfPage\":{\"@id\":\"https:\\/\\/data.org\\/reports\\/digitisation-of-oral-data-for-nlp-of-low-resource-languages\\/#primaryimage\"},\"image\":{\"@id\":\"https:\\/\\/data.org\\/reports\\/digitisation-of-oral-data-for-nlp-of-low-resource-languages\\/#primaryimage\"},\"thumbnailUrl\":\"https:\\/\\/data.org\\/wp-content\\/uploads\\/2023\\/02\\/DSN-Nigeria-with-data-org-team.jpg\",\"datePublished\":\"2026-02-03T20:03:45+00:00\",\"dateModified\":\"2026-02-11T14:48:40+00:00\",\"breadcrumb\":{\"@id\":\"https:\\/\\/data.org\\/reports\\/digitisation-of-oral-data-for-nlp-of-low-resource-languages\\/#breadcrumb\"},\"inLanguage\":\"en-US\",\"potentialAction\":[{\"@type\":\"ReadAction\",\"target\":[\"https:\\/\\/data.org\\/reports\\/digitisation-of-oral-data-for-nlp-of-low-resource-languages\\/\"]}]},{\"@type\":\"ImageObject\",\"inLanguage\":\"en-US\",\"@id\":\"https:\\/\\/data.org\\/reports\\/digitisation-of-oral-data-for-nlp-of-low-resource-languages\\/#primaryimage\",\"url\":\"https:\\/\\/data.org\\/wp-content\\/uploads\\/2023\\/02\\/DSN-Nigeria-with-data-org-team.jpg\",\"contentUrl\":\"https:\\/\\/data.org\\/wp-content\\/uploads\\/2023\\/02\\/DSN-Nigeria-with-data-org-team.jpg\",\"width\":2000,\"height\":1500,\"caption\":\"Left to right: Chimaoge Esotu, Perry Hewitt, Danil Mikhailov, Aanu Oyeniran (first row), Olubayo Adekanmbi, Uyi Stewart, Chinazo Anebelundu, Oluwaseun Abdul at the Data Scientists Network in Lagos, Nigeria.\"},{\"@type\":\"BreadcrumbList\",\"@id\":\"https:\\/\\/data.org\\/reports\\/digitisation-of-oral-data-for-nlp-of-low-resource-languages\\/#breadcrumb\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https:\\/\\/data.org\\/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Reports\",\"item\":\"https:\\/\\/data.org\\/reports\\/\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"Digitisation of Oral Data for NLP of Low-Resource Languages\"}]},{\"@type\":\"WebSite\",\"@id\":\"https:\\/\\/data.org\\/#website\",\"url\":\"https:\\/\\/data.org\\/\",\"name\":\"data.org\",\"description\":\"\",\"publisher\":{\"@id\":\"https:\\/\\/data.org\\/#organization\"},\"potentialAction\":[{\"@type\":\"SearchAction\",\"target\":{\"@type\":\"EntryPoint\",\"urlTemplate\":\"https:\\/\\/data.org\\/?s={search_term_string}\"},\"query-input\":{\"@type\":\"PropertyValueSpecification\",\"valueRequired\":true,\"valueName\":\"search_term_string\"}}],\"inLanguage\":\"en-US\"},{\"@type\":\"Organization\",\"@id\":\"https:\\/\\/data.org\\/#organization\",\"name\":\"data.org\",\"url\":\"https:\\/\\/data.org\\/\",\"logo\":{\"@type\":\"ImageObject\",\"inLanguage\":\"en-US\",\"@id\":\"https:\\/\\/data.org\\/#\\/schema\\/logo\\/image\\/\",\"url\":\"https:\\/\\/data.org\\/wp-content\\/uploads\\/2021\\/08\\/data-dot-org-navy.png\",\"contentUrl\":\"https:\\/\\/data.org\\/wp-content\\/uploads\\/2021\\/08\\/data-dot-org-navy.png\",\"width\":576,\"height\":119,\"caption\":\"data.org\"},\"image\":{\"@id\":\"https:\\/\\/data.org\\/#\\/schema\\/logo\\/image\\/\"},\"sameAs\":[\"https:\\/\\/www.facebook.com\\/datadrivesimpact\\/\",\"https:\\/\\/x.com\\/datadotorg\",\"https:\\/\\/www.linkedin.com\\/company\\/datadotorg\\/\"]}]}</script>",
+ "yoast_head_json": {
+  "title": "Digitisation of Oral Data for NLP of Low-Resource Languages - data.org",
+  "robots": {
+   "index": "index",
+   "follow": "follow",
+   "max-snippet": "max-snippet:-1",
+   "max-image-preview": "max-image-preview:large",
+   "max-video-preview": "max-video-preview:-1"
+  },
+  "canonical": "https://data.org/reports/digitisation-of-oral-data-for-nlp-of-low-resource-languages/",
+  "og_locale": "en_US",
+  "og_type": "article",
+  "og_title": "Digitisation of Oral Data for NLP of Low-Resource Languages - data.org",
+  "og_description": "The playbook opens by setting out a deliberately ambitious and human-centred vision for the digitisation of African low-resource languages.  ",
+  "og_url": "https://data.org/reports/digitisation-of-oral-data-for-nlp-of-low-resource-languages/",
+  "og_site_name": "data.org",
+  "article_publisher": "https://www.facebook.com/datadrivesimpact/",
+  "article_modified_time": "2026-02-11T14:48:40+00:00",
+  "og_image": [
+   {
+    "width": 2000,
+    "height": 1500,
+    "url": "https://data.org/wp-content/uploads/2023/02/DSN-Nigeria-with-data-org-team.jpg",
+    "type": "image/jpeg"
+   }
+  ],
+  "twitter_card": "summary_large_image",
+  "twitter_site": "@datadotorg",
+  "twitter_misc": {
+   "Est. reading time": "3 minutes"
+  },
+  "schema": {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "WebPage",
+     "@id": "https://data.org/reports/digitisation-of-oral-data-for-nlp-of-low-resource-languages/",
+     "url": "https://data.org/reports/digitisation-of-oral-data-for-nlp-of-low-resource-languages/",
+     "name": "Digitisation of Oral Data for NLP of Low-Resource Languages - data.org",
+     "isPartOf": {
+      "@id": "https://data.org/#website"
+     },
+     "primaryImageOfPage": {
+      "@id": "https://data.org/reports/digitisation-of-oral-data-for-nlp-of-low-resource-languages/#primaryimage"
+     },
+     "image": {
+      "@id": "https://data.org/reports/digitisation-of-oral-data-for-nlp-of-low-resource-languages/#primaryimage"
+     },
+     "thumbnailUrl": "https://data.org/wp-content/uploads/2023/02/DSN-Nigeria-with-data-org-team.jpg",
+     "datePublished": "2026-02-03T20:03:45+00:00",
+     "dateModified": "2026-02-11T14:48:40+00:00",
+     "breadcrumb": {
+      "@id": "https://data.org/reports/digitisation-of-oral-data-for-nlp-of-low-resource-languages/#breadcrumb"
+     },
+     "inLanguage": "en-US",
+     "potentialAction": [
+      {
+       "@type": "ReadAction",
+       "target": [
+        "https://data.org/reports/digitisation-of-oral-data-for-nlp-of-low-resource-languages/"
+       ]
+      }
+     ]
+    },
+    {
+     "@type": "ImageObject",
+     "inLanguage": "en-US",
+     "@id": "https://data.org/reports/digitisation-of-oral-data-for-nlp-of-low-resource-languages/#primaryimage",
+     "url": "https://data.org/wp-content/uploads/2023/02/DSN-Nigeria-with-data-org-team.jpg",
+     "contentUrl": "https://data.org/wp-content/uploads/2023/02/DSN-Nigeria-with-data-org-team.jpg",
+     "width": 2000,
+     "height": 1500,
+     "caption": "Left to right: Chimaoge Esotu, Perry Hewitt, Danil Mikhailov, Aanu Oyeniran (first row), Olubayo Adekanmbi, Uyi Stewart, Chinazo Anebelundu, Oluwaseun Abdul at the Data Scientists Network in Lagos, Nigeria."
+    },
+    {
+     "@type": "BreadcrumbList",
+     "@id": "https://data.org/reports/digitisation-of-oral-data-for-nlp-of-low-resource-languages/#breadcrumb",
+     "itemListElement": [
+      {
+       "@type": "ListItem",
+       "position": 1,
+       "name": "Home",
+       "item": "https://data.org/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 2,
+       "name": "Reports",
+       "item": "https://data.org/reports/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 3,
+       "name": "Digitisation of Oral Data for NLP of Low-Resource Languages"
+      }
+     ]
+    },
+    {
+     "@type": "WebSite",
+     "@id": "https://data.org/#website",
+     "url": "https://data.org/",
+     "name": "data.org",
+     "description": "",
+     "publisher": {
+      "@id": "https://data.org/#organization"
+     },
+     "potentialAction": [
+      {
+       "@type": "SearchAction",
+       "target": {
+        "@type": "EntryPoint",
+        "urlTemplate": "https://data.org/?s={search_term_string}"
+       },
+       "query-input": {
+        "@type": "PropertyValueSpecification",
+        "valueRequired": true,
+        "valueName": "search_term_string"
+       }
+      }
+     ],
+     "inLanguage": "en-US"
+    },
+    {
+     "@type": "Organization",
+     "@id": "https://data.org/#organization",
+     "name": "data.org",
+     "url": "https://data.org/",
+     "logo": {
+      "@type": "ImageObject",
+      "inLanguage": "en-US",
+      "@id": "https://data.org/#/schema/logo/image/",
+      "url": "https://data.org/wp-content/uploads/2021/08/data-dot-org-navy.png",
+      "contentUrl": "https://data.org/wp-content/uploads/2021/08/data-dot-org-navy.png",
+      "width": 576,
+      "height": 119,
+      "caption": "data.org"
+     },
+     "image": {
+      "@id": "https://data.org/#/schema/logo/image/"
+     },
+     "sameAs": [
+      "https://www.facebook.com/datadrivesimpact/",
+      "https://x.com/datadotorg",
+      "https://www.linkedin.com/company/datadotorg/"
+     ]
+    }
+   ]
+  }
+ },
+ "_links": {
+  "self": [
+   {
+    "href": "https://data.org/wp-json/wp/v2/report/34664",
+    "targetHints": {
+     "allow": [
+      "GET"
+     ]
+    }
+   }
+  ],
+  "collection": [
+   {
+    "href": "https://data.org/wp-json/wp/v2/report"
+   }
+  ],
+  "about": [
+   {
+    "href": "https://data.org/wp-json/wp/v2/types/report"
+   }
+  ],
+  "version-history": [
+   {
+    "count": 17,
+    "href": "https://data.org/wp-json/wp/v2/report/34664/revisions"
+   }
+  ],
+  "predecessor-version": [
+   {
+    "id": 34849,
+    "href": "https://data.org/wp-json/wp/v2/report/34664/revisions/34849"
+   }
+  ],
+  "wp:featuredmedia": [
+   {
+    "embeddable": true,
+    "href": "https://data.org/wp-json/wp/v2/media/15614"
+   }
+  ],
+  "wp:attachment": [
+   {
+    "href": "https://data.org/wp-json/wp/v2/media?parent=34664"
+   }
+  ],
+  "curies": [
+   {
+    "name": "wp",
+    "href": "https://api.w.org/{rel}",
+    "templated": true
+   }
+  ]
+ }
+}

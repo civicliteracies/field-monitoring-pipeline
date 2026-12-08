@@ -1,0 +1,238 @@
+{
+ "id": 33852,
+ "date": "2025-11-25T13:24:09",
+ "date_gmt": "2025-11-25T18:24:09",
+ "guid": {
+  "rendered": "https://data.org/?post_type=report&#038;p=33852"
+ },
+ "modified": "2025-11-25T13:54:48",
+ "modified_gmt": "2025-11-25T18:54:48",
+ "slug": "privacy-enhancing-technologies-pets-for-public-health",
+ "status": "publish",
+ "type": "report",
+ "link": "https://data.org/reports/privacy-enhancing-technologies-pets-for-public-health/",
+ "title": {
+  "rendered": "Privacy-Enhancing Technologies (PETs) for Public Health"
+ },
+ "content": {
+  "rendered": "\n<h2 class=\"wp-block-heading\">Purpose</h2>\n\n\n\n<p class=\"wp-block-paragraph\">Motivated by its mission to accelerate the social impact sector’s ability to optimally leverage data and technology, data.org partnered with <a href=\"https://data.org/organizations/mastercard-us/\">Mastercard</a>, <a href=\"https://data.org/organizations/harvard-university/\">Harvard University</a>, <a href=\"https://data.org/organizations/opendp/\">OpenDP</a>, <a href=\"https://data.org/organizations/pontificia-universidad-javeriana-javeriana/\">Javeriana University</a>, and <a href=\"https://data.org/organizations/alfred-p-sloan-foundation/\">Sloan Foundation</a>, to run a unique <a href=\"https://data.org/initiatives/pets-challenge/\">Privacy-Enhancing Technologies (PETs) for Public Health Challenge</a> to unlock innovation in the use of financial transaction data, combined with cross-domain datasets, to develop decision support tools and solutions.&nbsp;</p>\n\n\n\n<p class=\"wp-block-paragraph\">This technical case study presents a detailed analysis of how the combination of the PETs technology, partnership ecosystem, derivative datasets, and analytical and evaluative processes was successfully applied to execute the novel PETs for Public Health Challenge. It also covers several of the challenges faced, solutions implemented, and the project outcomes.&nbsp;</p>\n\n\n\n<p class=\"wp-block-paragraph\">It is envisioned that this technical case study will help professionals and businesses across the private sector, research and academic institutions, and social impact organizations to understand best practices, learn from our experiences, and, where applicable, apply similar strategies to their own situations to advance data sharing for social impact.</p>\n\n\n\n<section  class=\" c-block b-lead-form d-theme-offwhite-coral d-background-offwhite d-accent-coral c-block--full-bleed c-block--vertical-padding\" >\n\t\t<div class=\"c-block__inner\">\n\t\t<div  class=\"b-lead-form__container l-container b-lead-form__container--has-leadin\">\n\n\t\t\t\t\t\t\t\n<header\t class=\"c-block__content-block c-block__header b-lead-form__content c-content-block c-content-block--layout-left\"\t>\n\n\t\n<p  class=\"c-block__leadin b-lead-form__leadin c-content-block__leadin\" >\n\tdata.org In Your Inbox</p>\n\n\t\n<h2  class=\"c-block__title b-lead-form__title h3 c-content-block__title\" >\n\tDo you like this report?</h2>\n\n\t<div class=\"c-block__description b-lead-form__description t-sink t-sink--block s-sink s-sink--block c-content-block__content\">\n<p>Sign up for our newsletter and we’ll send you more content like this every month.</p>\n</div>\n\n\t\n</header>\n\t\t\t\n\t\t\t<div  class=\"b-lead-form__form t-sink\">\n\t\t\t\t<div class=\"acf-innerblocks-container\">\n\n                <div class='gf_browser_unknown gform_wrapper gform_legacy_markup_wrapper gform-theme--no-framework' data-form-theme='legacy' data-form-index='0' id='gform_wrapper_1' >\n                        <div class='gform_heading'>\n                            <p class='gform_description'><p>By submitting your information and clicking “Submit”, you agree to the data.org <a href=\"/privacy-policy/\">Privacy Policy</a> and <a href=\"/terms-and-conditions/\">Terms and Conditions</a>, and to receive email communications from data.org.\r\n</p></p>\n                        </div><form method='post' enctype='multipart/form-data'  id='gform_1'  action='/wp-json/wp/v2/report?per_page=100&#038;page=1&#038;_embed=wp%3Aterm' data-formid='1' novalidate> \r\n <input type=\"hidden\" class=\"gforms-pum\" value=\"{&quot;closepopup&quot;:false,&quot;closedelay&quot;:0,&quot;openpopup&quot;:false,&quot;openpopup_id&quot;:0}\" />\n                        <div class='gform-body gform_body'><ul id='gform_fields_1' class='gform_fields top_label form_sublabel_below description_below validation_below'><li id=\"field_1_1\" class=\"gfield gfield--type-email gfield_contains_required field_sublabel_below gfield--no-description field_description_below field_validation_below gfield_visibility_visible gf-email\"  data-field-class=\"gf-email\" ><label class='gfield_label gform-field-label screen-reader-text' for='input_1_1'>Enter your email address<span class=\"gfield_required\"><span class=\"gfield_required gfield_required_asterisk\"> * <span class='sr-only'> Required</span></span></span></label><div class='ginput_container ginput_container_email'>\n                            <input name='input_1' id='input_1_1' type='email' value='' class='large'   placeholder='Enter your email address' aria-required=\"true\" aria-invalid=\"false\"  />\n                        </div></li></ul></div>\n        <div class='gform-footer gform_footer top_label'> <button type=\"submit\" id=\"gform_submit_button_1\" class=\"gform_button button\" onclick=\"gform.submission.handleButtonClick(this);\" data-submission-type=\"submit\">Submit</button> \n            <input type='hidden' class='gform_hidden' name='gform_submission_method' data-js='gform_submission_method_1' value='postback' />\n            <input type='hidden' class='gform_hidden' name='gform_theme' data-js='gform_theme_1' id='gform_theme_1' value='legacy' />\n            <input type='hidden' class='gform_hidden' name='gform_style_settings' data-js='gform_style_settings_1' id='gform_style_settings_1' value='{&quot;inputPrimaryColor&quot;:&quot;#204ce5&quot;}' />\n            <input type='hidden' class='gform_hidden' name='is_submit_1' value='1' />\n            <input type='hidden' class='gform_hidden' name='gform_submit' value='1' />\n            \n            <input type='hidden' class='gform_hidden' name='gform_currency' data-currency='USD' value='QRMvW2IRrPWrvguxg+3KP+GjtvBvonWYLry+0cykWh4DJBxB2RGCxugSITy7OTzZ79dTSOwQTnXp/JNfEqkUGj0PfXewuXnp3zAr6WWU8Hr66bU=' />\n            <input type='hidden' class='gform_hidden' name='gform_unique_id' value='' />\n            <input type='hidden' class='gform_hidden' name='state_1' value='WyJbXSIsIjI0M2FkMzYzNjBjMWNlY2ViNmJhYTEwMzk5YzFjNDYzIl0=' />\n            <input type='hidden' autocomplete='off' class='gform_hidden' name='gform_target_page_number_1' id='gform_target_page_number_1' value='0' />\n            <input type='hidden' autocomplete='off' class='gform_hidden' name='gform_source_page_number_1' id='gform_source_page_number_1' value='1' />\n            <input type='hidden' name='gform_field_values' value='' />\n            \n        </div>\n                        </form>\n                        </div><script>\ngform.initializeOnLoaded( function() {gformInitSpinner( 1, 'https://data.org/wp-content/plugins/gravityforms/images/spinner.svg', true );jQuery('#gform_ajax_frame_1').on('load',function(){var contents = jQuery(this).contents().find('*').html();var is_postback = contents.indexOf('GF_AJAX_POSTBACK') >= 0;if(!is_postback){return;}var form_content = jQuery(this).contents().find('#gform_wrapper_1');var is_confirmation = jQuery(this).contents().find('#gform_confirmation_wrapper_1').length > 0;var is_redirect = contents.indexOf('gformRedirect(){') >= 0;var is_form = form_content.length > 0 && ! is_redirect && ! is_confirmation;var mt = parseInt(jQuery('html').css('margin-top'), 10) + parseInt(jQuery('body').css('margin-top'), 10) + 100;if(is_form){jQuery('#gform_wrapper_1').html(form_content.html());if(form_content.hasClass('gform_validation_error')){jQuery('#gform_wrapper_1').addClass('gform_validation_error');} else {jQuery('#gform_wrapper_1').removeClass('gform_validation_error');}setTimeout( function() { /* delay the scroll by 50 milliseconds to fix a bug in chrome */  }, 50 );if(window['gformInitDatepicker']) {gformInitDatepicker();}if(window['gformInitPriceFields']) {gformInitPriceFields();}var current_page = jQuery('#gform_source_page_number_1').val();gformInitSpinner( 1, 'https://data.org/wp-content/plugins/gravityforms/images/spinner.svg', true );jQuery(document).trigger('gform_page_loaded', [1, current_page]);window['gf_submitting_1'] = false;}else if(!is_redirect){var confirmation_content = jQuery(this).contents().find('.GF_AJAX_POSTBACK').html();if(!confirmation_content){confirmation_content = contents;}jQuery('#gform_wrapper_1').replaceWith(confirmation_content);jQuery(document).trigger('gform_confirmation_loaded', [1]);window['gf_submitting_1'] = false;wp.a11y.speak(jQuery('#gform_confirmation_message_1').text());}else{jQuery('#gform_1').append(contents);if(window['gformRedirect']) {gformRedirect();}}jQuery(document).trigger(\"gform_pre_post_render\", [{ formId: \"1\", currentPage: \"current_page\", abort: function() { this.preventDefault(); } }]);        if (event && event.defaultPrevented) {                return;        }        const gformWrapperDiv = document.getElementById( \"gform_wrapper_1\" );        if ( gformWrapperDiv ) {            const visibilitySpan = document.createElement( \"span\" );            visibilitySpan.id = \"gform_visibility_test_1\";            gformWrapperDiv.insertAdjacentElement( \"afterend\", visibilitySpan );        }        const visibilityTestDiv = document.getElementById( \"gform_visibility_test_1\" );        let postRenderFired = false;        function triggerPostRender() {            if ( postRenderFired ) {                return;            }            postRenderFired = true;            gform.core.triggerPostRenderEvents( 1, current_page );            if ( visibilityTestDiv ) {                visibilityTestDiv.parentNode.removeChild( visibilityTestDiv );            }        }        function debounce( func, wait, immediate ) {            var timeout;            return function() {                var context = this, args = arguments;                var later = function() {                    timeout = null;                    if ( !immediate ) func.apply( context, args );                };                var callNow = immediate && !timeout;                clearTimeout( timeout );                timeout = setTimeout( later, wait );                if ( callNow ) func.apply( context, args );            };        }        const debouncedTriggerPostRender = debounce( function() {            triggerPostRender();        }, 200 );        if ( visibilityTestDiv && visibilityTestDiv.offsetParent === null ) {            const observer = new MutationObserver( ( mutations ) => {                mutations.forEach( ( mutation ) => {                    if ( mutation.type === 'attributes' && visibilityTestDiv.offsetParent !== null ) {                        debouncedTriggerPostRender();                        observer.disconnect();                    }                });            });            observer.observe( document.body, {                attributes: true,                childList: false,                subtree: true,                attributeFilter: [ 'style', 'class' ],            });        } else {            triggerPostRender();        }    } );} );\n</script>\n\n</div>\t\t\t</div>\n\n\t\t</div>\n\t</div>\n\t</section>\n\n\n\n<h2 class=\"wp-block-heading\">Acknowledgment<strong>&nbsp;</strong></h2>\n\n\n\n<p class=\"wp-block-paragraph\">This technical case study report would not be possible without the contributions of the experts and ecosystem actors who shared their expertise at various stages of the project. We are grateful for the time and effort they have given to this project. To the Project Team and data.org colleagues, especially Avinash Laddha, who pushed this work forward, interpreted insights, and contributed to this final report: thank you!&nbsp;</p>\n\n\n\n<ul class=\"wp-block-list\">\n<li><strong>Mastercard:</strong> Shanna Crumley, Smita Jain, John Derrico, Chapin Flynn&nbsp;</li>\n\n\n\n<li><strong>data.org: </strong>Uyi Stewart Ph.D., Danil Mikhailov Ph.D., Avinash Laddha, Paul Korir Ph.D., Hugo Gruson Ph.D., David Mascarina, Stephanie Earl.&nbsp;&nbsp;</li>\n\n\n\n<li><strong>Harvard University/OpenDP:</strong> Salil Vadhan Ph.D., Sharon Ayalde, Yanis Vandecasteele, Vikrant Singhal,&nbsp;&nbsp;</li>\n\n\n\n<li><strong>University of Javeriana:</strong> Zulma Cucunuba Ph.D., Nicolas Dominguez, Felipe Segundo, Diana Fajardo,&nbsp;&nbsp;</li>\n\n\n\n<li><strong>Judges</strong>: Bubacarr Bah, Ph.D., Sean Cavany, Ph.D., John Derrico, Jack Fitzsimons, Chapin Flynn, Christine Task, Ph.D., Charlie Whittake,r Ph.D., Wanrong Zhen, Ph.D.&nbsp;</li>\n\n\n\n<li><strong>Global Challenge Awardees:</strong> Kris Parag Ph.D., (Imperial College London, UK); Ben Lambert Ph.D., (University of Oxford, UK); Anil Vullikanti Ph.D., Zihan Guan, and Dung Nguyen (University of Virginia); B. Aditya Prakash, and Leo Zhao (Georgia Tech); Ravi Tandon, Payel Bhattacharjee, and Fengwei Tian (University of Arizona); Dmitrii Usynin (Technical University of Munich, Germany); Shubham Kumar, Milan Anand Raj, and Divya Gupta (Indian Institute of Technology Kanpur, India)&nbsp;</li>\n</ul>\n\n\n\n<p class=\"wp-block-paragraph\">Finally, thank you to the Sloan Foundation for their financial support to run the challenge and implement this project.&nbsp;</p>\n",
+  "protected": false
+ },
+ "excerpt": {
+  "rendered": "<p>This technical case study presents a detailed analysis of how the combination of the PETs technology, partnership ecosystem, derivative datasets, and analytical and evaluative processes were successfully applied to execute the novel PETs for Public Health Challenge. </p>\n",
+  "protected": false
+ },
+ "featured_media": 33853,
+ "template": "",
+ "class_list": [
+  "post-33852",
+  "report",
+  "type-report",
+  "status-publish",
+  "has-post-thumbnail",
+  "hentry"
+ ],
+ "acf": [],
+ "yoast_head": "<title>Privacy-Enhancing Technologies (PETs) for Public Health - data.org</title>\n<meta name=\"robots\" content=\"index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1\" />\n<link rel=\"canonical\" href=\"https://data.org/reports/privacy-enhancing-technologies-pets-for-public-health/\" />\n<meta property=\"og:locale\" content=\"en_US\" />\n<meta property=\"og:type\" content=\"article\" />\n<meta property=\"og:title\" content=\"Privacy-Enhancing Technologies (PETs) for Public Health - data.org\" />\n<meta property=\"og:description\" content=\"This technical case study presents a detailed analysis of how the combination of the PETs technology, partnership ecosystem, derivative datasets, and analytical and evaluative processes were successfully applied to execute the novel PETs for Public Health Challenge.\" />\n<meta property=\"og:url\" content=\"https://data.org/reports/privacy-enhancing-technologies-pets-for-public-health/\" />\n<meta property=\"og:site_name\" content=\"data.org\" />\n<meta property=\"article:publisher\" content=\"https://www.facebook.com/datadrivesimpact/\" />\n<meta property=\"article:modified_time\" content=\"2025-11-25T18:54:48+00:00\" />\n<meta property=\"og:image\" content=\"https://data.org/wp-content/uploads/2025/11/2024-PETs-Challenge.jpg\" />\n\t<meta property=\"og:image:width\" content=\"2500\" />\n\t<meta property=\"og:image:height\" content=\"1875\" />\n\t<meta property=\"og:image:type\" content=\"image/jpeg\" />\n<meta name=\"twitter:card\" content=\"summary_large_image\" />\n<meta name=\"twitter:site\" content=\"@datadotorg\" />\n<meta name=\"twitter:label1\" content=\"Est. reading time\" />\n\t<meta name=\"twitter:data1\" content=\"2 minutes\" />\n<script type=\"application/ld+json\" class=\"yoast-schema-graph\">{\"@context\":\"https:\\/\\/schema.org\",\"@graph\":[{\"@type\":\"WebPage\",\"@id\":\"https:\\/\\/data.org\\/reports\\/privacy-enhancing-technologies-pets-for-public-health\\/\",\"url\":\"https:\\/\\/data.org\\/reports\\/privacy-enhancing-technologies-pets-for-public-health\\/\",\"name\":\"Privacy-Enhancing Technologies (PETs) for Public Health - data.org\",\"isPartOf\":{\"@id\":\"https:\\/\\/data.org\\/#website\"},\"primaryImageOfPage\":{\"@id\":\"https:\\/\\/data.org\\/reports\\/privacy-enhancing-technologies-pets-for-public-health\\/#primaryimage\"},\"image\":{\"@id\":\"https:\\/\\/data.org\\/reports\\/privacy-enhancing-technologies-pets-for-public-health\\/#primaryimage\"},\"thumbnailUrl\":\"https:\\/\\/data.org\\/wp-content\\/uploads\\/2025\\/11\\/2024-PETs-Challenge.jpg\",\"datePublished\":\"2025-11-25T18:24:09+00:00\",\"dateModified\":\"2025-11-25T18:54:48+00:00\",\"breadcrumb\":{\"@id\":\"https:\\/\\/data.org\\/reports\\/privacy-enhancing-technologies-pets-for-public-health\\/#breadcrumb\"},\"inLanguage\":\"en-US\",\"potentialAction\":[{\"@type\":\"ReadAction\",\"target\":[\"https:\\/\\/data.org\\/reports\\/privacy-enhancing-technologies-pets-for-public-health\\/\"]}]},{\"@type\":\"ImageObject\",\"inLanguage\":\"en-US\",\"@id\":\"https:\\/\\/data.org\\/reports\\/privacy-enhancing-technologies-pets-for-public-health\\/#primaryimage\",\"url\":\"https:\\/\\/data.org\\/wp-content\\/uploads\\/2025\\/11\\/2024-PETs-Challenge.jpg\",\"contentUrl\":\"https:\\/\\/data.org\\/wp-content\\/uploads\\/2025\\/11\\/2024-PETs-Challenge.jpg\",\"width\":2500,\"height\":1875,\"caption\":\"\"},{\"@type\":\"BreadcrumbList\",\"@id\":\"https:\\/\\/data.org\\/reports\\/privacy-enhancing-technologies-pets-for-public-health\\/#breadcrumb\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https:\\/\\/data.org\\/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Reports\",\"item\":\"https:\\/\\/data.org\\/reports\\/\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"Privacy-Enhancing Technologies (PETs) for Public Health\"}]},{\"@type\":\"WebSite\",\"@id\":\"https:\\/\\/data.org\\/#website\",\"url\":\"https:\\/\\/data.org\\/\",\"name\":\"data.org\",\"description\":\"\",\"publisher\":{\"@id\":\"https:\\/\\/data.org\\/#organization\"},\"potentialAction\":[{\"@type\":\"SearchAction\",\"target\":{\"@type\":\"EntryPoint\",\"urlTemplate\":\"https:\\/\\/data.org\\/?s={search_term_string}\"},\"query-input\":{\"@type\":\"PropertyValueSpecification\",\"valueRequired\":true,\"valueName\":\"search_term_string\"}}],\"inLanguage\":\"en-US\"},{\"@type\":\"Organization\",\"@id\":\"https:\\/\\/data.org\\/#organization\",\"name\":\"data.org\",\"url\":\"https:\\/\\/data.org\\/\",\"logo\":{\"@type\":\"ImageObject\",\"inLanguage\":\"en-US\",\"@id\":\"https:\\/\\/data.org\\/#\\/schema\\/logo\\/image\\/\",\"url\":\"https:\\/\\/data.org\\/wp-content\\/uploads\\/2021\\/08\\/data-dot-org-navy.png\",\"contentUrl\":\"https:\\/\\/data.org\\/wp-content\\/uploads\\/2021\\/08\\/data-dot-org-navy.png\",\"width\":576,\"height\":119,\"caption\":\"data.org\"},\"image\":{\"@id\":\"https:\\/\\/data.org\\/#\\/schema\\/logo\\/image\\/\"},\"sameAs\":[\"https:\\/\\/www.facebook.com\\/datadrivesimpact\\/\",\"https:\\/\\/x.com\\/datadotorg\",\"https:\\/\\/www.linkedin.com\\/company\\/datadotorg\\/\"]}]}</script>",
+ "yoast_head_json": {
+  "title": "Privacy-Enhancing Technologies (PETs) for Public Health - data.org",
+  "robots": {
+   "index": "index",
+   "follow": "follow",
+   "max-snippet": "max-snippet:-1",
+   "max-image-preview": "max-image-preview:large",
+   "max-video-preview": "max-video-preview:-1"
+  },
+  "canonical": "https://data.org/reports/privacy-enhancing-technologies-pets-for-public-health/",
+  "og_locale": "en_US",
+  "og_type": "article",
+  "og_title": "Privacy-Enhancing Technologies (PETs) for Public Health - data.org",
+  "og_description": "This technical case study presents a detailed analysis of how the combination of the PETs technology, partnership ecosystem, derivative datasets, and analytical and evaluative processes were successfully applied to execute the novel PETs for Public Health Challenge.",
+  "og_url": "https://data.org/reports/privacy-enhancing-technologies-pets-for-public-health/",
+  "og_site_name": "data.org",
+  "article_publisher": "https://www.facebook.com/datadrivesimpact/",
+  "article_modified_time": "2025-11-25T18:54:48+00:00",
+  "og_image": [
+   {
+    "width": 2500,
+    "height": 1875,
+    "url": "https://data.org/wp-content/uploads/2025/11/2024-PETs-Challenge.jpg",
+    "type": "image/jpeg"
+   }
+  ],
+  "twitter_card": "summary_large_image",
+  "twitter_site": "@datadotorg",
+  "twitter_misc": {
+   "Est. reading time": "2 minutes"
+  },
+  "schema": {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "WebPage",
+     "@id": "https://data.org/reports/privacy-enhancing-technologies-pets-for-public-health/",
+     "url": "https://data.org/reports/privacy-enhancing-technologies-pets-for-public-health/",
+     "name": "Privacy-Enhancing Technologies (PETs) for Public Health - data.org",
+     "isPartOf": {
+      "@id": "https://data.org/#website"
+     },
+     "primaryImageOfPage": {
+      "@id": "https://data.org/reports/privacy-enhancing-technologies-pets-for-public-health/#primaryimage"
+     },
+     "image": {
+      "@id": "https://data.org/reports/privacy-enhancing-technologies-pets-for-public-health/#primaryimage"
+     },
+     "thumbnailUrl": "https://data.org/wp-content/uploads/2025/11/2024-PETs-Challenge.jpg",
+     "datePublished": "2025-11-25T18:24:09+00:00",
+     "dateModified": "2025-11-25T18:54:48+00:00",
+     "breadcrumb": {
+      "@id": "https://data.org/reports/privacy-enhancing-technologies-pets-for-public-health/#breadcrumb"
+     },
+     "inLanguage": "en-US",
+     "potentialAction": [
+      {
+       "@type": "ReadAction",
+       "target": [
+        "https://data.org/reports/privacy-enhancing-technologies-pets-for-public-health/"
+       ]
+      }
+     ]
+    },
+    {
+     "@type": "ImageObject",
+     "inLanguage": "en-US",
+     "@id": "https://data.org/reports/privacy-enhancing-technologies-pets-for-public-health/#primaryimage",
+     "url": "https://data.org/wp-content/uploads/2025/11/2024-PETs-Challenge.jpg",
+     "contentUrl": "https://data.org/wp-content/uploads/2025/11/2024-PETs-Challenge.jpg",
+     "width": 2500,
+     "height": 1875,
+     "caption": ""
+    },
+    {
+     "@type": "BreadcrumbList",
+     "@id": "https://data.org/reports/privacy-enhancing-technologies-pets-for-public-health/#breadcrumb",
+     "itemListElement": [
+      {
+       "@type": "ListItem",
+       "position": 1,
+       "name": "Home",
+       "item": "https://data.org/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 2,
+       "name": "Reports",
+       "item": "https://data.org/reports/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 3,
+       "name": "Privacy-Enhancing Technologies (PETs) for Public Health"
+      }
+     ]
+    },
+    {
+     "@type": "WebSite",
+     "@id": "https://data.org/#website",
+     "url": "https://data.org/",
+     "name": "data.org",
+     "description": "",
+     "publisher": {
+      "@id": "https://data.org/#organization"
+     },
+     "potentialAction": [
+      {
+       "@type": "SearchAction",
+       "target": {
+        "@type": "EntryPoint",
+        "urlTemplate": "https://data.org/?s={search_term_string}"
+       },
+       "query-input": {
+        "@type": "PropertyValueSpecification",
+        "valueRequired": true,
+        "valueName": "search_term_string"
+       }
+      }
+     ],
+     "inLanguage": "en-US"
+    },
+    {
+     "@type": "Organization",
+     "@id": "https://data.org/#organization",
+     "name": "data.org",
+     "url": "https://data.org/",
+     "logo": {
+      "@type": "ImageObject",
+      "inLanguage": "en-US",
+      "@id": "https://data.org/#/schema/logo/image/",
+      "url": "https://data.org/wp-content/uploads/2021/08/data-dot-org-navy.png",
+      "contentUrl": "https://data.org/wp-content/uploads/2021/08/data-dot-org-navy.png",
+      "width": 576,
+      "height": 119,
+      "caption": "data.org"
+     },
+     "image": {
+      "@id": "https://data.org/#/schema/logo/image/"
+     },
+     "sameAs": [
+      "https://www.facebook.com/datadrivesimpact/",
+      "https://x.com/datadotorg",
+      "https://www.linkedin.com/company/datadotorg/"
+     ]
+    }
+   ]
+  }
+ },
+ "_links": {
+  "self": [
+   {
+    "href": "https://data.org/wp-json/wp/v2/report/33852",
+    "targetHints": {
+     "allow": [
+      "GET"
+     ]
+    }
+   }
+  ],
+  "collection": [
+   {
+    "href": "https://data.org/wp-json/wp/v2/report"
+   }
+  ],
+  "about": [
+   {
+    "href": "https://data.org/wp-json/wp/v2/types/report"
+   }
+  ],
+  "version-history": [
+   {
+    "count": 8,
+    "href": "https://data.org/wp-json/wp/v2/report/33852/revisions"
+   }
+  ],
+  "predecessor-version": [
+   {
+    "id": 33887,
+    "href": "https://data.org/wp-json/wp/v2/report/33852/revisions/33887"
+   }
+  ],
+  "wp:featuredmedia": [
+   {
+    "embeddable": true,
+    "href": "https://data.org/wp-json/wp/v2/media/33853"
+   }
+  ],
+  "wp:attachment": [
+   {
+    "href": "https://data.org/wp-json/wp/v2/media?parent=33852"
+   }
+  ],
+  "curies": [
+   {
+    "name": "wp",
+    "href": "https://api.w.org/{rel}",
+    "templated": true
+   }
+  ]
+ }
+}

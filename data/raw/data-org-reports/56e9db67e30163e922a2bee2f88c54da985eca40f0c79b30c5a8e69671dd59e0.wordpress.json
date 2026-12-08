@@ -1,0 +1,238 @@
+{
+ "id": 35254,
+ "date": "2026-03-30T14:22:44",
+ "date_gmt": "2026-03-30T18:22:44",
+ "guid": {
+  "rendered": "https://data.org/?post_type=report&#038;p=35254"
+ },
+ "modified": "2026-03-30T14:22:50",
+ "modified_gmt": "2026-03-30T18:22:50",
+ "slug": "mapping-heat-inequality-across-neighbourhoods-in-delhi",
+ "status": "publish",
+ "type": "report",
+ "link": "https://data.org/reports/mapping-heat-inequality-across-neighbourhoods-in-delhi/",
+ "title": {
+  "rendered": "Mapping Heat Inequality Across Neighbourhoods in Delhi"
+ },
+ "content": {
+  "rendered": "<section   class=\" c-block c-block__callout d-theme-warmgray-coral d-background-warmgray d-accent-coral l-block-alignment-center\">\n\t\t<div class=\"c-block__callout-content s-sink t-sink t-sink--block\">\n\t\t<div class=\"acf-innerblocks-container\">\n\n<p class=\"wp-block-paragraph\">This study was undertaken by Artha Global’s Center for Rapid Insights in collaboration with data.org’s Capacity Accelerator Network.</p>\n\n</div>\n\t</div>\n\t</section>\n\n\n\n<h2 class=\"wp-block-heading is-style-h4\">Executive Summary</h2>\n\n\n\n<p class=\"wp-block-paragraph\"><strong>Extreme heat has become a defining urban challenge in India, with Delhi illustrating how rising temperatures interact with dense built environments and unequal access to cooling. </strong>While Heat Action Plans (HAPs) set out a broad response framework, they do not yet incorporate granular evidence on how people’s ability to cope differs across neighbourhoods. This study addresses that gap by integrating high-resolution climate and remote-sensing data with a large sample of household surveys to understand the spatial, social, and behavioural dimensions of heat vulnerability in Delhi.</p>\n\n\n\n<p class=\"wp-block-paragraph\"><strong>The distinctive contribution of this study is the spatial layering of citizen experience over micro-climate and built-form data. </strong>By combining how hot people feel with objective measures of the built environment and atmospheric conditions, the analysis identifies not only where heat is most intense but also the greatest constraints in coping. The study shows that heat exposure, coping behaviour, and health outcomes cannot be explained through temperature averages alone; they emerge from the interaction between urban form, socio-economic conditions, and household adaptation choices.</p>\n\n\n\n<p class=\"wp-block-paragraph\"><strong>Our methodology integrates three high-resolution geospatial layers with household survey data to construct a detailed picture of micro-climatic variation and lived heat exposure across Delhi. </strong>Built-up area was mapped using the Global Built-Up Surface dataset (by the Global Human Settlement Layer &#8211; GHSL) at 100-metre resolution, where each pixel captures the square metres of constructed surface within that cell. This allowed us to identify neighbourhoods with dense, concretised forms and limited ventilation, which tend to retain heat for longer periods. Vegetation was mapped using MODIS Vegetation Continuous Fields at 250-metre resolution, with each pixel indicating the percentage of tree canopy, non-tree vegetation, and non-vegetated ground cover. This enabled us to locate areas where insufficient shade and low green cover intensify local heat stress. To capture experienced heat, we combined ERA5-Land data on surface temperature and dew point (originally at 10-kilometre resolution) with VIIRS land-surface temperature at 1 kilometre. ERA5 data were resampled to 1 kilometre, corrected for bias, and used to compute relative humidity and a heat index using the Rothfusz regression. Together, these layers provided a consistent spatial grid from which to derive neighbourhood-level micro-climate conditions.</p>\n\n\n\n<p class=\"wp-block-paragraph\"><strong>The framework guiding this work views heat vulnerability as the interaction of three dimensions. </strong>Micro-climate conditions determine the baseline level of heat and humidity that residents experience. Built-environment characteristics, including density, tree cover, and other factors, shape how heat accumulates and dissipates. Socio-economic conditions, such as income, occupation, appliance ownership, and time spent outdoors, determine whether households can buffer themselves or are forced to absorb the effects of rising heat. Vulnerability accumulates across these dimensions: neighbourhoods with high built-up area and low vegetation face higher temperatures; households with limited cooling face greater exposure; and individuals with prolonged daily heat exposure face higher risks of both illness and productivity loss.</p>\n\n\n\n<p class=\"wp-block-paragraph\"><strong>The findings show that even small differences in built-up form and vegetation correspond to meaningful differences in experienced heat. </strong>Increasing the built-up area from roughly 25% to 55% raises the experienced temperature by about 0.6°C. In contrast, increasing tree cover from around 3% to 11% lowers experienced heat by approximately 1°C. This asymmetry suggests that even modest improvements in green cover have a stronger cooling effect than the warming effect associated with similar increases in built-up area. The result reinforces the role of neighbourhood-scale greening as a practical lever for reducing heat exposure in dense urban settings.</p>\n\n\n\n<p class=\"wp-block-paragraph\"><strong>Differences in coping capacity also emerge clearly. </strong>Sleep disruption rises by 5–6 percentage points with a 3°C increase in experienced heat, but households with air conditioners report substantially better sleep outcomes. AC-owning households spend nearly twice as much on electricity during extreme heat, while non-AC households face constraints in increasing cooling hours. Appliance-usage data indicates that wealthier households already cool their homes for 12–14 hours a day, leaving little scope for further adjustment as temperatures rise. Additionally, in terms of cooling hours, almost all respondents also report using the AC during the night, while 50% report using it in the afternoon. By contrast, lower-asset households lack both cooling appliances and the financial means to increase energy use, exposing them to persistent heat strain.</p>\n\n\n\n<p class=\"wp-block-paragraph\"><strong>These inequalities extend into health outcomes.</strong> A 3°C rise in experienced heat corresponds with a 15 percentage point increase in respondents reporting illness for more than five days in the previous month. Illness prevalence is highest in the 42.5–47°C heat range, where nearly 30% report prolonged ill health, and over 80% of all respondents who reported illness, suggesting that even intermittent access to cooling reduces physiological burden. Analysis of chronic conditions shows clear clustering of hypertension, diabetes, obesity, thyroid conditions, and respiratory issues in the hotter heat-index bands.</p>\n\n\n\n<p class=\"wp-block-paragraph\"><strong>Heat also has a measurable impact on productivity. </strong>The share of households missing work due to heat rises from around 18% to nearly 28% with a 3°C rise in experienced heat. AC-owning households report an 18% lower incidence of heat-related work loss compared to non-AC households. Workers with long commutes or significant time spent outdoors face the greatest disruptions. In the highest heat-index band, almost half of respondents work in the sun for more than two hours a day, and a third for more than six hours, compounding exposure at both home and work.</p>\n\n\n\n<p class=\"wp-block-paragraph\"><strong>Impact on mental state shows a similarly clear pattern. </strong>The share of respondents reporting noticeable changes in mental state rises from about 15% to 30% as experienced heat moves from roughly 42°C to 45°C. These findings are consistent with global evidence linking elevated temperatures to increased stress and mental-state-related morbidity.</p>\n\n\n\n<p class=\"wp-block-paragraph\"><strong>Taken together, the results indicate that extreme heat operates as a structural stressor that exacerbates existing inequalities. </strong>Households with limited physical, financial, and infrastructural buffers face higher levels of exposure, greater illness, and more frequent productivity losses. These disparities are likely to sharpen as temperatures continue to rise, making a strong case for policy interventions that combine spatial precision with citizen-centric data systems.</p>\n\n\n<section   class=\" c-block c-block__pull-quote t-sink s-sink d-theme-warmgray-coral d-background-warmgray d-accent-coral l-block-alignment-center\">\n\t<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"65\" height=\"64\" fill=\"#071e2d\" class=\"c-block__pull-quote-mark\"><mask id=\"A\" maskUnits=\"userSpaceOnUse\" x=\"0\" y=\"0\" width=\"65\" height=\"64\" mask-type=\"alpha\"><path fill=\"#d9d9d9\" d=\"M0 0h65v64H0z\"/></mask><g mask=\"url(#A)\"><path d=\"M19.44-.0000133514h5.88V12.32h-5.6c-3.64 0-5.6.84-5.6 5.88v6.72h10.92v38.64H.4V18.48C.4 6.15999 7.4-.0000133514 19.44-.0000133514zm38.64 0h5.88V12.32h-5.6c-3.92 0-5.6.84-5.6 5.88v6.72h10.92v38.64H39.04V18.48c0-12.32001 7-18.4800133514 19.04-18.4800133514z\" /></g></svg>\t\n<div  class=\"c-block__pull-quote-content s-sink t-sink t-sink--block t-body-large\" >\n\t<p>Taken together, the results indicate that extreme heat operates as a structural stressor that exacerbates existing inequalities. Households with limited physical, financial and infrastructural buffers face higher levels of exposure, greater illness and more frequent productivity losses. These disparities are likely to sharpen as temperatures continue to rise, making a strong case for policy interventions that combine spatial precision with citizen-centric data systems.</p>\n</div>\n\t</section>\n\n\n\n<p class=\"wp-block-paragraph\"><strong>The study identifies three areas for policy action. The first is the development of micro-level heat action plans supported by routine, citizen-centred data. </strong>Institutionalising short, rapid surveys within state systems would create a low-cost, continuous feedback loop on lived experience. When combined with ward-level and settlement-scale mapping, this approach allows authorities to locate high-risk clusters and direct measures—such as cool roofs, shading, and targeted outreach—to the communities most affected. State Disaster Management Authorities, working with urban local bodies, are well placed to coordinate this model. For these state heat action plans to be effective, there is also a need to focus on developing the relevant data literacy within government bodies, including the ability to interpret charts, indicators, and spatial data to enable evidence-based planning and effective heat risk management.</p>\n\n\n\n<p class=\"wp-block-paragraph\"><strong>The second priority is to embed heat resilience within urban planning.</strong> The study shows that modest increases in vegetation yield larger cooling effects than equivalent increases in built-up areas generate warming. Urban design, therefore, has a central role in moderating exposure. Neighbourhood-level greening, improved airflow, reflective materials, shaded pedestrian routes, and climate-responsive housing standards can reduce heat accumulation. Integrating blue–green infrastructure into zoning and redevelopment decisions strengthens longer-term resilience, while low-cost retrofits in informal settlements—such as reflective coatings and improved roofing—can reduce indoor heat without imposing high costs.</p>\n\n\n\n<p class=\"wp-block-paragraph\"><strong>The third priority concerns energy systems and appliance design. </strong>Rising urban heat is rapidly reshaping electricity demand in India, with cooling loads emerging as a major source of peak grid stress during heatwaves. Integrating heatwave forecasting, hourly cooling demand, and neighbourhood-level exposure into energy planning is critical to avoid outages and unequal access to reliable power. Appliance efficiency (particularly for air conditioners) offers a cost-effective pathway to reduce peak demand, emissions, and long-term grid investment needs. Targeted financing, smarter energy labels, and context-specific appliance design can accelerate adoption among low-income households while strengthening urban resilience.</p>\n\n\n<section   class=\" c-block c-block__callout d-theme-warmgray-coral d-background-warmgray d-accent-coral l-block-alignment-center\">\n\t\t<div class=\"c-block__callout-content s-sink t-sink t-sink--block\">\n\t\t<div class=\"acf-innerblocks-container\">\n\n<p class=\"wp-block-paragraph\">Together, these three priorities—citizen-centred micro-planning, heat-responsive urban design and energy systems aligned to rising cooling needs—provide a coherent basis for strengthening heat resilience in Delhi and other cities facing similar climatic pressures, while building the institutional and technical capacity required for effective implementation.</p>\n\n</div>\n\t</div>\n\t</section>\n\n\n\n<section  class=\" c-block b-lead-form d-theme-offwhite-coral d-background-offwhite d-accent-coral c-block--full-bleed c-block--vertical-padding\" >\n\t\t<div class=\"c-block__inner\">\n\t\t<div  class=\"b-lead-form__container l-container b-lead-form__container--has-leadin\">\n\n\t\t\t\t\t\t\t\n<header\t class=\"c-block__content-block c-block__header b-lead-form__content c-content-block c-content-block--layout-left\"\t>\n\n\t\n<p  class=\"c-block__leadin b-lead-form__leadin c-content-block__leadin\" >\n\tdata.org In Your Inbox</p>\n\n\t\n<h2  class=\"c-block__title b-lead-form__title h3 c-content-block__title\" >\n\tDo you like this report?</h2>\n\n\t<div class=\"c-block__description b-lead-form__description t-sink t-sink--block s-sink s-sink--block c-content-block__content\">\n<p>Sign up for our newsletter and we’ll send you more content like this every month.</p>\n</div>\n\n\t\n</header>\n\t\t\t\n\t\t\t<div  class=\"b-lead-form__form t-sink\">\n\t\t\t\t<div class=\"acf-innerblocks-container\">\n\n                <div class='gf_browser_unknown gform_wrapper gform_legacy_markup_wrapper gform-theme--no-framework' data-form-theme='legacy' data-form-index='0' id='gform_wrapper_1' >\n                        <div class='gform_heading'>\n                            <p class='gform_description'><p>By submitting your information and clicking “Submit”, you agree to the data.org <a href=\"/privacy-policy/\">Privacy Policy</a> and <a href=\"/terms-and-conditions/\">Terms and Conditions</a>, and to receive email communications from data.org.\r\n</p></p>\n                        </div><form method='post' enctype='multipart/form-data'  id='gform_1'  action='/wp-json/wp/v2/report?per_page=100&#038;page=1&#038;_embed=wp%3Aterm' data-formid='1' novalidate> \r\n <input type=\"hidden\" class=\"gforms-pum\" value=\"{&quot;closepopup&quot;:false,&quot;closedelay&quot;:0,&quot;openpopup&quot;:false,&quot;openpopup_id&quot;:0}\" />\n                        <div class='gform-body gform_body'><ul id='gform_fields_1' class='gform_fields top_label form_sublabel_below description_below validation_below'><li id=\"field_1_1\" class=\"gfield gfield--type-email gfield_contains_required field_sublabel_below gfield--no-description field_description_below field_validation_below gfield_visibility_visible gf-email\"  data-field-class=\"gf-email\" ><label class='gfield_label gform-field-label screen-reader-text' for='input_1_1'>Enter your email address<span class=\"gfield_required\"><span class=\"gfield_required gfield_required_asterisk\"> * <span class='sr-only'> Required</span></span></span></label><div class='ginput_container ginput_container_email'>\n                            <input name='input_1' id='input_1_1' type='email' value='' class='large'   placeholder='Enter your email address' aria-required=\"true\" aria-invalid=\"false\"  />\n                        </div></li></ul></div>\n        <div class='gform-footer gform_footer top_label'> <button type=\"submit\" id=\"gform_submit_button_1\" class=\"gform_button button\" onclick=\"gform.submission.handleButtonClick(this);\" data-submission-type=\"submit\">Submit</button> \n            <input type='hidden' class='gform_hidden' name='gform_submission_method' data-js='gform_submission_method_1' value='postback' />\n            <input type='hidden' class='gform_hidden' name='gform_theme' data-js='gform_theme_1' id='gform_theme_1' value='legacy' />\n            <input type='hidden' class='gform_hidden' name='gform_style_settings' data-js='gform_style_settings_1' id='gform_style_settings_1' value='{&quot;inputPrimaryColor&quot;:&quot;#204ce5&quot;}' />\n            <input type='hidden' class='gform_hidden' name='is_submit_1' value='1' />\n            <input type='hidden' class='gform_hidden' name='gform_submit' value='1' />\n            \n            <input type='hidden' class='gform_hidden' name='gform_currency' data-currency='USD' value='EHal6FUWAN43a0myN8DEHtrtO1RzwFNUg9ct0PvWmifueRi0La7D2gxgbsqET2WjSyhtevyxE0lc/dHl+Pu4hrpTFS2D/hh3BHVpvPoOWCAJvXo=' />\n            <input type='hidden' class='gform_hidden' name='gform_unique_id' value='' />\n            <input type='hidden' class='gform_hidden' name='state_1' value='WyJbXSIsIjI0M2FkMzYzNjBjMWNlY2ViNmJhYTEwMzk5YzFjNDYzIl0=' />\n            <input type='hidden' autocomplete='off' class='gform_hidden' name='gform_target_page_number_1' id='gform_target_page_number_1' value='0' />\n            <input type='hidden' autocomplete='off' class='gform_hidden' name='gform_source_page_number_1' id='gform_source_page_number_1' value='1' />\n            <input type='hidden' name='gform_field_values' value='' />\n            \n        </div>\n                        </form>\n                        </div><script>\ngform.initializeOnLoaded( function() {gformInitSpinner( 1, 'https://data.org/wp-content/plugins/gravityforms/images/spinner.svg', true );jQuery('#gform_ajax_frame_1').on('load',function(){var contents = jQuery(this).contents().find('*').html();var is_postback = contents.indexOf('GF_AJAX_POSTBACK') >= 0;if(!is_postback){return;}var form_content = jQuery(this).contents().find('#gform_wrapper_1');var is_confirmation = jQuery(this).contents().find('#gform_confirmation_wrapper_1').length > 0;var is_redirect = contents.indexOf('gformRedirect(){') >= 0;var is_form = form_content.length > 0 && ! is_redirect && ! is_confirmation;var mt = parseInt(jQuery('html').css('margin-top'), 10) + parseInt(jQuery('body').css('margin-top'), 10) + 100;if(is_form){jQuery('#gform_wrapper_1').html(form_content.html());if(form_content.hasClass('gform_validation_error')){jQuery('#gform_wrapper_1').addClass('gform_validation_error');} else {jQuery('#gform_wrapper_1').removeClass('gform_validation_error');}setTimeout( function() { /* delay the scroll by 50 milliseconds to fix a bug in chrome */  }, 50 );if(window['gformInitDatepicker']) {gformInitDatepicker();}if(window['gformInitPriceFields']) {gformInitPriceFields();}var current_page = jQuery('#gform_source_page_number_1').val();gformInitSpinner( 1, 'https://data.org/wp-content/plugins/gravityforms/images/spinner.svg', true );jQuery(document).trigger('gform_page_loaded', [1, current_page]);window['gf_submitting_1'] = false;}else if(!is_redirect){var confirmation_content = jQuery(this).contents().find('.GF_AJAX_POSTBACK').html();if(!confirmation_content){confirmation_content = contents;}jQuery('#gform_wrapper_1').replaceWith(confirmation_content);jQuery(document).trigger('gform_confirmation_loaded', [1]);window['gf_submitting_1'] = false;wp.a11y.speak(jQuery('#gform_confirmation_message_1').text());}else{jQuery('#gform_1').append(contents);if(window['gformRedirect']) {gformRedirect();}}jQuery(document).trigger(\"gform_pre_post_render\", [{ formId: \"1\", currentPage: \"current_page\", abort: function() { this.preventDefault(); } }]);        if (event && event.defaultPrevented) {                return;        }        const gformWrapperDiv = document.getElementById( \"gform_wrapper_1\" );        if ( gformWrapperDiv ) {            const visibilitySpan = document.createElement( \"span\" );            visibilitySpan.id = \"gform_visibility_test_1\";            gformWrapperDiv.insertAdjacentElement( \"afterend\", visibilitySpan );        }        const visibilityTestDiv = document.getElementById( \"gform_visibility_test_1\" );        let postRenderFired = false;        function triggerPostRender() {            if ( postRenderFired ) {                return;            }            postRenderFired = true;            gform.core.triggerPostRenderEvents( 1, current_page );            if ( visibilityTestDiv ) {                visibilityTestDiv.parentNode.removeChild( visibilityTestDiv );            }        }        function debounce( func, wait, immediate ) {            var timeout;            return function() {                var context = this, args = arguments;                var later = function() {                    timeout = null;                    if ( !immediate ) func.apply( context, args );                };                var callNow = immediate && !timeout;                clearTimeout( timeout );                timeout = setTimeout( later, wait );                if ( callNow ) func.apply( context, args );            };        }        const debouncedTriggerPostRender = debounce( function() {            triggerPostRender();        }, 200 );        if ( visibilityTestDiv && visibilityTestDiv.offsetParent === null ) {            const observer = new MutationObserver( ( mutations ) => {                mutations.forEach( ( mutation ) => {                    if ( mutation.type === 'attributes' && visibilityTestDiv.offsetParent !== null ) {                        debouncedTriggerPostRender();                        observer.disconnect();                    }                });            });            observer.observe( document.body, {                attributes: true,                childList: false,                subtree: true,                attributeFilter: [ 'style', 'class' ],            });        } else {            triggerPostRender();        }    } );} );\n</script>\n\n</div>\t\t\t</div>\n\n\t\t</div>\n\t</div>\n\t</section>\n\n\n\n<h2 class=\"wp-block-heading\">Acknowledgments</h2>\n\n\n\n<p class=\"wp-block-paragraph\">The authors thank colleagues from data.org, Priyank Hirani and Shivam Shukla, for their support in co-shaping this study through regular check-ins and sustained support throughout the course of the work.</p>\n\n\n\n<p class=\"wp-block-paragraph\">We thank Radhika Khosla (Associate Professor at the Smith School of Enterprise and the Environment, University of Oxford) for her guidance on the study design and questionnaire, and Mayura Gadkari (Principal, Artha Global) for her inputs that helped shape the urban policy recommendations.</p>\n\n\n\n<p class=\"wp-block-paragraph\">We would also like to thank the leadership team at Artha Global, Dr. Reuben Abraham, Pritika Hingorani, Dr. Niranjan Rajadhyaksha, Dr. Gyanendra Badgaiyan, and Karan Shah, for their support.</p>\n\n\n\n<p class=\"wp-block-paragraph\">We also acknowledge the Quest data team for their work in undertaking the household data collection across Delhi.</p>\n",
+  "protected": false
+ },
+ "excerpt": {
+  "rendered": "<p>Extreme heat has become a defining urban challenge in India, with Delhi illustrating how rising temperatures interact with dense built environments and unequal access to cooling.</p>\n",
+  "protected": false
+ },
+ "featured_media": 35260,
+ "template": "",
+ "class_list": [
+  "post-35254",
+  "report",
+  "type-report",
+  "status-publish",
+  "has-post-thumbnail",
+  "hentry"
+ ],
+ "acf": [],
+ "yoast_head": "<title>Mapping Heat Inequality Across Neighbourhoods in Delhi - data.org</title>\n<meta name=\"robots\" content=\"index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1\" />\n<link rel=\"canonical\" href=\"https://data.org/reports/mapping-heat-inequality-across-neighbourhoods-in-delhi/\" />\n<meta property=\"og:locale\" content=\"en_US\" />\n<meta property=\"og:type\" content=\"article\" />\n<meta property=\"og:title\" content=\"Mapping Heat Inequality Across Neighbourhoods in Delhi - data.org\" />\n<meta property=\"og:description\" content=\"Extreme heat has become a defining urban challenge in India, with Delhi illustrating how rising temperatures interact with dense built environments and unequal access to cooling.\" />\n<meta property=\"og:url\" content=\"https://data.org/reports/mapping-heat-inequality-across-neighbourhoods-in-delhi/\" />\n<meta property=\"og:site_name\" content=\"data.org\" />\n<meta property=\"article:publisher\" content=\"https://www.facebook.com/datadrivesimpact/\" />\n<meta property=\"article:modified_time\" content=\"2026-03-30T18:22:50+00:00\" />\n<meta property=\"og:image\" content=\"https://data.org/wp-content/uploads/2026/03/Mapping-Heat-Inequality-768x637.png\" />\n\t<meta property=\"og:image:width\" content=\"768\" />\n\t<meta property=\"og:image:height\" content=\"637\" />\n\t<meta property=\"og:image:type\" content=\"image/png\" />\n<meta name=\"twitter:card\" content=\"summary_large_image\" />\n<meta name=\"twitter:site\" content=\"@datadotorg\" />\n<meta name=\"twitter:label1\" content=\"Est. reading time\" />\n\t<meta name=\"twitter:data1\" content=\"7 minutes\" />\n<script type=\"application/ld+json\" class=\"yoast-schema-graph\">{\"@context\":\"https:\\/\\/schema.org\",\"@graph\":[{\"@type\":\"WebPage\",\"@id\":\"https:\\/\\/data.org\\/reports\\/mapping-heat-inequality-across-neighbourhoods-in-delhi\\/\",\"url\":\"https:\\/\\/data.org\\/reports\\/mapping-heat-inequality-across-neighbourhoods-in-delhi\\/\",\"name\":\"Mapping Heat Inequality Across Neighbourhoods in Delhi - data.org\",\"isPartOf\":{\"@id\":\"https:\\/\\/data.org\\/#website\"},\"primaryImageOfPage\":{\"@id\":\"https:\\/\\/data.org\\/reports\\/mapping-heat-inequality-across-neighbourhoods-in-delhi\\/#primaryimage\"},\"image\":{\"@id\":\"https:\\/\\/data.org\\/reports\\/mapping-heat-inequality-across-neighbourhoods-in-delhi\\/#primaryimage\"},\"thumbnailUrl\":\"https:\\/\\/data.org\\/wp-content\\/uploads\\/2026\\/03\\/Mapping-Heat-Inequality.png\",\"datePublished\":\"2026-03-30T18:22:44+00:00\",\"dateModified\":\"2026-03-30T18:22:50+00:00\",\"breadcrumb\":{\"@id\":\"https:\\/\\/data.org\\/reports\\/mapping-heat-inequality-across-neighbourhoods-in-delhi\\/#breadcrumb\"},\"inLanguage\":\"en-US\",\"potentialAction\":[{\"@type\":\"ReadAction\",\"target\":[\"https:\\/\\/data.org\\/reports\\/mapping-heat-inequality-across-neighbourhoods-in-delhi\\/\"]}]},{\"@type\":\"ImageObject\",\"inLanguage\":\"en-US\",\"@id\":\"https:\\/\\/data.org\\/reports\\/mapping-heat-inequality-across-neighbourhoods-in-delhi\\/#primaryimage\",\"url\":\"https:\\/\\/data.org\\/wp-content\\/uploads\\/2026\\/03\\/Mapping-Heat-Inequality.png\",\"contentUrl\":\"https:\\/\\/data.org\\/wp-content\\/uploads\\/2026\\/03\\/Mapping-Heat-Inequality.png\",\"width\":1816,\"height\":1506,\"caption\":\"\"},{\"@type\":\"BreadcrumbList\",\"@id\":\"https:\\/\\/data.org\\/reports\\/mapping-heat-inequality-across-neighbourhoods-in-delhi\\/#breadcrumb\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https:\\/\\/data.org\\/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Reports\",\"item\":\"https:\\/\\/data.org\\/reports\\/\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"Mapping Heat Inequality Across Neighbourhoods in Delhi\"}]},{\"@type\":\"WebSite\",\"@id\":\"https:\\/\\/data.org\\/#website\",\"url\":\"https:\\/\\/data.org\\/\",\"name\":\"data.org\",\"description\":\"\",\"publisher\":{\"@id\":\"https:\\/\\/data.org\\/#organization\"},\"potentialAction\":[{\"@type\":\"SearchAction\",\"target\":{\"@type\":\"EntryPoint\",\"urlTemplate\":\"https:\\/\\/data.org\\/?s={search_term_string}\"},\"query-input\":{\"@type\":\"PropertyValueSpecification\",\"valueRequired\":true,\"valueName\":\"search_term_string\"}}],\"inLanguage\":\"en-US\"},{\"@type\":\"Organization\",\"@id\":\"https:\\/\\/data.org\\/#organization\",\"name\":\"data.org\",\"url\":\"https:\\/\\/data.org\\/\",\"logo\":{\"@type\":\"ImageObject\",\"inLanguage\":\"en-US\",\"@id\":\"https:\\/\\/data.org\\/#\\/schema\\/logo\\/image\\/\",\"url\":\"https:\\/\\/data.org\\/wp-content\\/uploads\\/2021\\/08\\/data-dot-org-navy.png\",\"contentUrl\":\"https:\\/\\/data.org\\/wp-content\\/uploads\\/2021\\/08\\/data-dot-org-navy.png\",\"width\":576,\"height\":119,\"caption\":\"data.org\"},\"image\":{\"@id\":\"https:\\/\\/data.org\\/#\\/schema\\/logo\\/image\\/\"},\"sameAs\":[\"https:\\/\\/www.facebook.com\\/datadrivesimpact\\/\",\"https:\\/\\/x.com\\/datadotorg\",\"https:\\/\\/www.linkedin.com\\/company\\/datadotorg\\/\"]}]}</script>",
+ "yoast_head_json": {
+  "title": "Mapping Heat Inequality Across Neighbourhoods in Delhi - data.org",
+  "robots": {
+   "index": "index",
+   "follow": "follow",
+   "max-snippet": "max-snippet:-1",
+   "max-image-preview": "max-image-preview:large",
+   "max-video-preview": "max-video-preview:-1"
+  },
+  "canonical": "https://data.org/reports/mapping-heat-inequality-across-neighbourhoods-in-delhi/",
+  "og_locale": "en_US",
+  "og_type": "article",
+  "og_title": "Mapping Heat Inequality Across Neighbourhoods in Delhi - data.org",
+  "og_description": "Extreme heat has become a defining urban challenge in India, with Delhi illustrating how rising temperatures interact with dense built environments and unequal access to cooling.",
+  "og_url": "https://data.org/reports/mapping-heat-inequality-across-neighbourhoods-in-delhi/",
+  "og_site_name": "data.org",
+  "article_publisher": "https://www.facebook.com/datadrivesimpact/",
+  "article_modified_time": "2026-03-30T18:22:50+00:00",
+  "og_image": [
+   {
+    "width": 768,
+    "height": 637,
+    "url": "https://data.org/wp-content/uploads/2026/03/Mapping-Heat-Inequality-768x637.png",
+    "type": "image/png"
+   }
+  ],
+  "twitter_card": "summary_large_image",
+  "twitter_site": "@datadotorg",
+  "twitter_misc": {
+   "Est. reading time": "7 minutes"
+  },
+  "schema": {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "WebPage",
+     "@id": "https://data.org/reports/mapping-heat-inequality-across-neighbourhoods-in-delhi/",
+     "url": "https://data.org/reports/mapping-heat-inequality-across-neighbourhoods-in-delhi/",
+     "name": "Mapping Heat Inequality Across Neighbourhoods in Delhi - data.org",
+     "isPartOf": {
+      "@id": "https://data.org/#website"
+     },
+     "primaryImageOfPage": {
+      "@id": "https://data.org/reports/mapping-heat-inequality-across-neighbourhoods-in-delhi/#primaryimage"
+     },
+     "image": {
+      "@id": "https://data.org/reports/mapping-heat-inequality-across-neighbourhoods-in-delhi/#primaryimage"
+     },
+     "thumbnailUrl": "https://data.org/wp-content/uploads/2026/03/Mapping-Heat-Inequality.png",
+     "datePublished": "2026-03-30T18:22:44+00:00",
+     "dateModified": "2026-03-30T18:22:50+00:00",
+     "breadcrumb": {
+      "@id": "https://data.org/reports/mapping-heat-inequality-across-neighbourhoods-in-delhi/#breadcrumb"
+     },
+     "inLanguage": "en-US",
+     "potentialAction": [
+      {
+       "@type": "ReadAction",
+       "target": [
+        "https://data.org/reports/mapping-heat-inequality-across-neighbourhoods-in-delhi/"
+       ]
+      }
+     ]
+    },
+    {
+     "@type": "ImageObject",
+     "inLanguage": "en-US",
+     "@id": "https://data.org/reports/mapping-heat-inequality-across-neighbourhoods-in-delhi/#primaryimage",
+     "url": "https://data.org/wp-content/uploads/2026/03/Mapping-Heat-Inequality.png",
+     "contentUrl": "https://data.org/wp-content/uploads/2026/03/Mapping-Heat-Inequality.png",
+     "width": 1816,
+     "height": 1506,
+     "caption": ""
+    },
+    {
+     "@type": "BreadcrumbList",
+     "@id": "https://data.org/reports/mapping-heat-inequality-across-neighbourhoods-in-delhi/#breadcrumb",
+     "itemListElement": [
+      {
+       "@type": "ListItem",
+       "position": 1,
+       "name": "Home",
+       "item": "https://data.org/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 2,
+       "name": "Reports",
+       "item": "https://data.org/reports/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 3,
+       "name": "Mapping Heat Inequality Across Neighbourhoods in Delhi"
+      }
+     ]
+    },
+    {
+     "@type": "WebSite",
+     "@id": "https://data.org/#website",
+     "url": "https://data.org/",
+     "name": "data.org",
+     "description": "",
+     "publisher": {
+      "@id": "https://data.org/#organization"
+     },
+     "potentialAction": [
+      {
+       "@type": "SearchAction",
+       "target": {
+        "@type": "EntryPoint",
+        "urlTemplate": "https://data.org/?s={search_term_string}"
+       },
+       "query-input": {
+        "@type": "PropertyValueSpecification",
+        "valueRequired": true,
+        "valueName": "search_term_string"
+       }
+      }
+     ],
+     "inLanguage": "en-US"
+    },
+    {
+     "@type": "Organization",
+     "@id": "https://data.org/#organization",
+     "name": "data.org",
+     "url": "https://data.org/",
+     "logo": {
+      "@type": "ImageObject",
+      "inLanguage": "en-US",
+      "@id": "https://data.org/#/schema/logo/image/",
+      "url": "https://data.org/wp-content/uploads/2021/08/data-dot-org-navy.png",
+      "contentUrl": "https://data.org/wp-content/uploads/2021/08/data-dot-org-navy.png",
+      "width": 576,
+      "height": 119,
+      "caption": "data.org"
+     },
+     "image": {
+      "@id": "https://data.org/#/schema/logo/image/"
+     },
+     "sameAs": [
+      "https://www.facebook.com/datadrivesimpact/",
+      "https://x.com/datadotorg",
+      "https://www.linkedin.com/company/datadotorg/"
+     ]
+    }
+   ]
+  }
+ },
+ "_links": {
+  "self": [
+   {
+    "href": "https://data.org/wp-json/wp/v2/report/35254",
+    "targetHints": {
+     "allow": [
+      "GET"
+     ]
+    }
+   }
+  ],
+  "collection": [
+   {
+    "href": "https://data.org/wp-json/wp/v2/report"
+   }
+  ],
+  "about": [
+   {
+    "href": "https://data.org/wp-json/wp/v2/types/report"
+   }
+  ],
+  "version-history": [
+   {
+    "count": 6,
+    "href": "https://data.org/wp-json/wp/v2/report/35254/revisions"
+   }
+  ],
+  "predecessor-version": [
+   {
+    "id": 35348,
+    "href": "https://data.org/wp-json/wp/v2/report/35254/revisions/35348"
+   }
+  ],
+  "wp:featuredmedia": [
+   {
+    "embeddable": true,
+    "href": "https://data.org/wp-json/wp/v2/media/35260"
+   }
+  ],
+  "wp:attachment": [
+   {
+    "href": "https://data.org/wp-json/wp/v2/media?parent=35254"
+   }
+  ],
+  "curies": [
+   {
+    "name": "wp",
+    "href": "https://api.w.org/{rel}",
+    "templated": true
+   }
+  ]
+ }
+}
