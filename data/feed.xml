@@ -5,6 +5,24 @@
     <link>https://github.com/civicliteracies/field-monitoring-pipeline/tree/data</link>
     <description>Funding calls Fieldbook has found, one entry per card</description>
     <item>
+      <title>AI4Creatives Support Platform: embracing a fair AI revolution (closes 23 September 2027)</title>
+      <link>https://github.com/civicliteracies/field-monitoring-pipeline/blob/data/data/calls/2026-10-15-ai4creatives-support-platform-embracing-a-fair-ai-revolution-865aa6fe57.md</link>
+      <description>This call funds the establishment of a virtual support platform to help the cultural and creative sectors integrate ethical AI solutions.</description>
+      <category domain="topic">transparency</category>
+      <category domain="topic">AI-and-civic</category>
+      <category domain="mark">primary</category>
+      <guid isPermaLink="false">865aa6fe57e03dde60dce6c4ebb6d4916ebdd482320d8ce692ff3bfe25bd262d</guid>
+    </item>
+    <item>
+      <title>Development aid and democratic governance (closes 23 September 2027)</title>
+      <link>https://github.com/civicliteracies/field-monitoring-pipeline/blob/data/data/calls/2026-10-15-development-aid-and-democratic-governance-2a325760b8.md</link>
+      <description>Grants are available for research into the complex relationships between development aid, democratic governance, and global challenges to improve EU policies and strategies.</description>
+      <category domain="topic">governance</category>
+      <category domain="topic">civic-space</category>
+      <category domain="mark">secondary</category>
+      <guid isPermaLink="false">2a325760b8f3dc380175d4ad8345ca8ddefb74ae64db3d2d3b599c7cfcc474e4</guid>
+    </item>
+    <item>
       <title>Identifying user-focused solutions to support news media freedom (closes 23 September 2027)</title>
       <link>https://github.com/civicliteracies/field-monitoring-pipeline/blob/data/data/calls/2026-10-15-identifying-user-focused-solutions-to-support-news-media-8cf6b3041b.md</link>
       <description>Grants to address data gaps, research scalable models, and test user-centric business models supporting news media independence and innovation.</description>
@@ -12,6 +30,25 @@
       <category domain="topic">data-journalism</category>
       <category domain="mark">secondary</category>
       <guid isPermaLink="false">8cf6b3041bfacd11c0bd4895f9edde2a9fecb50464026a2f8efcd90260d0aa11</guid>
+    </item>
+    <item>
+      <title>Open topic on reinvigorating and shielding European democracy (closes 4 May 2027)</title>
+      <link>https://github.com/civicliteracies/field-monitoring-pipeline/blob/data/data/calls/2026-10-15-open-topic-on-reinvigorating-and-shielding-european-7e9df70773.md</link>
+      <description>Grants to fund research and innovative solutions addressing challenges to European democracy, political participation, and civil society.</description>
+      <category domain="topic">open-government</category>
+      <category domain="topic">civic-space</category>
+      <category domain="mark">secondary</category>
+      <guid isPermaLink="false">7e9df70773158540772a2379e80b8622574fedf2621491dccc5a1dd3f66cc7a2</guid>
+    </item>
+    <item>
+      <title>Remembering democratic transitions, the (re-)building of democratic institutions, and strengthening society based on the rule of law, democracy, and fundamental rights. (closes 24 February 2027)</title>
+      <link>https://github.com/civicliteracies/field-monitoring-pipeline/blob/data/data/calls/2026-10-15-remembering-democratic-transitions-the-re-building-of-a37bb7f4c5.md</link>
+      <description>Grants for projects exploring past democratic transitions and the memory of authoritarian regimes to strengthen resilience and uphold European values.</description>
+      <category domain="topic">data-literacy</category>
+      <category domain="topic">civic-space</category>
+      <category domain="mark">primary</category>
+      <category domain="mark">secondary</category>
+      <guid isPermaLink="false">a37bb7f4c5f04f1632c62914827f87d89ba733d291c9c80afa5b9ebc51d3360d</guid>
     </item>
     <item>
       <title>Student and family engagement for developing a culture of democratic/civic participation (closes 23 September 2027)</title>
@@ -22,6 +59,14 @@
       <category domain="mark">primary</category>
       <category domain="mark">secondary</category>
       <guid isPermaLink="false">0d06ebf9b2fbc8a34026f1f4cac4fb848c2e9ca996095dfe7e2226a5fd8ec9c9</guid>
+    </item>
+    <item>
+      <title>Supporting intermediary organisations (providing financial support to civil society  organisations) working in the fields of gender-based violence and violence against children (closes 5 November 2026)</title>
+      <link>https://github.com/civicliteracies/field-monitoring-pipeline/blob/data/data/calls/2026-10-15-supporting-intermediary-organisations-providing-financial-ee3473e9cf.md</link>
+      <description>Grants supporting intermediary organisations that provide financial support to civil society organisations working against gender-based violence and violence against children.</description>
+      <category domain="topic">civic-space</category>
+      <category domain="mark">secondary</category>
+      <guid isPermaLink="false">ee3473e9cf43bca3630e8229eaf252eec94795b363c13ac50bddf40b2b264537</guid>
     </item>
     <item>
       <title>The role of private companies in democracy (closes 23 September 2027)</title>
@@ -46,12 +91,29 @@
       <guid isPermaLink="false">545c5d9b097190dd36d591ee8a25790b5187c971a11cc971b7894c4d7791eb86</guid>
     </item>
     <item>
+      <title>The transformative potential of co-governance in the green transition of neighbourhoods (closes 1 December 2027)</title>
+      <link>https://github.com/civicliteracies/field-monitoring-pipeline/blob/data/data/calls/2026-10-16-the-transformative-potential-of-co-governance-in-the-green-c6fed3df21.md</link>
+      <description>Grants for projects that investigate and demonstrate co-governance approaches for a fair green transition in neighbourhoods across Europe and beyond.</description>
+      <category domain="topic">open-data</category>
+      <category domain="topic">civic-tech</category>
+      <category domain="mark">primary</category>
+      <guid isPermaLink="false">c6fed3df21b4ebb735319344d46ffb1f67f6ae5d176b63c4a3fb827e518c3d67</guid>
+    </item>
+    <item>
       <title>CERV-2026-CITIZENS-VALUES (closes 24 February 2027)</title>
       <link>https://github.com/civicliteracies/field-monitoring-pipeline/blob/data/data/calls/2026-10-27-cerv-2026-citizens-values-f24132da28.md</link>
       <description>A call for proposals under the CERV programme featuring application deadlines in early 2027.</description>
       <category domain="topic">civic-space</category>
       <category domain="mark">secondary</category>
       <guid isPermaLink="false">f24132da283ebff55adaf8a631df19a3366a243df3d88532d4ac01285e0bdfd5</guid>
+    </item>
+    <item>
+      <title>Consultancy opportunity: Independent Administrator for Kazakhstan EITI reporting for financial years 2025 and 2026 (closes 31 December 2026)</title>
+      <link>https://github.com/civicliteracies/field-monitoring-pipeline/blob/data/data/calls/2026-12-04-consultancy-opportunity-independent-administrator-for-58d6c2af81.md</link>
+      <description>An independent auditing company is sought to serve as Independent Administrator for EITI reporting in Kazakhstan covering the 2025 and 2026 financial years.</description>
+      <category domain="topic">extractives-eiti</category>
+      <category domain="mark">primary</category>
+      <guid isPermaLink="false">58d6c2af81bceba3b0eef262864ff51e1878475124ff74cce9b0ca2abf9e4b51</guid>
     </item>
   </channel>
 </rss>
