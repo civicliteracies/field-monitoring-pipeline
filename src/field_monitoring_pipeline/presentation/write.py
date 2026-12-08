@@ -11,8 +11,16 @@ item come last.
 
 import datetime as dt
 
-from field_monitoring_pipeline.data.models import NOT_STATED, Call, Deadline, Named, Opening, Quoted, Report
-from field_monitoring_pipeline.data.store import record_block
+from field_monitoring_pipeline.data.models import (
+    NOT_STATED,
+    Call,
+    Deadline,
+    Named,
+    Opening,
+    Quoted,
+    Report,
+)
+from field_monitoring_pipeline.data.store import record_text
 
 NAME_WARNING = "This name was not found in the call."
 STAYS_OPEN = "stays open"
@@ -87,7 +95,7 @@ def _card(record: Call | Report, facts: list[str]) -> str:
         f"Link: {record.link}",
         f"Read by {record.model}, with the instructions {record.instructions}",
     ]
-    return "\n".join(record_block(record)) + "\n\n" + "\n\n".join(paragraphs) + "\n"
+    return record_text(record) + "\n" + "\n\n".join(paragraphs) + "\n"
 
 
 def card(call: Call) -> str:

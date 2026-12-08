@@ -32,7 +32,7 @@ major_version_zero = true
 dev = [
     "basedpyright>=1.31.4",
     "commitizen>=4.9.1",
-    "pytest>=8.4.2",
+    "pytest>=9",
     "pytest-xdist>=3.6.0",
     "ruff>=0.13.0",
 ]
@@ -44,6 +44,10 @@ extraPaths = ["src"]
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]
+# pytest's own strict mode: an unknown setting or marker, an expected failure that passes, and two cases of one
+# parametrized test with one id fail the run, and so does any warning.
+strict = true
+filterwarnings = ["error"]
 
 [tool.ruff]
 line-length = 120

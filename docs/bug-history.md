@@ -45,16 +45,18 @@ down is kept even when the run does not finish.
 stored even when the run stopped with an error. Test that now fails on the old behaviour: none,
 because no test in the suite can run a workflow. What can be checked instead is the commit step's
 condition in `.github/workflows/calls.yml`, which lets it run after a step has failed. The weekly
-reports run, `.github/workflows/reports.yml`, is a copy of it and keeps the same condition.
+runs, `.github/workflows/reports.yml` and `.github/workflows/strategies.yml`, are copies of it and
+keep the same condition.
 
 ### BUG-002: every day produced a commit, even when nothing had changed
 
 **Severity:** medium. **Class:** correctness of the record. **Status:** fixed in earlier work; the
 rule it produced is carried here, with five changes: a run adds a row to the log for each source
 it finishes; each time a saved item is read it gets a row for each answer the model gave, if any,
-then a row for the outcome; a card the feed cannot read back gets a row on every run until it is
-fixed; an item the topic check sets aside gets one `set aside` row, once; and a call read once more
-for the reports it names gets its answers and one `read for reports` row, once.
+with a `turned away` row for each request turned away for too many requests and a `no text` row for
+each reply with no text, then a row for the outcome; a card the feed cannot read back gets a row on every run until it is
+fixed; an item the topic check sets aside gets one `set aside` row, once; and a document read once more
+for a later kind gets its answers and one `read for` row naming that kind, once.
 
 **Summary.** The daily run committed to the archive every morning whether or not anything new had
 arrived, so the history filled with changes that changed nothing.
@@ -76,12 +78,15 @@ failing and nothing left to read adds that one row for each source and changes n
 with no date of the build, so an unchanged feed leaves nothing to commit, and with change 6, which
 makes the daily commit and asks git whether anything is there to commit before making one. This
 build records the time of collection again, in the log. Once a call is saved, each time it is read
-it gets a row for each answer the model gave, if any, then a row for the outcome, until its card is
-written, and none after. A call the topic check sets aside gets one `set aside` row, and none after.
+it gets a row for each answer the model gave, if any, with a `turned away` or `no text` row for a
+request turned away for too many requests or a reply with no text, then a row for the outcome, until
+its card is written, and none after. A call the topic check sets aside gets one `set aside` row, and none after.
 This build also writes a row for each source a run finishes, so every finished run adds to the log,
 and a row for each card the feed could not read back. The reports run keeps the same rule: a report
 is stored only when the log has no `report saved` row for it, and a call is read for reports only
-until it has its `read for reports` row. Test that now fails on the old behaviour: the
+until it has its `read for reports` row. The strategies run keeps it too: a strategy is stored only
+when the log has no `strategy saved` row for it, and a call or a report is read for strategies only
+until it has its `read for strategies` row. Test that now fails on the old behaviour: the
 command's test of a second run. It must download no page, leave every page and record as it was,
 keep every earlier row of the log, and add only the run's row.
 
@@ -145,9 +150,9 @@ names files explicitly; the file types the published hooks named, which are Pyth
 notebook files; and serial execution, because ruff works in parallel by itself. Test that now fails on the
 old behaviour: none, because the fault was in the hook settings, not in the code. What can be
 checked instead is that the hook settings contain no version number at all. The same kind of fault
-could return between the two copies of the run's workflow, which pin the versions of the actions
-they use by hand: `reports.yml` is a copy of `calls.yml` with the same pinned versions, and each file
-names the other, so a change to one is made in both.
+could return between the copies of the run's workflow, which pin the versions of the actions
+they use by hand: `reports.yml` and `strategies.yml` are copies of `calls.yml` with the same pinned
+versions, and each file names the others, so a change to one is made in all three.
 
 ### BUG-005: a call whose record had no description stopped the reading
 
@@ -171,7 +176,7 @@ empty, because the source's record has none".
 by refusing the item, as the decision log's entry "What happens when the reading meets a fault?"
 says. The notes for an empty fact and a sentence not found are written in the same words for every
 kind, by the reading every kind shares, each naming the text that was searched: the call, the report,
-or the document a report was found in.
+the strategy, or the document an item was found in.
 
 **Technical detail.** The reading takes the description only when the record's list of descriptions
 is not empty, and the note comes from the project's own code; the model's instructions do not

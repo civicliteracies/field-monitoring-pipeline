@@ -5,6 +5,7 @@ model's address, and raises on any other, so a run that fetched a call source wo
 address only for the key the tests hand to the run, and only for a text a test scripted.
 """
 
+import datetime as dt
 import json
 from collections.abc import Callable, Mapping
 from pathlib import Path
@@ -13,6 +14,7 @@ import httpx2
 import pytest
 
 from field_monitoring_pipeline.calls import run
+from field_monitoring_pipeline.data import extract, reports
 from field_monitoring_pipeline.data.fetch import NO_RECORD, Fetched
 from field_monitoring_pipeline.data.reading import ADDRESS
 from field_monitoring_pipeline.data.store import (
@@ -38,7 +40,6 @@ from tests.samples import (
     FOUND_STUDY,
     JOURNALISM,
     KEY,
-    LOG,
     MISQUOTED,
     MISS_1,
     NO_LINE,
@@ -46,13 +47,18 @@ from tests.samples import (
     NOTHING_READ,
     OFFER,
     REPLIES,
-    REPORT,
     TOPIC_LIST,
     VIEWS,
     WATCH_LIST,
+    Unscripted,
+    card_codes,
     files,
+    found_record,
+    kept,
     log,
+    model_answer,
     pdf,
+    rows,
     stored,
 )
 
@@ -77,7 +83,7 @@ name = "Example reports"
 url = "{SITE}reports"
 how = "report-links"
 kind = "reports"
-links = ["{JOURNALISM_PAGE}", "{ROADS_PAGE}"]
+links = [{{ url = "{JOURNALISM_PAGE}" }}, {{ url = "{ROADS_PAGE}" }}]
 """
 # As the model answers: its reasoning first, then the one command line.
 OWN_REPORT = (
@@ -122,14 +128,19 @@ def service(
 ) -> httpx2.Client:
     def handler(request: httpx2.Request) -> httpx2.Response:
         if str(request.url) != ADDRESS:
+            # The model's key goes to the model alone.
+            assert "Authorization" not in request.headers
+            if request.method != "GET" or str(request.url) not in pages:
+                raise Unscripted(str(request.url))
             if fetched is not None:
                 fetched.append(str(request.url))
             return httpx2.Response(200, content=pages[str(request.url)])
+        assert request.method == "POST"
         # The model service answers only the key the tests hand to the run.
         if request.headers["Authorization"] != f"Bearer {KEY}":
             return httpx2.Response(401)
         asked.append(json.loads(request.read())["messages"][0]["content"])
-        return httpx2.Response(200, json={"choices": [{"message": {"content": answers(asked[-1])}}]})
+        return model_answer(answers(asked[-1]))
 
     return httpx2.Client(transport=httpx2.MockTransport(handler))
 
@@ -154,13 +165,14 @@ def data(tmp_path: Path) -> Path:
     return folder
 
 
-def rows(folder: Path, start: int = 4) -> list[tuple[str, str, str]]:
-    return [(row[2], row[6], row[7]) for row in log(folder)[start:]]
+def own_card(item: Saved, topic_list: Path) -> str:
+    # A report found in the held EITI call, its card made from the call's answer as a run makes it.
+    reading = reports.prepare_held(extract.held_text(OFFER), ())
+    return report_card(found_record(reading, f"{FOUND_STUDY}\n{FOUND_ACCOUNTS}", item, topic_list))
 
 
-def kept(folder: Path) -> dict[str, bytes]:
-    # Every file but the log, which each run adds its rows to.
-    return {name: content for name, content in files(folder).items() if name != LOG}
+# The first row a reports run writes: the log's rows before it are the calls stored for these tests.
+FIRST_ROW = 4
 
 
 def test_a_reports_run_reads_its_own_reports_and_each_held_call_once(
@@ -170,7 +182,7 @@ def test_a_reports_run_reads_its_own_reports_and_each_held_call_once(
     found_notes = "; ".join(FOUND_NOTES)
     with service(asked) as client:
         assert run("reports", data, *lists, client, FETCHED, KEY) == 0
-    assert rows(data) == [
+    assert rows(data, FIRST_ROW) == [
         (JOURNALISM_PAGE, "report saved", ""),
         (ROADS_PAGE, "report saved", ""),
         ("", "successful", "2 reports, 2 new, 0 failed"),
@@ -222,13 +234,13 @@ def test_a_reports_run_hands_the_model_the_key_it_was_given(data: Path, lists: t
         # The own report with a topic and the three held calls each fail; nothing is answered.
         assert run("reports", data, *lists, client, FETCHED, "another key") == 4
     assert asked == []
-    assert [row[1] for row in rows(data) if row[0] in (JOURNALISM_PAGE, EU_CALL)][-2:] == [
+    assert [row[1] for row in rows(data, FIRST_ROW) if row[0] in (JOURNALISM_PAGE, EU_CALL)][-2:] == [
         "failed",
         "failed for reports",
     ]
 
 
-def test_a_reply_with_no_text_leaves_its_empty_answer_row_before_a_reports_run_stops(
+def test_a_reply_with_no_text_twice_fails_a_report_s_reading_and_the_reports_run_goes_on(
     data: Path, lists: tuple[Path, Path]
 ) -> None:
     def handler(request: httpx2.Request) -> httpx2.Response:
@@ -236,10 +248,16 @@ def test_a_reply_with_no_text_leaves_its_empty_answer_row_before_a_reports_run_s
             return httpx2.Response(200, content=PAGES[str(request.url)])
         return httpx2.Response(200, json={"choices": [{"message": {"content": None}}]})
 
-    # A reply with no text cannot be judged, so the run stops there, as a calls run does; its empty answer row is written.
-    with httpx2.Client(transport=httpx2.MockTransport(handler)) as client, pytest.raises(AttributeError):
+    # A reply with no text is an empty answer: asked once more, then the failed row, and the run goes on.
+    with httpx2.Client(transport=httpx2.MockTransport(handler)) as client:
         run("reports", data, *lists, client, FETCHED, KEY)
-    assert rows(data)[-1] == (JOURNALISM_PAGE, "first answer", "")
+    own = [row for row in rows(data, FIRST_ROW) if row[0] == JOURNALISM_PAGE and not row[1].endswith(" for reports")]
+    assert own[-3:-1] == [
+        (JOURNALISM_PAGE, "no text", "the reply's message held no text"),
+        (JOURNALISM_PAGE, "second answer", ""),
+    ]
+    assert own[-1][1] == "failed"
+    assert own[-1][2].startswith("ValueError: first answer: ")
 
 
 def test_a_held_reading_that_stopped_takes_its_items_from_the_answers_the_log_keeps(
@@ -248,20 +266,45 @@ def test_a_held_reading_that_stopped_takes_its_items_from_the_answers_the_log_ke
     document = saved(data, "calls")[0]
     assert document.identifier == EXAMPLE
     store_held_answer(data, "reports", document, FETCHED, "first answer", f"{FOUND_STUDY}\n{FOUND_ACCOUNTS}")
-    # The run stopped after the first item's card, before its row.
+    # The run stopped after the first item's card, before its row: the card is that item's own.
     first = found_item(document, "reports", 1, "A study of journalism in the example country", FETCHED.date())
-    store_card(data, "reports", first, item_key(first), report_card(REPORT))
+    card = own_card(first, lists[1])
+    store_card(data, "reports", first, item_key(first), card)
     before = len(log(data))
     asked: list[str] = []
+    # A week later, so a second card for the first item would carry another day in its file's name.
     with service(asked) as client:
-        assert run("reports", data, *lists, client, FETCHED, KEY) == 0
+        assert run("reports", data, *lists, client, FETCHED + dt.timedelta(weeks=1), KEY) == 0
     assert not any("Example 2027 EITI Validation" in content for content in asked)
     assert [row for row in rows(data, before) if row[0].startswith(EXAMPLE)] == [
         (f"{EXAMPLE}#reports-1", "card written", "; ".join(FOUND_NOTES)),
         (f"{EXAMPLE}#reports-2", "set aside", FOUND_SET_ASIDE),
         (EXAMPLE, "read for reports", "2 found"),
     ]
-    # The first item keeps its one card: with the other call's and the own report's, three in all.
+    # The first item keeps its one card, as it was: with the other call's and the own report's, three in all.
+    assert len(cards(data, "reports")) == 3
+    assert card in [text for _, text in cards(data, "reports")]
+    codes = card_codes(data, "reports")
+    assert len(set(codes)) == len(codes)
+
+
+def test_a_found_report_with_its_card_and_its_row_gets_nothing_more_after_a_stop(
+    data: Path, lists: tuple[Path, Path]
+) -> None:
+    document = saved(data, "calls")[0]
+    assert document.identifier == EXAMPLE
+    store_held_answer(data, "reports", document, FETCHED, "first answer", f"{FOUND_STUDY}\n{FOUND_ACCOUNTS}")
+    # The run stopped after the first item's card and row, before its document's row.
+    first = found_item(document, "reports", 1, "A study of journalism in the example country", FETCHED.date())
+    store_card(data, "reports", first, item_key(first), own_card(first, lists[1]))
+    store_reading(data, first, FETCHED, "card written", "")
+    before = len(log(data))
+    with service([]) as client:
+        assert run("reports", data, *lists, client, FETCHED, KEY) == 0
+    assert [row[:2] for row in rows(data, before) if row[0].startswith(EXAMPLE)] == [
+        (f"{EXAMPLE}#reports-2", "set aside"),
+        (EXAMPLE, "read for reports"),
+    ]
     assert len(cards(data, "reports")) == 3
 
 
@@ -280,7 +323,7 @@ def test_an_item_already_given_its_row_gets_nothing_more(data: Path, lists: tupl
 
 
 def test_a_held_reading_that_fails_has_its_failed_row_and_is_read_afresh_next_run(
-    data: Path, lists: tuple[Path, Path]
+    data: Path, lists: tuple[Path, Path], capsys: pytest.CaptureFixture[str]
 ) -> None:
     def unusable(content: str) -> str:
         return NO_LINE if "Example 2027 EITI Validation" in content else answer(content)
@@ -288,8 +331,10 @@ def test_a_held_reading_that_fails_has_its_failed_row_and_is_read_afresh_next_ru
     asked: list[str] = []
     with service(asked, unusable) as client:
         assert run("reports", data, *lists, client, FETCHED, KEY) == 1
+    # The failed document is counted as failed, not as read.
+    assert "Held documents: 2 read, 1 cards written, 1 failed\n" in capsys.readouterr().out
     document = Saved("eiti", EXAMPLE, "A call for views", EXAMPLE, FETCHED.date())
-    assert [row[1:] for row in rows(data) if row[0] == EXAMPLE] == [
+    assert [row[1:] for row in rows(data, FIRST_ROW) if row[0] == EXAMPLE] == [
         ("first answer for reports", NO_LINE),
         ("second answer for reports", NO_LINE),
         ("failed for reports", f"ValueError: first answer: {NOTHING_READ}; second answer: {NOTHING_READ}"),
@@ -299,7 +344,7 @@ def test_a_held_reading_that_fails_has_its_failed_row_and_is_read_afresh_next_ru
     store_held_answer(data, "reports", document, FETCHED, "first answer", MISQUOTED)
     with service(asked) as client:
         assert run("reports", data, *lists, client, FETCHED, KEY) == 0
-    assert [row for row in rows(data) if row[0].startswith(EXAMPLE)][-4:] == [
+    assert [row for row in rows(data, FIRST_ROW) if row[0].startswith(EXAMPLE)][-4:] == [
         (EXAMPLE, "second answer for reports", f"{FOUND_STUDY}\n{FOUND_ACCOUNTS}"),
         (f"{EXAMPLE}#reports-1", "card written", "; ".join(FOUND_NOTES)),
         (f"{EXAMPLE}#reports-2", "set aside", FOUND_SET_ASIDE),
@@ -336,7 +381,7 @@ name = "Example files"
 url = "{SITE}files"
 how = "report-links"
 kind = "reports"
-links = ["{TRAINING}"]
+links = [{{ url = "{TRAINING}" }}]
 """
 
 
@@ -351,7 +396,7 @@ def test_a_reports_run_reads_a_wordpress_source_and_a_pdf_and_asks_only_the_sour
         if str(request.url) == ADDRESS:
             assert request.headers["Authorization"] == f"Bearer {KEY}"
             asked.append(json.loads(request.read())["messages"][0]["content"])
-            return httpx2.Response(200, json={"choices": [{"message": {"content": OWN_REPORT}}]})
+            return model_answer(OWN_REPORT)
         fetched.append(request.url)
         if request.url.path == "/wp-json/wp/v2/story":
             # data.org's recorded answer, three stories over two pages, with the page count WordPress sends.

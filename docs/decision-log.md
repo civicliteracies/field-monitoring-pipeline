@@ -74,8 +74,8 @@ source gives in its own fields, give it the topics its source names and those it
 text show on the topic list, setting aside an item with none, and name the rest with a
 language model. The model is asked once more when its answer
 cannot be used or a sentence it quotes is not found. Check what was read against what was stored.
-Write the card. Save the cards and, for calls, build the feed. Each kind of item, calls or reports,
-has its own run, and the command's first word names it.
+Write the card, or for a strategy its record alone. Save them and, for calls, build the feed. Each kind of item, calls, reports or
+strategies, has its own run, and the command's first word names it.
 
 The code keeps these steps in two layers, with the command above both. The data layer does the first
 five: it reaches the sources, keeps what they published, each under a stable name of its own, reads
@@ -181,9 +181,43 @@ old Word or Excel file is not read: reading it would need a library of its own, 
 failed row naming the format, so the log shows how often one is met. A file that cannot be read, a
 PDF with no text, which is how a scanned one reads, and a packed file that holds neither a Word
 document nor a workbook are failed rows with the reason, and the run carries on. No limit is set on a
-file's size. A single link has no title of its own, so it takes its page's or file's own title when
-it is saved, or is named by its address; a feed entry with no title and a list page's link with no
-words do the same.
+file's size. A single link with no title written for it on the watch list takes its page's or file's
+own title when it is saved, or is named by its address; a feed entry with no title and a list page's link with no
+words do the same. A file listed by its address is read where its site forwards that address. When the
+four strategy files were first fetched, two sites forwarded theirs: the Hewlett Foundation's, to say its
+file had moved for good, and Publish What You Fund's download page, to the file itself. The Hewlett
+Foundation's link is now its file's new address. Every other page is still read at the address its
+source gave, and a forward fails it, as a call's page does when the portal forwards it.
+
+### Which strategies are collected, and how is each source reached?
+
+**Situation.** A strategy says where an organisation means to work in the years ahead, so it shows
+where the field is heading before any call or report does. An organisation publishes one every few
+years, as a file or a page on its own site.
+
+**Decision.** A strategy source says `kind = "strategies"` on the watch list, and only the weekly
+strategies run reads it, every Tuesday evening. It uses the reports' four routes. The first four
+sources are single links, one file each: the strategies of IDRC, TAI, the Hewlett Foundation and
+Publish What You Fund. Each link carries its title, written by hand, and the record takes that title. TAI's
+entry names the topics governance and accountability. A strategy has one of four types, named by the
+model: institutional, country, sector or thematic. The model names the organisation, the period, as a
+first and a last year with the sentence that states them, and seven facts, each with its sentence:
+what it aims to achieve, what it will work on, where, for whom, how, with whom and what changed since
+the last one. Each year may be empty on its own, marked not stated, as any other fact may. The weekly
+run also reads each call and each report already held, once, for the strategies it names.
+
+**Rationale.** A new strategy is rare, so each is added as a link when it is published, and no list page
+is read for it. None of the four files holds its real title: one holds "Layout 1", the name its design
+program left, one a template's name, and two hold none, so a title taken from the file would mislead.
+TAI renamed itself the Trust, Accountability, and Inclusion Collaborative in 2023, and its framework
+speaks of participatory governance, a phrase the topic list does not hold, so the topic check gives
+it no topic; its entry names the two topics of its work, as EITI's entry names its own. The Hewlett
+Foundation's site also gives its strategies through a WordPress address, but its robots rules refuse
+every address with a query, which paging that address needs, so its strategy is a single link. A
+strategy can state only its last year, as IDRC's Strategy 2030 does, so a year it does not state is
+left empty and the year it states is kept. The run is set for Tuesday so that no two weekly runs push
+to the `data` branch on the same day. What it gives up: a strategy the four sites publish next is read
+only once its link is added. Strategies are not in the feed.
 
 ## 4. Storage
 
@@ -194,16 +228,17 @@ readable without specialist tools.
 
 **Decision.** Plain files in this repository. Each source has a folder, which holds every item's web
 page or file and, where the source gives one, its record of it, and each kind has one folder holding
-a card for each item read. One log beside the folders has a row for each item the run tried, for
-each answer the model gave while reading an item, and for each item it checked: set aside, card
-written or failed. A call read once more for reports has its own rows, each naming the kind, and so
-does each report found in it. It also has a row for each source, saying how the run ended for it,
-and a row for each card left out of the feed. No server, no database engine, no committed index. The cards are derived from the stored files
+a card for each item read, or for a strategy its record alone. One log beside the folders has a row for each item the run tried, for
+each answer the model gave while reading an item, for each request the model service turned away for
+too many requests and each reply with no text, and for each item it checked: set aside, card
+written, record written or failed. A call or a report read once more for a later kind has its own rows, each naming the kind, and so
+does each item found in it. It also has a row for each source, saying how the run ended for it,
+and a row for each card left out of the feed. No server, no database engine, no committed index. The cards and the strategies' records are derived from the stored files
 and kept beside them, because a reading costs a request to the model and may not come out the same
 twice. The answer each card was made from (the second answer when it can be used, otherwise the
-first; for a report found in a call, that call's answer for reports) is kept in the log, so a card
-can be checked against it, or made again from what was stored
-for the call and that answer while the instructions, the model, the topic list, the topics its
+first; for an item found in a document already held, that document's answer for the item's kind) is
+kept in the log, so a card can be checked against it, or made again from what was stored
+for the item and that answer while the instructions, the model, the topic list, the topics its
 source names and the way the text is made stay the same. The feed is rebuilt from the cards on every
 run that reaches its end, and kept beside them so a feed reader can fetch it. Nothing else derived
 is kept.
@@ -214,7 +249,9 @@ written as it happens: where each call came from, when it was collected, whether
 once read, each answer the model gave and whether its card was written. It takes the place of a note
 beside each call. It is not a derived index. Each answer is a row of its own, written the moment it
 arrives, before the reading judges it: the word `first answer` or `second answer`, and the answer
-exactly as the model sent it, in the last column. A reading that then fails keeps its answers too. A
+exactly as the model sent it, in the last column. A request turned away for too many requests and a
+reply with no text each have a row of their own, `turned away` or `no text`, with the reason. A
+reading that then fails keeps its answers too. A
 person can read the model's own reasoning behind each fact, or why a reading failed. An answer is the
 model's own output, which cannot be made again, so keeping it is not keeping a copy of derived data.
 The identifier, title and link the log repeats are taken from what the source sent when a row is
@@ -259,8 +296,8 @@ space, and it means the stored copy may hold contact details that a page publish
 the copy, where they are useful for applying, and never appear on a card.
 
 **Technical detail.** An item's files are written first and its row in the log last, and an item
-counts as stored once it has its kind's saved row, `saved` for a call and `report saved` for a
-report, so one kind's run never takes another's items. A run that stops partway therefore never leaves a call
+counts as stored once it has its kind's saved row, `saved` for a call, `report saved` for a
+report and `strategy saved` for a strategy, so one kind's run never takes another's items. A run that stops partway therefore never leaves a call
 marked as saved with a file missing, and the next run does that call again. A run stores a call only
 when it has no `saved` row, and checks and reads it only when it has neither a card nor a
 `set aside` row. So a run with nothing new, nothing failing and nothing left to read rewrites
@@ -281,9 +318,10 @@ of 33 calls came to 1.2 MB, and GitHub shows a log as a table only up to 512 KB.
 are not. Three rare cases of an answer, none seen, show in the log this way. An answer longer than
 131,072 characters, the most the log's reader takes in one value, is written whole; its reading ends
 as usual, and every later run then stops when it reads the log, before collecting anything, until
-the code changes. A reply with no text at all leaves an empty `first answer` or `second answer` row,
-and the run stops at that call or report every run, as it did before answers were kept; for a call read
-for reports, the next run takes the empty row as the first answer and asks once more. An answer holding
+the code changes. A reply with no text at all is written in the log as `no text`, with which part of
+the reply was missing, and leaves an empty `first answer` or `second answer` row; an empty first
+answer, like any answer that cannot be used, is asked once more, and when neither answer can be used
+the reading is logged as failed and the run goes on. An answer holding
 a character that cannot be written as UTF-8 text is not written, and the reading is logged as failed
 with that error.
 
@@ -299,10 +337,12 @@ people: the title, then each fact. The publisher's own sentence sits under the s
 apply and where, and the source's own line under the dates and the budget. A sentence or a funder's
 name not found has a warning under it, and an empty field says "not stated". The link and the
 model and instructions that read it come last. A report's card holds its title, its type and the
-day it was posted, then its six facts, each with its sentence. A card is named by the day the item
-was saved, its title made into a short name, and the first ten characters of the item's code; a
-report found in a call is named by the day of that reading. Each kind's cards sit in one folder,
-and an item with a card is never read again.
+day it was posted, then its six facts, each with its sentence. A strategy has no card: it is read for the
+quarterly map and the quarterly sector report, never by CLI as a card, so its file holds its record alone,
+with its type, its organisation, its period and its seven facts, each with its sentence. A card or a record is
+named by the day the item was saved, its title made into a short name, and the first ten characters
+of the item's code; an item found in a document already held is named by the day of that reading. Each kind's cards, or records, sit in one folder,
+and an item with its card or record is never read again.
 
 **Rationale.** The block on top is what GitHub shows as a table and what the code reads back.
 Written in JSON, a colon or a quotation mark in a value cannot break it. The day saved puts the
@@ -351,13 +391,13 @@ allows it in the module that only writes.
 Everything else the system does is mechanical.
 
 **Decision.** One step uses a language model: the reading. It asks the model once, and once more
-when the answer cannot be used or a sentence it quotes is not in the stored text. Reading a call
-already held for the reports it names is the same step: one reading, at most two requests, one
-command line for each report found. No agent
+when the answer cannot be used or a sentence it quotes is not in the stored text. Reading a document
+already held for the reports or strategies it names is the same step: one reading, at most two
+answers, one command line for each item found. No agent
 framework, and no model anywhere else, including the tagging of cards and the quarterly reading.
 
-**Rationale.** One step with at most two requests is cheap and easy to reason about, and every other
-step then gives the same answer every time it runs. The second request is the same conversation: the
+**Rationale.** One step with at most two answers is cheap and easy to reason about, and every other
+step then gives the same answer every time it runs. The second try is the same conversation: the
 instructions and the text, the model's first answer, and a message the code writes naming each
 problem and its rule. The message holds no text of the call, so the model's job does not change: it
 answers the same instructions again. What it gives up is convenience: the places where a model would
@@ -365,10 +405,15 @@ be quicker, such as sorting items into topics, are done by rules instead.
 
 **Technical detail.** The first request sends one stored item as plain text under fixed
 instructions, kept in their own file and versioned, and the record notes which version and which
-model read it. A request the model service turns away is raised as it is and not sent again. A
-request that fails in a run is written in the log as a failed reading, and the item is read
-again the next run. Nothing tries a failed request again within a run; that is brought back once
-the log shows readings lost to a dropped connection.
+model read it. A request the model service turns away for too many requests is written in the log
+as `turned away`, with the reason, and sent once more after one full minute, since the free service
+counts requests by the minute: both strategies trials were turned away at the 16th request, far
+under the size allowed, on a day whose allowance was not spent. It is sent only once more, since a
+refusal after a full minute is a limit longer than a minute, such as the day's. Turned away again,
+or for any other reason, it is raised as it is. A request that fails in a run is written in the log
+as a failed reading, and the item is read again the next run. Nothing else tries a failed request
+again within a run; that is brought back once the log shows readings lost to a dropped connection.
+A text that holds the line closing it, or a command line, is a failed reading, with no request.
 
 ### When is the key for the reading step set?
 
@@ -425,14 +470,15 @@ reach the card, and nobody would see what went wrong.
 **Decision.** A fault is marked and noted, never hidden by refusing the record. A sentence not found
 after the second try stays on the record, marked as not found, and so does a funder's name not
 found. The reading writes a note for each problem in either answer and for each sentence and name
-not found. Each empty field among the funder, who can apply and where, and each empty fact of a
-report, gets a note saying what the answer did: the model marked it not stated, did not mention it, or, for the funder, gave no
+not found. Each empty field among the funder, who can apply and where, each empty fact of a report
+or a strategy, and each year of a strategy's period left empty, gets a note saying what the answer did: the model marked it not stated, did not mention it, or, for the funder, gave no
 name. An opening date or a budget that the source's page has no field for gets a note saying so. A
 call whose record has no description is read from its conditions alone, and gets a note saying
-so. Three faults make no record. Two are an answer that cannot be used on either try and a request
-the model service turns away; the error names the problems of each answer already received. The
-third is an EITI call page that cannot be read, which fails its reading before any request, as the
-sources entry says.
+so. Four faults make no record. Two are an answer that cannot be used on either try and a request
+the model service turns away again after its one more try, or turns away for another reason; the
+error names the problems of each answer already received. The third is an EITI call page that cannot
+be read, which fails its reading before any request, as the sources entry says. The fourth is a text
+holding the line closing it or a command line, a failed reading with no request.
 
 **Rationale.** A marked fault can be seen and judged by the person reading the card; a refused
 record cannot. A name not found is not sent back to the model, so the model's job stays the one
@@ -505,9 +551,9 @@ The EU portal's search words bring back many calls outside CLI's field, each of 
 request to the model and add a card no one at CLI needs.
 
 **Decision.** Before any request to the model, the code checks each item against the topic list and
-gives it its topics, by the same rule for calls and reports. A report's titles are its title and its
-labels, and its description is its own text; a report found in a call is checked on its title and
-the sentences quoted for it. The rule for a call follows. A call gets every topic its source names on the watch list; every topic whose
+gives it its topics, by the same rule for calls, reports and strategies. A report's or a strategy's
+titles are its title and its labels, and its description is its own text; a report or a strategy
+found in a document already held is checked on its title and the sentences quoted for it. The rule for a call follows. A call gets every topic its source names on the watch list; every topic whose
 name, or one of the words listed with it, appears as a whole phrase in the call's title or the title
 of the call it belongs to; and the topics of two different phrases standing within ten words of each
 other in its description. A weak word counts in the titles only. A cancelling name, such as

@@ -34,6 +34,7 @@ from tests.samples import (
     WATCH_LIST,
     Answer,
     files,
+    kept,
     log,
     portal,
     raising,
@@ -73,6 +74,7 @@ def test_a_first_run_saves_every_call_and_a_second_adds_only_its_row(
     )
     assert len(asked) == 4
     stored = files(data)
+    held = kept(data)
     assert len(stored) == 14
     assert stored[f"raw/{SOURCE}/{code(IDENTIFIER)}.html"] == (REPLIES / "page.html").read_bytes()
     rows = log(data)
@@ -88,9 +90,7 @@ def test_a_first_run_saves_every_call_and_a_second_adds_only_its_row(
     )
     assert asked == []
     after = files(data)
-    assert {name: held for name, held in after.items() if name != LOG} == {
-        name: held for name, held in stored.items() if name != LOG
-    }
+    assert kept(data) == held
     assert after[LOG].startswith(stored[LOG])
     assert log(data)[len(rows) :] == [[*RUN, NEXT_DAY, "nothing new", "4 calls, 0 new, 0 failed"]]
 
@@ -322,7 +322,7 @@ def test_a_first_word_that_names_no_kind_stops_the_command_before_any_request(mo
     monkeypatch.setattr("field_monitoring_pipeline.calls.new_client", no_client)
     with pytest.raises(SystemExit) as caught:
         main()
-    assert caught.value.code == "the first word must be one of: calls, reports"
+    assert caught.value.code == "the first word must be one of: calls, reports, strategies"
 
 
 @pytest.mark.usefixtures("watch_list", "topic_list")
