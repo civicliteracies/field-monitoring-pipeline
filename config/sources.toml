@@ -84,3 +84,57 @@ kind = "strategies"
 links = [
     { url = "https://www.publishwhatyoufund.org/download/publish-what-you-fund-strategy-2025-2030", title = "Publish What You Fund Strategy 2025-2030" },
 ]
+
+# A funder source says how = "iati-bulk", and only the weekly projects run reads it. It reads IATI's open files,
+# which IATI lists for every funder at one address, so the entry has no address and no topics: references are the
+# funder's identifiers as its projects name their reporting organisation, publishers the short names its files
+# are listed under, and codes the sector codes for which a project with no phrase of the topic list is still
+# taken and checked.
+[source.gates-foundation]
+name = "Gates Foundation projects"
+how = "iati-bulk"
+references = ["DAC-1601"]
+publishers = ["bmgf"]
+codes = ["15153", "15113"]
+
+[source.idrc]
+name = "IDRC projects"
+how = "iati-bulk"
+references = ["XM-DAC-301-2"]
+publishers = ["idrccrdi"]
+codes = ["15153", "15113"]
+
+[source.hewlett-foundation]
+name = "Hewlett Foundation projects"
+how = "iati-bulk"
+references = ["US-EIN-941655673"]
+publishers = ["hewlett-foundation"]
+codes = ["15153", "15113"]
+
+[source.luminate]
+name = "Luminate projects"
+how = "iati-bulk"
+references = ["US-EIN-82-3941326"]
+publishers = ["luminate"]
+codes = ["15153", "15113"]
+
+[source.hivos]
+name = "Hivos projects"
+how = "iati-bulk"
+references = ["NL-KVK-41198677"]
+publishers = ["stichting_hivos"]
+codes = ["15153", "15113"]
+
+[source.irex]
+name = "IREX projects"
+how = "iati-bulk"
+references = ["US-EIN-22-3087809"]
+publishers = ["irex"]
+codes = ["15153", "15113"]
+
+[source.transparency-international]
+name = "Transparency International projects"
+how = "iati-bulk"
+references = ["BD-NAB-1301", "GB-CHC-1112842", "AU-ABN-23068075525", "KE-RCO-84486", "XM-DAC-21033"]
+publishers = ["tib", "ti-uk", "tia", "ti_kenya", "transparency-international"]
+codes = ["15153", "15113"]

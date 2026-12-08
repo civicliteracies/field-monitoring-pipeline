@@ -5,7 +5,7 @@ import pytest
 
 from field_monitoring_pipeline.data.extract import build
 from field_monitoring_pipeline.data.models import Call, Deadline, Named, Opening
-from field_monitoring_pipeline.data.store import read_card
+from field_monitoring_pipeline.data.record import read_card
 from field_monitoring_pipeline.presentation.write import card
 from tests.samples import CALL, GIVEN, REPLY, stored
 

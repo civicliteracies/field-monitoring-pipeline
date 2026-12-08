@@ -30,7 +30,7 @@ from typing import Literal, TypedDict, override
 import httpx2
 from pydantic import ValidationError
 
-from field_monitoring_pipeline.data.models import Period, Quoted, Topic
+from field_monitoring_pipeline.data.models import Opening, Period, Quoted, Topic
 from field_monitoring_pipeline.data.store import AnswerWord, NoText, RequestWord, Saved, TurnedAway, reason_of
 from field_monitoring_pipeline.data.tags import Subject
 
@@ -267,7 +267,10 @@ def not_found(label: str, noun: str, quote: str) -> str:
 
 
 def fact_notes(
-    names: Mapping[str, str], facts: Mapping[str, Quoted | Period | None], given: Mapping[str, object], noun: str
+    names: Mapping[str, str],
+    facts: Mapping[str, Quoted | Period | Opening | None],
+    given: Mapping[str, object],
+    noun: str,
 ) -> list[str]:
     # One note for each fact whose sentence was not found, and for each fact left empty and why, in the
     # order of the names; the noun names the text that was searched.
@@ -288,7 +291,7 @@ def miss(flag: str) -> str:
     return f"--{flag}: the sentence must be in the text word for word"
 
 
-def sentence_misses(facts: Mapping[str, Quoted | Period | None]) -> list[str]:
+def sentence_misses(facts: Mapping[str, Quoted | Period | Opening | None]) -> list[str]:
     # What a second try is told of each fact whose quoted sentence is not in the text, named by the flag it wrote.
     return [miss(f"{name}-quote") for name, box in facts.items() if box is not None and not box.found]
 

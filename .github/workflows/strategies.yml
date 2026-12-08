@@ -9,7 +9,7 @@
 # changed. A run adds one row to the log for each source it finishes, so a week
 # with no new strategy still leaves a commit.
 # This file is a copy of calls.yml: a change to the steps or to an action's
-# pinned version is made in calls.yml, reports.yml and this file.
+# pinned version is made in calls.yml, reports.yml, projects.yml and this file.
 name: Weekly strategies run
 on:
   schedule:

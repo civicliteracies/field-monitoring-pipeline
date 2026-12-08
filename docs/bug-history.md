@@ -45,8 +45,8 @@ down is kept even when the run does not finish.
 stored even when the run stopped with an error. Test that now fails on the old behaviour: none,
 because no test in the suite can run a workflow. What can be checked instead is the commit step's
 condition in `.github/workflows/calls.yml`, which lets it run after a step has failed. The weekly
-runs, `.github/workflows/reports.yml` and `.github/workflows/strategies.yml`, are copies of it and
-keep the same condition.
+runs, `.github/workflows/reports.yml`, `.github/workflows/strategies.yml` and
+`.github/workflows/projects.yml`, are copies of it and keep the same condition.
 
 ### BUG-002: every day produced a commit, even when nothing had changed
 
@@ -54,9 +54,10 @@ keep the same condition.
 rule it produced is carried here, with five changes: a run adds a row to the log for each source
 it finishes; each time a saved item is read it gets a row for each answer the model gave, if any,
 with a `turned away` row for each request turned away for too many requests and a `no text` row for
-each reply with no text, then a row for the outcome; a card the feed cannot read back gets a row on every run until it is
-fixed; an item the topic check sets aside gets one `set aside` row, once; and a document read once more
-for a later kind gets its answers and one `read for` row naming that kind, once.
+each reply with no text, then a row for the outcome; a card the feed cannot read back gets a row on
+every run until it is fixed; an item the topic check sets aside gets one `set aside` row, once; and a
+document read once more for a later kind gets its answers and one `read for` row naming that kind,
+once.
 
 **Summary.** The daily run committed to the archive every morning whether or not anything new had
 arrived, so the history filled with changes that changed nothing.
@@ -80,15 +81,18 @@ makes the daily commit and asks git whether anything is there to commit before m
 build records the time of collection again, in the log. Once a call is saved, each time it is read
 it gets a row for each answer the model gave, if any, with a `turned away` or `no text` row for a
 request turned away for too many requests or a reply with no text, then a row for the outcome, until
-its card is written, and none after. A call the topic check sets aside gets one `set aside` row, and none after.
-This build also writes a row for each source a run finishes, so every finished run adds to the log,
-and a row for each card the feed could not read back. The reports run keeps the same rule: a report
-is stored only when the log has no `report saved` row for it, and a call is read for reports only
-until it has its `read for reports` row. The strategies run keeps it too: a strategy is stored only
-when the log has no `strategy saved` row for it, and a call or a report is read for strategies only
-until it has its `read for strategies` row. Test that now fails on the old behaviour: the
-command's test of a second run. It must download no page, leave every page and record as it was,
-keep every earlier row of the log, and add only the run's row.
+its card is written, and none after. A call the topic check sets aside gets one `set aside` row, and
+none after. This build also writes a row for each source a run finishes, so every finished run adds
+to the log, and a row for each card the feed could not read back. The reports run keeps the same
+rule: a report is stored only when the log has no `report saved` row for it, and a call is read for
+reports only until it has its `read for reports` row. The strategies run keeps it too: a strategy is
+stored only when the log has no `strategy saved` row for it, and a call or a report is read for
+strategies only until it has its `read for strategies` row. The projects run keeps it too: a project
+is stored only when the log has no `project saved` row for it, a report a project links only when it
+has no `report saved` row for it, and a call, a report or a strategy is read for projects only until
+it has its `read for projects` row. Test that now fails on the old behaviour: the command's test of
+a second run. It must download no page, leave every page and record as it was, keep every earlier
+row of the log, and add only the run's row.
 
 ### BUG-003: line endings were rewritten, so a quote checked on one machine failed on another
 
@@ -151,8 +155,8 @@ notebook files; and serial execution, because ruff works in parallel by itself. 
 old behaviour: none, because the fault was in the hook settings, not in the code. What can be
 checked instead is that the hook settings contain no version number at all. The same kind of fault
 could return between the copies of the run's workflow, which pin the versions of the actions
-they use by hand: `reports.yml` and `strategies.yml` are copies of `calls.yml` with the same pinned
-versions, and each file names the others, so a change to one is made in all three.
+they use by hand: `reports.yml`, `strategies.yml` and `projects.yml` are copies of `calls.yml` with the
+same pinned versions, and each file names the others, so a change to one is made in all four.
 
 ### BUG-005: a call whose record had no description stopped the reading
 

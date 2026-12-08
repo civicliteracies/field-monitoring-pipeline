@@ -274,7 +274,7 @@ def test_a_held_document_s_rows_name_the_kind_and_its_own_rows_are_never_taken_f
     store_answer(tmp_path, DOCUMENT, FETCHED, "first answer", "its own reading")
     store_held_answer(tmp_path, "reports", DOCUMENT, FETCHED, "first answer", "one")
     store_held_answer(tmp_path, "reports", DOCUMENT, FETCHED, "second answer", "two")
-    assert earlier(tmp_path, "reports", DOCUMENT) == ("one", "two")
+    assert earlier(tmp_path, "reports").get((DOCUMENT.source, DOCUMENT.identifier), ()) == ("one", "two")
     assert held_read(tmp_path, "reports") == set()
     store_held(tmp_path, "reports", DOCUMENT, FETCHED, "read", "1 found")
     assert held_read(tmp_path, "reports") == {(DOCUMENT.source, DOCUMENT.identifier)}
@@ -305,7 +305,7 @@ def test_a_held_document_s_turned_away_and_no_text_rows_name_the_kind_and_are_ne
     store_held_answer(tmp_path, "reports", DOCUMENT, FETCHED, "turned away", "the service's refusal")
     store_held_answer(tmp_path, "reports", DOCUMENT, FETCHED, "no text", "the reply held no choice")
     store_held_answer(tmp_path, "reports", DOCUMENT, FETCHED, "second answer", "two")
-    assert earlier(tmp_path, "reports", DOCUMENT) == ("one", "two")
+    assert earlier(tmp_path, "reports").get((DOCUMENT.source, DOCUMENT.identifier), ()) == ("one", "two")
     statuses = [row[6] for row in log(tmp_path)[1:]]
     assert statuses[1:3] == ["turned away for reports", "no text for reports"]
 
@@ -313,6 +313,6 @@ def test_a_held_document_s_turned_away_and_no_text_rows_name_the_kind_and_are_ne
 def test_a_failed_reading_leaves_no_answer_for_the_next_run(tmp_path: Path) -> None:
     store_held_answer(tmp_path, "reports", DOCUMENT, FETCHED, "first answer", "one")
     store_held(tmp_path, "reports", DOCUMENT, FETCHED, "failed", "turned away")
-    assert earlier(tmp_path, "reports", DOCUMENT) == ()
+    assert earlier(tmp_path, "reports").get((DOCUMENT.source, DOCUMENT.identifier), ()) == ()
     store_held_answer(tmp_path, "reports", DOCUMENT, FETCHED, "first answer", "again")
-    assert earlier(tmp_path, "reports", DOCUMENT) == ("again",)
+    assert earlier(tmp_path, "reports").get((DOCUMENT.source, DOCUMENT.identifier), ()) == ("again",)

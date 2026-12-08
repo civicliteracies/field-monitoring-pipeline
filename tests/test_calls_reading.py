@@ -10,7 +10,11 @@ from pydantic import ValidationError
 from field_monitoring_pipeline.calls import run
 from field_monitoring_pipeline.data.fetch import Fetched
 from field_monitoring_pipeline.data.reading import ADDRESS
-from field_monitoring_pipeline.data.store import code, read_card, store
+from field_monitoring_pipeline.data.record import read_card
+from field_monitoring_pipeline.data.store import (
+    code,
+    store,
+)
 from field_monitoring_pipeline.presentation.publish import CARDS
 from tests.samples import (
     CODE,

@@ -2,11 +2,14 @@ import datetime as dt
 import json
 import re
 import tomllib
+from typing import get_args
 
 import httpx2
 import pytest
 
+from field_monitoring_pipeline.data import fetch as fetching
 from field_monitoring_pipeline.data.fetch import NO_RECORD, Fetched, fetch, fetch_page, new_client, search_eu
+from field_monitoring_pipeline.data.models import Paged
 from field_monitoring_pipeline.data.settings import EitiPage, EuSearch, Link, Links, WatchList
 from field_monitoring_pipeline.data.tags import read_topic_list
 from tests.samples import REPLIES, ROOT, STUDY, URL, VIEWS
@@ -48,9 +51,11 @@ def test_the_real_watch_list_reads_into_its_typed_entries_and_its_topics_are_on_
     # The watch list is data CLI edits, so the test holds its shape and not its sources.
     watch = WatchList.model_validate(tomllib.loads((ROOT / "config" / "sources.toml").read_text(encoding="utf-8")))
     assert watch.source
-    read_topic_list(
-        ROOT / "config" / "tags.toml", tuple(topic for source in watch.source.values() for topic in source.topics)
+    # A funder names no topics: only the sources read by a route do.
+    named = tuple(
+        topic for kind in get_args(Paged.__value__) for source in watch.routes(kind).values() for topic in source.topics
     )
+    read_topic_list(ROOT / "config" / "tags.toml", named)
 
 
 def test_eiti_s_reader_returns_each_current_call_once_by_its_full_address() -> None:
@@ -255,3 +260,22 @@ def test_a_file_listed_by_its_address_is_read_where_its_site_forwards_it() -> No
     with httpx2.Client(transport=httpx2.MockTransport(handler)) as client:
         assert fetch_page(links, listed, client) == b"%PDF-1.7 the file"
     assert asked == [listed, moved]
+
+
+def sized(size: int) -> httpx2.Client:
+    def handler(request: httpx2.Request) -> httpx2.Response:
+        return httpx2.Response(200, content=b"x" * size)
+
+    return httpx2.Client(transport=httpx2.MockTransport(handler))
+
+
+def test_a_page_of_the_largest_size_github_keeps_comes_back_whole(monkeypatch: pytest.MonkeyPatch) -> None:
+    monkeypatch.setattr(fetching, "LARGEST", 4)
+    with sized(4) as client:
+        assert fetch_page(eu(), "https://example.org/calls/one", client) == b"xxxx"
+
+
+def test_a_page_larger_than_github_keeps_is_refused_naming_its_size(monkeypatch: pytest.MonkeyPatch) -> None:
+    monkeypatch.setattr(fetching, "LARGEST", 4)
+    with sized(5) as client, pytest.raises(fetching.TooLargeError, match="5 bytes"):
+        fetch_page(eu(), "https://example.org/calls/one", client)

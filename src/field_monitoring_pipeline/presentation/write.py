@@ -20,7 +20,7 @@ from field_monitoring_pipeline.data.models import (
     Quoted,
     Report,
 )
-from field_monitoring_pipeline.data.store import record_text
+from field_monitoring_pipeline.data.record import record_text
 
 NAME_WARNING = "This name was not found in the call."
 STAYS_OPEN = "stays open"

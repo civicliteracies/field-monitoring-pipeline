@@ -10,8 +10,12 @@ import pytest
 from field_monitoring_pipeline.data import reading
 from field_monitoring_pipeline.data.models import Period, Quoted, Strategy, StrategyType, Topic
 from field_monitoring_pipeline.data.reading import Refused, Usable
+from field_monitoring_pipeline.data.record import read_card, record_text
 from field_monitoring_pipeline.data.reports import subject
-from field_monitoring_pipeline.data.store import Downloaded, Saved, read_card, record_text
+from field_monitoring_pipeline.data.store import (
+    Downloaded,
+    Saved,
+)
 from field_monitoring_pipeline.data.strategies import (
     ALONE,
     HELD,
@@ -32,7 +36,7 @@ IS = "The Example Trust is a private foundation."
 YEARS = "This strategy guides our work from 2025 to 2029."
 GOAL = "Our goal is to make government more responsive."
 FUND = "We will fund budget transparency and independent media."
-FILE = Downloaded("pdf", pdf(IS, YEARS, GOAL, FUND))
+FILE = Downloaded("pdf", pdf(IS, YEARS, GOAL, FUND), None)
 TOPICS = (Topic(name="transparency", mark="primary"),)
 REST = "--area-not-stated --audience-not-stated --approach-not-stated --partners-not-stated --changes-not-stated"
 PERIOD = f'--period-start "2025" --period-end "2029" --period-quote "{YEARS}"'
@@ -153,7 +157,7 @@ def test_an_answer_that_cannot_be_used_is_refused_with_its_problem(reply: str, p
 
 def test_a_file_that_cannot_be_read_fails_the_strategy_before_any_request() -> None:
     with pytest.raises(ValueError, match="no text: a scanned PDF"):
-        prepare(ITEM, Downloaded("pdf", pdf()), TOPICS)
+        prepare(ITEM, Downloaded("pdf", pdf(), None), TOPICS)
 
 
 DOCUMENT = f"The trust announced a new plan. {IS} {YEARS} {GOAL}"

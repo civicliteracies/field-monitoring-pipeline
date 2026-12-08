@@ -43,3 +43,20 @@ def test_the_strategies_workflow_differs_from_the_reports_one_only_in_the_five_l
             'git diff --staged --quiet || git commit -m "chore(data): store the strategies run of $(date -u +%Y-%m-%d)"',
         ),
     ]
+
+
+def test_the_projects_workflow_differs_from_the_strategies_one_only_in_the_five_lines_that_name_its_run() -> None:
+    strategies, projects = steps("strategies.yml"), steps("projects.yml")
+    assert [pair for pair in zip(strategies, projects, strict=True) if pair[0] != pair[1]] == [
+        ("name: Weekly strategies run", "name: Weekly projects run"),
+        ('- cron: "17 20 * * 2"', '- cron: "17 20 * * 3"'),
+        ("strategies:", "projects:"),
+        (
+            "run: uv run --locked --no-dev python -m field_monitoring_pipeline.calls strategies .archive/data",
+            "run: uv run --locked --no-dev python -m field_monitoring_pipeline.calls projects .archive/data",
+        ),
+        (
+            'git diff --staged --quiet || git commit -m "chore(data): store the strategies run of $(date -u +%Y-%m-%d)"',
+            'git diff --staged --quiet || git commit -m "chore(data): store the projects run of $(date -u +%Y-%m-%d)"',
+        ),
+    ]

@@ -322,7 +322,7 @@ def test_a_first_word_that_names_no_kind_stops_the_command_before_any_request(mo
     monkeypatch.setattr("field_monitoring_pipeline.calls.new_client", no_client)
     with pytest.raises(SystemExit) as caught:
         main()
-    assert caught.value.code == "the first word must be one of: calls, reports, strategies"
+    assert caught.value.code == "the first word must be one of: calls, reports, strategies, projects"
 
 
 @pytest.mark.usefixtures("watch_list", "topic_list")

@@ -1,0 +1,264 @@
+{
+ "datasets": [
+  {
+   "id": "49c58791-e98f-4639-808e-1158584ae834",
+   "last_known_good_dataset": {
+    "cached_dataset_url_xml": "https://bulk-data.iatistandard.org/state/state-koreanorth.xml",
+    "cached_dataset_url_zip": "https://bulk-data.iatistandard.org/state/state-koreanorth.zip",
+    "cached_dataset_xml_url": "https://bulk-data.iatistandard.org/state/state-koreanorth.xml",
+    "cached_dataset_zip_url": "https://bulk-data.iatistandard.org/state/state-koreanorth.zip",
+    "downloaded": "2026-11-29 11:08:09+00:00",
+    "hash": "51ab9c06cd0aac0b8a1f260dce74689a84d7170e",
+    "hash_excluding_generated_timestamp": "3d3bb847368869b59519893be7bfa628241eab49",
+    "source_url": "https://iati-reporting.s3.amazonaws.com/department_of_state/xml/iati-activities-Korea+North.xml",
+    "verified_on_server": "2026-11-29 11:08:09+00:00"
+   },
+   "last_update_check": "2026-11-29 11:08:09+00:00",
+   "licence_id": "cc-zero",
+   "reporting_org_id": "884aad93-e9c4-4d91-8efd-004b085e173b",
+   "reporting_org_short_name": "state",
+   "short_name": "state-koreanorth",
+   "source_url": "https://iati-reporting.s3.amazonaws.com/department_of_state/xml/iati-activities-Korea+North.xml"
+  },
+  {
+   "id": "06a2b06b-510b-47c8-9d66-1e48a72f0ae5",
+   "last_known_good_dataset": {
+    "cached_dataset_url_xml": "https://bulk-data.iatistandard.org/bmgf/bmgf-recorded.xml",
+    "cached_dataset_url_zip": "https://bulk-data.iatistandard.org/bmgf/bmgf-recorded.zip",
+    "cached_dataset_xml_url": "https://bulk-data.iatistandard.org/bmgf/bmgf-recorded.xml",
+    "cached_dataset_zip_url": "https://bulk-data.iatistandard.org/bmgf/bmgf-recorded.zip",
+    "downloaded": "2026-11-29 01:34:44+00:00",
+    "hash": "9d7d540ca2cc17aa07c8049d622770166a44a57f",
+    "hash_excluding_generated_timestamp": "c2a67d4dc0962c14da63f00c5640f04679037f18",
+    "source_url": "https://docs.gatesfoundation.org/documents/gf-activity-v-z.xml",
+    "verified_on_server": "2026-11-29 11:25:40+00:00"
+   },
+   "last_update_check": "2026-11-29 11:25:40+00:00",
+   "licence_id": "odc-by",
+   "reporting_org_id": "5524464d-bbd2-4ad3-bcfd-b5667fae85cd",
+   "reporting_org_short_name": "bmgf",
+   "short_name": "bmgf-recorded",
+   "source_url": "https://docs.gatesfoundation.org/documents/gf-activity-v-z.xml"
+  },
+  {
+   "id": "6cb09b24-cb3c-4a4f-a1d2-df6707c4f8ea",
+   "last_known_good_dataset": {
+    "cached_dataset_url_xml": "https://bulk-data.iatistandard.org/hewlett-foundation/hewlett-foundation-recorded.xml",
+    "cached_dataset_url_zip": "https://bulk-data.iatistandard.org/hewlett-foundation/hewlett-foundation-recorded.zip",
+    "cached_dataset_xml_url": "https://bulk-data.iatistandard.org/hewlett-foundation/hewlett-foundation-recorded.xml",
+    "cached_dataset_zip_url": "https://bulk-data.iatistandard.org/hewlett-foundation/hewlett-foundation-recorded.zip",
+    "downloaded": "2026-11-29 07:44:05+00:00",
+    "hash": "5e56dbaca704c2c5b87be1470dd17c42c3cdddac",
+    "hash_excluding_generated_timestamp": "1dd1dc59ad28589987c58805094e5e64ebe77e31",
+    "source_url": "https://hewlett.org/wp-content/uploads/ftp_uploads/iati/IATIActivities.xml",
+    "verified_on_server": "2026-11-29 11:33:38+00:00"
+   },
+   "last_update_check": "2026-11-29 11:33:38+00:00",
+   "licence_id": "cc-by",
+   "reporting_org_id": "709c1cc5-e0b4-46dc-97d8-2ed42d7b80e8",
+   "reporting_org_short_name": "hewlett-foundation",
+   "short_name": "hewlett-foundation-recorded",
+   "source_url": "https://hewlett.org/wp-content/uploads/ftp_uploads/iati/IATIActivities.xml"
+  },
+  {
+   "id": "442d3e08-563d-49b5-9ab8-dcdee86704eb",
+   "last_known_good_dataset": {
+    "cached_dataset_url_xml": "https://bulk-data.iatistandard.org/idrccrdi/idrccrdi-recorded.xml",
+    "cached_dataset_url_zip": "https://bulk-data.iatistandard.org/idrccrdi/idrccrdi-recorded.zip",
+    "cached_dataset_xml_url": "https://bulk-data.iatistandard.org/idrccrdi/idrccrdi-recorded.xml",
+    "cached_dataset_zip_url": "https://bulk-data.iatistandard.org/idrccrdi/idrccrdi-recorded.zip",
+    "downloaded": "2026-11-29 10:00:02+00:00",
+    "hash": "ea9ff49d2cd7bd73ca1884bd0ee94c225ee457f8",
+    "hash_excluding_generated_timestamp": "8f8247722fccb9e6d16e71e1a7ad6460f8d52368",
+    "source_url": "https://idrc-crdi.ca/sites/default/files/2023-08/idrc_iati_activities_Closed_2022-04-01_2023-03-31.xml",
+    "verified_on_server": "2026-11-29 11:10:57+00:00"
+   },
+   "last_update_check": "2026-11-29 11:10:57+00:00",
+   "licence_id": "odc-by",
+   "reporting_org_id": "bc0e5768-cd31-4a00-b8d7-4eba7c25eccd",
+   "reporting_org_short_name": "idrccrdi",
+   "short_name": "idrccrdi-recorded",
+   "source_url": "https://idrc-crdi.ca/sites/default/files/2023-08/idrc_iati_activities_Closed_2022-04-01_2023-03-31.xml"
+  },
+  {
+   "id": "c059630a-422a-4331-8cce-1aaebf75b6e9",
+   "last_known_good_dataset": {
+    "cached_dataset_url_xml": "https://bulk-data.iatistandard.org/irex/irex-recorded.xml",
+    "cached_dataset_url_zip": "https://bulk-data.iatistandard.org/irex/irex-recorded.zip",
+    "cached_dataset_xml_url": "https://bulk-data.iatistandard.org/irex/irex-recorded.xml",
+    "cached_dataset_zip_url": "https://bulk-data.iatistandard.org/irex/irex-recorded.zip",
+    "downloaded": "2026-11-29 06:21:34+00:00",
+    "hash": "ede0015fae21ebf0f8abc02f22248549f5ccfa7a",
+    "hash_excluding_generated_timestamp": "05432bae3d8d0d6cdf38291a2e041ca5ce1b6d1c",
+    "source_url": "https://aidstream.s3.us-west-2.amazonaws.com/xml/irex-org.xml",
+    "verified_on_server": "2026-11-29 11:34:17+00:00"
+   },
+   "last_update_check": "2026-11-29 11:34:17+00:00",
+   "licence_id": "other-pd",
+   "reporting_org_id": "98d9f9cf-1ec8-46ba-bd68-168e34a0882a",
+   "reporting_org_short_name": "irex",
+   "short_name": "irex-recorded",
+   "source_url": "https://aidstream.s3.us-west-2.amazonaws.com/xml/irex-org.xml"
+  },
+  {
+   "id": "357fb24e-1a40-4c27-a4fd-946fd84b9784",
+   "last_known_good_dataset": {
+    "cached_dataset_url_xml": "https://bulk-data.iatistandard.org/luminate/luminate-recorded.xml",
+    "cached_dataset_url_zip": "https://bulk-data.iatistandard.org/luminate/luminate-recorded.zip",
+    "cached_dataset_xml_url": "https://bulk-data.iatistandard.org/luminate/luminate-recorded.xml",
+    "cached_dataset_zip_url": "https://bulk-data.iatistandard.org/luminate/luminate-recorded.zip",
+    "downloaded": "2026-11-29 12:03:20+00:00",
+    "hash": "5421b8a51293ddcfd93eb60f78836397896c54b8",
+    "hash_excluding_generated_timestamp": "ff7863298b0a87195b1c5beb5f4db7d6cacb34a6",
+    "source_url": "https://luminategroup.com/storage/1550/Luminate-IATI-Data.xml",
+    "verified_on_server": "2026-11-29 12:03:20+00:00"
+   },
+   "last_update_check": "2026-11-29 12:03:20+00:00",
+   "licence_id": "cc-by-sa",
+   "reporting_org_id": "041df871-601f-43c4-8914-d9eee22ab401",
+   "reporting_org_short_name": "luminate",
+   "short_name": "luminate-recorded",
+   "source_url": "https://luminategroup.com/storage/1550/Luminate-IATI-Data.xml"
+  },
+  {
+   "id": "5a245e8b-7e40-4ba5-a1da-dcab47b65888",
+   "last_known_good_dataset": {
+    "cached_dataset_url_xml": "https://bulk-data.iatistandard.org/stichting_hivos/stichting_hivos-recorded.xml",
+    "cached_dataset_url_zip": "https://bulk-data.iatistandard.org/stichting_hivos/stichting_hivos-recorded.zip",
+    "cached_dataset_xml_url": "https://bulk-data.iatistandard.org/stichting_hivos/stichting_hivos-recorded.xml",
+    "cached_dataset_zip_url": "https://bulk-data.iatistandard.org/stichting_hivos/stichting_hivos-recorded.zip",
+    "downloaded": "2026-11-28 18:34:27+00:00",
+    "hash": "fadcd7a68d22ee9ba8a91b111432a6e96bed32cc",
+    "hash_excluding_generated_timestamp": "ecaf652f304e6c9cefaea2a0ebd73d15da40880a",
+    "source_url": "https://hostsawedmeliatip.blob.core.windows.net/iati/iati_compiled_20260720220805.xml",
+    "verified_on_server": "2026-11-29 11:13:32+00:00"
+   },
+   "last_update_check": "2026-11-29 11:13:32+00:00",
+   "licence_id": "cc-by",
+   "reporting_org_id": "7eb6f7eb-3052-4066-b187-c54a230f5842",
+   "reporting_org_short_name": "stichting_hivos",
+   "short_name": "stichting_hivos-recorded",
+   "source_url": "https://hostsawedmeliatip.blob.core.windows.net/iati/iati_compiled_20260720220805.xml"
+  },
+  {
+   "id": "a8a87bf8-98de-46af-8ea5-ba607ad33eda",
+   "last_known_good_dataset": {
+    "cached_dataset_url_xml": "https://bulk-data.iatistandard.org/tib/tib-recorded.xml",
+    "cached_dataset_url_zip": "https://bulk-data.iatistandard.org/tib/tib-recorded.zip",
+    "cached_dataset_xml_url": "https://bulk-data.iatistandard.org/tib/tib-recorded.xml",
+    "cached_dataset_zip_url": "https://bulk-data.iatistandard.org/tib/tib-recorded.zip",
+    "downloaded": "2026-11-28 22:21:41+00:00",
+    "hash": "ac931042be79fc4e2402a003bdf2c77da852dbd4",
+    "hash_excluding_generated_timestamp": "6f34f955d0b767aab4b1444beb622e7accf93429",
+    "source_url": "https://www.ti-bangladesh.org/images/2019/iati/TIB-BIBEC_Project-Updated_as_of_31_December_2019.xml",
+    "verified_on_server": "2026-11-29 11:37:17+00:00"
+   },
+   "last_update_check": "2026-11-29 11:37:17+00:00",
+   "licence_id": "other-pd",
+   "reporting_org_id": "4609e09f-058b-47d6-b44a-16986c377057",
+   "reporting_org_short_name": "tib",
+   "short_name": "tib-recorded",
+   "source_url": "https://www.ti-bangladesh.org/images/2019/iati/TIB-BIBEC_Project-Updated_as_of_31_December_2019.xml"
+  },
+  {
+   "id": "fb0636c1-0b58-4df2-a5a0-f90aaa031386",
+   "last_known_good_dataset": {
+    "cached_dataset_url_xml": null,
+    "cached_dataset_url_zip": null,
+    "cached_dataset_xml_url": null,
+    "cached_dataset_zip_url": null,
+    "downloaded": null,
+    "hash": null,
+    "hash_excluding_generated_timestamp": null,
+    "source_url": null,
+    "verified_on_server": null
+   },
+   "last_update_check": "2026-11-29 12:00:25+00:00",
+   "licence_id": "other-pd",
+   "reporting_org_id": "4609e09f-058b-47d6-b44a-16986c377057",
+   "reporting_org_short_name": "tib",
+   "short_name": "tib-pacta-june-2025-iati",
+   "source_url": "https://www.ti-bangladesh.org/images/assets/1754294564_TIB-PACTA-Project-Updated-as-of-30-June_2025.xml"
+  },
+  {
+   "id": "b0ffbfc7-3b46-42fa-962d-4df93bef8e12",
+   "last_known_good_dataset": {
+    "cached_dataset_url_xml": "https://bulk-data.iatistandard.org/ti-uk/ti-uk-recorded.xml",
+    "cached_dataset_url_zip": "https://bulk-data.iatistandard.org/ti-uk/ti-uk-recorded.zip",
+    "cached_dataset_xml_url": "https://bulk-data.iatistandard.org/ti-uk/ti-uk-recorded.xml",
+    "cached_dataset_zip_url": "https://bulk-data.iatistandard.org/ti-uk/ti-uk-recorded.zip",
+    "downloaded": "2026-11-28 18:20:58+00:00",
+    "hash": "1262f117245abce72de25d109a9d60901beb72a1",
+    "hash_excluding_generated_timestamp": "3fea3fe902a94590d72405b72cb7ea6ceb4694f9",
+    "source_url": "https://aidstream.s3.us-west-2.amazonaws.com/xml/ti-uk-activities.xml",
+    "verified_on_server": "2026-11-29 11:41:16+00:00"
+   },
+   "last_update_check": "2026-11-29 11:41:16+00:00",
+   "licence_id": "odc-by",
+   "reporting_org_id": "88738bfb-9ff4-4e6e-afde-ae4e7c85a9f9",
+   "reporting_org_short_name": "ti-uk",
+   "short_name": "ti-uk-recorded",
+   "source_url": "https://aidstream.s3.us-west-2.amazonaws.com/xml/ti-uk-activities.xml"
+  },
+  {
+   "id": "5d8dab92-70f2-74be-3b1f-6960790a16cf",
+   "last_known_good_dataset": {
+    "cached_dataset_url_xml": "https://bulk-data.iatistandard.org/tia/tia-recorded.xml",
+    "cached_dataset_url_zip": "https://bulk-data.iatistandard.org/tia/tia-recorded.zip",
+    "cached_dataset_xml_url": "https://bulk-data.iatistandard.org/tia/tia-recorded.xml",
+    "cached_dataset_zip_url": "https://bulk-data.iatistandard.org/tia/tia-recorded.zip",
+    "downloaded": "2026-11-29 12:06:47+00:00",
+    "hash": "2a695370811e6dbb6415bc3195057ba6d31574bc",
+    "hash_excluding_generated_timestamp": "cf5e2c667c16df56297b7195ac50afbd61ed0bd8",
+    "source_url": "https://iatipublisher-prod.s3.amazonaws.com/organizationXmlFiles/tia-organisation.xml",
+    "verified_on_server": "2026-11-29 12:06:47+00:00"
+   },
+   "last_update_check": "2026-11-29 12:06:47+00:00",
+   "licence_id": "",
+   "reporting_org_id": "9873b60e-7e00-4ff0-aebe-6a836fb7ba3c",
+   "reporting_org_short_name": "tia",
+   "short_name": "tia-recorded",
+   "source_url": "https://iatipublisher-prod.s3.amazonaws.com/organizationXmlFiles/tia-organisation.xml"
+  },
+  {
+   "id": "b6bc7986-a71b-4c00-8b5c-e3566cba3f54",
+   "last_known_good_dataset": {
+    "cached_dataset_url_xml": "https://bulk-data.iatistandard.org/ti_kenya/ti_kenya-recorded.xml",
+    "cached_dataset_url_zip": "https://bulk-data.iatistandard.org/ti_kenya/ti_kenya-recorded.zip",
+    "cached_dataset_xml_url": "https://bulk-data.iatistandard.org/ti_kenya/ti_kenya-recorded.xml",
+    "cached_dataset_zip_url": "https://bulk-data.iatistandard.org/ti_kenya/ti_kenya-recorded.zip",
+    "downloaded": "2026-11-29 05:43:46+00:00",
+    "hash": "339406dcc82ed84e6cb348bd05faa5719b89c63c",
+    "hash_excluding_generated_timestamp": "5f035e496ad6fc30a9cf114045c78f643e6041ba",
+    "source_url": "https://aidstream.s3.us-west-2.amazonaws.com/xml/ti_kenya-org.xml",
+    "verified_on_server": "2026-11-29 11:08:11+00:00"
+   },
+   "last_update_check": "2026-11-29 11:08:11+00:00",
+   "licence_id": "odc-pddl",
+   "reporting_org_id": "7c47f242-4f0c-4de8-a7a1-da13c658457b",
+   "reporting_org_short_name": "ti_kenya",
+   "short_name": "ti_kenya-recorded",
+   "source_url": "https://aidstream.s3.us-west-2.amazonaws.com/xml/ti_kenya-org.xml"
+  },
+  {
+   "id": "08737dc5-10a3-4fb8-99c9-bfcec4b9e7c4",
+   "last_known_good_dataset": {
+    "cached_dataset_url_xml": "https://bulk-data.iatistandard.org/transparency-international/transparency-international-recorded.xml",
+    "cached_dataset_url_zip": "https://bulk-data.iatistandard.org/transparency-international/transparency-international-recorded.zip",
+    "cached_dataset_xml_url": "https://bulk-data.iatistandard.org/transparency-international/transparency-international-recorded.xml",
+    "cached_dataset_zip_url": "https://bulk-data.iatistandard.org/transparency-international/transparency-international-recorded.zip",
+    "downloaded": "2026-11-28 18:06:09+00:00",
+    "hash": "4e23b35ce1a128e5d2628c3792b23867bd218f4e",
+    "hash_excluding_generated_timestamp": "abcdaf881f252259ce64067dab3bc2ec6f7db124",
+    "source_url": "https://aidstream.s3.us-west-2.amazonaws.com/xml/transparency-international-activities.xml",
+    "verified_on_server": "2026-11-29 11:11:48+00:00"
+   },
+   "last_update_check": "2026-11-29 11:11:48+00:00",
+   "licence_id": "cc-by",
+   "reporting_org_id": "c93c0bbb-4866-4a46-ad38-cc650e69d7ac",
+   "reporting_org_short_name": "transparency-international",
+   "short_name": "transparency-international-recorded",
+   "source_url": "https://aidstream.s3.us-west-2.amazonaws.com/xml/transparency-international-activities.xml"
+  }
+ ]
+}

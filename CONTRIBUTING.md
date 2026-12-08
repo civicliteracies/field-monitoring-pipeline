@@ -31,14 +31,14 @@ uvx pre-commit install --hook-type pre-commit --hook-type pre-push --hook-type c
 ```
 pyproject.toml   # project metadata, runtime deps, dev deps, and every tool's config
 uv.lock          # exact resolved versions — committed, never hand-edited
-config/          # the watch list: the sources Fieldbook reads, each with its route and the kind of item it gives, calls, reports or strategies, and the words the EU portal is searched for; the topic list: CLI's topics and their marks
+config/          # the watch list: the sources Fieldbook reads, each with its route and the kind of item it gives, calls, reports, strategies or funded projects, and the words the EU portal is searched for; the topic list: CLI's topics and their marks; IATI's list of sector codes and their names
 src/field_monitoring_pipeline/   # the package
 tests/           # pytest suite, mirrors src/
 typings/         # type marks written by hand for feedparser and pypdfium2, which ship none
 docs/            # the records: the plan, the decision log, the bug history, the map of every file
 mise.toml        # task runner: setup, check, verify, lint, format, typecheck, test
 .pre-commit-config.yaml   # git hook definitions
-.github/workflows/   # the three runs of the one command, whose first word names the kind: `calls`, every morning, collects, stores and reads funding calls and builds the feed; `reports`, every Monday evening, collects, stores and reads reports; `strategies`, every Tuesday evening, collects, stores and reads strategies
+.github/workflows/   # the four runs of the one command, whose first word names the kind: `calls`, every morning, collects, stores and reads funding calls and builds the feed; `reports`, every Monday evening, collects, stores and reads reports; `strategies`, every Tuesday evening, collects, stores and reads strategies; `projects`, every Wednesday evening, collects, stores and reads funded projects from IATI's open files
 ```
 
 Everything lives in one `pyproject.toml`:
@@ -63,6 +63,17 @@ The package uses a `src/` layout: code lives under `src/field_monitoring_pipelin
 | `mise run test` | Run the test suite |
 
 Without mise, the underlying commands are `uv run ruff check . --fix`, `uv run ruff format .`, `uv run basedpyright src tests`, `uv run pytest -n auto`. `mise run verify` runs the same four without `--fix` and with `--check` on the formatter, so it reports and changes nothing.
+
+## Running one kind by hand
+
+The command takes the kind, `calls`, `reports`, `strategies` or `projects`, and the folder it writes to. Run it from the root of the checkout, since it reads the watch list and the topic list from `config/` there, and give it a folder outside the checkout, so what it stores stays out of the code:
+
+```sh
+export GEMINI_API_KEY=<the model's key>
+uv run python -m field_monitoring_pipeline.calls reports ../fieldbook-data
+```
+
+A projects run downloads every watched funder's files from IATI, about 240 MB, each time.
 
 ## Pre-commit hooks
 

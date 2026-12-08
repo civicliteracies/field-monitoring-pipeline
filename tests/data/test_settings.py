@@ -35,6 +35,11 @@ def test_a_topic_list_key_it_does_not_know_is_refused(shape: type[BaseModel], kn
             id="a weak word that is a name not matched",
         ),
         pytest.param(
+            {"general_words": ["artificial intelligence", "privacy"]},
+            "general words that are not phrases of the list: privacy",
+            id="a general word that is no phrase",
+        ),
+        pytest.param(
             {"names_not_matched": ["governance", "state", "journalism"]},
             "names not matched that are not topics' names: journalism, state",
             id="a name not matched that is no topic's name",
@@ -76,6 +81,25 @@ def test_a_watch_list_key_it_does_not_know_is_refused(shape: type[BaseModel], kn
 def test_a_watch_list_entry_without_a_field_of_its_route_is_refused(field: str) -> None:
     with pytest.raises(ValidationError, match=field):
         WatchList.model_validate({"source": {"eu": {name: value for name, value in SOURCE.items() if name != field}}})
+
+
+FUNDER: dict[str, Any] = {
+    "name": "A funder",
+    "how": "iati-bulk",
+    "references": ["XM-1"],
+    "publishers": ["pub"],
+    "codes": ["15153"],
+}
+
+
+@pytest.mark.parametrize(
+    "added", [{"url": "https://example.org/files"}, {"topics": ["civic-tech"]}], ids=["a link", "topics"]
+)
+def test_a_funder_entry_loads_with_neither_a_link_nor_topics_and_is_refused_with_either(added: dict[str, Any]) -> None:
+    # IATI lists every funder's files at one address, and a funded project's topics come from its own text.
+    WatchList.model_validate({"source": {"funder": FUNDER}})
+    with pytest.raises(ValidationError, match=next(iter(added))):
+        WatchList.model_validate({"source": {"funder": FUNDER | added}})
 
 
 def test_a_route_it_does_not_know_is_refused() -> None:
