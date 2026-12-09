@@ -1715,3 +1715,5 @@ b6174486386eef4c42d9f0f8b2a9e25064c95d84bf44dc4089d0dc43d412c996,eu-funding-tend
 ,data-org-reports,,,https://data.org/wp-json/wp/v2/report,2026-12-09T10:22:37+00:00,nothing new,"6 reports, 0 new, 0 failed"
 ,eu-funding-tenders,,,https://api.tech.ec.europa.eu/search-api/prod/rest/search?apiKey=SEDIA,2026-12-09T10:23:05+00:00,nothing new,"49 calls, 0 new, 0 failed"
 ,eiti,,,https://eiti.org/consultancy-opportunities,2026-12-09T10:23:05+00:00,nothing new,"2 calls, 0 new, 0 failed"
+,eu-funding-tenders,,,https://api.tech.ec.europa.eu/search-api/prod/rest/search?apiKey=SEDIA,2026-12-09T20:50:52+00:00,nothing new,"49 calls, 0 new, 0 failed"
+,eiti,,,https://eiti.org/consultancy-opportunities,2026-12-09T20:50:52+00:00,nothing new,"2 calls, 0 new, 0 failed"
