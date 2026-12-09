@@ -170,6 +170,7 @@ LISTED = json.dumps({
     ]
 }).encode()
 RESULTS_TEXT = "The project published the budgets of ten counties through data journalism."
+# A projects run on these answers ends with two failures: the failing file and the evaluation's download.
 ANSWERS = {
     iati.FILES: httpx2.Response(200, content=LISTED),
     OWN_FILE: httpx2.Response(200, content=PROJECTS),

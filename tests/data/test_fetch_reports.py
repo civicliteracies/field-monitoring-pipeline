@@ -25,7 +25,7 @@ from field_monitoring_pipeline.data.settings import (
     WatchList,
     WordpressPosts,
 )
-from tests.samples import REPLIES, pdf
+from tests.samples import REPLIES, Unscripted, pdf
 
 TODAY = dt.date(2026, 11, 26)
 STORIES = "https://data.org/wp-json/wp/v2/story"
@@ -40,14 +40,22 @@ def stories(seen: list[httpx2.URL]) -> httpx2.Client:
     # data.org's answer, cut to three stories over two pages, with the page count WordPress sends beside it.
     def handler(request: httpx2.Request) -> httpx2.Response:
         seen.append(request.url)
+        if request.url.copy_with(query=None) != STORIES or request.url.params.get("page") not in PAGES:
+            raise Unscripted(str(request.url))
         content = (REPLIES / PAGES[request.url.params["page"]]).read_bytes()
         return httpx2.Response(200, content=content, headers={"X-WP-TotalPages": str(len(PAGES))})
 
     return httpx2.Client(transport=httpx2.MockTransport(handler))
 
 
-def served(body: bytes) -> httpx2.Client:
-    return httpx2.Client(transport=httpx2.MockTransport(lambda _: httpx2.Response(200, content=body)))
+def served(address: str, body: bytes) -> httpx2.Client:
+    # The one address scripted; any other is refused.
+    def handler(request: httpx2.Request) -> httpx2.Response:
+        if str(request.url) != address:
+            raise Unscripted(str(request.url))
+        return httpx2.Response(200, content=body)
+
+    return httpx2.Client(transport=httpx2.MockTransport(handler))
 
 
 def test_a_day_is_on_or_after_itself_and_not_after_the_next() -> None:
@@ -121,7 +129,7 @@ def feed() -> Feed:
 
 
 def test_each_feed_entry_since_the_start_is_one_report_and_its_text_is_kept_word_for_word() -> None:
-    with served(FEED) as client:
+    with served(feed().url, FEED) as client:
         [found] = fetch(feed(), client, TODAY)
     assert (found.identifier, found.link, found.title) == (
         "https://example.org/reports/new/",
@@ -140,7 +148,10 @@ def test_each_feed_entry_since_the_start_is_one_report_and_its_text_is_kept_word
 
 
 def test_a_page_served_in_place_of_a_feed_is_the_source_s_failed_run() -> None:
-    with served(b"<html><body>Not a feed</body></html>") as client, pytest.raises(ValueError, match="not a feed"):
+    with (
+        served(feed().url, b"<html><body>Not a feed</body></html>") as client,
+        pytest.raises(ValueError, match="not a feed"),
+    ):
         fetch(feed(), client, TODAY)
 
 
@@ -158,7 +169,7 @@ def entry(*parts: str) -> bytes:
 
 def test_a_feed_entry_with_no_date_is_the_source_s_failed_run() -> None:
     reason = "a feed entry has no date: https://example.org/reports/a/"
-    with served(entry(TITLE, LINKED)) as client, pytest.raises(ValueError, match=reason):
+    with served(feed().url, entry(TITLE, LINKED)) as client, pytest.raises(ValueError, match=reason):
         fetch(feed(), client, TODAY)
 
 
@@ -168,7 +179,7 @@ def test_a_feed_entry_with_only_its_last_update_is_dated_by_it() -> None:
         b'<entry><title>A report</title><link href="https://example.org/reports/a/"/>'
         b"<updated>2025-06-03T10:00:00Z</updated></entry></feed>"
     )
-    with served(atom) as client:
+    with served(feed().url, atom) as client:
         [found] = fetch(feed(), client, TODAY)
     assert isinstance(found.record, Posted)
     body: Any = found.record.body
@@ -177,13 +188,16 @@ def test_a_feed_entry_with_only_its_last_update_is_dated_by_it() -> None:
 
 
 def test_a_feed_entry_with_no_link_is_the_source_s_failed_run() -> None:
-    with served(entry(TITLE, DATED)) as client, pytest.raises(ValueError, match="a feed entry has no link: A report"):
+    with (
+        served(feed().url, entry(TITLE, DATED)) as client,
+        pytest.raises(ValueError, match="a feed entry has no link: A report"),
+    ):
         fetch(feed(), client, TODAY)
 
 
 @pytest.mark.parametrize("title", ["", "<title></title>"], ids=["none", "empty"])
 def test_a_feed_entry_with_no_title_is_kept_with_none_so_its_file_gives_it(title: str) -> None:
-    with served(entry(title, LINKED, DATED)) as client:
+    with served(feed().url, entry(title, LINKED, DATED)) as client:
         [found] = fetch(feed(), client, TODAY)
     assert (found.identifier, found.title) == ("https://example.org/reports/a/", None)
 
@@ -207,7 +221,7 @@ def page(path: str = "/reports/") -> ListPage:
 def test_each_link_one_level_below_the_path_on_the_same_site_is_one_report_titled_by_its_words_where_it_first_appears() -> (
     None
 ):
-    with served(LIST) as client:
+    with served(page().url, LIST) as client:
         found = fetch(page(), client, TODAY)
     assert found == [
         Fetched("https://example.org/reports/first/", "https://example.org/reports/first/", "First report", NO_RECORD),
@@ -220,7 +234,7 @@ def test_a_link_with_no_words_where_it_first_appears_takes_the_words_of_a_later_
     listing = (
         b'<html><a href="/reports/first/"><img src="cover.png"></a><a href="/reports/first/">First report</a></html>'
     )
-    with served(listing) as client:
+    with served(page().url, listing) as client:
         [found] = fetch(page(), client, TODAY)
     link = "https://example.org/reports/first/"
     assert found == Fetched(link, link, "First report", NO_RECORD)
@@ -228,7 +242,7 @@ def test_a_link_with_no_words_where_it_first_appears_takes_the_words_of_a_later_
 
 def test_a_link_s_title_attribute_names_it_before_its_words() -> None:
     listing = b'<html><a href="/reports/first/" title="The full name">Read more</a></html>'
-    with served(listing) as client:
+    with served(page().url, listing) as client:
         [found] = fetch(page(), client, TODAY)
     assert found.title == "The full name"
 
@@ -239,7 +253,7 @@ def test_a_link_with_a_heading_is_named_by_its_first_heading_not_by_a_hidden_cop
         '<html><a href="/reports/first/"><h2>America Abierta</h2><h2 class="hidden">América Abierta</h2>'
         "<p>Four days in November.</p></a></html>"
     ).encode()
-    with served(listing) as client:
+    with served(page().url, listing) as client:
         [found] = fetch(page(), client, TODAY)
     assert found.title == "America Abierta"
 
@@ -319,7 +333,7 @@ def test_the_eiti_and_ogp_event_lists_give_their_ten_events_by_name(
 ) -> None:
     # Each list page as it was on 30 November 2026, cut to its list of events.
     events = ListPage(name="Events", url=url, how="report-page", kind="events", path="/events/")
-    with served((REPLIES / saved).read_bytes()) as client:
+    with served(url, (REPLIES / saved).read_bytes()) as client:
         found = fetch(events, client, TODAY)
     base = EITI if saved.startswith("eiti") else OGP
     assert [(each.link, each.title) for each in found] == [(base + path, title) for path, title in named]
@@ -327,14 +341,14 @@ def test_the_eiti_and_ogp_event_lists_give_their_ten_events_by_name(
 
 def test_a_link_with_no_words_anywhere_has_no_title_so_its_file_gives_it() -> None:
     listing = b'<html><a href="/reports/first/"><img src="cover.png"></a></html>'
-    with served(listing) as client:
+    with served(page().url, listing) as client:
         [found] = fetch(page(), client, TODAY)
     assert found.title is None
     assert titled(found, b"<html><head><title>From the file</title></head></html>").title == "From the file"
 
 
 def test_a_list_page_with_no_report_link_is_the_source_s_failed_run() -> None:
-    with served(LIST) as client, pytest.raises(ValueError, match="no link under /papers/"):
+    with served(page().url, LIST) as client, pytest.raises(ValueError, match="no link under /papers/"):
         fetch(page("/papers/"), client, TODAY)
 
 
@@ -399,7 +413,7 @@ SUMMIT = EventPage(name="Summit page", url="https://example.org/summit/", how="e
 
 def test_a_page_that_shows_one_event_is_one_item_named_by_the_watch_list_and_keyed_by_its_words() -> None:
     one = b"<html><head><title>The site</title></head><body><p>The summit is on 1 June 2027.</p></body></html>"
-    with served(one) as client:
+    with served(SUMMIT.url, one) as client:
         [found] = fetch(SUMMIT, client, TODAY)
     assert (found.link, found.title, found.record) == (SUMMIT.url, "Example Summit", NO_RECORD)
     assert found.page == one
@@ -408,7 +422,7 @@ def test_a_page_that_shows_one_event_is_one_item_named_by_the_watch_list_and_key
     with httpx2.Client(transport=httpx2.MockTransport(lambda _: pytest.fail("no request is made"))) as client:
         assert fetch_page(SUMMIT, found, client) == one
     # Only the page's visible words make its key: a change in its markup alone is not a new item.
-    with served(one.replace(b"<p>", b'<p class="lead">')) as client:
+    with served(SUMMIT.url, one.replace(b"<p>", b'<p class="lead">')) as client:
         assert fetch(SUMMIT, client, TODAY)[0].identifier == found.identifier
-    with served(one.replace(b"1 June", b"7 June")) as client:
+    with served(SUMMIT.url, one.replace(b"1 June", b"7 June")) as client:
         assert fetch(SUMMIT, client, TODAY)[0].identifier != found.identifier

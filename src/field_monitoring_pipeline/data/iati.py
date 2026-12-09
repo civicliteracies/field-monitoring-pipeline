@@ -42,7 +42,7 @@ from xml.parsers import expat
 import httpx2
 from pydantic import BaseModel, ConfigDict
 
-from field_monitoring_pipeline.data.fetch import DOWNLOAD_FAILURES, on_or_after
+from field_monitoring_pipeline.data.fetch import DOWNLOAD_FAILURES, on_or_after, tidy
 from field_monitoring_pipeline.data.models import (
     Activity,
     Budget,
@@ -263,7 +263,7 @@ def _line(element: ET.Element) -> str:
     parts: list[str] = []
     for node in element.iter():
         attributes = "".join(f' {name.rpartition("}")[2]}="{value}"' for name, value in node.attrib.items())
-        text = " ".join((node.text or "").split())
+        text = tidy(node.text or "")
         parts.append(f"{node.tag}{attributes}" + (f": {text}" if text else ""))
     return "; ".join(parts)
 

@@ -75,6 +75,10 @@ uv run python -m field_monitoring_pipeline.calls reports ../fieldbook-data
 
 A projects run downloads every watched funder's files from IATI, about 240 MB, each time.
 
+A calls run also builds the dashboard page and writes it in a folder named `site` beside the folder it is given, never inside it: `../site` for the example above. Given the current folder, it writes `site` one level up.
+
+The daily run publishes the page with GitHub Pages. For that, the repository's Pages source must be set to GitHub Actions, under Settings, Pages.
+
 ## Pre-commit hooks
 
 `mise run setup` installs three hooks, so most of this happens automatically:

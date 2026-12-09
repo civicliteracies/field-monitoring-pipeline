@@ -26,7 +26,16 @@ from dataclasses import dataclass
 from typing import Any, cast, override
 
 from field_monitoring_pipeline.data.fetch import JSON, Words, page_words, plain, read_words, tidy
-from field_monitoring_pipeline.data.models import NOT_STATED, Call, Deadline, Named, Opening, Quoted, Topic
+from field_monitoring_pipeline.data.models import (
+    NOT_STATED,
+    Call,
+    CallInstructions,
+    Deadline,
+    Named,
+    Opening,
+    Quoted,
+    Topic,
+)
 from field_monitoring_pipeline.data.reading import (
     AGAIN,
     MARKED_NOT_STATED,
@@ -46,7 +55,7 @@ from field_monitoring_pipeline.data.reading import (
 from field_monitoring_pipeline.data.store import Saved
 from field_monitoring_pipeline.data.tags import Parts, Subject
 
-INSTRUCTIONS = "v4"
+INSTRUCTIONS: CallInstructions = "v4"
 LABELS = ("Title", "Opening date", "Deadline", "Budget")
 QUOTED = frozenset({
     "type",

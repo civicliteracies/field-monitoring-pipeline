@@ -20,13 +20,16 @@ failed, or, for an event, ended, no date stated, or its edition carded now or be
 project, no date stated. A document already held, read once more for a later kind, has the same rows, each
 naming that kind: its answers, then read or failed; an item found in it has its document's identifier, the
 kind and its order, and its own rows, as an item does. It also has a row for each source, which says how the
-run ended for it, and a row for each card the feed could not read back, which was left out of the feed. Every
-row's reason for an error is written by one function, the error's type first and each note on its own line.
-What a step produced is written before the row that says the step is done. The feed, built from the cards,
-sits beside them and is written again on every run that reaches its end. A card's day is read back from its
-file name. An item counts as stored once it has its kind's saved row, and as read once it has its card or
-record, or a set aside row; an event also once it has an ended, no date stated, edition carded or edition
-already carded row, and a funded project once it has a no date stated row.
+run ended for it, and a row for each card that could not be read back, which was left out of the feed and of
+the dashboard page; the row's word names only the feed. Every row's
+reason for an error is written by one function, the error's type first and each note on its own line. What a
+step produced is written before the row that says the step is done. The feed, built from the cards, sits
+beside them and is written again on every run that reaches its end; the dashboard page, built from the cards
+and the log, is written in a folder beside the data folder, never under it, and is not kept. A card's day is
+read back from its file name. An item counts as stored once it has its kind's saved row, and as read once it
+has its card or record, or a set aside row; an event also once it has an ended, no date stated, edition
+carded or edition already carded row, and a funded project once it has a no date stated row. Each kind's
+words, and how the run counts them, are in `layout.py`.
 """
 
 import csv
@@ -39,28 +42,36 @@ import zipfile
 from collections.abc import Callable
 from dataclasses import dataclass
 from pathlib import Path, PurePosixPath
-from typing import Literal, NewType, get_args, overload
+from typing import Literal, NewType, TypedDict, cast, get_args, overload
 
 from field_monitoring_pipeline.data.fetch import JSON, Fetched, Form, NoRecord, Posted, code
-from field_monitoring_pipeline.data.models import Document, Held, Kind, Paged
+from field_monitoring_pipeline.data.layout import Finished, SavedWord, Written, layout
+from field_monitoring_pipeline.data.models import Document, Kind, Paged
 
 FORMS: tuple[Form, ...] = get_args(Form.__value__)
 
-COLUMNS = ("code", "source", "identifier", "title", "link", "fetched", "status", "reason")
+
+class LogRow[S: str = str](TypedDict):
+    # A row of the log, each column by its name, in the log's order: written with a status the code names, read back
+    # with any.
+    code: str
+    source: str
+    identifier: str
+    title: str
+    link: str
+    fetched: str
+    status: S
+    reason: str
+
+
+COLUMNS = tuple(LogRow.__annotations__)
 SHORT_TITLE = 60
 SHORT_CODE = 10
-# The word a saved item's row holds, one for each kind.
-type SavedWord = Literal["saved", "report saved", "strategy saved", "project saved", "event saved"]
+# The log, by its path under the data folder.
+LOG = PurePosixPath("raw", "log.csv")
+# The dashboard page's name in its site folder.
+PAGE = "index.html"
 type Status = SavedWord | Literal["failed"]
-# The word a read item's row holds: a card for a call, a report or an event, a record for a strategy or a funded
-# project.
-type Written = Literal["card written", "record written"]
-# The same, as the run's printed lines count it.
-type Printed = Literal["cards written", "records written"]
-# The rows that say an item was read with no file written: set aside by the topic check; for an event, ended,
-# with no start date stated, or, for a page that shows one event at a time, its edition carded by this reading
-# or by an earlier one; for a funded project, giving no end and no start within the 24 months.
-type Finished = Literal["set aside", "ended", "no date stated", "edition carded", "edition already carded"]
 type Reading = Written | Literal["failed"] | Finished
 type AnswerWord = Literal["first answer", "second answer"]
 # The rows a request writes beside its answers: one turned away for too many requests, and a reply with no text.
@@ -70,9 +81,10 @@ type RequestWord = AnswerWord | TurnedAway | NoText
 type Outcome = Literal["successful", "failed", "nothing new"]
 type LeftOut = Literal["left out of the feed"]
 type HeldWord = Literal["read", "failed"]
-# A held document's status: its word and the kind it was read for, written as "<word> for <kind>" by _for alone.
+# A held document's status: its word and the kind it was read for, written as "<word> for <kind>" by held_status alone.
 HeldStatus = NewType("HeldStatus", str)
-type Row = tuple[str, str, str, str, str, str, Status | Reading | RequestWord | Outcome | LeftOut | HeldStatus, str]
+# Every status a row is written with.
+type LogStatus = Status | Reading | RequestWord | Outcome | LeftOut | HeldStatus
 
 
 @dataclass(frozen=True)
@@ -82,73 +94,6 @@ class Saved:
     title: str
     link: str
     day: dt.date
-
-
-@dataclass(frozen=True)
-class Layout:
-    """A kind's data.
-
-    The word its saved items' rows hold, the kinds its run saves items as, the kinds whose documents its run
-    reads once more, what a read item of the kind leaves, a card or a record: the word its row holds and the
-    word the printed lines count, the word for one item of the kind, whether its files sit in one folder per
-    source, and the ends with no file that its run's printed line counts beside the items set aside.
-    """
-
-    saved: SavedWord
-    saves: tuple[Kind, ...]
-    holds: tuple[Held, ...]
-    written: Written
-    printed: Printed
-    one: str
-    by_source: bool
-    ends: tuple[Finished, ...] = ()
-
-
-def layout(kind: Kind) -> Layout:
-    match kind:
-        case "calls":
-            return Layout("saved", ("calls",), (), "card written", "cards written", "call", by_source=False)
-        case "reports":
-            held: tuple[Held, ...] = ("calls",)
-            return Layout(
-                "report saved", ("reports",), held, "card written", "cards written", "report", by_source=False
-            )
-        case "strategies":
-            held = ("calls", "reports")
-            return Layout(
-                "strategy saved",
-                ("strategies",),
-                held,
-                "record written",
-                "records written",
-                "strategy",
-                by_source=False,
-            )
-        # A funder's projects pass the 1,000 entries a folder's web page lists, so each funder has its own folder;
-        # its run also saves the reports its projects link.
-        case "projects":
-            held = ("calls", "reports", "strategies")
-            return Layout(
-                "project saved",
-                ("projects", "reports"),
-                held,
-                "record written",
-                "records written",
-                "project",
-                by_source=True,
-                ends=("no date stated",),
-            )
-        case "events":
-            held = ("calls", "reports", "strategies")
-            ends: tuple[Finished, ...] = ("ended", "no date stated", "edition already carded")
-            return Layout(
-                "event saved", ("events",), held, "card written", "cards written", "event", by_source=False, ends=ends
-            )
-
-
-def counted(number: int, one: str, many: str) -> str:
-    # A count as the printed lines and the run rows give it: one item in the singular, any other number in the plural.
-    return f"{number} {one if number == 1 else many}"
 
 
 # The suffix of IATI's record of a document a project links, saved beside the document.
@@ -220,7 +165,7 @@ def _raw(data: Path) -> Path:
 
 
 def _log(data: Path) -> Path:
-    return _raw(data) / "log.csv"
+    return data / LOG
 
 
 def _cards(data: Path, kind: Kind) -> Path:
@@ -228,12 +173,17 @@ def _cards(data: Path, kind: Kind) -> Path:
     return data / kind
 
 
-def _rows(data: Path) -> list[dict[str, str]]:
+def rows(data: Path) -> list[LogRow]:
     log = _log(data)
     if not log.exists():
         return []
     with log.open(encoding="utf-8", newline="") as file:
-        return list(csv.DictReader(file))
+        header, *lines = list(csv.reader(file)) or [[]]
+    # Each row is read by the log's columns: a log with other columns, or a row with another number of cells, is refused.
+    if header != list(COLUMNS) or any(len(line) != len(COLUMNS) for line in lines):
+        message = f"The log does not hold the columns {', '.join(COLUMNS)} on every row."
+        raise ValueError(message)
+    return [cast("LogRow", dict(zip(COLUMNS, line, strict=True))) for line in lines]
 
 
 def saved(data: Path, kind: Kind) -> list[Saved]:
@@ -246,7 +196,7 @@ def saved(data: Path, kind: Kind) -> list[Saved]:
             row["link"],
             dt.datetime.fromisoformat(row["fetched"]).date(),
         )
-        for row in _rows(data)
+        for row in rows(data)
         if row["status"] == word
     ]
 
@@ -259,7 +209,7 @@ def already(data: Path, kind: Kind) -> set[tuple[str, str]]:
 def unread(data: Path, kind: Kind) -> list[Saved]:
     # Saved, with no file of its own and no row that says it was read with none written, both under its card key,
     # in a fixed order.
-    finished = {card_key(row["identifier"]) for row in _rows(data) if row["status"] in get_args(Finished.__value__)}
+    finished = {card_key(row["identifier"]) for row in rows(data) if row["status"] in get_args(Finished.__value__)}
     has = carded(data, kind)
     return sorted(
         (item for item in saved(data, kind) if item_key(item) not in finished and not has(item_key(item))),
@@ -271,13 +221,27 @@ def reason_of(error: Exception) -> str:
     return "".join(traceback.format_exception_only(error)).rstrip("\n")
 
 
-def _add_row(data: Path, row: Row) -> None:
+def _add_row(data: Path, row: LogRow[LogStatus]) -> None:
     _raw(data).mkdir(parents=True, exist_ok=True)
     with _log(data).open("a", encoding="utf-8", newline="") as file:
-        writer = csv.writer(file, lineterminator="\n")
+        writer = csv.DictWriter(file, COLUMNS, lineterminator="\n")
         if file.tell() == 0:
-            writer.writerow(COLUMNS)
+            writer.writeheader()
         writer.writerow(row)
+
+
+def _logged(link: str, fetched: dt.datetime, status: LogStatus, reason: str, source: str = "") -> LogRow[LogStatus]:
+    # A row with no item named, as a source's run has; a card left out has no source either.
+    return LogRow(
+        code="",
+        source=source,
+        identifier="",
+        title="",
+        link=link,
+        fetched=fetched.isoformat(),
+        status=status,
+        reason=reason,
+    )
 
 
 def _add_item_row(
@@ -288,10 +252,11 @@ def _add_item_row(
     status: Status | Reading | RequestWord | HeldStatus,
     reason: str,
 ) -> None:
-    name = code(item.identifier)
     # An item its file could not title is named by its address.
     title = item.link if item.title is None else item.title
-    _add_row(data, (name, source, item.identifier, title, item.link, fetched.isoformat(), status, reason))
+    row = _logged(item.link, fetched, status, reason, source)
+    row.update({"code": code(item.identifier), "identifier": item.identifier, "title": title})
+    _add_row(data, row)
 
 
 def _json(record: JSON) -> bytes:
@@ -339,7 +304,7 @@ def store_failure(data: Path, source: str, item: Fetched, fetched: dt.datetime, 
 
 
 def store_run(data: Path, source: str, link: str, fetched: dt.datetime, outcome: Outcome, reason: str) -> None:
-    _add_row(data, ("", source, "", "", link, fetched.isoformat(), outcome, reason))
+    _add_row(data, _logged(link, fetched, outcome, reason, source))
 
 
 @overload
@@ -413,9 +378,15 @@ def store_feed(data: Path, feed: str) -> None:
     (data / "feed.xml").write_bytes(feed.encode("utf-8"))
 
 
+def store_page(site: Path, page: str) -> None:
+    # The site folder is given by the run: beside the data folder, so the step that commits the data never takes it.
+    site.mkdir(parents=True, exist_ok=True)
+    (site / PAGE).write_bytes(page.encode("utf-8"))
+
+
 def store_left_out(data: Path, link: str, fetched: dt.datetime, reason: str) -> None:
     # A card left out has no code, source, identifier or title to copy; only its web address is written.
-    _add_row(data, ("", "", "", "", link, fetched.isoformat(), "left out of the feed", reason))
+    _add_row(data, _logged(link, fetched, "left out of the feed", reason))
 
 
 def store_reading(data: Path, item: Saved, fetched: dt.datetime, status: Reading, reason: str) -> None:
@@ -426,31 +397,35 @@ def store_answer(data: Path, item: Saved, fetched: dt.datetime, word: RequestWor
     _add_item_row(data, item.source, item, fetched, word, answer)
 
 
-def _for(word: RequestWord | HeldWord, kind: Kind) -> HeldStatus:
+def held_status(word: RequestWord | HeldWord, kind: Kind) -> HeldStatus:
     return HeldStatus(f"{word} for {kind}")
 
 
 def store_held_answer(
     data: Path, kind: Kind, document: Saved, fetched: dt.datetime, word: RequestWord, answer: str
 ) -> None:
-    _add_item_row(data, document.source, document, fetched, _for(word, kind), answer)
+    _add_item_row(data, document.source, document, fetched, held_status(word, kind), answer)
 
 
 def store_held(data: Path, kind: Kind, document: Saved, fetched: dt.datetime, word: HeldWord, reason: str) -> None:
-    _add_item_row(data, document.source, document, fetched, _for(word, kind), reason)
+    _add_item_row(data, document.source, document, fetched, held_status(word, kind), reason)
 
 
 def held_read(data: Path, kind: Kind) -> set[tuple[str, str]]:
-    read = _for("read", kind)
-    return {(row["source"], row["identifier"]) for row in _rows(data) if row["status"] == read}
+    read = held_status("read", kind)
+    return {(row["source"], row["identifier"]) for row in rows(data) if row["status"] == read}
 
 
 def earlier(data: Path, kind: Kind) -> dict[tuple[str, str], tuple[str, ...]]:
     # For each held document, by its source and identifier, the answers a stopped reading left: those after its last
     # failed row for this kind.
-    first, second, failed = _for("first answer", kind), _for("second answer", kind), _for("failed", kind)
+    first, second, failed = (
+        held_status("first answer", kind),
+        held_status("second answer", kind),
+        held_status("failed", kind),
+    )
     answers: dict[tuple[str, str], list[str]] = {}
-    for row in _rows(data):
+    for row in rows(data):
         document = (row["source"], row["identifier"])
         if row["status"] == failed:
             answers[document] = []
@@ -469,4 +444,4 @@ def found_item(document: Saved, kind: Kind, order: int, title: str, day: dt.date
 def ended(data: Path) -> set[str]:
     # The identifiers whose rows say their reading ended: a card or a record written, or read with none written.
     words = {*get_args(Written.__value__), *get_args(Finished.__value__)}
-    return {row["identifier"] for row in _rows(data) if row["status"] in words}
+    return {row["identifier"] for row in rows(data) if row["status"] in words}

@@ -71,6 +71,7 @@ def test_a_first_run_saves_every_call_and_a_second_adds_only_its_row(
     assert capsys.readouterr().out == (
         "EU Funding and Tenders Portal: 4 calls, 4 new, 0 failed\nRead: 4 calls, 4 cards written, 0 set aside, 0 failed\n"
         "Feed: 4 cards, 0 left out\n"
+        f"Page: 4 calls, 0 reports, {len(log(data)) - 1} log rows\n"
     )
     assert len(asked) == 4
     stored = files(data)
@@ -87,6 +88,7 @@ def test_a_first_run_saves_every_call_and_a_second_adds_only_its_row(
     assert capsys.readouterr().out == (
         "EU Funding and Tenders Portal: 4 calls, 0 new, 0 failed\nRead: 0 calls, 0 cards written, 0 set aside, 0 failed\n"
         "Feed: 4 cards, 0 left out\n"
+        f"Page: 4 calls, 0 reports, {len(log(data)) - 1} log rows\n"
     )
     assert asked == []
     after = files(data)
@@ -103,9 +105,11 @@ def test_closed_calls_are_judged_by_the_time_of_the_run(
             run("calls", tmp_path / "data", watch_list, topic_list, client, dt.datetime(2023, 9, 1, tzinfo=dt.UTC), KEY)
             == 0
         )
+    # EP-COMM-SUBV-NAT-E-2023-CIVIL-SOCIETY is in two stages, 25 May and 28 September 2023: closed after the first.
     assert capsys.readouterr().out == (
-        "EU Funding and Tenders Portal: 7 calls, 7 new, 0 failed\nRead: 7 calls, 7 cards written, 0 set aside, 0 failed\n"
-        "Feed: 7 cards, 0 left out\n"
+        "EU Funding and Tenders Portal: 6 calls, 6 new, 0 failed\nRead: 6 calls, 6 cards written, 0 set aside, 0 failed\n"
+        "Feed: 6 cards, 0 left out\n"
+        f"Page: 6 calls, 0 reports, {len(log(tmp_path / 'data')) - 1} log rows\n"
     )
 
 
@@ -130,6 +134,7 @@ def test_a_failed_page_is_logged_and_tried_again(
     assert capsys.readouterr().out == (
         "EU Funding and Tenders Portal: 4 calls, 1 new, 0 failed\nRead: 1 call, 1 card written, 0 set aside, 0 failed\n"
         "Feed: 4 cards, 0 left out\n"
+        f"Page: 4 calls, 0 reports, {len(log(data)) - 1} log rows\n"
     )
     assert log(data)[-4:] == [
         [*ROW, "saved", ""],
@@ -261,7 +266,9 @@ def test_every_failed_call_is_counted_and_printed(
     out = capsys.readouterr().out
     assert out.startswith("EU Funding and Tenders Portal: 4 calls, 0 new, 4 failed\n")
     assert out.count(": httpx2.HTTPStatusError: Redirect response '301 Moved Permanently'") == 4
-    assert out.endswith("\nRead: 0 calls, 0 cards written, 0 set aside, 0 failed\nFeed: 0 cards, 0 left out\n")
+    assert out.endswith(
+        "\nRead: 0 calls, 0 cards written, 0 set aside, 0 failed\nFeed: 0 cards, 0 left out\nPage: 0 calls, 0 reports, 5 log rows\n"
+    )
     assert [row[STATUS] for row in log(data)[1:]] == ["failed"] * 5
     assert log(data)[-1] == [*RUN, STAMP, "failed", "4 calls, 0 new, 4 failed"]
 

@@ -2,7 +2,7 @@
 
 The EU route asks the EU Funding and Tenders Portal's public search service, in English, for the grant
 topics that match each of the source's search words, reading every page. Each call is kept once, by its
-identifier, and a call whose every closing date has passed is left out. Each call comes back as the
+identifier, and a call whose first closing date has passed is left out. Each call comes back as the
 search record exactly as received. The EITI route reads the one list of current calls on EITI's
 consultancy opportunities page and returns each call once, by its full address, with the title its
 heading gives, and no record. A list page that holds no such list or two of them, a list that holds
@@ -185,7 +185,7 @@ def search_eu(source: EuSearch, client: httpx2.Client, today: dt.date) -> list[F
                 metadata = record["metadata"]
                 identifier = metadata["identifier"][0]
                 if identifier not in found and on_or_after(
-                    max(dt.date.fromisoformat(date[:10]) for date in metadata["deadlineDate"]), today
+                    min(dt.date.fromisoformat(date[:10]) for date in metadata["deadlineDate"]), today
                 ):
                     found[identifier] = Fetched(identifier, metadata["url"][0], metadata["title"][0], record)
             if page * PAGE_SIZE >= body["totalResults"]:
@@ -249,7 +249,7 @@ def search_eiti(source: EitiPage, client: httpx2.Client) -> list[Fetched]:
     site = httpx2.URL(source.url)
     found: dict[str, Fetched] = {}
     for href, headings in offers.rows:
-        titles = [title for heading in headings if (title := " ".join(heading.split()))]
+        titles = [title for heading in headings if (title := tidy(heading))]
         if len(titles) != 1 or not href.startswith(OFFERS):
             raise ValueError(
                 f"a current call must have exactly one title and a link under {OFFERS}; "

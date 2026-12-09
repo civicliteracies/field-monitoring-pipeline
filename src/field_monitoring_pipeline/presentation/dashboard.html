@@ -1,0 +1,162 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title></title>
+<style>
+body{margin:0;padding:16px;background:#f3f5f8}
+.fw{--nv:#0B1D38;--pg:#FBFCFD;--tx:#15171C;--mu:#5d6675;--ln:#e3e7ee;--wh:#E3B866;--sk:#55B3D8;--lk:#1f5fa8;--ok:#3B6D11;--wa:#8a5a0b;--er:#A32D2D;max-width:760px;margin:0 auto;background:var(--pg);color:var(--tx);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",system-ui,sans-serif;border-radius:12px;overflow:hidden;font-size:14px;line-height:1.55;border:0.5px solid var(--ln)}
+.fw button{font:inherit;background:none;border:0;padding:0;color:inherit;cursor:pointer;text-align:left}
+.fw button:focus-visible{outline:2px solid var(--sk);outline-offset:2px}
+.hd{background-color:#0B1D38;color:#fff;position:relative;overflow:hidden;min-height:200px}
+.hd svg{position:absolute;top:0;right:0;width:70%;height:100%;pointer-events:none}
+.hd .in{position:relative;z-index:1;padding:18px 24px 20px}
+.nav{display:flex;gap:18px;font-size:13px;flex-wrap:wrap}.nav button{color:#b9c6dc;padding-bottom:4px;border-bottom:2px solid transparent;border-radius:0}.nav button[aria-selected=true]{color:#fff;border-bottom-color:var(--wh)}
+.hd h1{font-size:28px;font-weight:500;margin:20px 0 6px;color:#fff}.hd p{max-width:520px;margin:0;color:#e6ecf5}
+.stl{margin-top:14px;font-size:12px;color:#b9c6dc;font-family:ui-monospace,Menlo,Consolas,monospace}.stl b{color:var(--wh);font-weight:500}.stl button{color:var(--sk)}
+.bd{padding:18px 24px 20px}
+.tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:10px;margin-bottom:20px}
+.tl{background:#fff;border:0.5px solid var(--ln);border-radius:8px;padding:10px 12px;width:100%;box-sizing:border-box}
+.tl .k{font-size:11px;letter-spacing:.05em;color:var(--mu);text-transform:uppercase}.tl .v{font-size:22px;font-weight:500}.tl .s{font-size:12px;color:var(--mu)}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:28px}
+.lab{font-size:11px;letter-spacing:.08em;color:var(--mu);margin:0 0 6px;text-transform:uppercase}
+.it{border-top:0.5px solid var(--ln)}.it>button{width:100%;padding:10px 0;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:12px;align-items:start}
+.it>button:hover .t{color:var(--lk)}
+.chev{color:var(--mu);font-size:11px;margin-right:6px}
+.t{font-weight:500;overflow-wrap:anywhere}
+.meta{font-size:12px;color:var(--mu)}
+.pill{font-size:11px;border-radius:4px;padding:1px 7px;margin-right:6px;white-space:nowrap;display:inline-block}
+.p-nv{background:#e8edf5;color:#0B1D38}.p-ok{background:#EAF3DE;color:#27500A}.p-wa{background:#FAEEDA;color:#633806}.p-er{background:#FCEBEB;color:#791F1F}
+.cd{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:11px;background:#eef1f6;border:0.5px solid var(--ln);border-radius:4px;padding:1px 6px;display:inline-block;margin:2px 3px 2px 0;overflow-wrap:anywhere}
+.dl{text-align:right;font-size:12px;white-space:nowrap}
+.det{padding:2px 0 12px 12px;border-left:2px solid var(--wh);border-radius:0;margin-bottom:8px;font-size:13px}
+.f{margin-top:8px}.f .fk{font-size:11px;letter-spacing:.05em;color:var(--mu);text-transform:uppercase}
+.v-er{color:var(--er)}.v-ok{color:var(--ok)}.v-wa{color:#BA7517}
+.q{margin:3px 0 0;padding-left:10px;border-left:2px solid #cfd6e1;border-radius:0;color:#3a4250;font-style:italic;overflow-wrap:anywhere}
+.warn{color:var(--wa);font-size:12px;margin-top:2px}.ns{color:var(--wa)}
+.a{color:var(--lk)!important}
+.tabs{display:flex;gap:16px;border-bottom:0.5px solid var(--ln);margin-bottom:10px;flex-wrap:wrap}.tabs button{padding:6px 0;border-bottom:2px solid transparent;border-radius:0;color:var(--mu)}.tabs button[aria-selected=true]{color:var(--tx);border-bottom-color:var(--nv)}
+.bdg{font-size:11px;background:#eef1f6;border-radius:8px;padding:0 6px;margin-left:4px}
+.fw input{font:inherit;font-size:13px;height:32px;border:0.5px solid #cfd6e1;border-radius:6px;padding:0 8px;background:#fff;color:var(--tx);box-sizing:border-box}
+.seg{display:inline-flex;border:0.5px solid #cfd6e1;border-radius:6px;overflow:hidden;flex-wrap:wrap}.seg button{padding:4px 10px;font-size:12px;color:var(--mu)}.seg button[aria-pressed=true]{background:var(--nv);color:#fff}
+.chipx{display:inline-flex;gap:6px;align-items:center;font-size:12px;background:#e8edf5;border-radius:12px;padding:2px 10px;margin-bottom:10px}
+.ev{position:relative;padding:0 0 16px 22px;border-left:1.5px solid var(--ln);border-radius:0;margin-left:6px}.ev:before{content:"";position:absolute;left:-6px;top:4px;width:10px;height:10px;border-radius:50%;background:var(--wh)}
+.row{display:grid;grid-template-columns:150px minmax(0,1fr);gap:8px;padding:6px 0;border-top:0.5px solid var(--ln);font-size:12px}
+.row .rs{white-space:pre-wrap;overflow-wrap:anywhere;color:var(--mu)}
+@media (max-width:520px){.row{grid-template-columns:minmax(0,1fr)}.bd,.hd .in{padding-left:16px;padding-right:16px}body{padding:0}.fw{border-radius:0}}
+.fw a{color:var(--lk);text-decoration:none}
+[hidden]{display:none!important}
+</style></head><body>
+<div class="fw">
+<header class="hd">
+<svg viewBox="0 0 480 230" preserveAspectRatio="xMaxYMid slice" aria-hidden="true"><g fill="none" stroke="#2F5585" stroke-width="1.1"><path d="M180 230 C220 150 270 120 340 110 C410 100 460 60 490 20"/><path d="M220 230 C255 165 300 140 360 132 C420 124 465 90 490 60"/><path d="M260 230 C290 180 325 162 375 156 C430 150 470 125 490 105"/><path d="M140 230 C180 130 240 90 320 80 C400 70 440 30 460 -10"/><ellipse cx="400" cy="185" rx="46" ry="22"/><ellipse cx="400" cy="185" rx="26" ry="11"/></g><path d="M100 230 C140 120 210 60 300 50 C370 42 400 10 410 -10" fill="none" stroke="#55B3D8" stroke-width="1.3"/><g fill="#E3B866"><circle cx="320" cy="80" r="4"/><circle cx="375" cy="156" r="4"/><circle cx="247" cy="96" r="4"/></g><g fill="#55B3D8"><circle cx="300" cy="50" r="4"/><circle cx="360" cy="132" r="4"/><circle cx="440" cy="118" r="4"/></g></svg>
+<div class="in">
+<div style="display:flex;justify-content:space-between;gap:10px"><nav class="nav" role="tablist" id="nav"></nav><span style="font-size:18px;font-weight:500" id="mk"></span></div>
+<h1 id="ttl"></h1><p id="dsc"></p>
+<div class="stl" id="stl"></div>
+</div></header>
+
+<div class="bd">
+<section id="ov">
+<div class="tiles" id="ov-t"></div>
+<div class="two">
+<div><div class="lab" id="ov-cl"></div><div id="ov-c"></div><button class="a" style="padding-top:8px" data-go="calls" id="ov-ca"></button></div>
+<div><div class="lab" id="ov-rl"></div><div id="ov-r"></div><button class="a" style="padding-top:8px" data-go="reports" id="ov-ra"></button></div>
+</div>
+</section>
+<section id="calls" hidden>
+<div class="tabs" role="tablist" id="ctabs"></div>
+<input id="cq" placeholder="" aria-label="" style="width:100%;margin-bottom:6px">
+<div id="cl"></div>
+</section>
+<section id="reports" hidden>
+<input id="rq" placeholder="" aria-label="" style="width:100%;margin-bottom:6px">
+<div id="rl"></div>
+</section>
+<section id="log" hidden>
+<div class="tiles" id="lt"></div>
+<div id="lchip"></div>
+<div style="display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin-bottom:14px" id="lctl">
+<div class="seg" id="lf"></div>
+<span id="csv" style="font-size:13px"></span>
+</div>
+<div id="lv"></div>
+</section>
+<footer style="margin-top:22px;padding-top:12px;border-top:0.5px solid var(--ln);display:flex;justify-content:space-between;flex-wrap:wrap;gap:6px;font-size:12px" class="meta">
+<span><span id="pj"></span> <span style="color:var(--tx);font-weight:500" id="pji"></span></span>
+<span id="site"></span>
+</footer>
+</div>
+</div>
+<script type="application/json" id="data">/*FIELDBOOK DATA*/</script>
+<script>
+// The script draws what the data block gives: every word, label, address, order and group comes from it. A name it
+// holds a part of the block in says which part it is: call, report, e (either), f (a fact), s (a state), g (a group),
+// v and view (a view), run and newest (a run), r (a log row) and l (the last run).
+const D=JSON.parse(document.getElementById("data").textContent),W=D.words,C=D.calls,R=D.reports;
+const $=i=>document.getElementById(i);
+// The reader's own day picks each call's state from the days the data gives: a state holds from its day on.
+const pad=n=>String(n).padStart(2,"0");
+const now=new Date();
+const TODAY=now.getFullYear()+"-"+pad(now.getMonth()+1)+"-"+pad(now.getDate());
+const esc=x=>String(x==null?"":x).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;");
+const fill=(w,x)=>w.replace("{}",x);
+const days=d=>Math.round((Date.parse(d)-Date.parse(TODAY))/864e5);
+// A count of days, as the run's own counts are written: "day" for one, "days" for any other number.
+const count=n=>n+" "+(n===1?W.day:W.days);
+// The one place a link is made: only one the data gives as a web address.
+const link=(href,text)=>href?'<a href="'+esc(href)+'">'+text+'</a>':text;
+const st=call=>call.states.filter(([d])=>!d||d<=TODAY).pop()[1];
+const named=k=>D.states.find(s=>s.key===k);
+const G=Object.fromEntries(D.groups.map(g=>[g.key,g]));
+function badge(call){if(st(call)==="closed"){const s=named("closed");return '<span class="pill p-nv">'+esc(s.name)+'</span>'}if(!call.deadline)return '<span class="pill p-nv">'+esc(call.due)+'</span>';const n=days(call.deadline);const near=D.soon.find(([d])=>n<=d);return '<div>'+esc(call.due)+'</div><span class="pill p-'+(near?near[1]:"nv")+'" style="margin:2px 0 0">'+esc(count(n))+'</span>'}
+const fact=f=>'<div class="f"><div class="fk">'+esc(f.label)+'</div>'+(f.value==null?'<span class="ns">'+esc(W.not_stated)+'</span>':esc(f.value))+(f.quote?'<p class="q">“'+esc(f.quote)+'”</p>':'')+(f.warning?'<div class="warn">'+esc(f.warning)+'</div>':'')+'</div>';
+const topics=e=>'<div class="f"><div class="fk">'+esc(W.topics)+'</div>'+e.topics.map(t=>'<span class="cd">'+esc(t)+'</span>').join('')+'</div>';
+const links=e=>'<div style="margin-top:10px;display:flex;gap:16px;flex-wrap:wrap">'+link(e.href,esc(e.open)+' ↗')+link(e.card,esc(W.the_card)+' ↗')+'<button class="a" data-code="'+esc(e.identifier)+'">'+esc(W.log_rows)+' →</button></div>';
+function item(e,i,pre,right,meta){return '<div class="it"><button aria-expanded="false" aria-controls="'+pre+i+'"><div class="t"><span class="chev" aria-hidden="true">▸</span>'+esc(e.title)+'</div><div class="dl">'+right+'</div></button><div class="det" id="'+pre+i+'" hidden><div class="meta"><span class="pill p-nv">'+esc(e.type)+'</span>'+meta+'</div>'+e.facts.map(fact).join('')+topics(e)+links(e)+'</div></div>'}
+const callRow=(call,i,pre)=>item(call,i,pre,badge(call),'<span class="cd">'+esc(call.identifier)+'</span>'+(st(call)==="forthcoming"?' · '+esc(fill(W.starts,call.opens)):''));
+const repRow=(report,i,pre)=>item(report,i,pre,'<span class="meta">'+esc(report.published==null?W.not_stated:report.published)+'</span>','');
+let tab='',code='',lf='';
+function bind(root){root.querySelectorAll('.it>button').forEach(b=>b.onclick=()=>{const d=$(b.getAttribute('aria-controls'));const o=d.hidden;d.hidden=!o;b.setAttribute('aria-expanded',o);b.querySelector('.chev').textContent=o?'▾':'▸'});root.querySelectorAll('[data-code]').forEach(b=>b.onclick=()=>{code=b.dataset.code;go('log')})}
+const newest=D.runs.length?D.runs[0]:null;
+function header(){const l=D.last_run;if(!l){$('stl').textContent=W.no_run;return}
+$('stl').innerHTML=esc(W.last_run)+' <b>'+esc(l.time)+'</b> · '+l.parts.map(esc).join(' · ')+' · <button data-go="log">'+esc(W.log_link)+' →</button>'}
+const tile=(go,t,k,n,style,sub)=>'<button class="tl" data-go="'+go+'" data-tab="'+t+'"><div class="k">'+esc(k)+'</div><div class="v v-'+style+'">'+n+'</div><div class="s">'+esc(sub)+'</div></button>';
+function overview(){const open=C.filter(call=>st(call)==="open"),fc=C.filter(call=>st(call)==="forthcoming");
+const next=open.find(call=>call.deadline);const first=D.by_opening.map(i=>C[i]).find(call=>st(call)==="forthcoming");
+$('ov-t').innerHTML=tile("calls","open",W.tile_open,open.length,"ok",next?fill(W.next,count(days(next.deadline))):'')+tile("calls","forthcoming",W.tile_forthcoming,fc.length,"",first?fill(W.starts,first.opens):'')+tile("reports","",W.tile_reports,R.length,"",'');
+$('ov-c').innerHTML=C.filter(call=>st(call)!=="closed").slice(0,5).map((call,i)=>callRow(call,i,'ov-c')).join('')||'<p class="meta">'+esc(W.none_upcoming)+'</p>';bind($('ov-c'));
+$('ov-r').innerHTML=R.slice(0,5).map((report,i)=>repRow(report,i,'ov-r')).join('')||'<p class="meta">'+esc(W.no_reports)+'</p>';bind($('ov-r'))}
+function dc(){const tabs=[['',W.all],...D.states.map(s=>[s.key,s.name])];
+$('ctabs').innerHTML=tabs.map(([k,n])=>'<button role="tab" aria-selected="'+(tab===k)+'" data-t="'+esc(k)+'">'+esc(n)+'<span class="bdg">'+C.filter(call=>!k||st(call)===k).length+'</span></button>').join('');
+$('ctabs').querySelectorAll('button').forEach(b=>b.onclick=()=>{tab=b.dataset.t;dc()});
+const q=$('cq').value.toLowerCase();const shown=C.filter(call=>(!tab||st(call)===tab)&&(!q||call.search.includes(q)));
+$('cl').innerHTML=shown.map((call,i)=>callRow(call,i,'cl')).join('')||'<p class="meta">'+esc(W.no_call_match)+'</p>';bind($('cl'))}
+function dr(){const q=$('rq').value.toLowerCase();const shown=R.filter(report=>!q||report.search.includes(q));
+$('rl').innerHTML=shown.map((report,i)=>repRow(report,i,'rl')).join('')||'<p class="meta">'+esc(W.no_report_match)+'</p>';bind($('rl'))}
+const rowHtml=r=>{const g=G[r.group];return '<div class="row"><span><span class="pill p-'+g.style+'">'+esc(r.status)+'</span></span><span><span class="t">'+link(r.href,esc(r.text))+'</span>'+(r.reason?'<div class="rs">'+esc(r.reason)+'</div>':'')+'</span></div>'};
+const tiled=D.groups.filter(g=>g.tile);
+function tiles(){if(!newest){$('lt').innerHTML='';return}
+$('lt').innerHTML=tiled.map(g=>'<div class="tl"><div class="k">'+esc(g.name)+'</div><div class="v v-'+g.style+'">'+newest.rows.filter(r=>r.group===g.key).length+'</div><div class="s">'+esc(W.last_run)+', '+esc(newest.time)+'</div></div>').join('')}
+function dlv(){tiles();
+if(code){$('lchip').innerHTML='<span class="chipx">'+esc(W.filtered)+' <span class="cd" style="margin:0">'+esc(code)+'</span><button aria-label="'+esc(W.clear)+'" id="xc">×</button></span>';$('xc').onclick=()=>{code='';dlv()};$('lctl').hidden=true;
+const rows=D.runs.flatMap(run=>run.rows).filter(r=>r.identifier===code);$('lv').innerHTML=rows.length?rows.map(r=>'<div class="meta">'+esc(r.time)+'</div>'+rowHtml(r)).join(''):'<p class="meta">'+esc(W.no_item_rows)+'</p>';return}
+$('lchip').innerHTML='';$('lctl').hidden=false;
+$('lv').innerHTML=D.runs.map(run=>{const its=run.rows.filter(r=>!lf||r.group===lf);if(!its.length)return'';return '<div class="ev"><div style="font-weight:500">'+esc(run.time)+'</div>'+its.map(rowHtml).join('')+'</div>'}).join('')||'<p class="meta">'+esc(W.no_view_rows)+'</p>'}
+$('lf').innerHTML=[['',W.everything],...tiled.map(g=>[g.key,g.name])].map(([k,n])=>'<button data-f="'+esc(k)+'" aria-pressed="'+(k==='')+'">'+esc(n)+'</button>').join('');
+$('lf').querySelectorAll('button').forEach(b=>b.onclick=()=>{lf=b.dataset.f;$('lf').querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',x===b));dlv()});
+$('csv').innerHTML=link(D.log,esc(W.full_log)+' ↗');
+// The page's own words, from the data like every other.
+document.title=W.name;$('mk').innerHTML=esc(W.mark.slice(0,-1))+'<span style="color:#55B3D8">'+esc(W.mark.slice(-1))+'</span>';
+$('ov-cl').textContent=W.calls_by_deadline;$('ov-rl').textContent=W.newest_reports;
+$('ov-ca').textContent=W.all_calls+' →';$('ov-ra').textContent=W.all_reports+' →';
+$('cq').setAttribute('placeholder',W.search_calls);$('cq').setAttribute('aria-label',W.search_calls_label);
+$('rq').setAttribute('placeholder',W.search_reports);$('rq').setAttribute('aria-label',W.search_reports_label);
+$('pj').textContent=W.project;$('pji').textContent=W.initiative;$('site').innerHTML=link(D.site,esc(W.site)+' ↗');
+$('cq').oninput=dc;$('rq').oninput=dr;
+$('nav').innerHTML=D.views.map(v=>'<button role="tab" data-p="'+esc(v.key)+'">'+esc(v.name)+'</button>').join('');
+// A view's key is the id of its section.
+function go(p){const view=D.views.find(v=>v.key===p);$('ttl').textContent=view.title;$('dsc').textContent=view.text;D.views.forEach(v=>$(v.key).hidden=v.key!==p);$('nav').querySelectorAll('button').forEach(b=>b.setAttribute('aria-selected',b.dataset.p===p));if(p==='calls')dc();if(p==='log')dlv()}
+$('nav').querySelectorAll('button').forEach(b=>b.onclick=()=>go(b.dataset.p));
+header();overview();
+document.querySelectorAll('[data-go]').forEach(b=>b.onclick=()=>{if(b.dataset.tab)tab=b.dataset.tab;go(b.dataset.go)});
+go('ov');dr();
+</script>
+</body></html>

@@ -12,7 +12,7 @@ from field_monitoring_pipeline.data.fetch import NO_RECORD, Fetched, fetch, fetc
 from field_monitoring_pipeline.data.models import Paged
 from field_monitoring_pipeline.data.settings import EitiPage, EuSearch, Link, Links, WatchList
 from field_monitoring_pipeline.data.tags import read_topic_list
-from tests.samples import REPLIES, ROOT, STUDY, URL, VIEWS
+from tests.samples import REPLIES, ROOT, STUDY, URL, VIEWS, Unscripted
 
 TODAY = dt.date(2026, 9, 27)
 EITI = EitiPage(name="EITI", url="https://eiti.org/consultancy-opportunities", how="eiti-page")
@@ -29,9 +29,12 @@ def eu(*words: str) -> EuSearch:
 
 
 def site(page: str, seen: list[str] | None = None) -> httpx2.Client:
+    # EITI's list page, at its own address only.
     def handler(request: httpx2.Request) -> httpx2.Response:
         if seen is not None:
             seen.append(str(request.url))
+        if str(request.url) != EITI.url:
+            raise Unscripted(str(request.url))
         return httpx2.Response(200, content=page.encode())
 
     return httpx2.Client(transport=httpx2.MockTransport(handler))
@@ -178,14 +181,21 @@ def test_each_call_carries_its_title() -> None:
     ]
 
 
-def test_closed_calls_are_left_out() -> None:
+# A call in two stages closes after its first deadline, 2027-05-04 here, as its card and the page say.
+@pytest.mark.parametrize(
+    ("today", "kept"),
+    [
+        (dt.date(2027, 5, 4), ["HORIZON-CL2-2027-01-HERITAGE-06", "HORIZON-CL2-2027-02-DEMOCRACY-09-two-stage"]),
+        (dt.date(2027, 5, 5), ["HORIZON-CL2-2027-01-HERITAGE-06"]),
+        (dt.date(2027, 9, 23), ["HORIZON-CL2-2027-01-HERITAGE-06"]),
+        (dt.date(2027, 9, 24), []),
+    ],
+)
+def test_closed_calls_are_left_out(today: dt.date, kept: list[str]) -> None:
     files = {("democracy", "1"): "democracy.json", ('"civil society"', "1"): "civil_society.json"}
     with replay(files) as client:
-        calls = search_eu(eu("democracy", '"civil society"'), client, dt.date(2027, 9, 23))
-    assert sorted(c.identifier for c in calls) == [
-        "HORIZON-CL2-2027-01-HERITAGE-06",
-        "HORIZON-CL2-2027-02-DEMOCRACY-09-two-stage",
-    ]
+        calls = search_eu(eu("democracy", '"civil society"'), client, today)
+    assert sorted(c.identifier for c in calls) == kept
 
 
 def test_every_page_is_read() -> None:

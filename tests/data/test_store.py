@@ -8,21 +8,20 @@ from typing import get_args
 import pytest
 
 from field_monitoring_pipeline.data.fetch import JSON, NO_RECORD, Fetched, Posted, code
+from field_monitoring_pipeline.data.layout import Finished, Layout, layout
 from field_monitoring_pipeline.data.models import Kind, Paged, Quoted, Report, Topic
 from field_monitoring_pipeline.data.record import read_card, record_block
 from field_monitoring_pipeline.data.store import (
     COLUMNS,
     Downloaded,
     FileType,
-    Finished,
-    Layout,
     Saved,
     card_day,
     card_name,
     carded,
     cards,
     item_key,
-    layout,
+    rows,
     saved,
     store,
     store_answer,
@@ -35,7 +34,7 @@ from field_monitoring_pipeline.data.store import (
     stored,
     unread,
 )
-from field_monitoring_pipeline.presentation.publish import CARDS
+from field_monitoring_pipeline.presentation.publish import address
 from tests.samples import FETCHED, IDENTIFIER, NO_MATCH, SOURCE, STAMP, log
 
 PAGE = b"<html>caf\xe9\r\n\x00</html>"
@@ -249,7 +248,7 @@ def test_a_failed_call_has_a_failed_row_and_no_file_until_it_is_stored(tmp_path:
 
 
 def test_a_card_left_out_of_the_feed_has_a_row_naming_the_card_and_is_not_a_saved_call(tmp_path: Path) -> None:
-    link = CARDS + "calls/2026-09-27-two-b710c74df0.md"
+    link = address("calls/2026-09-27-two-b710c74df0.md")
     store_left_out(tmp_path, link, FETCHED, "ValueError: no record")
     assert log(tmp_path) == [
         list(COLUMNS),
@@ -270,6 +269,33 @@ def test_the_runs_row_names_no_call_and_is_not_a_saved_call(tmp_path: Path) -> N
         ["", SOURCE, "", "", link, STAMP, "nothing new", "4 calls, 0 new, 0 failed"],
     ]
     assert saved(tmp_path, "calls") == []
+
+
+def test_each_row_is_read_back_by_its_columns_as_it_was_written(tmp_path: Path) -> None:
+    store_run(tmp_path, SOURCE, "https://example.org/search", FETCHED, "successful", "4 calls, 4 new, 0 failed")
+    store_failure(tmp_path, SOURCE, CALL, FETCHED, "OSError: cut")
+    store_left_out(tmp_path, "https://example.org/card", FETCHED, "ValueError: no record")
+    named = [{name: row[name] for name in ("code", "source", "title", "link", "status")} for row in rows(tmp_path)]
+    assert named == [
+        {"code": "", "source": SOURCE, "title": "", "link": "https://example.org/search", "status": "successful"},
+        {"code": code(IDENTIFIER), "source": SOURCE, "title": CALL.title, "link": CALL.link, "status": "failed"},
+        {"code": "", "source": "", "title": "", "link": "https://example.org/card", "status": "left out of the feed"},
+    ]
+
+
+@pytest.mark.parametrize(
+    "text",
+    [
+        "code,source,identifier,title,link,fetched,status,reason\n,eiti,,,https://e.org,2026-12-08T06:00:00+00:00,failed\n",
+        "code,source,identifier,link,title,fetched,status,reason\n,eiti,,https://e.org,,2026-12-08T06:00:00+00:00,failed,\n",
+    ],
+    ids=["a row one cell short", "two columns swapped"],
+)
+def test_a_log_that_does_not_hold_its_columns_on_every_row_is_refused(tmp_path: Path, text: str) -> None:
+    (tmp_path / "raw").mkdir()
+    (tmp_path / "raw" / "log.csv").write_text(text, encoding="utf-8", newline="")
+    with pytest.raises(ValueError, match="does not hold the columns code, source, identifier, title, link"):
+        rows(tmp_path)
 
 
 @pytest.mark.parametrize(

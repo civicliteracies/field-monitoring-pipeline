@@ -23,7 +23,15 @@ from functools import partial
 from pydantic import BaseModel, ConfigDict
 
 from field_monitoring_pipeline.data.fetch import on_or_after
-from field_monitoring_pipeline.data.models import Attendance, Event, EventType, Opening, Quoted, Topic
+from field_monitoring_pipeline.data.models import (
+    Attendance,
+    Event,
+    EventInstructions,
+    EventType,
+    Opening,
+    Quoted,
+    Topic,
+)
 from field_monitoring_pipeline.data.reading import (
     AGAIN,
     FOUND_IN,
@@ -48,10 +56,10 @@ from field_monitoring_pipeline.data.reports import Stored, stored_copy
 from field_monitoring_pipeline.data.store import Downloaded, Saved
 from field_monitoring_pipeline.data.tags import Parts, Subject
 
-INSTRUCTIONS = "events-v1"
-HELD = "events-held-v1"
+INSTRUCTIONS: EventInstructions = "events-v1"
+HELD: EventInstructions = "events-held-v1"
 # The text an event's sentences were searched in, named by the instructions that read it, for its notes and its card.
-SEARCHED = {INSTRUCTIONS: "page", HELD: FOUND_IN}
+SEARCHED: dict[EventInstructions, str] = {"events-v1": "page", "events-held-v1": FOUND_IN}
 PARTS = Parts(head="title", body="text")
 # How a note names each fact, in the record's own order.
 NAMES = {
@@ -121,7 +129,7 @@ def _facts(read: _Read) -> dict[str, Quoted | Opening | None]:
     return {name: getattr(read, name) for name in NAMES}
 
 
-def _notes(read: _Read, given: dict[str, object], how: str) -> list[str]:
+def _notes(read: _Read, given: dict[str, object], how: EventInstructions) -> list[str]:
     # A note for each sentence not found and each fact left empty, and for how it is held when the answer leaves
     # it out, with the reason every empty fact gets.
     held = [] if read.attendance is not None else [f"{ATTENDANCE}: {NOT_MENTIONED}"]
@@ -129,7 +137,13 @@ def _notes(read: _Read, given: dict[str, object], how: str) -> list[str]:
 
 
 def _end(
-    read: _Read, title: str, topics: tuple[Topic, ...], link: str, identifier: str, how: str, today: dt.date
+    read: _Read,
+    title: str,
+    topics: tuple[Topic, ...],
+    link: str,
+    identifier: str,
+    how: EventInstructions,
+    today: dt.date,
 ) -> Ending:
     # An event is a gathering with a set date that has not passed: its last day is its end, else its start.
     if read.start is None:

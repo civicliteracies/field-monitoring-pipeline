@@ -43,7 +43,7 @@ from pydantic import TypeAdapter
 
 from field_monitoring_pipeline.data.fetch import Fetched, Form, Posted, page_words, plain, posted_day, tidy
 from field_monitoring_pipeline.data.iati import report_type
-from field_monitoring_pipeline.data.models import Quoted, Report, ReportType, Topic
+from field_monitoring_pipeline.data.models import Quoted, Report, ReportInstructions, ReportType, Topic
 from field_monitoring_pipeline.data.reading import (
     AGAIN,
     FOUND_IN,
@@ -190,10 +190,11 @@ def file_text(file: Downloaded) -> str:
             )
 
 
-INSTRUCTIONS = "reports-v1"
-HELD = "reports-held-v1"
-# The text a report's sentences were searched in, named by the instructions that read it, for its notes and its card.
-SEARCHED = {INSTRUCTIONS: "report", HELD: FOUND_IN}
+INSTRUCTIONS: ReportInstructions = "reports-v1"
+HELD: ReportInstructions = "reports-held-v1"
+# The text a report's sentences were searched in, named by each instructions word a report card can hold, for its
+# notes, its card and the dashboard. A word stays here when its version is replaced, since its cards are kept.
+SEARCHED: dict[ReportInstructions, str] = {"reports-v1": "report", "reports-held-v1": FOUND_IN}
 # How a note names each fact the model names, each a value with its sentence, in the record's own order.
 NAMES = {
     "organisation": "organisation",
@@ -265,7 +266,8 @@ NO_DATE = "published: empty, because this source gives no date"
 FOUND_NO_DATE = f"published: empty, because the {FOUND_IN} gives no date for it"
 
 
-def _facts(report: Report) -> dict[str, Quoted | None]:
+def fact_values(report: Report) -> dict[str, Quoted | None]:
+    # Each of a report's six facts by its name, in the order of the names: what its notes, its card and the page show.
     return {name: getattr(report, name) for name in FACTS}
 
 
@@ -283,13 +285,13 @@ def _build(stored: Stored, found: tuple[Topic, ...], reply: str) -> tuple[Report
         "instructions": INSTRUCTIONS,
     })
     undated = [NO_DATE] if report.published is None else []
-    return report, fact_notes(NAMES, _facts(report), given, SEARCHED[INSTRUCTIONS]) + undated
+    return report, fact_notes(NAMES, fact_values(report), given, SEARCHED[INSTRUCTIONS]) + undated
 
 
 def _use(stored: Stored, found: tuple[Topic, ...], reply: str) -> Answer[Report]:
     def use() -> Usable[Report]:
         report, notes = _build(stored, found, reply)
-        misses = sentence_misses(_facts(report))
+        misses = sentence_misses(fact_values(report))
         return Usable(record=report, notes=notes, misses=misses)
 
     return answered(use)

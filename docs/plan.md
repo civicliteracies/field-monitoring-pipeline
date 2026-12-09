@@ -14,7 +14,8 @@ of item has its own run on its own schedule:
 5. Validate: Checking that all quoted proof sentences, and the names given, actually appear in the
    original text.
 6. Write the card: Saving clean, structured summary sheets to our archive.
-7. Publish: Delivering new funding call cards to subscribers through a news feed.
+7. Publish: Delivering the funding call and report cards to subscribers through a news feed, and
+   showing them with the log on the dashboard.
 
 Some tasks sit outside this daily run, including project documentation, code quality checks, tools
 run by hand, and quarterly reports.
@@ -172,8 +173,10 @@ run by hand, and quarterly reports.
       Each analysis hands its result to the news feed and the dashboard in one agreed shape, with one
       rule: nothing is shown twice. Results point to the quarterly map instead of listing its funders
       and organisations again.
-- [ ] **29. `feat(dashboard): add the dashboard`**
-      A second way to see the results, beside the news feed, within the free tier.
+- [x] **29. `feat(dashboard): show the call and report cards`**
+      One dashboard, at one address, shows the call cards, the report cards and the log. Every
+      morning the daily run updates it, and GitHub Pages publishes it; the news feed carries the
+      reports beside the calls.
 - [ ] **30. `ci(runs): let the runs save one at a time`**
       Each run brings in the latest saved data before it saves its own, and no two runs save at the
       same time, so one run's results never stop another's.
@@ -182,7 +185,7 @@ run by hand, and quarterly reports.
       without one are given their type.
 - [ ] **32. `test(docs): check the public documents against the code`**
       A test reads the project's public documents and fails when the kinds, runs or instruction
-      versions they list differ from the code's.
+      versions they list, or the files the architecture map lists, differ from the code's.
 - [ ] **33. `feat(discover): suggest new funders to watch`**
       This introduces an on-demand tool that a person can run by hand. The script compares our
       existing archive against a public registry to find funding organisations we have not
@@ -192,6 +195,19 @@ run by hand, and quarterly reports.
       A new, straightforward guide added to the project documentation explains step by step how to
       add a new source to the watch list, along with the specific quality checks to perform
       before adding it.
+- [ ] **35. `refactor(searched): name where a sentence was searched in one place`**
+      The words that say where a sentence was searched and not found, the call, the report, the
+      event's page or the document an item was found in, are written once for every kind, and each
+      reader and each card takes them from there.
+- [ ] **36. `test(reports): refuse every request no reports test scripted`**
+      Every reports test uses a stand-in that refuses a request no test scripted, as the tests say
+      it does; one test's stand-in answers every request today.
+- [ ] **37. `refactor(events): read the log once in an events run`**
+      An events run reads the log once to know which editions have ended, rather than once for each
+      edition it cards, so the run stays quick as the log grows.
+- [ ] **38. `chore(gate): measure the branches the tests reach and limit complexity`**
+      The quality gate also measures which branches the tests reach, with a floor it holds, and
+      refuses a function that is too complex; the command's longest function is split to pass.
 
 ## Looking ahead: Ideas after version two
 

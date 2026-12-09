@@ -8,7 +8,8 @@
 # error, so what was already written is kept. It commits only when something
 # changed. A run adds one row to the log for each source it finishes, so a week
 # with no new strategy still leaves a commit.
-# This file is a copy of calls.yml: a change to the steps or to an action's
+# This file is a copy of calls.yml without its Pages lines, which publish the
+# dashboard: a change to the other steps or to an action's
 # pinned version is made in calls.yml, reports.yml, projects.yml, events.yml
 # and this file.
 name: Weekly strategies run
@@ -16,9 +17,12 @@ on:
   schedule:
     - cron: "17 20 * * 2"
   workflow_dispatch:
+concurrency:
+  group: data
 jobs:
   strategies:
     runs-on: ubuntu-latest
+    timeout-minutes: 60
     permissions:
       contents: write
     steps:
