@@ -7,6 +7,7 @@ from pathlib import Path
 from typing import get_args
 
 import pytest
+from pydantic import ValidationError
 
 from field_monitoring_pipeline.data import events, reading
 from field_monitoring_pipeline.data.events import (
@@ -22,7 +23,15 @@ from field_monitoring_pipeline.data.events import (
     prepare_held,
     subject,
 )
-from field_monitoring_pipeline.data.models import Attendance, Event, EventType, Opening, Quoted, Topic
+from field_monitoring_pipeline.data.models import (
+    Attendance,
+    Event,
+    EventInstructions,
+    EventType,
+    Opening,
+    Quoted,
+    Topic,
+)
 from field_monitoring_pipeline.data.reading import Refused, Usable
 from field_monitoring_pipeline.data.record import read_card
 from field_monitoring_pipeline.data.store import Saved, edition_key, found_item
@@ -347,3 +356,20 @@ def test_each_event_survives_the_round_trip_in_plain_ascii(event: Event) -> None
     text = event_card(event)
     assert text.split("\n---\n\n", 1)[0].isascii()
     assert read_card("events", text) == event
+
+
+# Every word an event card can hold, from the type: each names the text its sentences were searched in, and a card
+# of each reads back.
+@pytest.mark.parametrize("instructions", get_args(EventInstructions.__value__))
+def test_an_event_card_of_every_instructions_word_reads_back(instructions: EventInstructions) -> None:
+    event = EVENT.model_copy(update={"instructions": instructions})
+    assert read_card("events", event_card(event)) == event
+
+
+def test_the_event_instructions_words_are_the_two_the_reader_writes_and_each_names_its_text() -> None:
+    assert set(get_args(EventInstructions.__value__)) == {INSTRUCTIONS, HELD} == set(events.SEARCHED)
+
+
+def test_an_event_with_an_instructions_word_no_reader_wrote_is_refused() -> None:
+    with pytest.raises(ValidationError, match="instructions"):
+        Event.model_validate(EVENT.model_dump() | {"instructions": "events-v0"})

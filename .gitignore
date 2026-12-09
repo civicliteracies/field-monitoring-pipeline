@@ -60,3 +60,6 @@ mise.local.toml
 
 # Claude Code
 .claude/
+
+# The dashboard page, built beside the data folder at each run and never kept
+site/

@@ -7,18 +7,21 @@ address only for the key the tests hand to the run, and only for a text a test s
 
 import datetime as dt
 import json
+import shutil
 from collections.abc import Callable, Mapping
 from pathlib import Path
 
 import httpx2
 import pytest
 
+from field_monitoring_pipeline.calls import SITE as SITE_FOLDER
 from field_monitoring_pipeline.calls import run
 from field_monitoring_pipeline.data import extract, reports
 from field_monitoring_pipeline.data.fetch import NO_RECORD, Fetched
 from field_monitoring_pipeline.data.reading import ADDRESS
 from field_monitoring_pipeline.data.record import read_card
 from field_monitoring_pipeline.data.store import (
+    PAGE,
     Saved,
     cards,
     earlier,
@@ -59,7 +62,7 @@ from tests.samples import (
     model_answer,
     opens_with,
     pdf,
-    rows,
+    rows_from,
     stored,
 )
 
@@ -177,13 +180,13 @@ FIRST_ROW = 4
 
 
 def test_a_reports_run_reads_its_own_reports_and_each_held_call_once(
-    data: Path, lists: tuple[Path, Path], capsys: pytest.CaptureFixture[str]
+    data: Path, lists: tuple[Path, Path], tmp_path: Path, capsys: pytest.CaptureFixture[str]
 ) -> None:
     asked: list[str] = []
     found_notes = "; ".join(FOUND_NOTES)
     with service(asked) as client:
         assert run("reports", data, *lists, client, FETCHED, KEY) == 0
-    assert rows(data, FIRST_ROW) == [
+    assert rows_from(data, FIRST_ROW) == [
         (JOURNALISM_PAGE, "report saved", ""),
         (ROADS_PAGE, "report saved", ""),
         ("", "successful", "2 reports, 2 new, 0 failed"),
@@ -224,9 +227,24 @@ def test_a_reports_run_reads_its_own_reports_and_each_held_call_once(
     fetched: list[str] = []
     with service(asked, fetched=fetched) as client:
         assert run("reports", data, *lists, client, FETCHED, KEY) == 0
-    assert rows(data, before) == [("", "nothing new", "2 reports, 0 new, 0 failed")]
+    assert rows_from(data, before) == [("", "nothing new", "2 reports, 0 new, 0 failed")]
     assert (len(asked), fetched) == (4, [])
     assert kept(data) == held
+    # The cards go to a calls run with no call source and no call stored, which reads them back and publishes them.
+    shown, watch_list = tmp_path / "shown", tmp_path / "reports only.toml"
+    shutil.copytree(data / "reports", shown / "reports")
+    watch_list.write_text(REPORTS, encoding="utf-8")
+    capsys.readouterr()
+    with service([]) as client:
+        assert run("calls", shown, watch_list, lists[1], client, FETCHED, KEY) == 0
+    # A card that cannot be read back is left out of both, and named.
+    assert capsys.readouterr().out == (
+        "Read: 0 calls, 0 cards written, 0 set aside, 0 failed\nFeed: 3 cards, 0 left out\n"
+        "Page: 0 calls, 3 reports, 0 log rows\n"
+    )
+    page = (tmp_path / SITE_FOLDER / PAGE).read_text(encoding="utf-8")
+    # The two held reports open the document they were found in; the own report opens itself.
+    assert (page.count("Open the document it was found in"), page.count("Open the report")) == (2, 1)
 
 
 def test_a_reports_run_hands_the_model_the_key_it_was_given(data: Path, lists: tuple[Path, Path]) -> None:
@@ -235,7 +253,7 @@ def test_a_reports_run_hands_the_model_the_key_it_was_given(data: Path, lists: t
         # The own report with a topic and the three held calls each fail; nothing is answered.
         assert run("reports", data, *lists, client, FETCHED, "another key") == 4
     assert asked == []
-    assert [row[1] for row in rows(data, FIRST_ROW) if row[0] in (JOURNALISM_PAGE, EU_CALL)][-2:] == [
+    assert [row[1] for row in rows_from(data, FIRST_ROW) if row[0] in (JOURNALISM_PAGE, EU_CALL)][-2:] == [
         "failed",
         "failed for reports",
     ]
@@ -251,8 +269,11 @@ def test_a_reply_with_no_text_twice_fails_a_report_s_reading_and_the_reports_run
 
     # A reply with no text is an empty answer: asked once more, then the failed row, and the run goes on.
     with httpx2.Client(transport=httpx2.MockTransport(handler)) as client:
-        run("reports", data, *lists, client, FETCHED, KEY)
-    own = [row for row in rows(data, FIRST_ROW) if row[0] == JOURNALISM_PAGE and not row[1].endswith(" for reports")]
+        # The own report's reading and the three held documents' readings fail.
+        assert run("reports", data, *lists, client, FETCHED, KEY) == 4
+    own = [
+        row for row in rows_from(data, FIRST_ROW) if row[0] == JOURNALISM_PAGE and not row[1].endswith(" for reports")
+    ]
     assert own[-3:-1] == [
         (JOURNALISM_PAGE, "no text", "the reply's message held no text"),
         (JOURNALISM_PAGE, "second answer", ""),
@@ -277,7 +298,7 @@ def test_a_held_reading_that_stopped_takes_its_items_from_the_answers_the_log_ke
     with service(asked) as client:
         assert run("reports", data, *lists, client, FETCHED + dt.timedelta(weeks=1), KEY) == 0
     assert not any("Example 2027 EITI Validation" in content for content in asked)
-    assert [row for row in rows(data, before) if row[0].startswith(EXAMPLE)] == [
+    assert [row for row in rows_from(data, before) if row[0].startswith(EXAMPLE)] == [
         (f"{EXAMPLE}#reports-1", "card written", "; ".join(FOUND_NOTES)),
         (f"{EXAMPLE}#reports-2", "set aside", FOUND_SET_ASIDE),
         (EXAMPLE, "read for reports", "2 found"),
@@ -302,7 +323,7 @@ def test_a_found_report_with_its_card_and_its_row_gets_nothing_more_after_a_stop
     before = len(log(data))
     with service([]) as client:
         assert run("reports", data, *lists, client, FETCHED, KEY) == 0
-    assert [row[:2] for row in rows(data, before) if row[0].startswith(EXAMPLE)] == [
+    assert [row[:2] for row in rows_from(data, before) if row[0].startswith(EXAMPLE)] == [
         (f"{EXAMPLE}#reports-2", "set aside"),
         (EXAMPLE, "read for reports"),
     ]
@@ -317,7 +338,7 @@ def test_an_item_already_given_its_row_gets_nothing_more(data: Path, lists: tupl
     before = len(log(data))
     with service([]) as client:
         assert run("reports", data, *lists, client, FETCHED, KEY) == 0
-    assert [row[:2] for row in rows(data, before) if row[0].startswith(EXAMPLE)] == [
+    assert [row[:2] for row in rows_from(data, before) if row[0].startswith(EXAMPLE)] == [
         (f"{EXAMPLE}#reports-1", "card written"),
         (EXAMPLE, "read for reports"),
     ]
@@ -335,7 +356,7 @@ def test_a_held_reading_that_fails_has_its_failed_row_and_is_read_afresh_next_ru
     # The failed document is counted as failed, not as read.
     assert "Held documents: 2 read, 1 card written, 1 failed\n" in capsys.readouterr().out
     document = Saved("eiti", EXAMPLE, "A call for views", EXAMPLE, FETCHED.date())
-    assert [row[1:] for row in rows(data, FIRST_ROW) if row[0] == EXAMPLE] == [
+    assert [row[1:] for row in rows_from(data, FIRST_ROW) if row[0] == EXAMPLE] == [
         ("first answer for reports", NO_LINE),
         ("second answer for reports", NO_LINE),
         ("failed for reports", f"ValueError: first answer: {NOTHING_READ}; second answer: {NOTHING_READ}"),
@@ -345,7 +366,7 @@ def test_a_held_reading_that_fails_has_its_failed_row_and_is_read_afresh_next_ru
     store_held_answer(data, "reports", document, FETCHED, "first answer", MISQUOTED)
     with service(asked) as client:
         assert run("reports", data, *lists, client, FETCHED, KEY) == 0
-    assert [row for row in rows(data, FIRST_ROW) if row[0].startswith(EXAMPLE)][-4:] == [
+    assert [row for row in rows_from(data, FIRST_ROW) if row[0].startswith(EXAMPLE)][-4:] == [
         (EXAMPLE, "second answer for reports", f"{FOUND_STUDY}\n{FOUND_ACCOUNTS}"),
         (f"{EXAMPLE}#reports-1", "card written", "; ".join(FOUND_NOTES)),
         (f"{EXAMPLE}#reports-2", "set aside", FOUND_SET_ASIDE),
@@ -361,7 +382,7 @@ def test_a_held_page_with_two_dates_is_still_read_for_reports(tmp_path: Path, li
     store(folder, "calls", "eiti", Fetched(TRUST, TRUST, "A call with two dates", NO_RECORD), page, FETCHED)
     with service([]) as client:
         assert run("reports", folder, *lists, client, FETCHED, KEY) == 0
-    assert [row[:2] for row in rows(folder, 1) if row[0].startswith(TRUST)][-2:] == [
+    assert [row[:2] for row in rows_from(folder, 1) if row[0].startswith(TRUST)][-2:] == [
         (f"{TRUST}#reports-1", "card written"),
         (TRUST, "read for reports"),
     ]
@@ -420,12 +441,14 @@ def test_a_reports_run_reads_a_wordpress_source_and_a_pdf_and_asks_only_the_sour
             "/stories/artpark/",
             "/files/training.pdf",
         ]
-        assert [(row[1], row[2]) for row in rows(data, 1) if row[1] in ("successful", "failed", "nothing new")] == [
+        assert [
+            (row[1], row[2]) for row in rows_from(data, 1) if row[1] in ("successful", "failed", "nothing new")
+        ] == [
             ("successful", "3 reports, 3 new, 0 failed"),
             ("successful", "1 report, 1 new, 0 failed"),
         ]
         # The tests' topic list holds none of the three stories; the PDF is titled by its file and read by its pages.
-        assert [row[1] for row in rows(data, 1) if row[1] in ("set aside", "first answer", "card written")] == [
+        assert [row[1] for row in rows_from(data, 1) if row[1] in ("set aside", "first answer", "card written")] == [
             "set aside",
             "set aside",
             "set aside",
@@ -447,7 +470,7 @@ def test_a_reports_run_reads_a_wordpress_source_and_a_pdf_and_asks_only_the_sour
         fetched.clear()
         assert run("reports", data, watch_list, topic_list, client, FETCHED, KEY) == 0
     assert [url.path for url in fetched] == ["/wp-json/wp/v2/story", "/wp-json/wp/v2/story"]
-    assert rows(data, before) == [
+    assert rows_from(data, before) == [
         ("", "nothing new", "3 reports, 0 new, 0 failed"),
         ("", "nothing new", "1 report, 0 new, 0 failed"),
     ]
@@ -470,6 +493,6 @@ path = "/reports/"
     with service([], pages=pages) as client:
         # The list's source fails, and the next source is still searched and read.
         assert run("reports", data, watch_list, topic_list, client, FETCHED, KEY) == 1
-    first = rows(data, 1)[0]
+    first = rows_from(data, 1)[0]
     assert (first[1], first[2].split(":")[0]) == ("failed", "httpx2.InvalidURL")
-    assert (JOURNALISM_PAGE, "card written", "; ".join(OWN_NOTES)) in rows(data, 1)
+    assert (JOURNALISM_PAGE, "card written", "; ".join(OWN_NOTES)) in rows_from(data, 1)

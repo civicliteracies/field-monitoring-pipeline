@@ -9,8 +9,9 @@ source's items are done, writes one row for it in the log: failed if any item fa
 failed and at least one was new, nothing new otherwise. The row holds how many items were fetched, how many
 were new and how many failed. Then reads the topic list, which stops the run if it cannot be read or breaks
 one of its rules, and reads the kind's own saved items by the loops in `loops.py`. A calls run then builds the
-feed from every card it can read back; a card it cannot read back is left out of the feed and written in the
-log with the reason. A reports run then reads each call already held, once, for the reports it names, and a
+feed from every call card and report card it can read back, and the dashboard page from the same cards and the
+log, in the folder `site` beside the data folder; a card it cannot read back is left out of both and written in
+the log with the reason. A reports run then reads each call already held, once, for the reports it names, and a
 strategies run each call and each report already held, once, for the strategies it names. An events run
 fetches a page that shows one event at a time on every run, and saves it again only when its words change; it
 then reads each call, report and strategy already held, once, for the events it names. A projects run reads
@@ -28,7 +29,7 @@ a download that fails, the file too large to keep among them, is written in the 
 links it, and tried again on the next run. A project taken this run whose copy cannot be read for its linked
 reports gets a failed row. Last it reads each call, report and strategy already held, once, for the projects
 it names, as the reports and strategies runs do. Prints the numbers for each source, for the reading and for
-the feed, the linked reports or the held documents, and then each failure. Once its work is done, the run ends
+the feed and the page, the linked reports or the held documents, and then each failure. Once its work is done, the run ends
 with a failure if a page, a search, a file, a download, a reading or a card failed.
 """
 
@@ -38,9 +39,9 @@ import os
 import sys
 import tomllib
 from collections import Counter
-from collections.abc import Mapping
+from collections.abc import Mapping, Sequence
 from pathlib import Path
-from typing import TYPE_CHECKING, get_args
+from typing import Literal, get_args, overload
 
 import httpx2
 
@@ -54,28 +55,27 @@ from field_monitoring_pipeline.data.fetch import (
     kept_size,
     new_client,
 )
-from field_monitoring_pipeline.data.models import Activity, Kind, Paged
+from field_monitoring_pipeline.data.layout import Finished, Written, counted, layout
+from field_monitoring_pipeline.data.models import Activity, Call, Kind, Paged, Report
 from field_monitoring_pipeline.data.record import read_card, record_text
 from field_monitoring_pipeline.data.settings import EventPage, IatiFunder, Route, TopicList, WatchList
 from field_monitoring_pipeline.data.store import (
-    Finished,
     Outcome,
     Saved,
-    Written,
     already,
     card_key,
     carded,
     cards,
-    counted,
     item_key,
-    layout,
     reason_of,
+    rows,
     store,
     store_card,
     store_failure,
     store_feed,
     store_left_out,
     store_linked,
+    store_page,
     store_project,
     store_reading,
     store_run,
@@ -91,16 +91,16 @@ from field_monitoring_pipeline.loops import (
     read_own,
     writes,
 )
-from field_monitoring_pipeline.presentation.publish import CARDS, feed
+from field_monitoring_pipeline.presentation.dashboard import page
+from field_monitoring_pipeline.presentation.publish import address, feed
 from field_monitoring_pipeline.presentation.write import card, event_card, report_card
-
-if TYPE_CHECKING:
-    from field_monitoring_pipeline.data.models import Call
 
 # The command's first word, checked against the kinds themselves.
 KINDS: tuple[Kind, ...] = get_args(Kind.__value__)
 # IATI's sector list, kept beside the topic list.
 SECTORS = "iati-sectors.json"
+# The folder the dashboard page is written in, beside the data folder.
+SITE = "site"
 
 
 def _outcome(failures: int, new: int) -> Outcome:
@@ -108,18 +108,48 @@ def _outcome(failures: int, new: int) -> Outcome:
     return "failed" if failures else "successful" if new else "nothing new"
 
 
-def _publish(data: Path, fetched: dt.datetime) -> int:
-    readable: list[tuple[str, Call]] = []
-    failures: list[str] = []
-    for path, text in cards(data, "calls"):
+def _left_out(data: Path, path: str, fetched: dt.datetime, error: ValueError) -> str:
+    # A card that cannot be read back is left out of the feed and the page, and written in the log with the reason.
+    reason = reason_of(error)
+    store_left_out(data, address(path), fetched, reason)
+    return f"{path}: {reason}"
+
+
+@overload
+def _readable(
+    data: Path, kind: Literal["calls"], fetched: dt.datetime, failures: list[str]
+) -> list[tuple[str, Call]]: ...
+@overload
+def _readable(
+    data: Path, kind: Literal["reports"], fetched: dt.datetime, failures: list[str]
+) -> list[tuple[str, Report]]: ...
+def _readable(
+    data: Path, kind: Literal["calls", "reports"], fetched: dt.datetime, failures: list[str]
+) -> Sequence[tuple[str, Call | Report]]:
+    # Each card of the kind read back into its record by the kind's own reader, by its path; a card that cannot be
+    # read is left out.
+    readable: list[tuple[str, Call | Report]] = []
+    for path, text in cards(data, kind):
         try:
-            readable.append((path, read_card("calls", text)))
+            readable.append((path, read_card(kind, text)))
         except ValueError as error:
-            reason = reason_of(error)
-            store_left_out(data, CARDS + path, fetched, reason)
-            failures.append(f"{path}: {reason}")
-    store_feed(data, feed(readable))
-    print(f"Feed: {len(readable)} cards, {len(failures)} left out")
+            failures.append(_left_out(data, path, fetched, error))
+    return readable
+
+
+def _publish(data: Path, fetched: dt.datetime) -> int:
+    failures: list[str] = []
+    calls = _readable(data, "calls", fetched, failures)
+    reported = _readable(data, "reports", fetched, failures)
+    store_feed(data, feed(calls, reported))
+    print(f"Feed: {len(calls) + len(reported)} cards, {len(failures)} left out")
+    # The log's rows are read after this run's rows are written, so the page shows them. The site folder sits beside
+    # the data folder, never under it, even when the data folder is the current one.
+    logged = rows(data)
+    site = data.resolve().parent / SITE
+    store_page(site, page(calls, reported, logged))
+    called, reports_shown = counted(len(calls), "call", "calls"), counted(len(reported), "report", "reports")
+    print(f"Page: {called}, {reports_shown}, {counted(len(logged), 'log row', 'log rows')}")
     for failure in failures:
         print(failure)
     return len(failures)
@@ -195,7 +225,7 @@ def _funders(
             if (source_id, each.identifier) not in done:
                 store_project(data, source_id, _project_item(each), each.record, fetched)
                 new += 1
-        failures = [f"{address}: {reason_of(error)}" for address, error in answer.failed]
+        failures = [f"{file}: {reason_of(error)}" for file, error in answer.failed]
         lines = [*failures, *(f"{name}: IATI holds no copy, so it is not read" for name in answer.no_copy)]
         counts = f"{len(answer.projects)} projects, {new} new, {len(failures)} files failed"
         store_run(data, source_id, iati.FILES, fetched, _outcome(len(failures), new), "; ".join([counts, *lines]))

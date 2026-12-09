@@ -1,5 +1,5 @@
 import datetime as dt
-from typing import Any
+from typing import Any, get_args
 
 import pytest
 from pydantic import BaseModel, ValidationError
@@ -9,6 +9,7 @@ from field_monitoring_pipeline.data.models import (
     Activity,
     Budget,
     Call,
+    CallInstructions,
     Commitment,
     Dated,
     Deadline,
@@ -27,6 +28,8 @@ from field_monitoring_pipeline.data.models import (
     Strategy,
     Topic,
 )
+from field_monitoring_pipeline.data.record import read_card
+from field_monitoring_pipeline.presentation.write import card
 
 LINK = "https://Example.org/Calls/One"
 CALL: dict[str, Any] = {
@@ -237,3 +240,20 @@ def test_a_call_keeps_its_topics_in_order_and_needs_one() -> None:
     )
     with pytest.raises(ValidationError, match="topics"):
         Call.model_validate(CALL | {"topics": []})
+
+
+# The cards kept on the data branch hold "v3", and the reader now writes "v4": a card of every word the type names
+# reads back.
+@pytest.mark.parametrize("instructions", get_args(CallInstructions.__value__))
+def test_a_call_card_of_every_instructions_word_reads_back(instructions: CallInstructions) -> None:
+    call = Call.model_validate(CALL | {"instructions": instructions})
+    assert read_card("calls", card(call)) == call
+
+
+def test_the_call_instructions_words_hold_the_kept_cards_word_and_the_one_the_reader_writes() -> None:
+    assert {"v3", extract.INSTRUCTIONS} <= set(get_args(CallInstructions.__value__))
+
+
+def test_a_call_with_an_instructions_word_no_reader_wrote_is_refused() -> None:
+    with pytest.raises(ValidationError, match="instructions"):
+        Call.model_validate(CALL | {"instructions": "v2"})

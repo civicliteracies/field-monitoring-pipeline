@@ -105,6 +105,10 @@ class Named(BaseModel):
     found: bool
 
 
+# Every instructions word a call card has been written with, kept as the report words are (below).
+type CallInstructions = Literal["v3", "v4"]
+
+
 class Call(BaseModel):
     model_config = ConfigDict(extra="forbid", frozen=True)
 
@@ -121,10 +125,13 @@ class Call(BaseModel):
     link: str
     identifier: str
     model: str
-    instructions: str
+    instructions: CallInstructions
 
 
 type ReportType = Literal["project results report", "evaluation", "annual report", "research or case study"]
+# Every instructions word a report card has been written with. A word stays when its version is replaced, since the
+# cards it wrote are kept and are shown as written.
+type ReportInstructions = Literal["reports-v1", "reports-held-v1"]
 
 
 class Report(BaseModel):
@@ -143,7 +150,7 @@ class Report(BaseModel):
     link: str
     identifier: str
     model: str
-    instructions: str
+    instructions: ReportInstructions
 
 
 type StrategyType = Literal["institutional", "country", "sector", "thematic"]
@@ -305,6 +312,10 @@ type EventType = Literal["conference", "workshop or training", "webinar or talk"
 type Attendance = Literal["online", "in person", "mixed"]
 
 
+# Every instructions word an event card has been written with, kept as the report words are.
+type EventInstructions = Literal["events-v1", "events-held-v1"]
+
+
 class Event(BaseModel):
     model_config = ConfigDict(extra="forbid", frozen=True)
 
@@ -322,4 +333,4 @@ class Event(BaseModel):
     link: str
     identifier: str
     model: str
-    instructions: str
+    instructions: EventInstructions

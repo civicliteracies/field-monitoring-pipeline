@@ -10,7 +10,7 @@ from typing import Any
 
 import httpx2
 
-from field_monitoring_pipeline.data.extract import CALL_PARTS, build, prepare
+from field_monitoring_pipeline.data.extract import CALL_PARTS, INSTRUCTIONS, build, prepare
 from field_monitoring_pipeline.data.fetch import code
 from field_monitoring_pipeline.data.models import Call, Kind, Period, Quoted, Report, Strategy, Topic
 from field_monitoring_pipeline.data.reading import ADDRESS, Found, Prepared, Usable, read
@@ -217,7 +217,18 @@ class Unscripted(BaseException):
     pass
 
 
+SEARCH_ADDRESS = httpx2.URL(URL).copy_with(query=None)
+# The address of every call the scripted searches give.
+CALL_PAGES = frozenset(
+    record["metadata"]["url"][0]
+    for name in SEARCHES.values()
+    for record in json.loads((REPLIES / name).read_bytes())["results"]
+)
+
+
 def portal(special: Answer | None = None) -> httpx2.Client:
+    # Answers only what is scripted: the calls reading at the model, the scripted searches, and the scripted calls'
+    # pages; any other request is refused.
     def handler(request: httpx2.Request) -> httpx2.Response:
         if special is not None and (answer := special(request)) is not None:
             return answer
@@ -226,14 +237,18 @@ def portal(special: Answer | None = None) -> httpx2.Client:
             # The model service answers only the key the tests hand to the run.
             if request.headers["Authorization"] != f"Bearer {KEY}":
                 return httpx2.Response(401)
+            if not opens_with(json.loads(request.read())["messages"][0]["content"], INSTRUCTIONS):
+                raise Unscripted("a model request with other instructions than the calls reading's")
             return model_answer(REPLY)
         # The model's key goes to the model alone.
         assert "Authorization" not in request.headers
-        if request.method == "POST":
+        searched = (request.url.params.get("text"), request.url.params.get("pageNumber"))
+        if request.method == "POST" and request.url.copy_with(query=None) == SEARCH_ADDRESS and searched in SEARCHES:
             return httpx2.Response(200, json=reply(request))
-        # Every page asked for is answered with the one recorded page, by design.
-        assert request.method == "GET"
-        return httpx2.Response(200, content=(REPLIES / "page.html").read_bytes())
+        # Every call's page is answered with the one recorded page, by design.
+        if request.method == "GET" and str(request.url) in CALL_PAGES:
+            return httpx2.Response(200, content=(REPLIES / "page.html").read_bytes())
+        raise Unscripted(f"{request.method} {request.url}")
 
     return httpx2.Client(transport=httpx2.MockTransport(handler))
 
@@ -278,7 +293,7 @@ def kept(data: Path) -> dict[str, bytes]:
     return {name: content for name, content in files(data).items() if name != LOG}
 
 
-def rows(data: Path, start: int) -> list[tuple[str, str, str]]:
+def rows_from(data: Path, start: int) -> list[tuple[str, str, str]]:
     # The log's rows from the given one on, each by its identifier, its status and its reason.
     return [(row[2], row[6], row[7]) for row in log(data)[start:]]
 

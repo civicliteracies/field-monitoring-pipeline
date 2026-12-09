@@ -71,15 +71,28 @@ def test_descriptions_titles_organisations_and_places_are_copied_in_each_measure
     assert (alone.commitments, alone.places) == ((), ())
 
 
+# IATI's DescriptionType code list, written out by hand: 1 General, 2 Objectives, 3 Target Groups, 4 Other.
+CODE_LIST: dict[str, DescriptionType] = {"1": "general", "2": "objectives", "3": "target groups", "4": "other"}
+
+
 def test_each_description_type_is_read_from_its_code() -> None:
     given = "".join(
-        f'<description type="{code}"><narrative>{kind}</narrative></description>'
-        for code, kind in iati.DESCRIPTIONS.items()
+        f'<description type="{code}"><narrative>{kind}</narrative></description>' for code, kind in CODE_LIST.items()
     )
     read_back = iati.activity(project("x", more=given)).descriptions
-    assert [(each.type, each.text) for each in read_back] == [
-        (kind, kind) for kind in get_args(DescriptionType.__value__)
-    ]
+    assert [(each.type, each.text) for each in read_back] == [(kind, kind) for kind in CODE_LIST.values()]
+    assert sorted(CODE_LIST.values()) == sorted(get_args(DescriptionType.__value__))
+
+
+def test_a_field_s_line_has_its_spaces_tidied() -> None:
+    given = (
+        '<budget type="1" status="2"><period-start iso-date="2025-01-01">\n  first\n    year\n</period-start>'
+        '<value currency="EUR">5</value></budget>'
+    )
+    [budget] = iati.activity(project("x", more=given)).budgets
+    assert budget.line == (
+        'budget type="1" status="2"; period-start iso-date="2025-01-01": first year; value currency="EUR": 5'
+    )
 
 
 @pytest.mark.parametrize("reference", ["null", ""])

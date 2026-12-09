@@ -308,8 +308,10 @@ def test_each_strategy_s_record_survives_the_round_trip_in_plain_ascii_with_noth
     assert read_card("strategies", text) == strategy
 
 
-def test_the_same_strategy_gives_the_same_bytes() -> None:
-    # A second record of the same strategy, built apart from its values given in the reverse order.
+def test_a_strategy_s_record_writes_its_fields_in_the_order_the_type_declares_them() -> None:
+    # The order the values were given in does not reach the file: the bytes follow the type alone.
     again = Strategy.model_validate(dict(reversed(STRATEGY.model_dump().items())))
-    assert again is not STRATEGY
-    assert record_text(again) == record_text(STRATEGY)
+    text = record_text(again)
+    names = [line.partition(":")[0] for line in text.split("\n")[1:-2] if not line.startswith("  ")]
+    assert names == list(Strategy.model_fields)
+    assert text == record_text(STRATEGY)

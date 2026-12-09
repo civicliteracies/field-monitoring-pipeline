@@ -45,7 +45,7 @@ from tests.samples import (
     model_answer,
     opens_with,
     pdf,
-    rows,
+    rows_from,
 )
 
 SITE = "https://example.org/"
@@ -165,7 +165,7 @@ def test_a_strategies_run_reads_its_own_strategies_and_each_held_call_and_report
     with service(asked, fetched) as client:
         assert run("strategies", data, *lists, client, FETCHED, KEY) == 0
     assert fetched == [TRUST, FRAMEWORK]
-    assert rows(data, FIRST_ROW) == [
+    assert rows_from(data, FIRST_ROW) == [
         (TRUST, "strategy saved", ""),
         ("", "successful", "1 strategy, 1 new, 0 failed"),
         (FRAMEWORK, "strategy saved", ""),
@@ -210,7 +210,7 @@ def test_a_strategies_run_reads_its_own_strategies_and_each_held_call_and_report
     fetched.clear()
     with service(asked, fetched) as client:
         assert run("strategies", data, *lists, client, FETCHED, KEY) == 0
-    assert rows(data, before) == [
+    assert rows_from(data, before) == [
         ("", "nothing new", "1 strategy, 0 new, 0 failed"),
         ("", "nothing new", "1 strategy, 0 new, 0 failed"),
     ]
@@ -234,7 +234,7 @@ def test_a_found_strategy_whose_file_was_written_before_its_row_gets_that_row_an
     with service(asked, []) as client:
         assert run("strategies", data, *lists, client, FETCHED + dt.timedelta(weeks=1), KEY) == 0
     assert not any("The trust announced a plan." in content for content in asked)
-    assert [row[:2] for row in rows(data, before) if row[0].startswith(CALL)] == [
+    assert [row[:2] for row in rows_from(data, before) if row[0].startswith(CALL)] == [
         (first.identifier, "record written"),
         (CALL, "read for strategies"),
     ]
@@ -267,7 +267,7 @@ def test_a_document_read_or_stopped_for_reports_is_read_for_strategies_with_its_
         assert run("strategies", data, *lists, client, FETCHED, KEY) == 0
     # Each kind reads a held document on its own: the reports' rows neither skip it nor stand in for its answer.
     assert any("The trust announced a plan." in content for content in asked)
-    assert [row for row in rows(data, before) if row[0].startswith(CALL)] == [
+    assert [row for row in rows_from(data, before) if row[0].startswith(CALL)] == [
         (CALL, "first answer for strategies", FOUND),
         (f"{CALL}#strategies-1", "record written", empty("what it aims to achieve", WORK, *LAST)),
         (CALL, "read for strategies", "1 found"),

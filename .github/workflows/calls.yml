@@ -2,23 +2,37 @@
 # wrote to the `data` branch. The command collects and stores new calls, then
 # checks each stored call not yet read against the topic list, sets aside those
 # with no topic, reads the others and writes their cards, and last builds the
-# feed from the cards. The model's key comes from the repository secret
-# GEMINI_API_KEY. The commit step runs even when the command stopped with an
-# error, so what was already written is kept. It commits only when something
-# changed. A run adds one row to the log for each source it finishes, so a
-# morning with no new call still leaves a commit.
+# feed from the call and report cards, and the dashboard page from the same cards
+# and the log. The model's key comes from the repository secret GEMINI_API_KEY.
+# The commit step runs even when the command stopped with an error, so what was
+# already written is kept. It commits only when something changed. A run adds one
+# row to the log for each source it finishes, so a morning with no new call
+# still leaves a commit. Before the command, any page folder already in the
+# checkout of the `data` branch is removed, so the only page there is the one
+# this run builds. When the commit step succeeds and the command wrote the
+# page, the last step hands the page to GitHub Pages; the page is never
+# committed. A second job, which holds only the rights Pages needs, then
+# publishes it. The repository's Pages source must be set to GitHub Actions.
 # reports.yml, strategies.yml, projects.yml and events.yml are copies of this
-# file: a change to the steps or to an action's pinned version is made in all five.
+# file without the Pages lines: a change to the other steps or to an action's
+# pinned version is made in all five. The five share one concurrency group, so
+# one run at a time pushes to the `data` branch and a run started meanwhile
+# waits; GitHub keeps only the latest waiting run. A job is stopped after an hour; the longest run so far took ten minutes.
 name: Daily run
 on:
   schedule:
     - cron: "17 6 * * *"
   workflow_dispatch:
+concurrency:
+  group: data
 jobs:
   calls:
     runs-on: ubuntu-latest
+    timeout-minutes: 60
     permissions:
       contents: write
+    outputs:
+      page: ${{ steps.upload.outputs.artifact_id }}
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
@@ -26,12 +40,15 @@ jobs:
           ref: data
           path: .archive
       - uses: astral-sh/setup-uv@c18668ad3cf93ea998bef934396af7bb5c839dc7 # v10.2.0
+      - name: Clear a page this run did not build
+        run: rm -rf .archive/site
       - name: Run the command
         env:
           PYTHONUNBUFFERED: "1"
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
         run: uv run --locked --no-dev python -m field_monitoring_pipeline.calls calls .archive/data
       - name: Commit what was stored
+        id: save
         if: ${{ !cancelled() }}
         working-directory: .archive
         run: |
@@ -40,3 +57,22 @@ jobs:
           git add data
           git diff --staged --quiet || git commit -m "chore(data): store the run of $(date -u +%Y-%m-%d)"
           git push
+      - id: upload
+        uses: actions/upload-pages-artifact@fc324d3547104276b827a68afc52ff2a11cc49c9 # v5.0.0
+        if: ${{ !cancelled() && steps.save.outcome == 'success' && hashFiles('.archive/site/index.html') != '' }}
+        with:
+          path: .archive/site
+  pages:
+    needs: calls
+    if: ${{ !cancelled() && needs.calls.outputs.page != '' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346 # v5.0.1

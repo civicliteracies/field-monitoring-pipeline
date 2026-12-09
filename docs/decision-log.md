@@ -11,21 +11,6 @@ that decides something adds its entry here, in the same pull request.
 
 ## 0. Pending decisions
 
-### Who builds the page that searches the whole archive?
-
-**Situation.** The cards are plain files with a stable shape, which a searchable page can read
-directly.
-
-**Question.** Is that page built here, or elsewhere by whoever wants it?
-
-**Status quo.** There is no such page. Stored calls are browsed as folders on github.com, on the
-`data` branch, and cards are browsed the same way. The cost is that finding an old call means
-knowing roughly where to look.
-
-**Technical detail.** Whoever builds it reads the card files, the topics in each card's record
-included, and builds an index outside this repository. Nothing here changes for that, provided the
-card keeps its shape.
-
 ### When are urgent calls floated to the top of the feed?
 
 **Situation.** The feed carries every card it can read back, in the order of the cards' names: by
@@ -98,7 +83,8 @@ funding calls in a form a program can read.
 
 **Decision.** Two sources of calls. The first is the EU Funding and Tenders Portal, reached through its public
 search service, which answers in JSON. Fieldbook asks it, in English, for the grant topics that match
-each search word, open or announced, and leaves out any call whose last closing date has passed. The
+each search word, open or announced, and leaves out any call whose first closing date has passed, since
+a call in two stages takes new applications only until its first. The
 second is the consultancy opportunities page of the Extractive Industries Transparency Initiative
 (EITI). Fieldbook reads the page's one list of current calls and takes every call on it. Each source
 names its route on the watch list, `eu-search` or `eiti-page`, and the route picks the code that
@@ -171,7 +157,8 @@ it in; each call is read once for reports, because a reading costs a request and
 once saved. What it gives up: a
 report found inside a call has no date, since the call gives none for it; a report named in two calls
 can get a card from each, and each carries its call's link; and the linked PDF of a
-data.org report is not read, since the page's own text is the report. Reports are not in the feed.
+data.org report is not read, since the page's own text is the report. A report card is carried into the
+feed and onto the dashboard by the next calls run.
 
 **Technical detail.** A downloaded file's kind is told by its first bytes, never by its address or its
 label, because the records of one publisher label 125 new Word files with the old format's name. A PDF
@@ -484,10 +471,13 @@ card's name.
 **Situation.** A feed reader collects a feed by itself, and shows as new any entry it has not seen
 before.
 
-**Decision.** One RSS 2.0 file, `data/feed.xml`, rebuilt on each calls run from every call's card it
-can read back, with one entry per card in the order of the cards' names. Each entry holds the title and the
-closing date, a link to the card on github.com, the summary, a category for each of the call's
+**Decision.** One RSS 2.0 file, `data/feed.xml`, rebuilt on each calls run from every call card and
+report card it can read back, with one entry per card, calls first, each kind in the order of its cards'
+names. A call's entry holds the title and the closing date, a link to the card on github.com, the summary, a category for each of the call's
 topics and for each mark they carry, primary before secondary, and the call's code as its identity.
+A report's entry holds the title and the day it was published, the link to its card, a summary from
+three of its facts, the organisation, who it was for and the results, its categories as a call's are,
+and the report's code as its identity.
 The feed holds no date of the build, and no entry is marked closed. A reader fetches it from its raw
 address on the `data` branch. A card that cannot be read back is left out of the feed and gets a row
 in the log, `left out of the feed`, with the card's web address and the reason. The feed is built
@@ -509,6 +499,51 @@ reader reads them in the one module that reads them: its engine, from version 2.
 from outside the file and stops one that multiplies the text past its limit (Python's own page on XML
 security names that version), and the run checks it before it reads a file. The checker's refusal is
 lifted in that module too.
+
+### Where is the dashboard built, and where does it live?
+
+**Situation.** The cards are plain files with a stable shape, which a page can read directly, and the
+log holds every try, every failure and every item set aside. Browsing the cards as folders on github.com
+means knowing roughly where to look.
+
+**Decision.** Each calls run builds one HTML page, after the feed, from every call card and report card
+it can read back and from every row of the log, its own rows included. It writes the page in `site/`,
+beside the data folder and never under it, and GitHub Pages publishes it from the run itself. The page
+is not committed to either branch. It shows four views, an overview, the calls, the reports and the
+log; each card opens in place with each fact, its sentence and its warning, and each log row has its
+reason. A card the run cannot read back is left out of the page as it is left out of the feed.
+
+**Rationale.** The page is built from the cards and the log, so keeping it would keep a second copy of
+what the `data` branch already holds. Built at each run, it is never older than the last run. Each
+fact, with its label, its sentence and its warning, comes from the code that writes the cards, so the
+page and the card say the same words. The Python code decides every word, label, order and group the page
+shows, and the page's script only draws what it is given, so each word has one place and the project
+needs no second language's tests; a test reads the script and fails when it uses a name the data does
+not hold. What it gives up: an older version of the page is not kept, and a run that stops before its end
+leaves the last published page in place. Strategies, funded projects and events are not on it.
+
+A report card keeps the instructions word it was written with, and the code keeps every such word ever
+written, so a card written by an older version is shown on the page and in the feed as written, with
+the warnings its own version gave. A card with a word the code has never written cannot be read back,
+and is left out with its row, as any other such card is.
+
+The page holds every row of the log. On 8 December 2026 it was 349,649 bytes with 454 rows; its size is
+the measure to watch as the log grows.
+
+**Technical detail.** The data travels in one JSON block inside the page, with every `<` written as its
+escape, so no text from a card or the log can end the script. The page holds no date of the build, so
+each call comes with the days it opens and closes, and the script picks open, forthcoming or closed by
+the reader's own day; a deadline's own day is still open, as the fetch keeps a given day. Each status
+the log can hold belongs to one group, errors, results, set aside or other, and a status in no group
+stops the build with the status named, so a new status cannot pass unseen. A link from a source is
+clickable only when it is http or https.
+
+The daily run hands the page to GitHub Pages only after the step that commits the data succeeds, so
+the page never shows what the `data` branch lacks. A second job then publishes it. The first job reads
+text from outside sources and holds the model's key, so it keeps only the right to push the data; the
+second job alone holds the rights Pages needs, and runs no code of the project's. The repository's Pages
+source must be set to GitHub Actions. A run by hand writes the page in `site/` beside whichever data
+folder it is given.
 
 ## 5. Reading with a model
 

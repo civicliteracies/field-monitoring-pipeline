@@ -7,12 +7,12 @@ import httpx2
 import pytest
 from pydantic import ValidationError
 
-from field_monitoring_pipeline.calls import run
+from field_monitoring_pipeline.calls import SITE, run
 from field_monitoring_pipeline.data.fetch import Fetched, code
 from field_monitoring_pipeline.data.reading import ADDRESS
 from field_monitoring_pipeline.data.record import read_card
-from field_monitoring_pipeline.data.store import store
-from field_monitoring_pipeline.presentation.publish import CARDS
+from field_monitoring_pipeline.data.store import PAGE, store
+from field_monitoring_pipeline.presentation.publish import address
 from tests.samples import (
     CODE,
     EITI_ENTRY,
@@ -108,7 +108,7 @@ def test_the_feed_is_built_from_every_card_after_the_reading(
     cards = sorted(name for name in files(data) if name.startswith("calls/"))
     built = files(data)["feed.xml"]
     entries = ET.fromstring(built).findall("channel/item")
-    assert [entry.findtext("link") for entry in entries] == [CARDS + name for name in cards]
+    assert [entry.findtext("link") for entry in entries] == [address(name) for name in cards]
     assert len(cards) == 4
     # Every recorded call carries the stored call's call title and description, so each card has the same three topics.
     assert [(category.get("domain"), category.text) for category in entries[0].findall("category")] == [
@@ -140,12 +140,14 @@ def test_a_card_the_feed_cannot_read_is_left_out_logged_and_counted_and_the_feed
     with portal() as client:
         assert run("calls", data, watch_list, topic_list, client, FETCHED + dt.timedelta(days=1), KEY) == 1
     entries = ET.fromstring(files(data)["feed.xml"]).findall("channel/item")
-    assert [entry.findtext("link") for entry in entries] == [CARDS + name for name in cards[1:]]
+    assert [entry.findtext("link") for entry in entries] == [address(name) for name in cards[1:]]
     left_out = log(data)[-1]
-    assert left_out[:REASON] == ["", "", "", "", CARDS + cards[0], NEXT_DAY, "left out of the feed"]
+    assert left_out[:REASON] == ["", "", "", "", address(cards[0]), NEXT_DAY, "left out of the feed"]
     assert left_out[REASON].startswith("pydantic_core._pydantic_core.ValidationError: ")
     assert "\nfunder\n" in left_out[REASON]
-    assert capsys.readouterr().out.endswith(f"\nFeed: 3 cards, 1 left out\n{cards[0]}: {left_out[REASON]}\n")
+    assert capsys.readouterr().out.endswith(
+        f"\nFeed: 3 cards, 1 left out\nPage: 3 calls, 0 reports, {len(log(data)) - 1} log rows\n{cards[0]}: {left_out[REASON]}\n"
+    )
     assert files(data)[cards[0]] == old
 
 
@@ -192,6 +194,7 @@ def test_a_reading_that_fails_is_logged_counted_and_read_again_the_next_run(
         assert run("calls", data, watch_list, topic_list, client, FETCHED + dt.timedelta(days=1), KEY) == 0
     assert capsys.readouterr().out.endswith(
         "\nRead: 1 call, 1 card written, 0 set aside, 0 failed\nFeed: 4 cards, 0 left out\n"
+        f"Page: 4 calls, 0 reports, {len(log(data)) - 1} log rows\n"
     )
     assert log(data)[-1] == [*ROW[:5], NEXT_DAY, "card written", NOTE]
     assert HERITAGE_CARD in files(data)
@@ -213,6 +216,7 @@ def test_any_other_error_in_a_reading_stops_the_run_and_keeps_what_was_written(
     assert [name for name in files(data) if name.startswith("calls/")] == [HERITAGE_CARD]
     assert rows[-1][2] == IDENTIFIER
     assert "feed.xml" not in files(data)
+    assert not (tmp_path / SITE).exists()
 
 
 def test_a_morning_with_no_key_saves_every_call_and_fails_every_reading(
@@ -358,6 +362,7 @@ def test_a_topic_list_that_cannot_be_read_stops_the_run_after_the_calls_are_stor
     assert [row[STATUS] for row in log(data)[1:]] == ["saved"] * 4 + ["successful"]
     assert not any(name.startswith("calls/") for name in files(data))
     assert "feed.xml" not in files(data)
+    assert not (tmp_path / SITE).exists()
 
 
 def test_a_topic_list_that_cannot_be_read_stops_a_quiet_morning_too(
@@ -366,12 +371,14 @@ def test_a_topic_list_that_cannot_be_read_stops_a_quiet_morning_too(
     data = tmp_path / "data"
     with portal() as client:
         assert run("calls", data, watch_list, topic_list, client, FETCHED, KEY) == 0
-    built = files(data)["feed.xml"]
+    built, shown = files(data)["feed.xml"], (tmp_path / SITE / PAGE).read_bytes()
     topic_list.write_text('[topics.governance]\nmark = "Secondary"\n', encoding="utf-8")
     with portal() as client, pytest.raises(ValidationError, match=r"topics\.governance\.mark"):
         run("calls", data, watch_list, topic_list, client, FETCHED + dt.timedelta(days=1), KEY)
     assert log(data)[-1] == [*RUN, NEXT_DAY, "nothing new", "4 calls, 0 new, 0 failed"]
+    # The feed and the page stay as the earlier run left them.
     assert files(data)["feed.xml"] == built
+    assert (tmp_path / SITE / PAGE).read_bytes() == shown
 
 
 def test_an_eiti_call_is_saved_as_its_page_alone_and_read_from_it_with_its_source_s_topic(
@@ -387,6 +394,7 @@ def test_an_eiti_call_is_saved_as_its_page_alone_and_read_from_it_with_its_sourc
         "EITI: 2 calls, 2 new, 0 failed\n"
         "Read: 6 calls, 6 cards written, 0 set aside, 0 failed\n"
         "Feed: 6 cards, 0 left out\n"
+        f"Page: 6 calls, 0 reports, {len(log(data)) - 1} log rows\n"
     )
     assert sorted(name for name in files(data) if name.startswith("raw/eiti/")) == sorted(
         f"raw/eiti/{code(link)}.html" for link in (VIEWS, STUDY)

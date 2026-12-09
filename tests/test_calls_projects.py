@@ -27,7 +27,7 @@ from tests.samples import (
     kept,
     log,
     pdf,
-    rows,
+    rows_from,
 )
 from tests.samples_projects import (
     ANSWERS,
@@ -94,7 +94,7 @@ def test_a_projects_run_keeps_each_funder_s_projects_saves_the_reports_they_link
         # The failed file and the failed download, each counted.
         assert run("projects", data, *lists, client, FETCHED, KEY) == 2
     assert fetched == [iati.FILES, OWN_FILE, FAILING_FILE, OTHER_FILE, iati.download(RESULTS), EVALUATION]
-    assert rows(data, FIRST_ROW) == [
+    assert rows_from(data, FIRST_ROW) == [
         (KEPT, "project saved", ""),
         (ASIDE, "project saved", ""),
         ("", "failed", f"2 projects, 2 new, 1 files failed; {FILE_FAILED}; {NO_COPY}"),
@@ -148,7 +148,7 @@ def test_a_projects_run_keeps_each_funder_s_projects_saves_the_reports_they_link
     fetched.clear()
     with service(asked, fetched) as client:
         assert run("projects", data, *lists, client, FETCHED, KEY) == 2
-    assert rows(data, before) == [
+    assert rows_from(data, before) == [
         ("", "failed", f"2 projects, 0 new, 1 files failed; {FILE_FAILED}; {NO_COPY}"),
         ("", "nothing new", "0 projects, 0 new, 0 files failed"),
         (EVALUATION, "failed", DOWNLOAD_FAILED),
@@ -185,7 +185,7 @@ def test_a_project_that_gives_no_end_and_did_not_start_within_24_months_gets_one
     answers = {**ANSWERS, OWN_FILE: httpx2.Response(200, content=NO_END_PROJECTS)}
     with service([], [], answers) as client:
         assert run("projects", data, *lists, client, FETCHED, KEY) == 1
-    assert rows(data, FIRST_ROW) == [
+    assert rows_from(data, FIRST_ROW) == [
         (NO_START, "project saved", ""),
         (OLD_START, "project saved", ""),
         (RECENT_START, "project saved", ""),
@@ -207,7 +207,7 @@ def test_a_project_that_gives_no_end_and_did_not_start_within_24_months_gets_one
     before = len(log(data))
     with service([], [], answers) as client:
         assert run("projects", data, *lists, client, FETCHED, KEY) == 1
-    assert rows(data, before) == [
+    assert rows_from(data, before) == [
         ("", "failed", f"3 projects, 0 new, 1 files failed; {FILE_FAILED}; {NO_COPY}"),
         ("", "nothing new", "0 projects, 0 new, 0 files failed"),
     ]
@@ -222,7 +222,7 @@ def test_a_failed_iati_list_gives_each_funder_its_failed_row_and_the_saved_proje
     with service([], fetched, {**ANSWERS, iati.FILES: httpx2.Response(500)}) as client:
         assert run("projects", data, *lists, client, FETCHED, KEY) == 2
     failed = error("500 Internal Server Error", iati.FILES)
-    assert rows(data, FIRST_ROW) == [
+    assert rows_from(data, FIRST_ROW) == [
         (KEPT, "project saved", ""),
         ("", "failed", failed),
         ("", "failed", failed),
@@ -244,7 +244,7 @@ def test_a_copy_changed_to_one_that_cannot_be_read_fails_its_project_and_the_nex
         + "</iati-activity>"
     )
     with service([], []) as client:
-        run("projects", data, *lists, client, FETCHED, KEY)
+        assert run("projects", data, *lists, client, FETCHED, KEY) == 2
     assert run_rows_of(data, KEPT) == ["project saved", "record written"]
     # The week after, IATI's copy of the first project gives a budget that is not a number.
     changed = KEPT_PROJECT.replace(
@@ -257,7 +257,7 @@ def test_a_copy_changed_to_one_that_cannot_be_read_fails_its_project_and_the_nex
     with service([], fetched, answers) as client:
         # The failed file, the project that cannot be read and the third project's failed download.
         assert run("projects", data, *lists, client, FETCHED + dt.timedelta(weeks=1), KEY) == 3
-    [(identifier, status, reason)] = [row for row in rows(data, before) if row[0] == KEPT]
+    [(identifier, status, reason)] = [row for row in rows_from(data, before) if row[0] == KEPT]
     assert (identifier, status) == (KEPT, "failed")
     assert "'a', which is not a number" in reason
     assert reason.endswith("\nread for its linked reports")
@@ -279,12 +279,13 @@ def test_a_linked_report_larger_than_github_keeps_fails_naming_its_size_and_no_f
     size = len(pdf(RESULTS_TEXT))
     monkeypatch.setattr(fetching, "LARGEST", size - 1)
     with service([], []) as client:
-        run("projects", data, *lists, client, FETCHED, KEY)
+        # The report too large, beside the scripted failing file and missing evaluation.
+        assert run("projects", data, *lists, client, FETCHED, KEY) == 3
     too_large = (
         f"field_monitoring_pipeline.data.fetch.TooLargeError: the file is {size} bytes, larger than the {size - 1} "
         f"bytes GitHub keeps\nlinked by {KEPT}"
     )
-    assert (RESULTS, "failed", too_large) in rows(data, FIRST_ROW)
+    assert (RESULTS, "failed", too_large) in rows_from(data, FIRST_ROW)
     assert not any(path.name.startswith(code(RESULTS)) for path in (data / "raw" / "example-funder").iterdir())
 
 
@@ -296,7 +297,7 @@ def test_a_project_stored_before_a_stop_and_given_no_row_is_stored_again_once(
     record.parent.mkdir()
     record.write_text("<iati-activity>", encoding="utf-8")
     with service([], []) as client:
-        run("projects", data, *lists, client, FETCHED, KEY)
+        assert run("projects", data, *lists, client, FETCHED, KEY) == 2
     whole = next(ET.fromstring(PROJECTS).iter("iati-activity"))
     assert record.read_text(encoding="utf-8") == ET.tostring(whole, encoding="unicode")
     assert run_rows_of(data, KEPT) == ["project saved", "record written"]
@@ -307,7 +308,7 @@ def test_a_reports_run_reads_the_report_a_project_links_and_gives_it_iati_s_type
     data: Path, lists: tuple[Path, Path]
 ) -> None:
     with service([], []) as client:
-        run("projects", data, *lists, client, FETCHED, KEY)
+        assert run("projects", data, *lists, client, FETCHED, KEY) == 2
     asked: list[str] = []
     with service(asked, []) as client:
         assert run("reports", data, *lists, client, FETCHED, KEY) == 0
@@ -326,6 +327,6 @@ def test_a_sector_code_the_copy_kept_beside_the_topic_list_does_not_hold_is_note
     # IATI's sector list names 15152; the copy written beside this run's topic list holds 15153 alone.
     coded = KEPT_PROJECT.replace("</iati-activity>", '<sector vocabulary="1" code="15152"/></iati-activity>')
     with service([], [], {**ANSWERS, OWN_FILE: httpx2.Response(200, content=activities(coded))}) as client:
-        run("projects", data, *lists, client, FETCHED, KEY)
+        assert run("projects", data, *lists, client, FETCHED, KEY) == 2
     noted = "sector code 15152 is not on the sector list kept"
-    assert (KEPT, "record written", KEPT_NOTES.replace("; ", f"; {noted}; ", 1)) in rows(data, FIRST_ROW)
+    assert (KEPT, "record written", KEPT_NOTES.replace("; ", f"; {noted}; ", 1)) in rows_from(data, FIRST_ROW)

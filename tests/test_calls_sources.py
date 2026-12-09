@@ -4,8 +4,8 @@ from pathlib import Path
 import httpx2
 import pytest
 
-from field_monitoring_pipeline.calls import run
-from field_monitoring_pipeline.data.store import COLUMNS
+from field_monitoring_pipeline.calls import SITE, run
+from field_monitoring_pipeline.data.store import COLUMNS, PAGE
 from tests.samples import (
     CODE,
     EITI_ENTRY,
@@ -53,9 +53,10 @@ def test_a_failed_search_is_the_source_s_failed_run_and_the_run_carries_on(
         assert run("calls", data, watch_list, topic_list, client, FETCHED, KEY) == 1
     assert log(data) == [list(COLUMNS), ["", SOURCE, "", "", SEARCH, STAMP, "failed", reason]]
     assert sorted(files(data)) == ["feed.xml", LOG]
+    assert (tmp_path / SITE / PAGE).exists()
     assert capsys.readouterr().out == (
         f"EU Funding and Tenders Portal: {reason}\nRead: 0 calls, 0 cards written, 0 set aside, 0 failed\n"
-        "Feed: 0 cards, 0 left out\n"
+        "Feed: 0 cards, 0 left out\nPage: 0 calls, 0 reports, 1 log row\n"
     )
 
 
@@ -112,6 +113,7 @@ def test_after_a_failed_search_the_next_source_is_searched_and_the_saved_calls_a
     assert out.endswith(
         "EU Funding and Tenders Portal: 4 calls, 4 new, 0 failed\nRead: 4 calls, 4 cards written, 0 set aside, 0 failed\n"
         "Feed: 4 cards, 0 left out\n"
+        f"Page: 4 calls, 0 reports, {len(log(data)) - 1} log rows\n"
     )
     assert [(row[1], row[STATUS]) for row in log(data)[1:] if not row[CODE]] == [
         ("broken", "failed"),
@@ -135,6 +137,7 @@ def test_a_second_source_whose_reply_lacks_a_field_stops_the_run_after_the_first
         run("calls", data, watch_list, topic_list, client, FETCHED, KEY)
     assert [(row[1], row[STATUS]) for row in log(data)[1:] if not row[CODE]] == [(SOURCE, "successful")]
     assert "feed.xml" not in files(data)
+    assert not (tmp_path / SITE).exists()
 
 
 def test_eiti_s_link_that_cannot_be_read_fails_only_its_call(
@@ -200,6 +203,7 @@ def test_a_topic_a_source_names_missing_from_the_topic_list_stops_the_run_after_
     assert [row[STATUS] for row in log(data)[1:] if row[CODE]] == ["saved"] * 6
     assert not any(name.startswith("calls/") for name in files(data))
     assert "feed.xml" not in files(data)
+    assert not (tmp_path / SITE).exists()
 
 
 def test_a_calls_run_never_asks_a_report_source_and_writes_no_row_for_it(

@@ -22,7 +22,18 @@ from field_monitoring_pipeline.data.record import read_card
 from field_monitoring_pipeline.data.store import Saved, cards, edition_key, saved, store, store_answer, store_card
 from field_monitoring_pipeline.data.tags import Kept, check, read_topic_list
 from field_monitoring_pipeline.presentation.write import event_card
-from tests.samples import FETCHED, KEY, NONE, TOPIC_LIST, WATCH_LIST, Unscripted, empty, model_answer, opens_with, rows
+from tests.samples import (
+    FETCHED,
+    KEY,
+    NONE,
+    TOPIC_LIST,
+    WATCH_LIST,
+    Unscripted,
+    empty,
+    model_answer,
+    opens_with,
+    rows_from,
+)
 
 SITE = "https://example.org/"
 LIST, SUMMIT = SITE + "events/", SITE + "summit/"
@@ -175,7 +186,7 @@ def test_an_events_run_cards_each_coming_event_and_ends_the_others_with_a_row(
     page_item = summit_page(data)
     edition = edition_key(SUMMIT, dt.date(2027, 6, 1))
     assert page_item.identifier.startswith(f"{SUMMIT}#")
-    assert rows(data, FIRST_ROW) == [
+    assert rows_from(data, FIRST_ROW) == [
         (WEEK, "event saved", ""),
         (FORUM, "event saved", ""),
         (SOON, "event saved", ""),
@@ -219,12 +230,12 @@ def test_an_events_run_cards_each_coming_event_and_ends_the_others_with_a_row(
     assert [text for _, text in cards(data, "events")] == [event_card(event) for event in events.values()]
     assert not (data / "feed.xml").exists()
     # Run again: the one-event page is fetched again and is unchanged, so nothing is read or asked.
-    before = len(rows(data, 0))
+    before = len(rows_from(data, 0))
     fetched.clear()
     with service(asked, fetched) as client:
         assert run("events", data, *lists, client, FETCHED, KEY) == 0
     assert fetched == [LIST, SUMMIT]
-    assert rows(data, before) == [
+    assert rows_from(data, before) == [
         ("", "nothing new", "3 events, 0 new, 0 failed"),
         ("", "nothing new", "1 event, 0 new, 0 failed"),
     ]
@@ -239,13 +250,13 @@ def first_run(data: Path, lists: tuple[Path, Path]) -> None:
 def test_a_changed_page_that_shows_the_same_edition_writes_no_second_card(data: Path, lists: tuple[Path, Path]) -> None:
     first_run(data, lists)
     held = [text for _, text in cards(data, "events")]
-    before = len(rows(data, 0))
+    before = len(rows_from(data, 0))
     changed = PAGES | {SUMMIT: page("Registration is now open.", SUMMIT_ON)}
     with service([], [], changed) as client:
         assert run("events", data, *lists, client, FETCHED, KEY) == 0
     page_item = summit_page_changed(data)
     edition = edition_key(SUMMIT, dt.date(2027, 6, 1))
-    assert [row for row in rows(data, before) if row[0] == page_item.identifier] == [
+    assert [row for row in rows_from(data, before) if row[0] == page_item.identifier] == [
         (page_item.identifier, "event saved", ""),
         (page_item.identifier, "first answer", ANSWERS[SUMMIT_ON]),
         (page_item.identifier, "edition already carded", f"{edition}; {NOTES}"),
@@ -260,13 +271,13 @@ def summit_page_changed(data: Path) -> Saved:
 
 def test_a_changed_page_that_shows_the_next_edition_writes_its_card(data: Path, lists: tuple[Path, Path]) -> None:
     first_run(data, lists)
-    before = len(rows(data, 0))
+    before = len(rows_from(data, 0))
     changed = PAGES | {SUMMIT: page(NEXT_ON)}
     with service([], [], changed) as client:
         assert run("events", data, *lists, client, FETCHED, KEY) == 0
     page_item = summit_page_changed(data)
     edition = edition_key(SUMMIT, dt.date(2028, 6, 7))
-    assert [row for row in rows(data, before) if row[0] in {page_item.identifier, edition}] == [
+    assert [row for row in rows_from(data, before) if row[0] in {page_item.identifier, edition}] == [
         (page_item.identifier, "event saved", ""),
         (page_item.identifier, "first answer", ANSWERS[NEXT_ON]),
         (edition, "card written", NOTES),
@@ -303,11 +314,11 @@ def test_an_edition_whose_card_was_written_before_its_row_gets_that_row_and_no_s
     edition = edition_key(SUMMIT, dt.date(2027, 6, 1))
     card = event_card(answer.record.model_copy(update={"identifier": edition}))
     store_card(data, "events", Saved("summit", edition, "Example Summit", SUMMIT, page_item.day), edition, card)
-    before = len(rows(data, 0))
+    before = len(rows_from(data, 0))
     with service([], []) as client:
         assert run("events", data, *lists, client, FETCHED, KEY) == 0
     # An own page's reading asks again; its edition's card is found written, so it gets its row and no second card.
-    assert [row for row in rows(data, before) if row[0] in {edition, page_item.identifier}] == [
+    assert [row for row in rows_from(data, before) if row[0] in {edition, page_item.identifier}] == [
         (page_item.identifier, "first answer", ANSWERS[SUMMIT_ON]),
         (edition, "card written", NOTES),
         (page_item.identifier, "edition already carded", f"{edition}; {NOTES}"),
@@ -321,7 +332,7 @@ def test_a_one_event_page_whose_event_has_passed_gets_one_ended_row_and_no_card(
     with service([], [], PAGES | {SUMMIT: page(HELD_ON)}) as client:
         assert run("events", data, *lists, client, FETCHED, KEY) == 0
     page_item = summit_page(data)
-    assert [row for row in rows(data, FIRST_ROW) if row[0].startswith(SUMMIT)] == [
+    assert [row for row in rows_from(data, FIRST_ROW) if row[0].startswith(SUMMIT)] == [
         (page_item.identifier, "event saved", ""),
         (page_item.identifier, "first answer", ANSWERS[HELD_ON]),
         (page_item.identifier, "ended", f"its last day, 2026-05-03, has passed; {NOTES}"),
@@ -335,17 +346,17 @@ def test_a_one_event_page_that_states_no_date_is_read_again_when_its_words_chang
     with service([], [], PAGES | {SUMMIT: page("Dates will follow.")}) as client:
         assert run("events", data, *lists, client, FETCHED, KEY) == 0
     waiting = summit_page(data)
-    assert [row[1] for row in rows(data, FIRST_ROW) if row[0] == waiting.identifier] == [
+    assert [row[1] for row in rows_from(data, FIRST_ROW) if row[0] == waiting.identifier] == [
         "event saved",
         "first answer",
         "no date stated",
     ]
-    before = len(rows(data, 0))
+    before = len(rows_from(data, 0))
     with service([], []) as client:
         assert run("events", data, *lists, client, FETCHED, KEY) == 0
     page_item = summit_page_changed(data)
     edition = edition_key(SUMMIT, dt.date(2027, 6, 1))
-    assert [row[:2] for row in rows(data, before) if row[0] in {page_item.identifier, edition}] == [
+    assert [row[:2] for row in rows_from(data, before) if row[0] in {page_item.identifier, edition}] == [
         (page_item.identifier, "event saved"),
         (page_item.identifier, "first answer"),
         (edition, "card written"),
@@ -359,7 +370,7 @@ def test_a_one_event_page_that_fails_to_download_fails_its_source_and_the_others
     with service([], [], PAGES | {SUMMIT: 500}) as client:
         assert run("events", data, *lists, client, FETCHED, KEY) == 1
     reason = "httpx2.HTTPStatusError: Server error '500 Internal Server Error' for url 'https://example.org/summit/'"
-    written = rows(data, FIRST_ROW)
+    written = rows_from(data, FIRST_ROW)
     [summit] = [row for row in written if row[1] == "failed"]
     assert (summit[0], summit[2].split("\n")[0]) == ("", reason)
     assert not [item for item in saved(data, "events") if item.source == "summit"]
