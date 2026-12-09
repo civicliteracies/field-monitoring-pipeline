@@ -3,7 +3,18 @@
   <channel>
     <title>Fieldbook</title>
     <link>https://github.com/civicliteracies/field-monitoring-pipeline/tree/data</link>
-    <description>Funding calls Fieldbook has found, one entry per card</description>
+    <description>Funding calls and reports Fieldbook has found, one entry per card</description>
+    <item>
+      <title>Addressing the impact of artificial intelligence, cyberviolence, and deepfakes on equality, democracy and inclusive societies (closes 23 September 2027)</title>
+      <link>https://github.com/civicliteracies/field-monitoring-pipeline/blob/data/data/calls/2026-10-15-addressing-the-impact-of-artificial-intelligence-10ffb00f81.md</link>
+      <description>Grants to fund multidisciplinary research addressing the societal, democratic, and equality impacts of artificial intelligence, deepfakes, and cyberviolence.</description>
+      <category domain="topic">data-literacy</category>
+      <category domain="topic">civic-space</category>
+      <category domain="topic">data-journalism</category>
+      <category domain="mark">primary</category>
+      <category domain="mark">secondary</category>
+      <guid isPermaLink="false">10ffb00f816f4ff47cc182ac6697462cc6d01af999cb89c200c761487ff32c24</guid>
+    </item>
     <item>
       <title>AI4Creatives Support Platform: embracing a fair AI revolution (closes 23 September 2027)</title>
       <link>https://github.com/civicliteracies/field-monitoring-pipeline/blob/data/data/calls/2026-10-15-ai4creatives-support-platform-embracing-a-fair-ai-revolution-865aa6fe57.md</link>
@@ -49,6 +60,15 @@
       <category domain="mark">primary</category>
       <category domain="mark">secondary</category>
       <guid isPermaLink="false">a37bb7f4c5f04f1632c62914827f87d89ba733d291c9c80afa5b9ebc51d3360d</guid>
+    </item>
+    <item>
+      <title>Societal impact of cultural heritage (closes 23 September 2027)</title>
+      <link>https://github.com/civicliteracies/field-monitoring-pipeline/blob/data/data/calls/2026-10-15-societal-impact-of-cultural-heritage-df9ba67688.md</link>
+      <description>Grants supporting research projects that investigate the societal impact of cultural heritage across areas such as cultural access, gender representation, and social cohesion.</description>
+      <category domain="topic">governance</category>
+      <category domain="topic">civic-space</category>
+      <category domain="mark">secondary</category>
+      <guid isPermaLink="false">df9ba676880d5fef3c51a26f80ba8f59bf9d2c3efc2661adbe897044eba1b467</guid>
     </item>
     <item>
       <title>Student and family engagement for developing a culture of democratic/civic participation (closes 23 September 2027)</title>
@@ -108,12 +128,46 @@
       <guid isPermaLink="false">f24132da283ebff55adaf8a631df19a3366a243df3d88532d4ac01285e0bdfd5</guid>
     </item>
     <item>
+      <title>Consultancy opportunity: Consultants to support the International Secretariat's Validation work (closes 31 December 2026)</title>
+      <link>https://github.com/civicliteracies/field-monitoring-pipeline/blob/data/data/calls/2026-12-04-consultancy-opportunity-consultants-to-support-the-ecf56e63a6.md</link>
+      <description>The EITI International Secretariat is establishing a framework agreement to create a pool of consultants for its Validation work.</description>
+      <category domain="topic">extractives-eiti</category>
+      <category domain="mark">primary</category>
+      <guid isPermaLink="false">ecf56e63a6a575cb55614590b686d1407d58406dddc4a53c57aba16601430744</guid>
+    </item>
+    <item>
       <title>Consultancy opportunity: Independent Administrator for Kazakhstan EITI reporting for financial years 2025 and 2026 (closes 31 December 2026)</title>
       <link>https://github.com/civicliteracies/field-monitoring-pipeline/blob/data/data/calls/2026-12-04-consultancy-opportunity-independent-administrator-for-58d6c2af81.md</link>
       <description>An independent auditing company is sought to serve as Independent Administrator for EITI reporting in Kazakhstan covering the 2025 and 2026 financial years.</description>
       <category domain="topic">extractives-eiti</category>
       <category domain="mark">primary</category>
       <guid isPermaLink="false">58d6c2af81bceba3b0eef262864ff51e1878475124ff74cce9b0ca2abf9e4b51</guid>
+    </item>
+    <item>
+      <title>Privacy-Enhancing Technologies (PETs) for Public Health (published 25 November 2025)</title>
+      <link>https://github.com/civicliteracies/field-monitoring-pipeline/blob/data/data/reports/2026-12-08-privacy-enhancing-technologies-pets-for-public-health-dfa69ac257.md</link>
+      <description>Organisation: data.org and partners. Who it was for: professionals, businesses, research and academic institutions, and social impact organizations. Results: project outcomes.</description>
+      <category domain="topic">civic-space</category>
+      <category domain="mark">secondary</category>
+      <guid isPermaLink="false">dfa69ac257c596cec66f08fd28c0a011ef05560779e53aee950151224fcfafc2</guid>
+    </item>
+    <item>
+      <title>SIDSA Advancing the Data and AI Race Through Impact (published 21 July 2026)</title>
+      <link>https://github.com/civicliteracies/field-monitoring-pipeline/blob/data/data/reports/2026-12-08-sidsa-advancing-the-data-and-ai-race-through-impact-beb2a85020.md</link>
+      <description>Organisation: Social Impact Data Science Accelerator. Who it was for: NGOs and micro, small, and medium enterprises. Results: initial platform and drag-and-drop back-end system completed.</description>
+      <category domain="topic">AI-and-civic</category>
+      <category domain="mark">primary</category>
+      <guid isPermaLink="false">beb2a850206e28bf4555f15fa16bba58378ad1346d283d7224fc32bcda991907</guid>
+    </item>
+    <item>
+      <title>Singapore Program Builds Financial Literacy and Data and AI Capacity Across Asia Pacific (published 11 August 2026)</title>
+      <link>https://github.com/civicliteracies/field-monitoring-pipeline/blob/data/data/reports/2026-12-08-singapore-program-builds-financial-literacy-and-data-and-ai-8e019feaed.md</link>
+      <description>Organisation: Asian Institute of Digital Finance. Who it was for: students, small business owners, and digitalization trainers, focusing on women and micro, small and medium enterprises. Results: close to 300 students completed the program.</description>
+      <category domain="topic">AI-and-civic</category>
+      <category domain="topic">governance</category>
+      <category domain="mark">primary</category>
+      <category domain="mark">secondary</category>
+      <guid isPermaLink="false">8e019feaedc3ecd04bf3b6ea39d9953346689f38f32767f53f2be58106df97d6</guid>
     </item>
   </channel>
 </rss>
