@@ -4083,3 +4083,5 @@ f8070841896b0dccc361fff78d1b9d6bdb9d5cf8f5abae996966a983890ec985,tai-strategy,ht
 
 fieldbook --none"
 f8070841896b0dccc361fff78d1b9d6bdb9d5cf8f5abae996966a983890ec985,tai-strategy,https://api.transparency-initiative.org/uploads/Strategic_Framework_Final_dcda60f41f.pdf,TAI Strategic Framework 2025-2029,https://api.transparency-initiative.org/uploads/Strategic_Framework_Final_dcda60f41f.pdf,2026-12-10T08:51:52+00:00,read for projects,0 found
+,eu-funding-tenders,,,https://api.tech.ec.europa.eu/search-api/prod/rest/search?apiKey=SEDIA,2026-12-10T22:34:09+00:00,nothing new,"49 calls, 0 new, 0 failed"
+,eiti,,,https://eiti.org/consultancy-opportunities,2026-12-10T22:34:09+00:00,nothing new,"2 calls, 0 new, 0 failed"
