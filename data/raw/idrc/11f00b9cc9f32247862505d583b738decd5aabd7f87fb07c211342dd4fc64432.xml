@@ -1,0 +1,110 @@
+<iati-activity last-updated-datetime="2026-09-01T15:01:40Z" xml:lang="en">
+        <iati-identifier>XM-DAC-301-2-110803-002</iati-identifier>
+        <reporting-org type="15" ref="XM-DAC-301-2">
+            <narrative xml:lang="en">International Development Research Centre</narrative>
+            <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            <narrative xml:lang="es">Centro Internacional de Investigaciones para el Desarrollo</narrative>
+        </reporting-org>
+        <title>
+            <narrative xml:lang="en">Bridging policy and research for just and accountable digital public infrastructure</narrative>
+            <narrative xml:lang="fr">Faire le lien entre politique et recherche pour une infrastructure publique numérique juste et responsable</narrative>
+        </title>
+        <description type="1">
+            <narrative xml:lang="en">The promises of digital identity and services to improve our everyday lives are compelling. Governments around the world are integrating services that were once paper-based and fragmented into a seamless connected digital identity and service system. Increasingly, this digital infrastructure, referred to as “digital public infrastructure” (DPI), is now considered to be fundamental for the modern state to enable economic, social and administrative interactions, saving valuable time and resources. 
+
+Most DPI strategies focus resources on technical implementation. However, this digital model of governance is fundamentally shifting the relationship people have with their governments and the accountability governments have back to their populations. Solid, accountable governance environments with robust safeguards are needed to deliver services equitably, secure personal information and data environments and be accountable back to people for these systems. 
+
+Research is needed to examine the issues and to propose ways to bridge the gaps between the technical implementation of DPI and its democratic governance. This project will examine DPI implementation in Brazil and South Africa, develop recommendations and provide capacity support and resources to support local stakeholders seeking equitable outcomes, and ensure ordinary people can access essential digital services. It will bring this evidence to global policy platforms to influence national, regional and international understanding of DPI. This research and policy engagement will ensure that DPI frameworks in the Global South are inclusive, accountable and firmly based in people’s actual needs.</narrative>
+            <narrative xml:lang="fr">Les promesses d’identité numérique et de services pour améliorer notre vie quotidienne sont convaincantes. Les gouvernements du monde entier intègrent des services qui étaient autrefois basés sur papier et fragmentés en un système d’identité numérique et de services connecté et fluide. De plus en plus, cette infrastructure numérique, appelée « infrastructure publique numérique » (IPN), est désormais considérée comme fondamentale pour que l’État moderne permette des interactions économiques, sociales et administratives, économisant ainsi un temps et des ressources précieux.
+
+La plupart des stratégies relatives aux IPN concentrent leurs ressources sur la mise en œuvre technique. Cependant, ce modèle numérique de gouvernance change fondamentalement la relation que les gens entretiennent avec leurs gouvernements et la reddition de comptes qu’ils ont envers leurs populations. Des environnements de gouvernance solides et responsables, avec des garanties solides, sont nécessaires pour offrir les services de façon équitable, sécuriser les environnements personnels et de données et être redevables envers les personnes concernées par ces systèmes. 
+
+Des recherches sont nécessaires pour examiner ces enjeux et proposer des moyens de combler les écarts entre la mise en œuvre technique des IPN et sa gouvernance démocratique. Ce projet examinera la mise en œuvre des IPN au Brésil et en Afrique du Sud, développera des recommandations et fournira un soutien aux capacités ainsi que des ressources pour soutenir les parties prenantes locales cherchant des résultats équitables, et garantira que les citoyens ordinaires peuvent accéder aux services numériques essentiels. Il apportera ces données probantes aux plateformes politiques mondiales afin d’influencer la compréhension nationale, régionale et internationale des IPN. Cette recherche et cette interaction avec la sphère des politiques garantiront que les cadres relatifs aux IPN dans les pays du Sud sont inclusifs, responsables et solidement ancrés dans les besoins réels des populations.</narrative>
+        </description>
+        <participating-org role="3" type="15" ref="XM-DAC-301-2">
+            <narrative xml:lang="en">International Development Research Centre</narrative>
+            <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+        </participating-org>
+        <participating-org role="1" type="10" ref="XM-DAC-301-2">
+            <narrative xml:lang="en">Canada. Parliament</narrative>
+            <narrative xml:lang="fr">Canada. Parlement</narrative>
+            <narrative xml:lang="es">Canadá. Parlamento</narrative>
+        </participating-org>
+        <activity-status code="2" />
+        <activity-date iso-date="2025-10-01" type="2" />
+        <activity-date iso-date="2027-10-01" type="3" />
+        <contact-info type="1">
+            <organisation>
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </organisation>
+            <telephone>(+1) 613-236-6163</telephone>
+            <email>info@idrc.ca</email>
+            <website>http://www.idrc.ca</website>
+            <mailing-address>
+                <narrative xml:lang="en">PO Box 8500, Ottawa ON Canada, K1G 3H9</narrative>
+                <narrative xml:lang="fr">CP 8500, Ottawa ON Canada, K1G 3H9</narrative>
+            </mailing-address>
+        </contact-info>
+        <activity-scope code="1" />
+        <recipient-country code="ZA" percentage="45" />
+        <recipient-country code="BR" percentage="45" />
+        <recipient-region code="998" percentage="10" vocabulary="1" />
+        <sector vocabulary="1" code="22040" percentage="100" />
+        <policy-marker vocabulary="1" code="1" significance="1" />
+        <policy-marker vocabulary="1" code="2" significance="0" />
+        <policy-marker vocabulary="1" code="3" significance="2" />
+        <policy-marker vocabulary="1" code="4" significance="0" />
+        <policy-marker vocabulary="1" code="5" significance="0" />
+        <policy-marker vocabulary="1" code="6" significance="0" />
+        <policy-marker vocabulary="1" code="7" significance="0" />
+        <policy-marker vocabulary="1" code="8" significance="0" />
+        <policy-marker vocabulary="1" code="9" significance="0" />
+        <collaboration-type code="1" />
+        <default-flow-type code="10" />
+        <default-finance-type code="110" />
+        <default-aid-type code="C01" />
+        <default-tied-status code="5" />
+        <budget status="2" type="1">
+            <period-start iso-date="2025-04-01" />
+            <period-end iso-date="2026-03-31" />
+            <value currency="CAD" value-date="2026-03-31">375000.00</value>
+        </budget>
+        <budget status="2" type="2">
+            <period-start iso-date="2026-04-01" />
+            <period-end iso-date="2027-03-31" />
+            <value currency="CAD" value-date="2027-03-31">0.00</value>
+        </budget>
+        <transaction>
+            <transaction-type code="11" />
+            <transaction-date iso-date="2025-09-30" />
+            <value currency="CAD" value-date="2025-09-30">375000.00</value>
+            <description>
+                <narrative xml:lang="en">Incoming Commitment</narrative>
+                <narrative xml:lang="fr">Engagement entrant</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">Canada. Parliament</narrative>
+                <narrative xml:lang="fr">Canada. Parlement</narrative>
+                <narrative xml:lang="es">Canadá. Parlamento</narrative>
+            </provider-org>
+            <receiver-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <related-activity ref="XM-DAC-301-2-110803-001" type="3" />
+        <conditions attached="1">
+            <condition type="2">
+                <narrative xml:lang="en">Grant is conditional on completion of specified terms of reference, receipt of specified deliverables</narrative>
+                <narrative xml:lang="fr">La bourse est octroyée à condition de respecter le mandat établi et de livrer les résultats attendus</narrative>
+            </condition>
+            <condition type="3">
+                <narrative xml:lang="en">Grant is conditional on periodic submission of a detailed accounting of expenditure of funds received from IDRC accompanied by estimation of budget for the next reporting period</narrative>
+                <narrative xml:lang="fr">La bourse est octroyée à condition de périodiquement présenter une justification détaillée de l'utilisation des fonds versés par le CRDI ainsi qu'une estimation budgétaire de la période de rapport suivante</narrative>
+            </condition>
+        </conditions>
+    </iati-activity>
+
+    

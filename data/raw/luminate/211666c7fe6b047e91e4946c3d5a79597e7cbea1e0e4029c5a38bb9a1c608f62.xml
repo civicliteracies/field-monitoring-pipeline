@@ -1,0 +1,79 @@
+<iati-activity default-currency="USD" xml:lang="en">
+    <iati-identifier>US-EIN-82-3941326-1362</iati-identifier>
+    <reporting-org ref="US-EIN-82-3941326" type="60">
+      <narrative>Luminate Foundation</narrative>
+    </reporting-org>
+    <title>
+      <narrative>Finance Uncovered 2021 Grant</narrative>
+    </title>
+    <description>
+      <narrative>To provide an unrestricted grant to Finance Uncovered, an organization that magnifies the quantity and quality of illicit finance stories in the arena of global investigative journalism.</narrative>
+    </description>
+    <participating-org ref="US-EIN-82-3941326" role="1" type="60">
+      <narrative>Luminate Foundation</narrative>
+    </participating-org>
+    <participating-org role="4">
+      <narrative>Finance Uncovered Limited</narrative>
+    </participating-org>
+    <activity-status code="2" />
+    <activity-date iso-date="2021-12-01" type="2" />
+    <activity-date iso-date="2024-12-31" type="3" />
+    <contact-info type="1">
+      <organisation>
+        <narrative>Luminate Foundation</narrative>
+      </organisation>
+      <person-name>
+        <narrative>Luminate Funding Operations</narrative>
+      </person-name>
+      <email>iati@luminategroup.com</email>
+      <website>https://luminategroup.com/</website>
+      <mailing-address>
+        <narrative>1200 17th ST NW, STE 501, Washington, DC, United States</narrative>
+      </mailing-address>
+    </contact-info>
+    <activity-scope code="1" />
+    <recipient-region code="998" percentage="100" />
+    <sector code="151" vocabulary="2" />
+    <collaboration-type code="1" />
+    <default-flow-type code="10" />
+    <default-finance-type code="110" />
+    <default-aid-type code="B01" />
+    <default-tied-status code="5" />
+    <transaction>
+      <transaction-type code="2" />
+      <transaction-date iso-date="2021-12-01" />
+      <value value-date="2021-12-01">605000</value>
+      <provider-org ref="US-EIN-82-3941326">
+        <narrative>Luminate Foundation</narrative>
+      </provider-org>
+      <receiver-org>
+        <narrative>Finance Uncovered Limited</narrative>
+      </receiver-org>
+      <disbursement-channel code="2" />
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2022-12-21" />
+      <value value-date="2022-12-21">200000</value>
+      <provider-org ref="US-EIN-82-3941326">
+        <narrative>Luminate Foundation</narrative>
+      </provider-org>
+      <receiver-org>
+        <narrative>Finance Uncovered</narrative>
+      </receiver-org>
+      <disbursement-channel code="2" />
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2021-12-16" />
+      <value value-date="2021-12-16">205000</value>
+      <provider-org ref="US-EIN-82-3941326">
+        <narrative>Luminate Foundation</narrative>
+      </provider-org>
+      <receiver-org>
+        <narrative>Finance Uncovered</narrative>
+      </receiver-org>
+      <disbursement-channel code="2" />
+    </transaction>
+  </iati-activity>
+  

@@ -1,0 +1,366 @@
+<iati-activity last-updated-datetime="2026-08-28T17:28:29Z" xml:lang="en">
+        <iati-identifier>XM-DAC-301-2-109307-004</iati-identifier>
+        <reporting-org type="15" ref="XM-DAC-301-2">
+            <narrative xml:lang="en">International Development Research Centre</narrative>
+            <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            <narrative xml:lang="es">Centro Internacional de Investigaciones para el Desarrollo</narrative>
+        </reporting-org>
+        <title>
+            <narrative xml:lang="en">Mapping policy and capacity for artificial intelligence for development in Africa</narrative>
+            <narrative xml:lang="fr">Cartographie des politiques et de la capacité en matière d’intelligence artificielle pour le développement en Afrique</narrative>
+        </title>
+        <description type="1">
+            <narrative xml:lang="en">Artificial intelligence (AI) techniques are poised to enhance productivity, innovation, and help countries across sub-Saharan Africa achieve the Sustainable Development Goals. However, as with any technology, the potential transformative benefits come with challenges that need to be managed and moderated. For example, applied AI can have ramifications on already precarious livelihoods, threaten basic human rights, and undermine democratic processes. 
+
+Earlier research established that unlocking AI’s potential and mitigating its prospective harms are key for advancing AI policy that promotes responsible development and deployment. This project seeks to improve understanding of AI policy and capacity in Africa to support responsible AI for development, and it will act as a baseline for future AI programming in Africa.
+
+The project will map AI use, policies, and regulations across Africa. Following this mapping exercise, there will be “deep dives” in four or five countries to explore current AI policy and to understand the needs of policymakers with respect to AI. There will also be more in-depth thematic papers focused on key AI themes such as video surveillance, AI and the future of work, AI and gender, biases of African AI, and climate change. The capacity work will provide funding for three machine-learning doctoral students placed at universities in Francophone Africa, East Africa, and southern Africa. This will test the mechanisms and viability of subsidies for supporting masters and doctoral students.
+</narrative>
+            <narrative xml:lang="fr">Les techniques d’intelligence artificielle (IA) sont en mesure d’améliorer la productivité et l’innovation, et d’aider les pays d’Afrique subsaharienne à atteindre les objectifs de développement durable. Toutefois, comme c’est le cas pour toute technologie, les avantages transformateurs potentiels s’accompagnent de défis qui doivent être gérés et atténués. Par exemple, l’AI appliquée peut avoir des répercussions sur des moyens de subsistance déjà précaires; menacer les droits fondamentaux de la personne; et saper les processus démocratiques. 
+
+Des recherches antérieures ont établi que l’exploitation du potentiel de l’IA et l’atténuation de ses éventuels effets néfastes sont essentielles pour faire progresser une politique d’IA qui favorise un développement et un déploiement responsables. Ce projet cherche à améliorer la compréhension de la politique d’IA et la capacité de l’Afrique à soutenir une IA responsable pour le développement, et il servira de base pour les futurs programmes d’IA en Afrique.
+
+Ce projet permettra de cartographier l’utilisation, les politiques et les règlements en matière d’IA dans l’ensemble de l’Afrique. Après cet exercice de cartographie, on effectuera des « approfondissements » dans quatre ou cinq pays afin d’examiner la politique actuelle en matière d’IA et de comprendre les besoins des décideurs politiques en ce qui concerne l’IA. Il y aura également des documents thématiques plus approfondis axés sur des thèmes clés liés à l’IA, tels que la vidéosurveillance, l’IA et l’avenir du travail, l’IA et le genre, les préjugés liés à l’IA africaine, et les changements climatiques. Par ailleurs, le travail sur les capacités permettra de financer trois étudiants au doctorat en apprentissage automatique qui ont été détachés dans des universités d’Afrique francophone, d’Afrique de l’Est et d’Afrique australe. Cela permettra de mettre à l’essai les mécanismes et la viabilité des subventions destinées à soutenir les étudiants au doctorat et à la maîtrise.
+</narrative>
+        </description>
+        <participating-org role="2" type="80">
+            <narrative xml:lang="en">University of Pretoria</narrative>
+        </participating-org>
+        <participating-org role="4" type="80">
+            <narrative xml:lang="en">University of Pretoria</narrative>
+        </participating-org>
+        <participating-org role="1" type="10" ref="XM-DAC-301-2">
+            <narrative xml:lang="en">Canada. Parliament</narrative>
+            <narrative xml:lang="fr">Canada. Parlement</narrative>
+            <narrative xml:lang="es">Canadá. Parlamento</narrative>
+        </participating-org>
+        <participating-org role="3" type="15" ref="XM-DAC-301-2">
+            <narrative xml:lang="en">International Development Research Centre</narrative>
+            <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+        </participating-org>
+        <activity-status code="4" />
+        <activity-date iso-date="2020-09-01" type="2" />
+        <activity-date iso-date="2024-07-01" type="3" />
+        <activity-date iso-date="2025-05-26" type="4" />
+        <contact-info type="1">
+            <organisation>
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </organisation>
+            <telephone>(+1) 613-236-6163</telephone>
+            <email>info@idrc.ca</email>
+            <website>http://www.idrc.ca</website>
+            <mailing-address>
+                <narrative xml:lang="en">PO Box 8500, Ottawa ON Canada, K1G 3H9</narrative>
+                <narrative xml:lang="fr">CP 8500, Ottawa ON Canada, K1G 3H9</narrative>
+            </mailing-address>
+        </contact-info>
+        <activity-scope code="3" />
+        <recipient-country code="SN" percentage="33" />
+        <recipient-country code="ZA" percentage="34" />
+        <recipient-country code="KE" percentage="33" />
+        <sector vocabulary="1" code="43081" percentage="100" />
+        <policy-marker vocabulary="1" code="1" significance="0" />
+        <policy-marker vocabulary="1" code="2" significance="0" />
+        <policy-marker vocabulary="1" code="3" significance="1" />
+        <policy-marker vocabulary="1" code="4" significance="0" />
+        <policy-marker vocabulary="1" code="5" significance="0" />
+        <policy-marker vocabulary="1" code="6" significance="0" />
+        <policy-marker vocabulary="1" code="7" significance="0" />
+        <policy-marker vocabulary="1" code="8" significance="0" />
+        <policy-marker vocabulary="1" code="9" significance="0" />
+        <collaboration-type code="1" />
+        <default-flow-type code="10" />
+        <default-finance-type code="110" />
+        <default-aid-type code="C01" />
+        <default-tied-status code="5" />
+        <budget status="2" type="2">
+            <period-start iso-date="2019-04-01" />
+            <period-end iso-date="2020-03-31" />
+            <value currency="CAD" value-date="2020-03-31">149000.00</value>
+        </budget>
+        <budget status="2" type="2">
+            <period-start iso-date="2021-04-01" />
+            <period-end iso-date="2022-03-31" />
+            <value currency="CAD" value-date="2022-03-31">0.00</value>
+        </budget>
+        <budget status="2" type="2">
+            <period-start iso-date="2022-04-01" />
+            <period-end iso-date="2023-03-31" />
+            <value currency="CAD" value-date="2023-03-31">0.00</value>
+        </budget>
+        <budget status="2" type="2">
+            <period-start iso-date="2025-04-01" />
+            <period-end iso-date="2026-03-31" />
+            <value currency="CAD" value-date="2026-03-31">0.00</value>
+        </budget>
+        <budget status="2" type="2">
+            <period-start iso-date="2023-04-01" />
+            <period-end iso-date="2024-03-31" />
+            <value currency="CAD" value-date="2024-03-31">-826.02</value>
+        </budget>
+        <budget status="2" type="1">
+            <period-start iso-date="2020-04-01" />
+            <period-end iso-date="2021-03-31" />
+            <value currency="CAD" value-date="2021-03-31">0.00</value>
+        </budget>
+        <budget status="2" type="2">
+            <period-start iso-date="2024-04-01" />
+            <period-end iso-date="2025-03-31" />
+            <value currency="CAD" value-date="2025-03-31">0.00</value>
+        </budget>
+        <planned-disbursement type="1">
+            <period-start iso-date="2020-04-01" />
+            <period-end iso-date="2021-03-31" />
+            <value currency="CAD" value-date="2020-04-01">50800.00</value>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="80">
+                <narrative xml:lang="en">University of Pretoria</narrative>
+            </receiver-org>
+        </planned-disbursement>
+        <planned-disbursement type="1">
+            <period-start iso-date="2024-04-01" />
+            <period-end iso-date="2025-03-31" />
+            <value currency="CAD" value-date="2024-04-01">-9840.00</value>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="80">
+                <narrative xml:lang="en">University of Pretoria</narrative>
+            </receiver-org>
+        </planned-disbursement>
+        <planned-disbursement type="1">
+            <period-start iso-date="2022-04-01" />
+            <period-end iso-date="2023-03-31" />
+            <value currency="CAD" value-date="2022-04-01">43850.00</value>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="80">
+                <narrative xml:lang="en">University of Pretoria</narrative>
+            </receiver-org>
+        </planned-disbursement>
+        <planned-disbursement type="1">
+            <period-start iso-date="2021-04-01" />
+            <period-end iso-date="2022-03-31" />
+            <value currency="CAD" value-date="2021-04-01">46900.00</value>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="80">
+                <narrative xml:lang="en">University of Pretoria</narrative>
+            </receiver-org>
+        </planned-disbursement>
+        <transaction>
+            <transaction-type code="3" />
+            <transaction-date iso-date="2020-09-30" />
+            <value currency="CAD" value-date="2020-09-30">50800.00</value>
+            <description>
+                <narrative xml:lang="en">Disbursement</narrative>
+                <narrative xml:lang="fr">Décaissement</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="80">
+                <narrative xml:lang="en">University of Pretoria</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="3" />
+            <transaction-date iso-date="2025-06-30" />
+            <value currency="CAD" value-date="2025-06-30">-9840.00</value>
+            <description>
+                <narrative xml:lang="en">Disbursement</narrative>
+                <narrative xml:lang="fr">Décaissement</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="80">
+                <narrative xml:lang="en">University of Pretoria</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="3" />
+            <transaction-date iso-date="2022-12-31" />
+            <value currency="CAD" value-date="2022-12-31">43850.00</value>
+            <description>
+                <narrative xml:lang="en">Disbursement</narrative>
+                <narrative xml:lang="fr">Décaissement</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="80">
+                <narrative xml:lang="en">University of Pretoria</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="3" />
+            <transaction-date iso-date="2021-12-31" />
+            <value currency="CAD" value-date="2021-12-31">46900.00</value>
+            <description>
+                <narrative xml:lang="en">Disbursement</narrative>
+                <narrative xml:lang="fr">Décaissement</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="80">
+                <narrative xml:lang="en">University of Pretoria</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="2" />
+            <transaction-date iso-date="2020-09-30" />
+            <value currency="CAD" value-date="2020-09-30">50800.00</value>
+            <description>
+                <narrative xml:lang="en">Outgoing Commitment</narrative>
+                <narrative xml:lang="fr">Engagement sortant</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="80">
+                <narrative xml:lang="en">University of Pretoria</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="2" />
+            <transaction-date iso-date="2025-06-30" />
+            <value currency="CAD" value-date="2025-06-30">-9840.00</value>
+            <description>
+                <narrative xml:lang="en">Outgoing Commitment</narrative>
+                <narrative xml:lang="fr">Engagement sortant</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="80">
+                <narrative xml:lang="en">University of Pretoria</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="2" />
+            <transaction-date iso-date="2022-12-31" />
+            <value currency="CAD" value-date="2022-12-31">43850.00</value>
+            <description>
+                <narrative xml:lang="en">Outgoing Commitment</narrative>
+                <narrative xml:lang="fr">Engagement sortant</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="80">
+                <narrative xml:lang="en">University of Pretoria</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="2" />
+            <transaction-date iso-date="2024-09-30" />
+            <value currency="CAD" value-date="2024-09-30">16463.98</value>
+            <description>
+                <narrative xml:lang="en">Outgoing Commitment</narrative>
+                <narrative xml:lang="fr">Engagement sortant</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="80">
+                <narrative xml:lang="en">University of Pretoria</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="2" />
+            <transaction-date iso-date="2021-12-31" />
+            <value currency="CAD" value-date="2021-12-31">46900.00</value>
+            <description>
+                <narrative xml:lang="en">Outgoing Commitment</narrative>
+                <narrative xml:lang="fr">Engagement sortant</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="80">
+                <narrative xml:lang="en">University of Pretoria</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="11" />
+            <transaction-date iso-date="2020-03-31" />
+            <value currency="CAD" value-date="2020-03-31">149000.00</value>
+            <description>
+                <narrative xml:lang="en">Incoming Commitment</narrative>
+                <narrative xml:lang="fr">Engagement entrant</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">Canada. Parliament</narrative>
+                <narrative xml:lang="fr">Canada. Parlement</narrative>
+                <narrative xml:lang="es">Canadá. Parlamento</narrative>
+            </provider-org>
+            <receiver-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="11" />
+            <transaction-date iso-date="2023-12-31" />
+            <value currency="CAD" value-date="2023-12-31">-826.02</value>
+            <description>
+                <narrative xml:lang="en">Incoming Commitment</narrative>
+                <narrative xml:lang="fr">Engagement entrant</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">Canada. Parliament</narrative>
+                <narrative xml:lang="fr">Canada. Parlement</narrative>
+                <narrative xml:lang="es">Canadá. Parlamento</narrative>
+            </provider-org>
+            <receiver-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <related-activity ref="XM-DAC-301-2-109307-001" type="3" />
+        <related-activity ref="XM-DAC-301-2-109307-002" type="3" />
+        <related-activity ref="XM-DAC-301-2-109307-003" type="3" />
+        <conditions attached="1">
+            <condition type="2">
+                <narrative xml:lang="en">Grant is conditional on completion of specified terms of reference, receipt of specified deliverables</narrative>
+                <narrative xml:lang="fr">La bourse est octroyée à condition de respecter le mandat établi et de livrer les résultats attendus</narrative>
+            </condition>
+            <condition type="3">
+                <narrative xml:lang="en">Grant is conditional on periodic submission of a detailed accounting of expenditure of funds received from IDRC accompanied by estimation of budget for the next reporting period</narrative>
+                <narrative xml:lang="fr">La bourse est octroyée à condition de périodiquement présenter une justification détaillée de l'utilisation des fonds versés par le CRDI ainsi qu'une estimation budgétaire de la période de rapport suivante</narrative>
+            </condition>
+        </conditions>
+    </iati-activity>
+
+    

@@ -1,0 +1,68 @@
+<iati-activity last-updated-datetime="2026-11-18T18:33:34Z" xml:lang="en" default-currency="USD">
+    <iati-identifier>US-EIN-941655673-2025-06532-GRA</iati-identifier>
+    <reporting-org ref="US-EIN-941655673" type="60">
+      <narrative>The William and Flora Hewlett Foundation</narrative>
+    </reporting-org>
+    <title>
+      <narrative>for Reimagining the Role of Data for Foreign Assistance</narrative>
+    </title>
+    <description>
+      <narrative>AidData is a research lab at the College of William &amp; Mary that generates evidence to help decision makers design, implement, and evaluate policies that improve the well-being of people living in low- and middle-income countries. This grant supports a new program to identify persistent gaps in the supply and demand for key development data assets, which development data systems need to be preserved and protected, and which ones need to be redesigned and reinvented.</narrative>
+    </description>
+    <participating-org role="1" type="60" ref="US-EIN-941655673">
+      <narrative>The William and Flora Hewlett Foundation</narrative>
+    </participating-org>
+    <participating-org role="4" ref="US-EIN-546001718">
+      <narrative>William &amp; Mary</narrative>
+    </participating-org>
+    <other-identifier ref="2025-06532-GRA" type="A1" />
+    <activity-status code="2" />
+    <activity-date type="1" iso-date="2025-10-27" />
+    <activity-date type="3" iso-date="2028-04-27" />
+    <contact-info>
+      <organisation>
+        <narrative>William &amp; Mary</narrative>
+      </organisation>
+      <telephone>None</telephone>
+      <website>https://www.wm.edu/</website>
+      <mailing-address>
+        <narrative>None</narrative>
+      </mailing-address>
+    </contact-info>
+    <recipient-region code="998" percentage="100.0">
+      <narrative>International</narrative>
+    </recipient-region>
+    <sector vocabulary="99" percentage="100.0" code="998">
+      <narrative>Gender Equity &amp; Governance</narrative>
+    </sector>
+    <collaboration-type code="3" />
+    <default-flow-type code="30" />
+    <default-finance-type code="110" />
+    <default-aid-type code="B03" />
+    <default-tied-status code="5" />
+    <transaction>
+      <transaction-type code="2" />
+      <transaction-date iso-date="2025-10-16" />
+      <value value-date="2025-10-16">1000000</value>
+      <provider-org ref="US-EIN-941655673">
+        <narrative>The William and Flora Hewlett Foundation</narrative>
+      </provider-org>
+      <receiver-org ref="US-EIN-546001718">
+        <narrative>William &amp; Mary</narrative>
+      </receiver-org>
+      <disbursement-channel code="2" />
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2025-11-10" />
+      <value value-date="2025-11-10">1000000</value>
+      <provider-org ref="US-EIN-941655673">
+        <narrative>The William and Flora Hewlett Foundation</narrative>
+      </provider-org>
+      <receiver-org ref="US-EIN-546001718">
+        <narrative>William &amp; Mary</narrative>
+      </receiver-org>
+      <disbursement-channel code="2" />
+    </transaction>
+  </iati-activity>
+  

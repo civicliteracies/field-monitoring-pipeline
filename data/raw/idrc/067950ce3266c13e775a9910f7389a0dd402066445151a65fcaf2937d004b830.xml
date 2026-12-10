@@ -1,0 +1,263 @@
+<iati-activity last-updated-datetime="2026-09-01T15:01:40Z" xml:lang="en">
+        <iati-identifier>XM-DAC-301-2-110842-001</iati-identifier>
+        <reporting-org type="15" ref="XM-DAC-301-2">
+            <narrative xml:lang="en">International Development Research Centre</narrative>
+            <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            <narrative xml:lang="es">Centro Internacional de Investigaciones para el Desarrollo</narrative>
+        </reporting-org>
+        <title>
+            <narrative xml:lang="en">CIAIRN: Catalyzing inclusive AI research network</narrative>
+            <narrative xml:lang="fr">CIAIRN : Reseau pour catalyser la recherche en IA inclusive</narrative>
+        </title>
+        <description type="1">
+            <narrative xml:lang="en">Artificial intelligence systems trained on datasets that reflect historical biases or lack diversity can perpetuate existing inequalities. For example, facial recognition technologies have demonstrated higher error rates for individuals with darker skin tones due to under-representation in training data. Similarly, algorithms used in hiring processes may put certain groups at a disadvantage. A 2023 study published in the journal Nature found performance disparities in large language models across different languages and dialects, which could affect speakers of less-represented languages.
+
+AI systems built on data that embed existing harmful social norms tend to perpetuate these biases and produce unfair outcomes, while excluding vulnerable communities. Mainstream AI development happens in a science, technology, engineering and mathematics (STEM) system that continues to be unequal, with far fewer women and people with disabilities represented.  
+
+Generally driven by market forces, AI systems seldom prioritize the requirements and experiences of communities and vulnerable populations. They offer little insight into how decisions are made, who is accountable, or who is being excluded. While the principles of responsible AI are generally understood, their implementation remains limited, particularly in weaker regulatory environments.  
+ 
+The Catalyzing Inclusive AI Research Network (CIAIRN) aims to catalyze inclusive, human rights-based and community-driven AI innovation to address the problem of how AI systems replicate harmful gendered social norms and, instead, develop solutions that ensure the benefits of AI are distributed equally. 
+
+This project aims to create AI solutions through community-centered innovation, ensuring socially just and responsive technologies. Experts will collaborate with communities to develop adaptable AI tools that meet their needs. The initiative will build community capacity to understand AI development and governance, and share knowledge among developers, policymakers and the public. CIAIRN is a global network, including institutions from across Latin America and the Caribbean, Asia, sub-Saharan Africa, the Middle East and North Africa, plus a global coordinating body to consolidate knowledge and support the growing network.</narrative>
+            <narrative xml:lang="fr">Les systèmes d’intelligence artificielle (IA) comportant des ensembles de données qui reflètent des préjugés historiques ou qui manquent de diversité peuvent perpétuer les inégalités existantes. Par exemple, les technologies de reconnaissance faciale ont démontré des taux d’erreur plus élevés pour les personnes à la peau plus foncée en raison d’une sous-représentation dans les données de formation. Une étude de 2023 publiée dans la revue Nature a révélé des écarts de performance dans les grands modèles linguistiques entre différents dialectes et langues, ce qui pourrait toucher les locutrices et locuteurs de langues moins représentées.
+
+Les systèmes d’IA fondés sur des données qui intègrent des normes sociales néfastes existantes ont tendance à perpétuer ces préjugés et à produire des résultats injustes, tout en excluant les communautés vulnérables. Le développement général de l’IA se produit dans un système de sciences, technologies, ingénierie et mathématiques qui continue d’être inégal, avec beaucoup moins de femmes et de personnes handicapées représentées. 
+
+Généralement propulsés par les forces du marché, les systèmes d’IA donnent rarement la priorité aux exigences et aux expériences des communautés et des populations vulnérables. Ils offrent peu d’informations sur la façon dont les décisions sont prises, qui est responsable ou qui est exclu. Bien que les principes de l’IA responsable soient généralement compris, leur mise en œuvre demeure limitée, en particulier dans les environnements réglementaires plus faibles. 
+ 
+Le Reseau pour catalyser la recherche en IA inclusive (CIAIRN) vise à catalyser l’innovation en IA inclusive, fondée sur les droits de la personne et axée sur la communauté afin de résoudre le problème de la façon dont les systèmes d’IA reproduisent les normes sociales genrées nuisibles et, au lieu de cela, de développer des solutions qui garantissent que les avantages de l’IA sont répartis équitablement. 
+
+Ce projet vise à créer des solutions d’IA grâce à l’innovation centrée sur la communauté, en assurant des technologies socialement justes et réactives. Les experts collaboreront avec les communautés pour développer des outils d’IA adaptables qui répondent à leurs besoins. L’initiative renforcera la capacité de la communauté à comprendre le développement et la gouvernance de l’IA et à échanger les connaissances entre les développeurs, les décideurs et le public. Le CIAIRN est un réseau mondial qui comprend des institutions d’Amérique latine et des Caraïbes, d’Asie, d’Afrique subsaharienne, du Moyen-Orient et d’Afrique du Nord, ainsi qu’un organisme de coordination mondial pour consolider les connaissances et soutenir le réseau grandissant.</narrative>
+        </description>
+        <participating-org role="2" type="23">
+            <narrative xml:lang="es">Organización no Gubernamental de Desarrollo, Defensa y Promocion de los Derechos Humanos en el Entorno Digital</narrative>
+        </participating-org>
+        <participating-org role="3" type="15" ref="XM-DAC-301-2">
+            <narrative xml:lang="en">International Development Research Centre</narrative>
+            <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+        </participating-org>
+        <participating-org role="4" type="23">
+            <narrative xml:lang="es">Organización no Gubernamental de Desarrollo, Defensa y Promocion de los Derechos Humanos en el Entorno Digital</narrative>
+        </participating-org>
+        <participating-org role="1" type="10" ref="XM-DAC-301-2">
+            <narrative xml:lang="en">Canada. Parliament</narrative>
+            <narrative xml:lang="fr">Canada. Parlement</narrative>
+            <narrative xml:lang="es">Canadá. Parlamento</narrative>
+        </participating-org>
+        <activity-status code="2" />
+        <activity-date iso-date="2025-08-01" type="2" />
+        <activity-date iso-date="2027-08-01" type="3" />
+        <contact-info type="1">
+            <organisation>
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </organisation>
+            <telephone>(+1) 613-236-6163</telephone>
+            <email>info@idrc.ca</email>
+            <website>http://www.idrc.ca</website>
+            <mailing-address>
+                <narrative xml:lang="en">PO Box 8500, Ottawa ON Canada, K1G 3H9</narrative>
+                <narrative xml:lang="fr">CP 8500, Ottawa ON Canada, K1G 3H9</narrative>
+            </mailing-address>
+        </contact-info>
+        <activity-scope code="2" />
+        <recipient-region code="380" percentage="30" vocabulary="1" />
+        <recipient-region code="489" percentage="40" vocabulary="1" />
+        <recipient-region code="389" percentage="30" vocabulary="1" />
+        <sector vocabulary="1" code="43082" percentage="100" />
+        <policy-marker vocabulary="1" code="1" significance="1" />
+        <policy-marker vocabulary="1" code="2" significance="1" />
+        <policy-marker vocabulary="1" code="3" significance="1" />
+        <policy-marker vocabulary="1" code="4" significance="0" />
+        <policy-marker vocabulary="1" code="5" significance="0" />
+        <policy-marker vocabulary="1" code="6" significance="0" />
+        <policy-marker vocabulary="1" code="7" significance="0" />
+        <policy-marker vocabulary="1" code="8" significance="0" />
+        <policy-marker vocabulary="1" code="9" significance="0" />
+        <collaboration-type code="1" />
+        <default-flow-type code="10" />
+        <default-finance-type code="110" />
+        <default-aid-type code="C01" />
+        <default-tied-status code="5" />
+        <budget status="2" type="2">
+            <period-start iso-date="2026-04-01" />
+            <period-end iso-date="2027-03-31" />
+            <value currency="CAD" value-date="2027-03-31">0.00</value>
+        </budget>
+        <budget status="2" type="1">
+            <period-start iso-date="2025-04-01" />
+            <period-end iso-date="2026-03-31" />
+            <value currency="CAD" value-date="2026-03-31">1056400.00</value>
+        </budget>
+        <planned-disbursement type="1">
+            <period-start iso-date="2025-04-01" />
+            <period-end iso-date="2026-03-31" />
+            <value currency="CAD" value-date="2025-04-01">615220.00</value>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="23">
+                <narrative xml:lang="es">Organización no Gubernamental de Desarrollo, Defensa y Promocion de los Derechos Humanos en el Entorno Digital</narrative>
+            </receiver-org>
+        </planned-disbursement>
+        <planned-disbursement type="1">
+            <period-start iso-date="2027-04-01" />
+            <period-end iso-date="2028-03-31" />
+            <value currency="CAD" value-date="2027-04-01">73948.00</value>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="23">
+                <narrative xml:lang="es">Organización no Gubernamental de Desarrollo, Defensa y Promocion de los Derechos Humanos en el Entorno Digital</narrative>
+            </receiver-org>
+        </planned-disbursement>
+        <planned-disbursement type="1">
+            <period-start iso-date="2026-04-01" />
+            <period-end iso-date="2027-03-31" />
+            <value currency="CAD" value-date="2026-04-01">367232.00</value>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="23">
+                <narrative xml:lang="es">Organización no Gubernamental de Desarrollo, Defensa y Promocion de los Derechos Humanos en el Entorno Digital</narrative>
+            </receiver-org>
+        </planned-disbursement>
+        <transaction>
+            <transaction-type code="3" />
+            <transaction-date iso-date="2026-03-31" />
+            <value currency="CAD" value-date="2026-03-31">124120.00</value>
+            <description>
+                <narrative xml:lang="en">Disbursement</narrative>
+                <narrative xml:lang="fr">Décaissement</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="23">
+                <narrative xml:lang="es">Organización no Gubernamental de Desarrollo, Defensa y Promocion de los Derechos Humanos en el Entorno Digital</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="3" />
+            <transaction-date iso-date="2026-06-30" />
+            <value currency="CAD" value-date="2026-06-30">186180.00</value>
+            <description>
+                <narrative xml:lang="en">Disbursement</narrative>
+                <narrative xml:lang="fr">Décaissement</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="23">
+                <narrative xml:lang="es">Organización no Gubernamental de Desarrollo, Defensa y Promocion de los Derechos Humanos en el Entorno Digital</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="3" />
+            <transaction-date iso-date="2025-09-30" />
+            <value currency="CAD" value-date="2025-09-30">491100.00</value>
+            <description>
+                <narrative xml:lang="en">Disbursement</narrative>
+                <narrative xml:lang="fr">Décaissement</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="23">
+                <narrative xml:lang="es">Organización no Gubernamental de Desarrollo, Defensa y Promocion de los Derechos Humanos en el Entorno Digital</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="2" />
+            <transaction-date iso-date="2026-03-31" />
+            <value currency="CAD" value-date="2026-03-31">124120.00</value>
+            <description>
+                <narrative xml:lang="en">Outgoing Commitment</narrative>
+                <narrative xml:lang="fr">Engagement sortant</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="23">
+                <narrative xml:lang="es">Organización no Gubernamental de Desarrollo, Defensa y Promocion de los Derechos Humanos en el Entorno Digital</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="2" />
+            <transaction-date iso-date="2026-06-30" />
+            <value currency="CAD" value-date="2026-06-30">186180.00</value>
+            <description>
+                <narrative xml:lang="en">Outgoing Commitment</narrative>
+                <narrative xml:lang="fr">Engagement sortant</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="23">
+                <narrative xml:lang="es">Organización no Gubernamental de Desarrollo, Defensa y Promocion de los Derechos Humanos en el Entorno Digital</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="2" />
+            <transaction-date iso-date="2025-09-30" />
+            <value currency="CAD" value-date="2025-09-30">491100.00</value>
+            <description>
+                <narrative xml:lang="en">Outgoing Commitment</narrative>
+                <narrative xml:lang="fr">Engagement sortant</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="23">
+                <narrative xml:lang="es">Organización no Gubernamental de Desarrollo, Defensa y Promocion de los Derechos Humanos en el Entorno Digital</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="11" />
+            <transaction-date iso-date="2025-09-30" />
+            <value currency="CAD" value-date="2025-09-30">1056400.00</value>
+            <description>
+                <narrative xml:lang="en">Incoming Commitment</narrative>
+                <narrative xml:lang="fr">Engagement entrant</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">Canada. Parliament</narrative>
+                <narrative xml:lang="fr">Canada. Parlement</narrative>
+                <narrative xml:lang="es">Canadá. Parlamento</narrative>
+            </provider-org>
+            <receiver-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <related-activity ref="XM-DAC-301-2-110842-002" type="3" />
+        <related-activity ref="XM-DAC-301-2-110842-003" type="3" />
+        <conditions attached="1">
+            <condition type="2">
+                <narrative xml:lang="en">Grant is conditional on completion of specified terms of reference, receipt of specified deliverables</narrative>
+                <narrative xml:lang="fr">La bourse est octroyée à condition de respecter le mandat établi et de livrer les résultats attendus</narrative>
+            </condition>
+            <condition type="3">
+                <narrative xml:lang="en">Grant is conditional on periodic submission of a detailed accounting of expenditure of funds received from IDRC accompanied by estimation of budget for the next reporting period</narrative>
+                <narrative xml:lang="fr">La bourse est octroyée à condition de périodiquement présenter une justification détaillée de l'utilisation des fonds versés par le CRDI ainsi qu'une estimation budgétaire de la période de rapport suivante</narrative>
+            </condition>
+        </conditions>
+    </iati-activity>
+
+    

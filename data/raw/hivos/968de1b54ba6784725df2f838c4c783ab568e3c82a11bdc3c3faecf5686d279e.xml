@@ -1,0 +1,764 @@
+<iati-activity last-updated-datetime="2025-10-06T15:08:36Z" xml:lang="en">
+    <iati-identifier>NL-KVK-41198677-00.0210</iati-identifier>
+    <reporting-org ref="NL-KVK-41198677" type="21">
+      <narrative>Hivos</narrative>
+    </reporting-org>
+    <title>
+      <narrative>Digital Defenders Partnership 2024-2027</narrative>
+    </title>
+    <description type="1">
+      <narrative>&#13;
+                            Across the world, human rights defenders &#13;
+challenge powerful interests and defend marginalised communities. As a &#13;
+result of their work, they are often in danger, and with the advent of &#13;
+information and communications technologies, these dangers have moved &#13;
+online. HRDs are subjected to invasive digital surveillance, office &#13;
+raids and theft/confiscation of their devices, online harassment and &#13;
+violence, among many other digital threats. These threats are intimately&#13;
+ related to threats to their physical and psychological integrity and &#13;
+often mobilised in conjunction with legal forms of harassment. DDPs work&#13;
+ revolves around providing a holistic response to digital threats and &#13;
+creating resilient and sustainable networks of support to human rights &#13;
+defenders. DDP has three areas of work:1) Incident Emergency Support &#13;
+which aims to help HRDs at imminent risk or in the immediate aftermath &#13;
+of digital threats and attacks. This includes Incident Emergency &#13;
+Funding, referrals to our networks, and the development of resources &#13;
+such as the Digital First Aid Kit.2) Sustainable Protection Support &#13;
+which aims to build HRDs medium-term capacities to manage digital risks.&#13;
+ This includes Sustainable Protection Funding and long-term &#13;
+Accompaniment from our teams of Digital Protection Facilitators in &#13;
+Africa, Asia, and Latin America.3) Community and Network Support which &#13;
+aims to strengthen the networks of support to HRDs in their regions, &#13;
+including through Community and Network Funding, and our engagement with&#13;
+ the CiviCERT mechanism and other linking and learning initiatives.     &#13;
+                       &#13;
+                            &#13;
+                                </narrative>
+    </description>
+    <description type="2">
+      <narrative>2023&#13;
+ marked the final year of DDP’s four-year strategy and a period of &#13;
+consolidation and growth. The programme achieved full regionalisation &#13;
+with strong teams in Asia, Sub-Saharan Africa, and Latin America, and &#13;
+expanded to Eastern Europe, Caucasus, and Central Asia (EECCA) as well &#13;
+as the Sahel and Francophone Africa. The Incident Emergency Fund (IEF) &#13;
+experienced unprecedented demand, receiving 635 applications—more than &#13;
+double 2022—with 101 approved grants. The Digital First Aid Kit (DFAK) &#13;
+was renewed with improved processes and five new language versions. Sustainable Protection Fund (SPF) support increased to 47 projects, &#13;
+while 14 accompaniment processes strengthened long-term protection &#13;
+capacities. DDP also supported 15 Community and Network grants, enhanced&#13;
+ collaboration through CiviCert and the Rapid Response Network, and &#13;
+convened six Feminist Helpline conversations to advance digital safety &#13;
+for women and gender-diverse defenders.Organisationally,&#13;
+ DDP completed an internal review that led to clearer management &#13;
+structures, the creation of a Grants Facilitator role to strengthen &#13;
+transparency and donor compliance, and the development of a new &#13;
+2024–2027 strategy through an inclusive, participatory process. </narrative>
+    </description>
+    <description type="3">
+      <narrative>Information to be added at a later date</narrative>
+    </description>
+    <participating-org role="1" ref="XM-DAC-7" type="10">
+      <narrative>Ministry of Foreign Affairs The Netherlands</narrative>
+    </participating-org>
+    <participating-org role="2" type="21" ref="NL-KVK-41198677">
+      <narrative>Hivos Foundation</narrative>
+    </participating-org>
+    <activity-status code="2" />
+    <activity-date type="2" iso-date="2024-01-01" />
+    <activity-date type="3" iso-date="2027-12-31" />
+    <recipient-region code="298" percentage="23.99">
+      <narrative>Africa, regional</narrative>
+    </recipient-region>
+    <recipient-region code="89" percentage="27.52">
+      <narrative>Europe, regional</narrative>
+    </recipient-region>
+    <recipient-region code="498" percentage="13.41">
+      <narrative>America, regional</narrative>
+    </recipient-region>
+    <recipient-region code="798" percentage="28.63">
+      <narrative>Asia, regional</narrative>
+    </recipient-region>
+    <recipient-region code="998" percentage="0.6">
+      <narrative>Developing countries, unspecified</narrative>
+    </recipient-region>
+    <recipient-region code="589" percentage="2.57">
+      <narrative>Middle East, regional</narrative>
+    </recipient-region>
+    <recipient-region code="489" percentage="1.09">
+      <narrative>South America, regional</narrative>
+    </recipient-region>
+    <recipient-region code="1032" percentage="0.82">
+      <narrative>Central America, regional</narrative>
+    </recipient-region>
+    <recipient-region code="619" percentage="0.78">
+      <narrative>Central Asia, regional</narrative>
+    </recipient-region>
+    <recipient-region code="189" percentage="0.44">
+      <narrative>North of Sahara, regional</narrative>
+    </recipient-region>
+    <recipient-region code="1031" percentage="0.16">
+      <narrative>Caribbean, regional</narrative>
+    </recipient-region>
+    <sector percentage="100" code="15160" vocabulary="1">
+      <narrative />
+    </sector>
+    <policy-marker significance="1" code="3" vocabulary="1" />
+    <collaboration-type code="1" />
+    <default-flow-type code="30" />
+    <default-finance-type code="110" />
+    <default-aid-type code="C01" />
+    <default-tied-status code="5" />
+    <budget>
+      <period-start iso-date="2023-01-01" />
+      <period-end iso-date="2023-12-31" />
+      <value currency="EUR" value-date="2023-01-01">839043.82</value>
+    </budget>
+    <budget>
+      <period-start iso-date="2024-01-01" />
+      <period-end iso-date="2024-12-31" />
+      <value currency="EUR" value-date="2023-01-01">1210805.21</value>
+    </budget>
+    <budget>
+      <period-start iso-date="2025-01-01" />
+      <period-end iso-date="2025-12-31" />
+      <value currency="EUR" value-date="2023-01-01">1380938.01</value>
+    </budget>
+    <transaction>
+      <transaction-type code="1" />
+      <transaction-date iso-date="2024-02-08" />
+      <value value-date="2024-02-08" currency="EUR">1180584</value>
+      <provider-org ref="XM-DAC-7" provider-activity-id="XM-DAC-7-PPR-4000006249" type="10">
+        <narrative>Ministry of Foreign Affairs The Netherlands</narrative>
+      </provider-org>
+    </transaction>
+    <transaction>
+      <transaction-type code="1" />
+      <transaction-date iso-date="2024-12-03" />
+      <value value-date="2024-12-03" currency="EUR">1008818</value>
+      <provider-org ref="XM-DAC-7" provider-activity-id="XM-DAC-7-PPR-4000006249" type="10">
+        <narrative>Ministry of Foreign Affairs The Netherlands</narrative>
+      </provider-org>
+    </transaction>
+    <transaction>
+      <transaction-type code="1" />
+      <transaction-date iso-date="2026-04-01" />
+      <value value-date="2026-04-01" currency="EUR">171766</value>
+      <provider-org ref="XM-DAC-7" provider-activity-id="XM-DAC-7-PPR-4000006249" type="10">
+        <narrative>Ministry of Foreign Affairs The Netherlands</narrative>
+      </provider-org>
+    </transaction>
+    <transaction>
+      <transaction-type code="1" />
+      <transaction-date iso-date="2023-10-26" />
+      <value value-date="2023-10-26" currency="EUR">230071.07</value>
+      <provider-org ref="XM-DAC-7" provider-activity-id="XM-DAC-7-PPR-4000006249" type="10">
+        <narrative>Ministry of Foreign Affairs The Netherlands</narrative>
+      </provider-org>
+    </transaction>
+    <transaction>
+      <transaction-type code="1" />
+      <transaction-date iso-date="2026-04-01" />
+      <value value-date="2026-04-01" currency="EUR">-171766</value>
+      <provider-org ref="XM-DAC-7" provider-activity-id="XM-DAC-7-PPR-4000006249" type="10">
+        <narrative>Ministry of Foreign Affairs The Netherlands</narrative>
+      </provider-org>
+    </transaction>
+    <transaction>
+      <transaction-type code="1" />
+      <transaction-date iso-date="2025-12-11" />
+      <value value-date="2025-12-11" currency="EUR">5040.11</value>
+      <provider-org ref="XM-DAC-7" provider-activity-id="XM-DAC-7-PPR-4000006249" type="10">
+        <narrative>Ministry of Foreign Affairs The Netherlands</narrative>
+      </provider-org>
+    </transaction>
+    <transaction>
+      <transaction-type code="11" />
+      <transaction-date iso-date="2023-01-01" />
+      <value value-date="2023-01-01" currency="EUR">2596279.18</value>
+      <provider-org ref="XM-DAC-7" provider-activity-id="XM-DAC-7-PPR-4000006249" type="10">
+        <narrative>Ministry of Foreign Affairs The Netherlands</narrative>
+      </provider-org>
+    </transaction>
+    <transaction>
+      <transaction-type code="4" />
+      <transaction-date iso-date="2024-03-30" />
+      <value value-date="2024-03-30" currency="EUR">138198.56</value>
+    </transaction>
+    <transaction>
+      <transaction-type code="4" />
+      <transaction-date iso-date="2024-06-30" />
+      <value value-date="2024-06-30" currency="EUR">191088.12</value>
+    </transaction>
+    <transaction>
+      <transaction-type code="4" />
+      <transaction-date iso-date="2024-09-30" />
+      <value value-date="2024-09-30" currency="EUR">307141.19</value>
+    </transaction>
+    <transaction>
+      <transaction-type code="4" />
+      <transaction-date iso-date="2024-12-31" />
+      <value value-date="2024-12-31" currency="EUR">249564.22</value>
+    </transaction>
+    <transaction>
+      <transaction-type code="4" />
+      <transaction-date iso-date="2025-03-30" />
+      <value value-date="2025-03-30" currency="EUR">300667.22</value>
+    </transaction>
+    <transaction>
+      <transaction-type code="4" />
+      <transaction-date iso-date="2025-06-30" />
+      <value value-date="2025-06-30" currency="EUR">222497.57</value>
+    </transaction>
+    <transaction>
+      <transaction-type code="4" />
+      <transaction-date iso-date="2025-09-30" />
+      <value value-date="2025-09-30" currency="EUR">301178.87</value>
+    </transaction>
+    <transaction>
+      <transaction-type code="4" />
+      <transaction-date iso-date="2025-12-31" />
+      <value value-date="2025-12-31" currency="EUR">229639</value>
+    </transaction>
+    <transaction>
+      <transaction-type code="4" />
+      <transaction-date iso-date="2026-03-30" />
+      <value value-date="2026-03-30" currency="EUR">-5342</value>
+    </transaction>
+    <transaction>
+      <transaction-type code="4" />
+      <transaction-date iso-date="2026-06-30" />
+      <value value-date="2026-06-30" currency="EUR">0</value>
+    </transaction>
+    <transaction>
+      <transaction-type code="4" />
+      <transaction-date iso-date="2026-09-30" />
+      <value value-date="2026-09-30" currency="EUR">0</value>
+    </transaction>
+    <transaction>
+      <transaction-type code="4" />
+      <transaction-date iso-date="2026-12-31" />
+      <value value-date="2026-12-31" currency="EUR">0</value>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2024-09-04" />
+      <value value-date="2024-09-04" currency="EUR">1986.1</value>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2024-11-28" />
+      <value value-date="2024-11-28" currency="EUR">1648.81</value>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2024-10-03" />
+      <value value-date="2024-10-03" currency="EUR">1900</value>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2024-09-04" />
+      <value value-date="2024-09-04" currency="EUR">398.5</value>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2025-03-13" />
+      <value value-date="2025-03-13" currency="EUR">857.72</value>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2024-08-19" />
+      <value value-date="2024-08-19" currency="EUR">1999.5</value>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2024-06-18" />
+      <value value-date="2024-06-18" currency="EUR">451.34</value>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2025-03-03" />
+      <value value-date="2025-03-03" currency="EUR">810</value>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2024-03-06" />
+      <value value-date="2024-03-06" currency="EUR">431</value>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2024-04-05" />
+      <value value-date="2024-04-05" currency="EUR">319.4</value>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2024-04-02" />
+      <value value-date="2024-04-02" currency="EUR">6120</value>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2024-11-26" />
+      <value value-date="2024-11-26" currency="EUR">680</value>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2024-06-06" />
+      <value value-date="2024-06-06" currency="EUR">3735</value>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2024-10-28" />
+      <value value-date="2024-10-28" currency="EUR">1112</value>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2024-05-30" />
+      <value value-date="2024-05-30" currency="EUR">3960</value>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2024-10-01" />
+      <value value-date="2024-10-01" currency="EUR">440</value>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2024-06-10" />
+      <value value-date="2024-06-10" currency="EUR">4264.2</value>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2025-04-08" />
+      <value value-date="2025-04-08" currency="EUR">473.8</value>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2024-06-13" />
+      <value value-date="2024-06-13" currency="EUR">1332</value>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2024-09-25" />
+      <value value-date="2024-09-25" currency="EUR">148</value>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2024-07-16" />
+      <value value-date="2024-07-16" currency="EUR">8294.4</value>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2024-11-13" />
+      <value value-date="2024-11-13" currency="EUR">921.6</value>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2024-07-16" />
+      <value value-date="2024-07-16" currency="EUR">4645.48</value>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2024-12-09" />
+      <value value-date="2024-12-09" currency="EUR">516.16</value>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2024-07-09" />
+      <value value-date="2024-07-09" currency="EUR">4459.4</value>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2024-12-09" />
+      <value value-date="2024-12-09" currency="EUR">495.49</value>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2024-07-10" />
+      <value value-date="2024-07-10" currency="EUR">4209</value>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2024-08-28" />
+      <value value-date="2024-08-28" currency="EUR">5695.2</value>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2025-02-03" />
+      <value value-date="2025-02-03" currency="EUR">483.99</value>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2024-09-05" />
+      <value value-date="2024-09-05" currency="EUR">13500</value>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2025-07-01" />
+      <value value-date="2025-07-01" currency="EUR">1500</value>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2024-09-05" />
+      <value value-date="2024-09-05" currency="EUR">7987.3</value>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2025-09-04" />
+      <value value-date="2025-09-04" currency="EUR">750</value>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2024-09-09" />
+      <value value-date="2024-09-09" currency="EUR">12859.2</value>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2025-10-02" />
+      <value value-date="2025-10-02" currency="EUR">1428.8</value>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2024-09-09" />
+      <value value-date="2024-09-09" currency="EUR">8298</value>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2025-06-16" />
+      <value value-date="2025-06-16" currency="EUR">922</value>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2024-09-10" />
+      <value value-date="2024-09-10" currency="EUR">13578.3</value>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2024-09-26" />
+      <value value-date="2024-09-26" currency="EUR">17996.71</value>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2024-10-02" />
+      <value value-date="2024-10-02" currency="EUR">6046.2</value>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2025-07-15" />
+      <value value-date="2025-07-15" currency="EUR">671.8</value>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2024-10-01" />
+      <value value-date="2024-10-01" currency="EUR">2597.4</value>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2025-01-13" />
+      <value value-date="2025-01-13" currency="EUR">288.6</value>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2024-10-08" />
+      <value value-date="2024-10-08" currency="EUR">680.4</value>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2025-02-10" />
+      <value value-date="2025-02-10" currency="EUR">75.6</value>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2024-10-02" />
+      <value value-date="2024-10-02" currency="EUR">5040</value>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2025-01-07" />
+      <value value-date="2025-01-07" currency="EUR">560</value>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2024-10-03" />
+      <value value-date="2024-10-03" currency="EUR">4731.3</value>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2025-10-02" />
+      <value value-date="2025-10-02" currency="EUR">525.7</value>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2024-10-28" />
+      <value value-date="2024-10-28" currency="EUR">12382.92</value>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2024-11-12" />
+      <value value-date="2024-11-12" currency="EUR">1980</value>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2024-11-11" />
+      <value value-date="2024-11-11" currency="EUR">900</value>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2025-09-11" />
+      <value value-date="2025-09-11" currency="EUR">100</value>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2024-11-12" />
+      <value value-date="2024-11-12" currency="EUR">2332.35</value>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2025-05-22" />
+      <value value-date="2025-05-22" currency="EUR">259.15</value>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2024-12-03" />
+      <value value-date="2024-12-03" currency="EUR">1481.4</value>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2024-12-09" />
+      <value value-date="2024-12-09" currency="EUR">4334.58</value>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2025-09-15" />
+      <value value-date="2025-09-15" currency="EUR">481.62</value>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2025-02-13" />
+      <value value-date="2025-02-13" currency="EUR">3279.34</value>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2025-07-07" />
+      <value value-date="2025-07-07" currency="EUR">364.37</value>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2025-03-13" />
+      <value value-date="2025-03-13" currency="EUR">6582.73</value>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2025-09-15" />
+      <value value-date="2025-09-15" currency="EUR">731.41</value>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2025-10-01" />
+      <value value-date="2025-10-01" currency="EUR">6237.52</value>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2025-08-04" />
+      <value value-date="2025-08-04" currency="EUR">8937.22</value>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2025-08-07" />
+      <value value-date="2025-08-07" currency="EUR">9549</value>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2025-08-07" />
+      <value value-date="2025-08-07" currency="EUR">8200.84</value>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2025-08-04" />
+      <value value-date="2025-08-04" currency="EUR">12960</value>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2025-08-04" />
+      <value value-date="2025-08-04" currency="EUR">9855.9</value>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2025-08-20" />
+      <value value-date="2025-08-20" currency="EUR">11975.5</value>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2025-08-13" />
+      <value value-date="2025-08-13" currency="EUR">8771.79</value>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2025-08-04" />
+      <value value-date="2025-08-04" currency="EUR">11941.2</value>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2025-08-04" />
+      <value value-date="2025-08-04" currency="EUR">7590.83</value>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2025-08-04" />
+      <value value-date="2025-08-04" currency="EUR">8100.9</value>
+    </transaction>
+    <result type="2" aggregation-status="true">
+      <title>
+        <narrative>CSOs improve their capacity to lobby and advocate</narrative>
+      </title>
+      <indicator measure="1" aggregation-status="true">
+        <title>
+          <narrative># of CSOs with increased L&amp;A capacities</narrative>
+        </title>
+        <reference vocabulary="99" code="SCS053" indicator-uri="https://helpdesk-opendata-minbuza.nl/indicator-codelist " />
+        <baseline year="2018" value="45">
+          <comment>
+            <narrative>HRDs have limited capacity to deal with online threats but have the structures, knowledge and capacities that allow them to successfully engage in. These activities have been part of regular DDP activities for multiple donors. In 2022, DDP has funded: 15 acccompaniments, 20 SPF and 10 RPFs. </narrative>
+          </comment>
+        </baseline>
+        <period>
+          <period-start iso-date="2023-01-01" />
+          <period-end iso-date="2025-12-31" />
+          <target value="55">
+            <comment>
+              <narrative>Target for the whole project period (2023-2025) is 35 accompanied organisations and 20 SPF/ RPF Grants (total 55)</narrative>
+            </comment>
+          </target>
+          <actual value="53">
+            <comment>
+              <narrative>29 accompaniments conducted + 24 SPFs granted.</narrative>
+            </comment>
+          </actual>
+        </period>
+      </indicator>
+    </result>
+    <result type="1" aggregation-status="true">
+      <title>
+        <narrative>HRDs &amp; CSOs included in SPs programmes</narrative>
+      </title>
+      <indicator measure="1" aggregation-status="true">
+        <title>
+          <narrative># of HRDs and CSOs included in SPs programmes</narrative>
+        </title>
+        <reference vocabulary="99" code="SCS063" indicator-uri="https://helpdesk-opendata-minbuza.nl/indicator-codelist " />
+        <baseline year="2018" value="0">
+          <comment>
+            <narrative>Global event participation and DDP trainees.</narrative>
+          </comment>
+        </baseline>
+        <period>
+          <period-start iso-date="2023-01-01" />
+          <period-end iso-date="2025-12-31" />
+          <target value="100">
+            <comment>
+              <narrative>Target for the whole project period (2023-2025) is 10 Field Building Participants (Africa)+
+90 participants to global learning events.</narrative>
+            </comment>
+          </target>
+          <actual value="84">
+            <comment>
+              <narrative>84 participants
+
+There has been 7 HRDs trained to become DPFs + 42 participants in the first Global Learning event in Senegal +  35 in the 2nd Global Event in Zambia.</narrative>
+            </comment>
+          </actual>
+        </period>
+      </indicator>
+    </result>
+    <result type="1" aggregation-status="true">
+      <title>
+        <narrative>Human rights defenders receiving emergency assistance</narrative>
+      </title>
+      <indicator measure="1" aggregation-status="true">
+        <title>
+          <narrative># of human rights defenders receiving emergency assistance</narrative>
+        </title>
+        <baseline year="2018" value="48">
+          <comment>
+            <narrative>Emergency funding is part of DDP core activities. This baseline number includes all IEF given to grantees and funded by multiple donors in 2022.</narrative>
+          </comment>
+        </baseline>
+        <period>
+          <period-start iso-date="2023-01-01" />
+          <period-end iso-date="2025-12-31" />
+          <target value="20">
+            <comment>
+              <narrative>TargetIRF  for the whole project period (2023-2025) is 20 grants</narrative>
+            </comment>
+          </target>
+          <actual value="26">
+            <comment>
+              <narrative>26 IRF grants
+
+Grants were distributed in Africa. All grantees were able to continue their work after the grant</narrative>
+            </comment>
+          </actual>
+        </period>
+      </indicator>
+    </result>
+    <result type="1" aggregation-status="true">
+      <title>
+        <narrative>Visits to online tools maintained by DDP. </narrative>
+      </title>
+      <indicator measure="1" aggregation-status="true">
+        <title>
+          <narrative># of visits to online tools maintained by DDP. </narrative>
+        </title>
+        <baseline year="2018" value="665">
+          <comment>
+            <narrative>In 2022, the DFAK averaged 665 monthly unique visitors and 1,448 monthly unique pageviews.</narrative>
+          </comment>
+        </baseline>
+        <period>
+          <period-start iso-date="2023-01-01" />
+          <period-end iso-date="2025-12-31" />
+          <target value="15000">
+            <comment>
+              <narrative>15000 is the target for the whole project period (2023-2025)</narrative>
+            </comment>
+          </target>
+          <actual value="35980">
+            <comment>
+              <narrative>35980 unique visits
+The number is significantly higher than anticipated.</narrative>
+            </comment>
+          </actual>
+        </period>
+      </indicator>
+    </result>
+    <result type="2" aggregation-status="true">
+      <title>
+        <narrative>external collaborations between focal points, partners, or MFA resulting from meetings and networking events.</narrative>
+      </title>
+      <indicator measure="1" aggregation-status="true">
+        <title>
+          <narrative># of external collaborations between focal points, partners, or MFA resulting from meetings and networking events.</narrative>
+        </title>
+        <baseline year="2018" value="0">
+          <comment>
+            <narrative>This is a new activity aimed at increasing cooperation in the region.</narrative>
+          </comment>
+        </baseline>
+        <period>
+          <period-start iso-date="2023-01-01" />
+          <period-end iso-date="2025-12-31" />
+          <target value="15">
+            <comment>
+              <narrative>15 is the target for the whole project period (2023-2025)</narrative>
+            </comment>
+          </target>
+          <actual value="14">
+            <comment>
+              <narrative>14 collaborations with MFA and regional partners.
+
+Meeetings with multiple  MFA embassies in Kenya, Sierra Leone and alongside regional annual conferences like DRIF and FIFAfrique and networking meetings with regiona organisatiions.</narrative>
+            </comment>
+          </actual>
+        </period>
+      </indicator>
+    </result>
+  </iati-activity>
+  

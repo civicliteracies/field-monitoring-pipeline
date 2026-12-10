@@ -1,0 +1,456 @@
+<iati-activity last-updated-datetime="2026-08-28T17:28:29Z" xml:lang="en">
+        <iati-identifier>XM-DAC-301-2-109472-004</iati-identifier>
+        <reporting-org type="15" ref="XM-DAC-301-2">
+            <narrative xml:lang="en">International Development Research Centre</narrative>
+            <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            <narrative xml:lang="es">Centro Internacional de Investigaciones para el Desarrollo</narrative>
+        </reporting-org>
+        <title>
+            <narrative xml:lang="en">Harmonized indicators for measuring progress toward more sustainable, healthier food systems</narrative>
+            <narrative xml:lang="fr">Indicateurs harmonisés pour mesurer les progrès dans la mise en place de systèmes alimentaires plus durables et plus sains</narrative>
+        </title>
+        <description type="1">
+            <narrative xml:lang="en">Food systems lie at the intersection of nutrition, population health, environmental sustainability, and climate change. By improving the measurement tools available to researchers, policymakers, and civil society organizations, actions can be taken to transform food systems. 
+The International Network for Food and Obesity/Non-communicable Diseases Research, Monitoring and Action Support (INFORMAS) develops and deploys research modules that allow researchers and civil society to measure and benchmark the strengths and weaknesses of their national and local food environments. This research makes it possible to track the common underlying drivers of obesity, undernutrition, and climate change. 
+
+The research team will identify the public policy and private business actions that must be prioritized for food systems to become more sustainable and enable healthier diets. These will be tested in Benin, Burkina Faso, Côte d’Ivoire, Kenya, Tanzania, Togo, and Uganda, at both the national and the municipal levels. The project will also develop modelling tools to improve understanding of the cost and affordability of healthy sustainable diets through the diet-cost tool in Argentina, Brazil, and Mexico. Finally, it will strengthen the mechanisms that support the integration of sustainability indicators into the existing INFORMAS framework.
+
+
+
+</narrative>
+            <narrative xml:lang="fr">Les systèmes alimentaires se situent à l’intersection de la nutrition, de la santé de la population, de la durabilité environnementale et des changements climatiques. En améliorant les outils de mesure mis à la disposition des chercheurs, des décideurs politiques et des organisations de la société civile, des initiatives pourront être prises pour transformer les systèmes alimentaires. Le Réseau international pour le soutien à l’action, la recherche et la surveillance de l’alimentation et de la lutte contre l’obésité/maladies non transmissibles (INFORMAS) développe et met en œuvre des modules de recherche permettant aux chercheurs et à la société civile de mesurer et d’évaluer les forces et les faiblesses de leur environnement alimentaire au niveau national et local. Cette recherche permet de suivre les facteurs sous-jacents communs de l’obésité, de la sous-alimentation et des changements climatiques.
+ 
+L’équipe de recherche déterminera les actions à prioriser par les politiques publiques et les entreprises privées pour que les systèmes alimentaires deviennent plus durables et offrent des régimes alimentaires plus sains. Elles seront testées au Bénin, au Burkina Faso, en Côte d’Ivoire, au Kenya, en Tanzanie, au Togo et en Ouganda, tant au niveau national que municipal. Le projet mènera par ailleurs au développement d’outils de modélisation permettant de mieux comprendre le coût et l’accessibilité des régimes alimentaires sains et durables grâce à l’outil de calcul du coût des régimes alimentaires déployé en Argentine, au Brésil et au Mexique. Enfin, il renforcera les mécanismes qui soutiennent l’intégration des indicateurs de durabilité dans le cadre INFORMAS existant.
+
+</narrative>
+        </description>
+        <participating-org role="2" type="24">
+            <narrative xml:lang="es">Fundación Interamericana del Corazón-Argentina</narrative>
+        </participating-org>
+        <participating-org role="4" type="24">
+            <narrative xml:lang="es">Fundación Interamericana del Corazón-Argentina</narrative>
+        </participating-org>
+        <participating-org role="1" type="10" ref="XM-DAC-301-2">
+            <narrative xml:lang="en">Canada. Parliament</narrative>
+            <narrative xml:lang="fr">Canada. Parlement</narrative>
+            <narrative xml:lang="es">Canadá. Parlamento</narrative>
+        </participating-org>
+        <participating-org role="3" type="15" ref="XM-DAC-301-2">
+            <narrative xml:lang="en">International Development Research Centre</narrative>
+            <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+        </participating-org>
+        <activity-status code="4" />
+        <activity-date iso-date="2021-01-01" type="2" />
+        <activity-date iso-date="2025-01-01" type="3" />
+        <activity-date iso-date="2025-12-04" type="4" />
+        <contact-info type="1">
+            <organisation>
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </organisation>
+            <telephone>(+1) 613-236-6163</telephone>
+            <email>info@idrc.ca</email>
+            <website>http://www.idrc.ca</website>
+            <mailing-address>
+                <narrative xml:lang="en">PO Box 8500, Ottawa ON Canada, K1G 3H9</narrative>
+                <narrative xml:lang="fr">CP 8500, Ottawa ON Canada, K1G 3H9</narrative>
+            </mailing-address>
+        </contact-info>
+        <activity-scope code="2" />
+        <recipient-region code="489" percentage="100" vocabulary="1" />
+        <sector vocabulary="1" code="43071" percentage="100" />
+        <policy-marker vocabulary="1" code="1" significance="0" />
+        <policy-marker vocabulary="1" code="2" significance="0" />
+        <policy-marker vocabulary="1" code="3" significance="0" />
+        <policy-marker vocabulary="1" code="4" significance="0" />
+        <policy-marker vocabulary="1" code="5" significance="0" />
+        <policy-marker vocabulary="1" code="6" significance="0" />
+        <policy-marker vocabulary="1" code="7" significance="1" />
+        <policy-marker vocabulary="1" code="8" significance="0" />
+        <policy-marker vocabulary="1" code="9" significance="0" />
+        <collaboration-type code="1" />
+        <default-flow-type code="10" />
+        <default-finance-type code="110" />
+        <default-aid-type code="C01" />
+        <default-tied-status code="5" />
+        <budget status="2" type="2">
+            <period-start iso-date="2025-04-01" />
+            <period-end iso-date="2026-03-31" />
+            <value currency="CAD" value-date="2026-03-31">0.00</value>
+        </budget>
+        <budget status="2" type="1">
+            <period-start iso-date="2020-04-01" />
+            <period-end iso-date="2021-03-31" />
+            <value currency="CAD" value-date="2021-03-31">136600.00</value>
+        </budget>
+        <budget status="2" type="2">
+            <period-start iso-date="2021-04-01" />
+            <period-end iso-date="2022-03-31" />
+            <value currency="CAD" value-date="2022-03-31">0.00</value>
+        </budget>
+        <budget status="2" type="2">
+            <period-start iso-date="2022-04-01" />
+            <period-end iso-date="2023-03-31" />
+            <value currency="CAD" value-date="2023-03-31">0.00</value>
+        </budget>
+        <budget status="2" type="2">
+            <period-start iso-date="2023-04-01" />
+            <period-end iso-date="2024-03-31" />
+            <value currency="CAD" value-date="2024-03-31">0.00</value>
+        </budget>
+        <budget status="2" type="2">
+            <period-start iso-date="2024-04-01" />
+            <period-end iso-date="2025-03-31" />
+            <value currency="CAD" value-date="2025-03-31">0.00</value>
+        </budget>
+        <planned-disbursement type="1">
+            <period-start iso-date="2020-04-01" />
+            <period-end iso-date="2021-03-31" />
+            <value currency="CAD" value-date="2020-04-01">21700.00</value>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="24">
+                <narrative xml:lang="es">Fundación Interamericana del Corazón-Argentina</narrative>
+            </receiver-org>
+        </planned-disbursement>
+        <planned-disbursement type="1">
+            <period-start iso-date="2022-04-01" />
+            <period-end iso-date="2023-03-31" />
+            <value currency="CAD" value-date="2022-04-01">38691.00</value>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="24">
+                <narrative xml:lang="es">Fundación Interamericana del Corazón-Argentina</narrative>
+            </receiver-org>
+        </planned-disbursement>
+        <planned-disbursement type="1">
+            <period-start iso-date="2021-04-01" />
+            <period-end iso-date="2022-03-31" />
+            <value currency="CAD" value-date="2021-04-01">42575.00</value>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="24">
+                <narrative xml:lang="es">Fundación Interamericana del Corazón-Argentina</narrative>
+            </receiver-org>
+        </planned-disbursement>
+        <planned-disbursement type="1">
+            <period-start iso-date="2023-04-01" />
+            <period-end iso-date="2024-03-31" />
+            <value currency="CAD" value-date="2023-04-01">15779.00</value>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="24">
+                <narrative xml:lang="es">Fundación Interamericana del Corazón-Argentina</narrative>
+            </receiver-org>
+        </planned-disbursement>
+        <planned-disbursement type="1">
+            <period-start iso-date="2025-04-01" />
+            <period-end iso-date="2026-03-31" />
+            <value currency="CAD" value-date="2025-04-01">4568.00</value>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="24">
+                <narrative xml:lang="es">Fundación Interamericana del Corazón-Argentina</narrative>
+            </receiver-org>
+        </planned-disbursement>
+        <transaction>
+            <transaction-type code="3" />
+            <transaction-date iso-date="2021-03-31" />
+            <value currency="CAD" value-date="2021-03-31">21700.00</value>
+            <description>
+                <narrative xml:lang="en">Disbursement</narrative>
+                <narrative xml:lang="fr">Décaissement</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="24">
+                <narrative xml:lang="es">Fundación Interamericana del Corazón-Argentina</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="3" />
+            <transaction-date iso-date="2023-03-31" />
+            <value currency="CAD" value-date="2023-03-31">15766.00</value>
+            <description>
+                <narrative xml:lang="en">Disbursement</narrative>
+                <narrative xml:lang="fr">Décaissement</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="24">
+                <narrative xml:lang="es">Fundación Interamericana del Corazón-Argentina</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="3" />
+            <transaction-date iso-date="2022-09-30" />
+            <value currency="CAD" value-date="2022-09-30">22925.00</value>
+            <description>
+                <narrative xml:lang="en">Disbursement</narrative>
+                <narrative xml:lang="fr">Décaissement</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="24">
+                <narrative xml:lang="es">Fundación Interamericana del Corazón-Argentina</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="3" />
+            <transaction-date iso-date="2021-09-30" />
+            <value currency="CAD" value-date="2021-09-30">11386.00</value>
+            <description>
+                <narrative xml:lang="en">Disbursement</narrative>
+                <narrative xml:lang="fr">Décaissement</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="24">
+                <narrative xml:lang="es">Fundación Interamericana del Corazón-Argentina</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="3" />
+            <transaction-date iso-date="2022-06-30" />
+            <value currency="CAD" value-date="2022-06-30">31189.00</value>
+            <description>
+                <narrative xml:lang="en">Disbursement</narrative>
+                <narrative xml:lang="fr">Décaissement</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="24">
+                <narrative xml:lang="es">Fundación Interamericana del Corazón-Argentina</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="3" />
+            <transaction-date iso-date="2023-09-30" />
+            <value currency="CAD" value-date="2023-09-30">15779.00</value>
+            <description>
+                <narrative xml:lang="en">Disbursement</narrative>
+                <narrative xml:lang="fr">Décaissement</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="24">
+                <narrative xml:lang="es">Fundación Interamericana del Corazón-Argentina</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="3" />
+            <transaction-date iso-date="2025-06-30" />
+            <value currency="CAD" value-date="2025-06-30">4568.00</value>
+            <description>
+                <narrative xml:lang="en">Disbursement</narrative>
+                <narrative xml:lang="fr">Décaissement</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="24">
+                <narrative xml:lang="es">Fundación Interamericana del Corazón-Argentina</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="2" />
+            <transaction-date iso-date="2025-03-31" />
+            <value currency="CAD" value-date="2025-03-31">13287.00</value>
+            <description>
+                <narrative xml:lang="en">Outgoing Commitment</narrative>
+                <narrative xml:lang="fr">Engagement sortant</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="24">
+                <narrative xml:lang="es">Fundación Interamericana del Corazón-Argentina</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="2" />
+            <transaction-date iso-date="2021-03-31" />
+            <value currency="CAD" value-date="2021-03-31">21700.00</value>
+            <description>
+                <narrative xml:lang="en">Outgoing Commitment</narrative>
+                <narrative xml:lang="fr">Engagement sortant</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="24">
+                <narrative xml:lang="es">Fundación Interamericana del Corazón-Argentina</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="2" />
+            <transaction-date iso-date="2023-03-31" />
+            <value currency="CAD" value-date="2023-03-31">15766.00</value>
+            <description>
+                <narrative xml:lang="en">Outgoing Commitment</narrative>
+                <narrative xml:lang="fr">Engagement sortant</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="24">
+                <narrative xml:lang="es">Fundación Interamericana del Corazón-Argentina</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="2" />
+            <transaction-date iso-date="2022-09-30" />
+            <value currency="CAD" value-date="2022-09-30">22925.00</value>
+            <description>
+                <narrative xml:lang="en">Outgoing Commitment</narrative>
+                <narrative xml:lang="fr">Engagement sortant</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="24">
+                <narrative xml:lang="es">Fundación Interamericana del Corazón-Argentina</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="2" />
+            <transaction-date iso-date="2021-09-30" />
+            <value currency="CAD" value-date="2021-09-30">11386.00</value>
+            <description>
+                <narrative xml:lang="en">Outgoing Commitment</narrative>
+                <narrative xml:lang="fr">Engagement sortant</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="24">
+                <narrative xml:lang="es">Fundación Interamericana del Corazón-Argentina</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="2" />
+            <transaction-date iso-date="2022-06-30" />
+            <value currency="CAD" value-date="2022-06-30">31189.00</value>
+            <description>
+                <narrative xml:lang="en">Outgoing Commitment</narrative>
+                <narrative xml:lang="fr">Engagement sortant</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="24">
+                <narrative xml:lang="es">Fundación Interamericana del Corazón-Argentina</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="2" />
+            <transaction-date iso-date="2023-09-30" />
+            <value currency="CAD" value-date="2023-09-30">15779.00</value>
+            <description>
+                <narrative xml:lang="en">Outgoing Commitment</narrative>
+                <narrative xml:lang="fr">Engagement sortant</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="24">
+                <narrative xml:lang="es">Fundación Interamericana del Corazón-Argentina</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="2" />
+            <transaction-date iso-date="2025-06-30" />
+            <value currency="CAD" value-date="2025-06-30">4568.00</value>
+            <description>
+                <narrative xml:lang="en">Outgoing Commitment</narrative>
+                <narrative xml:lang="fr">Engagement sortant</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="24">
+                <narrative xml:lang="es">Fundación Interamericana del Corazón-Argentina</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="11" />
+            <transaction-date iso-date="2021-03-31" />
+            <value currency="CAD" value-date="2021-03-31">136600.00</value>
+            <description>
+                <narrative xml:lang="en">Incoming Commitment</narrative>
+                <narrative xml:lang="fr">Engagement entrant</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">Canada. Parliament</narrative>
+                <narrative xml:lang="fr">Canada. Parlement</narrative>
+                <narrative xml:lang="es">Canadá. Parlamento</narrative>
+            </provider-org>
+            <receiver-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <related-activity ref="XM-DAC-301-2-109472-001" type="3" />
+        <related-activity ref="XM-DAC-301-2-109472-003" type="3" />
+        <related-activity ref="XM-DAC-301-2-109472-002" type="3" />
+        <related-activity ref="XM-DAC-301-2-109472-005" type="3" />
+        <conditions attached="1">
+            <condition type="2">
+                <narrative xml:lang="en">Grant is conditional on completion of specified terms of reference, receipt of specified deliverables</narrative>
+                <narrative xml:lang="fr">La bourse est octroyée à condition de respecter le mandat établi et de livrer les résultats attendus</narrative>
+            </condition>
+            <condition type="3">
+                <narrative xml:lang="en">Grant is conditional on periodic submission of a detailed accounting of expenditure of funds received from IDRC accompanied by estimation of budget for the next reporting period</narrative>
+                <narrative xml:lang="fr">La bourse est octroyée à condition de périodiquement présenter une justification détaillée de l'utilisation des fonds versés par le CRDI ainsi qu'une estimation budgétaire de la période de rapport suivante</narrative>
+            </condition>
+        </conditions>
+    </iati-activity>
+
+    

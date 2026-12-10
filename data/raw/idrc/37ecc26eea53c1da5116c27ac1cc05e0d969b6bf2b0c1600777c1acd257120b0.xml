@@ -1,0 +1,391 @@
+<iati-activity last-updated-datetime="2026-09-01T15:01:40Z" xml:lang="en">
+        <iati-identifier>XM-DAC-301-2-109718-001</iati-identifier>
+        <reporting-org type="15" ref="XM-DAC-301-2">
+            <narrative xml:lang="en">International Development Research Centre</narrative>
+            <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            <narrative xml:lang="es">Centro Internacional de Investigaciones para el Desarrollo</narrative>
+        </reporting-org>
+        <title>
+            <narrative xml:lang="en">Supporting research and innovation in Latin America and the Caribbean through enhanced regional collaboration</narrative>
+            <narrative xml:lang="fr">Soutenir la recherche et l'innovation en Amérique latine et dans les Caraïbes par une collaboration régionale renforcée</narrative>
+        </title>
+        <description type="1">
+            <narrative xml:lang="en">There is an increasing need to enable research to tackle some of the key development priorities faced by countries in the Global South. Better regional integration through increased collaboration between more- and less-developed national science systems is key to strengthening science and innovation capacity in Latin America. It can also help combine and leverage resources and share best practices for mission-oriented research across innovation agencies and science-granting councils (SGCs). There are also opportunities for reduced fragmentation in the region that would help researchers in Latin America to use, develop, and adapt emerging technologies and cutting-edge research in fields such as artificial intelligence (AI). 
+
+This project will administer a pilot call on AI and geospatial data in Latin America, which will support leading research teams to use AI and geospatial data for development outcomes (health, inequality, environment, etc.), engage other granting agencies from around the region, and synthesize lessons from the collaboration. It will also focus on knowledge mobilization and support the development of a regional community of practice in the field. IDRC funding will enable the participation of more countries in the region.
+
+The project will also support regional research collaboration by convening key SGCs and innovation agencies across Latin America to discuss opportunities for collaboration, namely through joint calls. Further, it will work with governments, universities, and think tanks to study the science, technology, and innovation landscape of Latin America and make recommendations on how to strengthen regional collaboration and develop a concrete roadmap for more sustainable, inclusive, and effective science systems in Latin America.
+
+
+</narrative>
+            <narrative xml:lang="fr">Il est de plus en plus nécessaire de permettre à la recherche de s'attaquer à certaines des principales priorités de développement auxquelles sont confrontés les pays du Sud. Une meilleure intégration régionale à l'aide d'une collaboration accrue entre les systèmes scientifiques nationaux les plus et les moins développés est essentielle pour renforcer la capacité scientifique et d'innovation en Amérique latine. Cela peut également contribuer à combiner et à exploiter les ressources et à mettre en commun les meilleures pratiques en matière de recherche axée sur la mission entre les organismes d'innovation et les conseils subventionnaires de la recherche scientifique (CSR). Il existe également des possibilités de réduction de la fragmentation dans la région qui aideraient les chercheurs en Amérique latine à utiliser, à développer et à adapter les technologies émergentes et la recherche de pointe dans des domaines tels que l'intelligence artificielle (IA). 
+
+Ce projet administrera un appel pilote sur l'IA et les données géospatiales en Amérique latine, qui soutiendra les équipes de recherche de pointe dans l'utilisation de l'IA et des données géospatiales pour des résultats en matière de développement (santé, inégalité, environnement, etc.), engagera d'autres organismes subventionnaires de la région et synthétisera les leçons tirées de la collaboration. Il se concentrera également sur la mobilisation des connaissances et soutiendra le développement d'une communauté de pratique régionale dans ce domaine. Le financement du CRDI permettra la participation d'un plus grand nombre de pays dans la région.
+
+Le projet soutiendra également la collaboration régionale en matière de recherche en réunissant les principaux CSR et organismes d'innovation d'Amérique latine pour discuter des possibilités de collaboration, notamment grâce à des appels conjoints. En outre, le projet comprendra une collaboration avec les gouvernements, les universités et les think tanks pour étudier le paysage des sciences, des technologies et de l'innovation en Amérique latine et faire des recommandations sur la manière de renforcer la collaboration régionale et d'élaborer une feuille de route concrète pour des systèmes scientifiques plus durables, inclusifs et efficaces en Amérique latine.
+</narrative>
+        </description>
+        <participating-org role="2" type="15">
+            <narrative xml:lang="es">Agencia Nacional de Investigación e Innovación</narrative>
+        </participating-org>
+        <participating-org role="3" type="15" ref="XM-DAC-301-2">
+            <narrative xml:lang="en">International Development Research Centre</narrative>
+            <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+        </participating-org>
+        <participating-org role="4" type="15">
+            <narrative xml:lang="es">Agencia Nacional de Investigación e Innovación</narrative>
+        </participating-org>
+        <participating-org role="1" type="10" ref="XM-DAC-301-2">
+            <narrative xml:lang="en">Canada. Parliament</narrative>
+            <narrative xml:lang="fr">Canada. Parlement</narrative>
+            <narrative xml:lang="es">Canadá. Parlamento</narrative>
+        </participating-org>
+        <activity-status code="4" />
+        <activity-date iso-date="2021-06-02" type="2" />
+        <activity-date iso-date="2026-01-02" type="3" />
+        <activity-date iso-date="2026-06-12" type="4" />
+        <contact-info type="1">
+            <organisation>
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </organisation>
+            <telephone>(+1) 613-236-6163</telephone>
+            <email>info@idrc.ca</email>
+            <website>http://www.idrc.ca</website>
+            <mailing-address>
+                <narrative xml:lang="en">PO Box 8500, Ottawa ON Canada, K1G 3H9</narrative>
+                <narrative xml:lang="fr">CP 8500, Ottawa ON Canada, K1G 3H9</narrative>
+            </mailing-address>
+        </contact-info>
+        <activity-scope code="2" />
+        <recipient-region code="489" percentage="60" vocabulary="1" />
+        <recipient-region code="389" percentage="40" vocabulary="1" />
+        <sector vocabulary="1" code="43082" percentage="100" />
+        <policy-marker vocabulary="1" code="1" significance="1" />
+        <policy-marker vocabulary="1" code="2" significance="0" />
+        <policy-marker vocabulary="1" code="3" significance="0" />
+        <policy-marker vocabulary="1" code="4" significance="0" />
+        <policy-marker vocabulary="1" code="5" significance="0" />
+        <policy-marker vocabulary="1" code="6" significance="0" />
+        <policy-marker vocabulary="1" code="7" significance="0" />
+        <policy-marker vocabulary="1" code="8" significance="0" />
+        <policy-marker vocabulary="1" code="9" significance="0" />
+        <collaboration-type code="1" />
+        <default-flow-type code="10" />
+        <default-finance-type code="110" />
+        <default-aid-type code="C01" />
+        <default-tied-status code="5" />
+        <budget status="2" type="1">
+            <period-start iso-date="2021-04-01" />
+            <period-end iso-date="2022-03-31" />
+            <value currency="CAD" value-date="2022-03-31">513600.00</value>
+        </budget>
+        <budget status="2" type="2">
+            <period-start iso-date="2025-04-01" />
+            <period-end iso-date="2026-03-31" />
+            <value currency="CAD" value-date="2026-03-31">0.00</value>
+        </budget>
+        <budget status="2" type="2">
+            <period-start iso-date="2023-04-01" />
+            <period-end iso-date="2024-03-31" />
+            <value currency="CAD" value-date="2024-03-31">0.00</value>
+        </budget>
+        <budget status="2" type="2">
+            <period-start iso-date="2026-04-01" />
+            <period-end iso-date="2027-03-31" />
+            <value currency="CAD" value-date="2027-03-31">0.00</value>
+        </budget>
+        <budget status="2" type="2">
+            <period-start iso-date="2024-04-01" />
+            <period-end iso-date="2025-03-31" />
+            <value currency="CAD" value-date="2025-03-31">0.00</value>
+        </budget>
+        <budget status="2" type="2">
+            <period-start iso-date="2022-04-01" />
+            <period-end iso-date="2023-03-31" />
+            <value currency="CAD" value-date="2023-03-31">0.00</value>
+        </budget>
+        <planned-disbursement type="1">
+            <period-start iso-date="2022-04-01" />
+            <period-end iso-date="2023-03-31" />
+            <value currency="CAD" value-date="2022-04-01">179000.00</value>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="15">
+                <narrative xml:lang="es">Agencia Nacional de Investigación e Innovación</narrative>
+            </receiver-org>
+        </planned-disbursement>
+        <planned-disbursement type="1">
+            <period-start iso-date="2026-04-01" />
+            <period-end iso-date="2027-03-31" />
+            <value currency="CAD" value-date="2026-04-01">25680.00</value>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="15">
+                <narrative xml:lang="es">Agencia Nacional de Investigación e Innovación</narrative>
+            </receiver-org>
+        </planned-disbursement>
+        <planned-disbursement type="1">
+            <period-start iso-date="2021-04-01" />
+            <period-end iso-date="2022-03-31" />
+            <value currency="CAD" value-date="2021-04-01">218900.00</value>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="15">
+                <narrative xml:lang="es">Agencia Nacional de Investigación e Innovación</narrative>
+            </receiver-org>
+        </planned-disbursement>
+        <planned-disbursement type="1">
+            <period-start iso-date="2023-04-01" />
+            <period-end iso-date="2024-03-31" />
+            <value currency="CAD" value-date="2023-04-01">90020.00</value>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="15">
+                <narrative xml:lang="es">Agencia Nacional de Investigación e Innovación</narrative>
+            </receiver-org>
+        </planned-disbursement>
+        <transaction>
+            <transaction-type code="3" />
+            <transaction-date iso-date="2022-09-30" />
+            <value currency="CAD" value-date="2022-09-30">89500.00</value>
+            <description>
+                <narrative xml:lang="en">Disbursement</narrative>
+                <narrative xml:lang="fr">Décaissement</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="15">
+                <narrative xml:lang="es">Agencia Nacional de Investigación e Innovación</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="3" />
+            <transaction-date iso-date="2026-06-30" />
+            <value currency="CAD" value-date="2026-06-30">25680.00</value>
+            <description>
+                <narrative xml:lang="en">Disbursement</narrative>
+                <narrative xml:lang="fr">Décaissement</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="15">
+                <narrative xml:lang="es">Agencia Nacional de Investigación e Innovación</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="3" />
+            <transaction-date iso-date="2021-12-31" />
+            <value currency="CAD" value-date="2021-12-31">126600.00</value>
+            <description>
+                <narrative xml:lang="en">Disbursement</narrative>
+                <narrative xml:lang="fr">Décaissement</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="15">
+                <narrative xml:lang="es">Agencia Nacional de Investigación e Innovación</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="3" />
+            <transaction-date iso-date="2023-06-30" />
+            <value currency="CAD" value-date="2023-06-30">90020.00</value>
+            <description>
+                <narrative xml:lang="en">Disbursement</narrative>
+                <narrative xml:lang="fr">Décaissement</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="15">
+                <narrative xml:lang="es">Agencia Nacional de Investigación e Innovación</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="3" />
+            <transaction-date iso-date="2022-12-31" />
+            <value currency="CAD" value-date="2022-12-31">89500.00</value>
+            <description>
+                <narrative xml:lang="en">Disbursement</narrative>
+                <narrative xml:lang="fr">Décaissement</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="15">
+                <narrative xml:lang="es">Agencia Nacional de Investigación e Innovación</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="3" />
+            <transaction-date iso-date="2021-09-30" />
+            <value currency="CAD" value-date="2021-09-30">92300.00</value>
+            <description>
+                <narrative xml:lang="en">Disbursement</narrative>
+                <narrative xml:lang="fr">Décaissement</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="15">
+                <narrative xml:lang="es">Agencia Nacional de Investigación e Innovación</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="2" />
+            <transaction-date iso-date="2022-09-30" />
+            <value currency="CAD" value-date="2022-09-30">89500.00</value>
+            <description>
+                <narrative xml:lang="en">Outgoing Commitment</narrative>
+                <narrative xml:lang="fr">Engagement sortant</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="15">
+                <narrative xml:lang="es">Agencia Nacional de Investigación e Innovación</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="2" />
+            <transaction-date iso-date="2026-06-30" />
+            <value currency="CAD" value-date="2026-06-30">25680.00</value>
+            <description>
+                <narrative xml:lang="en">Outgoing Commitment</narrative>
+                <narrative xml:lang="fr">Engagement sortant</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="15">
+                <narrative xml:lang="es">Agencia Nacional de Investigación e Innovación</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="2" />
+            <transaction-date iso-date="2021-12-31" />
+            <value currency="CAD" value-date="2021-12-31">126600.00</value>
+            <description>
+                <narrative xml:lang="en">Outgoing Commitment</narrative>
+                <narrative xml:lang="fr">Engagement sortant</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="15">
+                <narrative xml:lang="es">Agencia Nacional de Investigación e Innovación</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="2" />
+            <transaction-date iso-date="2023-06-30" />
+            <value currency="CAD" value-date="2023-06-30">90020.00</value>
+            <description>
+                <narrative xml:lang="en">Outgoing Commitment</narrative>
+                <narrative xml:lang="fr">Engagement sortant</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="15">
+                <narrative xml:lang="es">Agencia Nacional de Investigación e Innovación</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="2" />
+            <transaction-date iso-date="2022-12-31" />
+            <value currency="CAD" value-date="2022-12-31">89500.00</value>
+            <description>
+                <narrative xml:lang="en">Outgoing Commitment</narrative>
+                <narrative xml:lang="fr">Engagement sortant</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="15">
+                <narrative xml:lang="es">Agencia Nacional de Investigación e Innovación</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="2" />
+            <transaction-date iso-date="2021-09-30" />
+            <value currency="CAD" value-date="2021-09-30">92300.00</value>
+            <description>
+                <narrative xml:lang="en">Outgoing Commitment</narrative>
+                <narrative xml:lang="fr">Engagement sortant</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="15">
+                <narrative xml:lang="es">Agencia Nacional de Investigación e Innovación</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="11" />
+            <transaction-date iso-date="2021-09-30" />
+            <value currency="CAD" value-date="2021-09-30">513600.00</value>
+            <description>
+                <narrative xml:lang="en">Incoming Commitment</narrative>
+                <narrative xml:lang="fr">Engagement entrant</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">Canada. Parliament</narrative>
+                <narrative xml:lang="fr">Canada. Parlement</narrative>
+                <narrative xml:lang="es">Canadá. Parlamento</narrative>
+            </provider-org>
+            <receiver-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <conditions attached="1">
+            <condition type="2">
+                <narrative xml:lang="en">Grant is conditional on completion of specified terms of reference, receipt of specified deliverables</narrative>
+                <narrative xml:lang="fr">La bourse est octroyée à condition de respecter le mandat établi et de livrer les résultats attendus</narrative>
+            </condition>
+            <condition type="3">
+                <narrative xml:lang="en">Grant is conditional on periodic submission of a detailed accounting of expenditure of funds received from IDRC accompanied by estimation of budget for the next reporting period</narrative>
+                <narrative xml:lang="fr">La bourse est octroyée à condition de périodiquement présenter une justification détaillée de l'utilisation des fonds versés par le CRDI ainsi qu'une estimation budgétaire de la période de rapport suivante</narrative>
+            </condition>
+        </conditions>
+    </iati-activity>
+
+    

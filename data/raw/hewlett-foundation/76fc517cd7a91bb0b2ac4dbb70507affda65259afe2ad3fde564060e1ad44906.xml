@@ -1,0 +1,81 @@
+<iati-activity last-updated-datetime="2026-11-23T21:58:57Z" xml:lang="en" default-currency="USD">
+    <iati-identifier>US-EIN-941655673-2024-03115-GRA</iati-identifier>
+    <reporting-org ref="US-EIN-941655673" type="60">
+      <narrative>The William and Flora Hewlett Foundation</narrative>
+    </reporting-org>
+    <title>
+      <narrative>for Synergy of Actions for Participatory and Inclusive Governance in Senegal (SAPIGS)</narrative>
+    </title>
+    <description>
+      <narrative>None</narrative>
+    </description>
+    <participating-org role="1" type="60" ref="US-EIN-941655673">
+      <narrative>The William and Flora Hewlett Foundation</narrative>
+    </participating-org>
+    <participating-org role="4" ref="null">
+      <narrative>Union des Radios Associatives et Communautaires</narrative>
+    </participating-org>
+    <other-identifier ref="2024-03115-GRA" type="A1" />
+    <activity-status code="3" />
+    <activity-date type="1" iso-date="2024-01-15" />
+    <activity-date type="3" iso-date="2025-07-15" />
+    <contact-info>
+      <organisation>
+        <narrative>Union des Radios Associatives et Communautaires</narrative>
+      </organisation>
+      <telephone>None</telephone>
+      <website>None</website>
+      <mailing-address>
+        <narrative>None</narrative>
+      </mailing-address>
+    </contact-info>
+    <recipient-country code="SN" percentage="100.0" />
+    <recipient-region code="298" percentage="100.0">
+      <narrative>International &gt; Africa &gt; Western Africa &gt; Senegal</narrative>
+    </recipient-region>
+    <sector vocabulary="99" percentage="100.0" code="998">
+      <narrative>Gender Equity &amp; Governance</narrative>
+    </sector>
+    <collaboration-type code="3" />
+    <default-flow-type code="30" />
+    <default-finance-type code="110" />
+    <default-aid-type code="B03" />
+    <default-tied-status code="5" />
+    <transaction>
+      <transaction-type code="2" />
+      <transaction-date iso-date="2024-03-08" />
+      <value value-date="2024-03-08">450000</value>
+      <provider-org ref="US-EIN-941655673">
+        <narrative>The William and Flora Hewlett Foundation</narrative>
+      </provider-org>
+      <receiver-org ref="null">
+        <narrative>Union des Radios Associatives et Communautaires</narrative>
+      </receiver-org>
+      <disbursement-channel code="2" />
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2024-03-18" />
+      <value value-date="2024-03-18">410000</value>
+      <provider-org ref="US-EIN-941655673">
+        <narrative>The William and Flora Hewlett Foundation</narrative>
+      </provider-org>
+      <receiver-org ref="null">
+        <narrative>Union des Radios Associatives et Communautaires</narrative>
+      </receiver-org>
+      <disbursement-channel code="2" />
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2025-01-27" />
+      <value value-date="2025-01-27">40000</value>
+      <provider-org ref="US-EIN-941655673">
+        <narrative>The William and Flora Hewlett Foundation</narrative>
+      </provider-org>
+      <receiver-org ref="null">
+        <narrative>Union des Radios Associatives et Communautaires</narrative>
+      </receiver-org>
+      <disbursement-channel code="2" />
+    </transaction>
+  </iati-activity>
+  

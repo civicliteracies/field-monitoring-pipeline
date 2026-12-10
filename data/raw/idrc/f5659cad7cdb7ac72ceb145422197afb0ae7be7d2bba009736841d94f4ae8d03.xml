@@ -1,0 +1,410 @@
+<iati-activity last-updated-datetime="2026-09-01T15:01:40Z" xml:lang="en">
+        <iati-identifier>XM-DAC-301-2-109702-001</iati-identifier>
+        <reporting-org type="15" ref="XM-DAC-301-2">
+            <narrative xml:lang="en">International Development Research Centre</narrative>
+            <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            <narrative xml:lang="es">Centro Internacional de Investigaciones para el Desarrollo</narrative>
+        </reporting-org>
+        <title>
+            <narrative xml:lang="en">Strengthening policy and research bridges to enhance responsible artificial intelligence policy in Africa</narrative>
+            <narrative xml:lang="fr">Renforcer les ponts entre les politiques et la recherche pour améliorer une politique responsable en matière d’IA en Afrique</narrative>
+        </title>
+        <description type="1">
+            <narrative xml:lang="en">Applications based on artificial intelligence (AI) are profoundly impacting the world, with uses in almost every aspect of social and economic life. Fueled by the increasing availability of computational power, improved connectivity and data, AI applications can improve automated tasks once reserved for humans. They can translate languages, diagnose diseases, hold conversations, automate driving, act as a tutor and much more. Such applications offer innovative, and often cost-effective and scalable, ways to promote human development through improved food systems, enabling higher-quality education systems and tackling pressing health and climate challenges for many low- and middle-income countries in Africa. The resulting impact stands to be massive, if not revolutionary.
+
+Alongside the enthusiasm for and potential of AI, there are concerns that its application may lead to increased inequalities. Local capacity to design and develop the technologies, as well as the research capacity to understand the links between responsible AI and achieving development outcomes, are critical. There is a need to support activities that help bridge emerging policy research with the innovation strategies that are now emerging.
+
+This project, implemented by the African Union Development Agency (AUDA), will support the co-creation of a model policy to enable governments to effectively harness AI for development purposes. The model policy will be based on African AI policy research and the African Union High-Level Panel on Emerging Technologies. Ratification of the policy by the heads of state of AU members will be sought in 2022. In addition, AUDA will act as a policy bridge, supporting capacity-strengthening and knowledge-translation activities aimed at key stakeholders, such as policymakers, enhancing connections with the private sector and supporting increased networking with academia and science systems.
+
+This project is part of the four-year Artificial Intelligence for Development Africa (AI4D Africa) partnership between the Swedish International Development Cooperation Agency and IDRC. The mission of the program is to improve the quality of life for all in Africa and beyond by partnering with Africa’s science and policy communities to leverage AI through high-quality research, responsible innovation and strengthened talent.
+
+</narrative>
+            <narrative xml:lang="fr">Les applications basées sur l’intelligence artificielle (IA) ont un impact important sur le monde, avec des utilisations dans presque tous les aspects de la vie sociale et économique. Alimentées par la disponibilité croissante de la puissance de calcul, l’amélioration de la connectivité et des données, les applications utilisant l’IA peuvent améliorer les tâches automatisées autrefois réservées aux humains. Ils peuvent traduire des langues, diagnostiquer des maladies, tenir des conversations, automatiser la conduite, faire office de tuteur et bien plus encore. Ces applications offrent des moyens innovants, souvent rentables et évolutifs, de promouvoir le développement humain en améliorant les systèmes alimentaires, en permettant la mise en place de systèmes éducatifs de meilleure qualité et en s’attaquant aux problèmes urgents de santé et de climat dans de nombreux pays africains à revenu faible ou intermédiaire. Les répercussions devraient être considérables, voire révolutionnaires.
+
+Parallèlement à l’enthousiasme que suscite l’IA et à son potentiel, certains craignent que son application n’entraîne une augmentation des inégalités. La capacité locale de concevoir et de développer les technologies, ainsi que la capacité de recherche pour comprendre les liens entre l’IA responsable et la réalisation des objectifs de développement sont essentielles. Il est nécessaire de soutenir les activités qui aident à faire le lien entre la recherche politique émergente et les stratégies d’innovation qui sont en train d’émerger.
+
+Ce projet, mis en œuvre par l’Agence de développement de l’Union africaine (AUDA), soutiendra la co-création d’un modèle de politique pour permettre aux gouvernements d’exploiter efficacement l’IA à des fins de développement. Le modèle de politique sera basé sur la recherche sur la politique africaine en matière d’IA et sur le groupe de haut niveau de l’Union africaine sur les technologies émergentes. La ratification de la politique par les chefs d’État des membres de l’Union africaine sera demandée en 2022. L’AUDA agira comme une passerelle politique, en soutenant les activités de renforcement des capacités et l’application des connaissances destinées aux parties prenantes, comme les décideurs politiques, en améliorant les connexions avec le secteur privé et en soutenant une mise en réseau accrue avec le monde universitaire et les systèmes scientifiques.
+
+Ce projet fait partie d’un partenariat quadriennal intitulé Intelligence artificielle pour le développement en Afrique (IAPD Afrique) entre l’Agence suédoise de coopération internationale au développement et le CRDI.
+</narrative>
+        </description>
+        <participating-org role="2" type="10">
+            <narrative xml:lang="en">African Union Development Agency - NEPAD</narrative>
+        </participating-org>
+        <participating-org role="3" type="15" ref="XM-DAC-301-2">
+            <narrative xml:lang="en">International Development Research Centre</narrative>
+            <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+        </participating-org>
+        <participating-org role="4" type="10">
+            <narrative xml:lang="en">African Union Development Agency - NEPAD</narrative>
+        </participating-org>
+        <participating-org role="1" type="10" ref="XM-DAC-301-2">
+            <narrative xml:lang="en">Canada. Parliament</narrative>
+            <narrative xml:lang="fr">Canada. Parlement</narrative>
+            <narrative xml:lang="es">Canadá. Parlamento</narrative>
+        </participating-org>
+        <participating-org role="1" type="10" ref="SE-0">
+            <narrative xml:lang="en">Swedish International Development Cooperation Agency</narrative>
+            <narrative xml:lang="fr">Agence suédoise de coopération internationale au développement</narrative>
+            <narrative xml:lang="es">Agencia Sueca de Cooperación Internacional para el Desarrollo</narrative>
+        </participating-org>
+        <activity-status code="4" />
+        <activity-date iso-date="2022-01-15" type="2" />
+        <activity-date iso-date="2024-09-15" type="3" />
+        <activity-date iso-date="2026-05-26" type="4" />
+        <contact-info type="1">
+            <organisation>
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </organisation>
+            <telephone>(+1) 613-236-6163</telephone>
+            <email>info@idrc.ca</email>
+            <website>http://www.idrc.ca</website>
+            <mailing-address>
+                <narrative xml:lang="en">PO Box 8500, Ottawa ON Canada, K1G 3H9</narrative>
+                <narrative xml:lang="fr">CP 8500, Ottawa ON Canada, K1G 3H9</narrative>
+            </mailing-address>
+        </contact-info>
+        <activity-scope code="2" />
+        <recipient-region code="289" percentage="100" vocabulary="1" />
+        <sector vocabulary="1" code="43082" percentage="100" />
+        <policy-marker vocabulary="1" code="1" significance="1" />
+        <policy-marker vocabulary="1" code="2" significance="0" />
+        <policy-marker vocabulary="1" code="3" significance="0" />
+        <policy-marker vocabulary="1" code="4" significance="0" />
+        <policy-marker vocabulary="1" code="5" significance="0" />
+        <policy-marker vocabulary="1" code="6" significance="0" />
+        <policy-marker vocabulary="1" code="7" significance="0" />
+        <policy-marker vocabulary="1" code="8" significance="0" />
+        <policy-marker vocabulary="1" code="9" significance="0" />
+        <collaboration-type code="1" />
+        <default-flow-type code="10" />
+        <default-finance-type code="110" />
+        <default-aid-type code="C01" />
+        <default-tied-status code="5" />
+        <budget status="2" type="2">
+            <period-start iso-date="2026-04-01" />
+            <period-end iso-date="2027-03-31" />
+            <value currency="CAD" value-date="2027-03-31">0.00</value>
+        </budget>
+        <budget status="2" type="2">
+            <period-start iso-date="2025-04-01" />
+            <period-end iso-date="2026-03-31" />
+            <value currency="CAD" value-date="2026-03-31">36866.00</value>
+        </budget>
+        <budget status="2" type="2">
+            <period-start iso-date="2024-04-01" />
+            <period-end iso-date="2025-03-31" />
+            <value currency="CAD" value-date="2025-03-31">0.00</value>
+        </budget>
+        <budget status="2" type="2">
+            <period-start iso-date="2023-04-01" />
+            <period-end iso-date="2024-03-31" />
+            <value currency="CAD" value-date="2024-03-31">0.00</value>
+        </budget>
+        <budget status="2" type="2">
+            <period-start iso-date="2022-04-01" />
+            <period-end iso-date="2023-03-31" />
+            <value currency="CAD" value-date="2023-03-31">0.00</value>
+        </budget>
+        <budget status="2" type="1">
+            <period-start iso-date="2021-04-01" />
+            <period-end iso-date="2022-03-31" />
+            <value currency="CAD" value-date="2022-03-31">290000.00</value>
+        </budget>
+        <planned-disbursement type="1">
+            <period-start iso-date="2024-04-01" />
+            <period-end iso-date="2025-03-31" />
+            <value currency="CAD" value-date="2024-04-01">85060.00</value>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="10">
+                <narrative xml:lang="en">African Union Development Agency - NEPAD</narrative>
+            </receiver-org>
+        </planned-disbursement>
+        <planned-disbursement type="1">
+            <period-start iso-date="2021-04-01" />
+            <period-end iso-date="2022-03-31" />
+            <value currency="CAD" value-date="2021-04-01">41200.00</value>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="10">
+                <narrative xml:lang="en">African Union Development Agency - NEPAD</narrative>
+            </receiver-org>
+        </planned-disbursement>
+        <planned-disbursement type="1">
+            <period-start iso-date="2022-04-01" />
+            <period-end iso-date="2023-03-31" />
+            <value currency="CAD" value-date="2022-04-01">200606.00</value>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="10">
+                <narrative xml:lang="en">African Union Development Agency - NEPAD</narrative>
+            </receiver-org>
+        </planned-disbursement>
+        <transaction>
+            <transaction-type code="3" />
+            <transaction-date iso-date="2025-06-30" />
+            <value currency="CAD" value-date="2025-06-30">24097.00</value>
+            <description>
+                <narrative xml:lang="en">Disbursement</narrative>
+                <narrative xml:lang="fr">Décaissement</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="10">
+                <narrative xml:lang="en">African Union Development Agency - NEPAD</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="3" />
+            <transaction-date iso-date="2025-09-30" />
+            <value currency="CAD" value-date="2025-09-30">60963.00</value>
+            <description>
+                <narrative xml:lang="en">Disbursement</narrative>
+                <narrative xml:lang="fr">Décaissement</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="10">
+                <narrative xml:lang="en">African Union Development Agency - NEPAD</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="3" />
+            <transaction-date iso-date="2022-03-31" />
+            <value currency="CAD" value-date="2022-03-31">41200.00</value>
+            <description>
+                <narrative xml:lang="en">Disbursement</narrative>
+                <narrative xml:lang="fr">Décaissement</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="10">
+                <narrative xml:lang="en">African Union Development Agency - NEPAD</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="3" />
+            <transaction-date iso-date="2023-06-30" />
+            <value currency="CAD" value-date="2023-06-30">24906.00</value>
+            <description>
+                <narrative xml:lang="en">Disbursement</narrative>
+                <narrative xml:lang="fr">Décaissement</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="10">
+                <narrative xml:lang="en">African Union Development Agency - NEPAD</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="3" />
+            <transaction-date iso-date="2022-12-31" />
+            <value currency="CAD" value-date="2022-12-31">175700.00</value>
+            <description>
+                <narrative xml:lang="en">Disbursement</narrative>
+                <narrative xml:lang="fr">Décaissement</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="10">
+                <narrative xml:lang="en">African Union Development Agency - NEPAD</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="2" />
+            <transaction-date iso-date="2025-06-30" />
+            <value currency="CAD" value-date="2025-06-30">24097.00</value>
+            <description>
+                <narrative xml:lang="en">Outgoing Commitment</narrative>
+                <narrative xml:lang="fr">Engagement sortant</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="10">
+                <narrative xml:lang="en">African Union Development Agency - NEPAD</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="2" />
+            <transaction-date iso-date="2025-09-30" />
+            <value currency="CAD" value-date="2025-09-30">60963.00</value>
+            <description>
+                <narrative xml:lang="en">Outgoing Commitment</narrative>
+                <narrative xml:lang="fr">Engagement sortant</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="10">
+                <narrative xml:lang="en">African Union Development Agency - NEPAD</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="2" />
+            <transaction-date iso-date="2022-03-31" />
+            <value currency="CAD" value-date="2022-03-31">41200.00</value>
+            <description>
+                <narrative xml:lang="en">Outgoing Commitment</narrative>
+                <narrative xml:lang="fr">Engagement sortant</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="10">
+                <narrative xml:lang="en">African Union Development Agency - NEPAD</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="2" />
+            <transaction-date iso-date="2023-06-30" />
+            <value currency="CAD" value-date="2023-06-30">24906.00</value>
+            <description>
+                <narrative xml:lang="en">Outgoing Commitment</narrative>
+                <narrative xml:lang="fr">Engagement sortant</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="10">
+                <narrative xml:lang="en">African Union Development Agency - NEPAD</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="2" />
+            <transaction-date iso-date="2022-12-31" />
+            <value currency="CAD" value-date="2022-12-31">175700.00</value>
+            <description>
+                <narrative xml:lang="en">Outgoing Commitment</narrative>
+                <narrative xml:lang="fr">Engagement sortant</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="10">
+                <narrative xml:lang="en">African Union Development Agency - NEPAD</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="11" />
+            <transaction-date iso-date="2025-06-30" />
+            <value currency="CAD" value-date="2025-06-30">21167.42</value>
+            <description>
+                <narrative xml:lang="en">Incoming Commitment</narrative>
+                <narrative xml:lang="fr">Engagement entrant</narrative>
+            </description>
+            <provider-org type="10" ref="SE-0">
+                <narrative xml:lang="en">Swedish International Development Cooperation Agency</narrative>
+                <narrative xml:lang="fr">Agence suédoise de coopération internationale au développement</narrative>
+                <narrative xml:lang="es">Agencia Sueca de Cooperación Internacional para el Desarrollo</narrative>
+            </provider-org>
+            <receiver-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="11" />
+            <transaction-date iso-date="2025-06-30" />
+            <value currency="CAD" value-date="2025-06-30">15698.58</value>
+            <description>
+                <narrative xml:lang="en">Incoming Commitment</narrative>
+                <narrative xml:lang="fr">Engagement entrant</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">Canada. Parliament</narrative>
+                <narrative xml:lang="fr">Canada. Parlement</narrative>
+                <narrative xml:lang="es">Canadá. Parlamento</narrative>
+            </provider-org>
+            <receiver-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="11" />
+            <transaction-date iso-date="2022-03-31" />
+            <value currency="CAD" value-date="2022-03-31">123490.16</value>
+            <description>
+                <narrative xml:lang="en">Incoming Commitment</narrative>
+                <narrative xml:lang="fr">Engagement entrant</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">Canada. Parliament</narrative>
+                <narrative xml:lang="fr">Canada. Parlement</narrative>
+                <narrative xml:lang="es">Canadá. Parlamento</narrative>
+            </provider-org>
+            <receiver-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="11" />
+            <transaction-date iso-date="2022-03-31" />
+            <value currency="CAD" value-date="2022-03-31">166509.84</value>
+            <description>
+                <narrative xml:lang="en">Incoming Commitment</narrative>
+                <narrative xml:lang="fr">Engagement entrant</narrative>
+            </description>
+            <provider-org type="10" ref="SE-0">
+                <narrative xml:lang="en">Swedish International Development Cooperation Agency</narrative>
+                <narrative xml:lang="fr">Agence suédoise de coopération internationale au développement</narrative>
+                <narrative xml:lang="es">Agencia Sueca de Cooperación Internacional para el Desarrollo</narrative>
+            </provider-org>
+            <receiver-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <related-activity ref="XM-DAC-301-2-109702-002" type="3" />
+        <conditions attached="1">
+            <condition type="2">
+                <narrative xml:lang="en">Grant is conditional on completion of specified terms of reference, receipt of specified deliverables</narrative>
+                <narrative xml:lang="fr">La bourse est octroyée à condition de respecter le mandat établi et de livrer les résultats attendus</narrative>
+            </condition>
+            <condition type="3">
+                <narrative xml:lang="en">Grant is conditional on periodic submission of a detailed accounting of expenditure of funds received from IDRC accompanied by estimation of budget for the next reporting period</narrative>
+                <narrative xml:lang="fr">La bourse est octroyée à condition de périodiquement présenter une justification détaillée de l'utilisation des fonds versés par le CRDI ainsi qu'une estimation budgétaire de la période de rapport suivante</narrative>
+            </condition>
+        </conditions>
+    </iati-activity>
+
+    

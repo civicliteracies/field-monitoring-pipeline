@@ -1,0 +1,68 @@
+<iati-activity last-updated-datetime="2026-05-06T16:52:15Z" xml:lang="en" default-currency="USD">
+    <iati-identifier>US-EIN-941655673-2025-05348-GRA</iati-identifier>
+    <reporting-org ref="US-EIN-941655673" type="60">
+      <narrative>The William and Flora Hewlett Foundation</narrative>
+    </reporting-org>
+    <title>
+      <narrative>for financial tracking and donor reporting system</narrative>
+    </title>
+    <description>
+      <narrative>The Centre for Financial Regulation and Inclusion (Cenfri) is a leading Africa-based think tank seeking to spark financial market change for digital and financial inclusion, and to assist policymakers and regulators on evidence-informed decision making for responsible innovation. As Cenfri continues to grow, its funder base and accompanying reporting burden has become increasingly complex. To that end, this organizational effectiveness (OE) grant will support Cenfri as it builds a more flexible and centralized Management Information System (MIS). The MIS will serve as a “single source of truth” in support of current and future donor reporting and financial tracking. The system will streamline data collection and classification; simplify reporting and related compliance with donor specific requirements (and automate where possible); improve transparency, accuracy and efficiency; and strengthen Cenfri’s ability to accurately price its activities.</narrative>
+    </description>
+    <participating-org role="1" type="60" ref="US-EIN-941655673">
+      <narrative>The William and Flora Hewlett Foundation</narrative>
+    </participating-org>
+    <participating-org role="4" ref="null">
+      <narrative>Cenfri</narrative>
+    </participating-org>
+    <other-identifier ref="2025-05348-GRA" type="A1" />
+    <activity-status code="2" />
+    <activity-date type="1" iso-date="2025-03-03" />
+    <activity-date type="3" iso-date="2026-12-31" />
+    <contact-info>
+      <organisation>
+        <narrative>Cenfri</narrative>
+      </organisation>
+      <telephone>None</telephone>
+      <website>https://cenfri.org/</website>
+      <mailing-address>
+        <narrative>None</narrative>
+      </mailing-address>
+    </contact-info>
+    <recipient-region code="289" percentage="100.0">
+      <narrative>International &gt; Africa &gt; Southern Africa</narrative>
+    </recipient-region>
+    <sector vocabulary="99" percentage="100.0" code="998">
+      <narrative>OE</narrative>
+    </sector>
+    <collaboration-type code="3" />
+    <default-flow-type code="30" />
+    <default-finance-type code="110" />
+    <default-aid-type code="C01" />
+    <default-tied-status code="5" />
+    <transaction>
+      <transaction-type code="2" />
+      <transaction-date iso-date="2025-03-01" />
+      <value value-date="2025-03-01">50000</value>
+      <provider-org ref="US-EIN-941655673">
+        <narrative>The William and Flora Hewlett Foundation</narrative>
+      </provider-org>
+      <receiver-org ref="null">
+        <narrative>Cenfri</narrative>
+      </receiver-org>
+      <disbursement-channel code="2" />
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2025-03-17" />
+      <value value-date="2025-03-17">50000</value>
+      <provider-org ref="US-EIN-941655673">
+        <narrative>The William and Flora Hewlett Foundation</narrative>
+      </provider-org>
+      <receiver-org ref="null">
+        <narrative>Cenfri</narrative>
+      </receiver-org>
+      <disbursement-channel code="2" />
+    </transaction>
+  </iati-activity>
+  

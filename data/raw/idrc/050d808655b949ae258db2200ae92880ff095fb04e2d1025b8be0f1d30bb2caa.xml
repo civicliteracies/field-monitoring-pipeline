@@ -1,0 +1,434 @@
+<iati-activity last-updated-datetime="2026-09-01T15:01:40Z" xml:lang="en">
+        <iati-identifier>XM-DAC-301-2-110061-001</iati-identifier>
+        <reporting-org type="15" ref="XM-DAC-301-2">
+            <narrative xml:lang="en">International Development Research Centre</narrative>
+            <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            <narrative xml:lang="es">Centro Internacional de Investigaciones para el Desarrollo</narrative>
+        </reporting-org>
+        <title>
+            <narrative xml:lang="en">AI4GH: Innovation hub in Latin America and the Caribbean on using artificial intelligence to improve sexual, reproductive and maternal health</narrative>
+            <narrative xml:lang="fr">IASM : Pôle d’innovation en Amérique latine et dans les Caraïbes sur l’utilisation de l’IA pour améliorer la SSRM</narrative>
+        </title>
+        <description type="1">
+            <narrative xml:lang="en">In lower income countries across Latin America and the Caribbean, indicators for sexual, reproductive and maternal health are not on track to achieve Sustainable Development Goal (SDG) 3: Good Health and Well-Being. The issue is particularly pronounced for vulnerable groups such as women, adolescents, Indigenous populations, rural populations, Afro-descendants, migrants, people with disabilities and LGBTIQ+ people, among others.  
+
+Artificial Intelligence (AI) solutions are increasingly used to address these unmet sexual, reproductive and maternal health needs and to strengthen health systems more broadly. When designed appropriately, these solutions can help equitably address health challenges such as increasing costs, demographic and epidemiological transitions, the double burden of infectious and non-communicable diseases, and strengthening health promotion and disease prevention strategies. Despite the promise of AI to improve sexual, reproductive, and maternal health outcomes, there are important ethical, legal and social risks that need to be appropriately managed, mitigated and governed. 
+
+This project will support an implementation research network on responsible AI innovations to advance sexual, reproductive, and maternal health and rights across Latin America and the Caribbean. Responsible AI innovations are defined as those that are ethical, inclusive and equitable; that respect human rights; and that contribute to environmental sustainability. This project will provide financial and technical support to selected AI researchers and innovators to strengthen research quality, integrate social and gender analysis and position the results to achieve influence and optimal scale.  
+
+This project is part of IDRC’s Artificial Intelligence for Global Health (AI4GH) initiative, a five-year CAD15.5 million investment to strengthen health systems by leveraging contextualized responsible AI solutions.  
+</narrative>
+            <narrative xml:lang="fr">Dans les pays à faible revenu d’Amérique latine et des Caraïbes, les indicateurs relatifs à la santé sexuelle, reproductive et maternelle (SSRM) ne sont pas en voie d’atteindre l’Objectif de développement durable (ODD) 3 : Permettre à tous de vivre en bonne santé et promouvoir le bien-être de tous à tout âge. Le problème est particulièrement prononcé pour les groupes vulnérables tels que les femmes, les jeunes, les populations autochtones, les populations rurales, les personnes descendantes d’Afrique, les personnes migrantes, les personnes en situation de handicap et les personnes LGBTQI+, entre autres. 
+
+Les solutions faisant appel à l’intelligence artificielle (IA) sont de plus en plus utilisées afin de répondre à ces besoins non satisfaits en matière de SSRM ainsi que pour renforcer les systèmes de santé de manière plus générale. Lorsqu’elles sont conçues de manière appropriée, ces solutions peuvent contribuer à relever équitablement des défis en matière de santé tels que l’augmentation des coûts, les transitions démographiques et épidémiologiques, la double charge des maladies infectieuses et non transmissibles, et le renforcement des stratégies de promotion de la santé et de prévention des maladies. Malgré la promesse de l’IA d’améliorer les résultats en matière de SSRM, il existe d’importants risques éthiques, juridiques et sociaux qui doivent être gérés, atténués et gouvernés de manière appropriée. 
+
+Ce projet soutiendra un réseau de recherche portant sur la mise en œuvre d’innovations responsables en matière d’IA en vue de faire progresser la SSRM en Amérique latine et dans les Caraïbes. Les innovations en matière d’IA responsable sont définies comme devant être éthiques, inclusives et équitables, qui respectent les droits de la personne et participent à la durabilité environnementale. Ce projet fournira un soutien financier et technique à des chercheures et chercheurs et des personnes innovantes sélectionnées dans le domaine de l’IA afin de renforcer la qualité de la recherche, d’intégrer une analyse sociale et de genre et de positionner les résultats de manière à obtenir une influence et une mise à l’échelle optimale. 
+
+Ce projet fait partie de l’initiative Intelligence artificielle au service de la santé mondiale (IASM) du CRDI, un investissement de 15,5 millions de dollars canadiens sur cinq ans visant à renforcer les systèmes de santé en tirant parti de solutions faisant appel à l’IA responsable et contextualisée. 
+</narrative>
+        </description>
+        <participating-org role="2" type="21">
+            <narrative xml:lang="es">IECS - Instituto de Efectividad Clinica Y Sanitaria Asociacion Civil</narrative>
+        </participating-org>
+        <participating-org role="3" type="15" ref="XM-DAC-301-2">
+            <narrative xml:lang="en">International Development Research Centre</narrative>
+            <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+        </participating-org>
+        <participating-org role="4" type="21">
+            <narrative xml:lang="es">IECS - Instituto de Efectividad Clinica Y Sanitaria Asociacion Civil</narrative>
+        </participating-org>
+        <participating-org role="1" type="10" ref="XM-DAC-301-2">
+            <narrative xml:lang="en">Canada. Parliament</narrative>
+            <narrative xml:lang="fr">Canada. Parlement</narrative>
+            <narrative xml:lang="es">Canadá. Parlamento</narrative>
+        </participating-org>
+        <activity-status code="4" />
+        <activity-date iso-date="2023-02-01" type="2" />
+        <activity-date iso-date="2026-02-01" type="3" />
+        <activity-date iso-date="2026-04-29" type="4" />
+        <contact-info type="1">
+            <organisation>
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </organisation>
+            <telephone>(+1) 613-236-6163</telephone>
+            <email>info@idrc.ca</email>
+            <website>http://www.idrc.ca</website>
+            <mailing-address>
+                <narrative xml:lang="en">PO Box 8500, Ottawa ON Canada, K1G 3H9</narrative>
+                <narrative xml:lang="fr">CP 8500, Ottawa ON Canada, K1G 3H9</narrative>
+            </mailing-address>
+        </contact-info>
+        <activity-scope code="2" />
+        <recipient-region code="380" percentage="30" vocabulary="1" />
+        <recipient-region code="489" percentage="70" vocabulary="1" />
+        <sector vocabulary="1" code="12110" percentage="100" />
+        <policy-marker vocabulary="1" code="1" significance="1" />
+        <policy-marker vocabulary="1" code="2" significance="0" />
+        <policy-marker vocabulary="1" code="3" significance="0" />
+        <policy-marker vocabulary="1" code="4" significance="0" />
+        <policy-marker vocabulary="1" code="5" significance="0" />
+        <policy-marker vocabulary="1" code="6" significance="0" />
+        <policy-marker vocabulary="1" code="7" significance="0" />
+        <policy-marker vocabulary="1" code="8" significance="0" />
+        <policy-marker vocabulary="1" code="9" significance="2" />
+        <collaboration-type code="1" />
+        <default-flow-type code="10" />
+        <default-finance-type code="110" />
+        <default-aid-type code="C01" />
+        <default-tied-status code="5" />
+        <budget status="2" type="2">
+            <period-start iso-date="2026-04-01" />
+            <period-end iso-date="2027-03-31" />
+            <value currency="CAD" value-date="2027-03-31">0.00</value>
+        </budget>
+        <budget status="2" type="2">
+            <period-start iso-date="2023-04-01" />
+            <period-end iso-date="2024-03-31" />
+            <value currency="CAD" value-date="2024-03-31">0.00</value>
+        </budget>
+        <budget status="2" type="2">
+            <period-start iso-date="2025-04-01" />
+            <period-end iso-date="2026-03-31" />
+            <value currency="CAD" value-date="2026-03-31">0.00</value>
+        </budget>
+        <budget status="2" type="1">
+            <period-start iso-date="2022-04-01" />
+            <period-end iso-date="2023-03-31" />
+            <value currency="CAD" value-date="2023-03-31">1016000.00</value>
+        </budget>
+        <budget status="2" type="2">
+            <period-start iso-date="2024-04-01" />
+            <period-end iso-date="2025-03-31" />
+            <value currency="CAD" value-date="2025-03-31">0.00</value>
+        </budget>
+        <planned-disbursement type="1">
+            <period-start iso-date="2023-04-01" />
+            <period-end iso-date="2024-03-31" />
+            <value currency="CAD" value-date="2023-04-01">134850.00</value>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="21">
+                <narrative xml:lang="es">IECS - Instituto de Efectividad Clinica Y Sanitaria Asociacion Civil</narrative>
+            </receiver-org>
+        </planned-disbursement>
+        <planned-disbursement type="1">
+            <period-start iso-date="2026-04-01" />
+            <period-end iso-date="2027-03-31" />
+            <value currency="CAD" value-date="2026-04-01">71120.00</value>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="21">
+                <narrative xml:lang="es">IECS - Instituto de Efectividad Clinica Y Sanitaria Asociacion Civil</narrative>
+            </receiver-org>
+        </planned-disbursement>
+        <planned-disbursement type="1">
+            <period-start iso-date="2024-04-01" />
+            <period-end iso-date="2025-03-31" />
+            <value currency="CAD" value-date="2024-04-01">259268.00</value>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="21">
+                <narrative xml:lang="es">IECS - Instituto de Efectividad Clinica Y Sanitaria Asociacion Civil</narrative>
+            </receiver-org>
+        </planned-disbursement>
+        <planned-disbursement type="1">
+            <period-start iso-date="2025-04-01" />
+            <period-end iso-date="2026-03-31" />
+            <value currency="CAD" value-date="2025-04-01">415912.00</value>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="21">
+                <narrative xml:lang="es">IECS - Instituto de Efectividad Clinica Y Sanitaria Asociacion Civil</narrative>
+            </receiver-org>
+        </planned-disbursement>
+        <planned-disbursement type="1">
+            <period-start iso-date="2022-04-01" />
+            <period-end iso-date="2023-03-31" />
+            <value currency="CAD" value-date="2022-04-01">134850.00</value>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="21">
+                <narrative xml:lang="es">IECS - Instituto de Efectividad Clinica Y Sanitaria Asociacion Civil</narrative>
+            </receiver-org>
+        </planned-disbursement>
+        <transaction>
+            <transaction-type code="3" />
+            <transaction-date iso-date="2023-09-30" />
+            <value currency="CAD" value-date="2023-09-30">134850.00</value>
+            <description>
+                <narrative xml:lang="en">Disbursement</narrative>
+                <narrative xml:lang="fr">Décaissement</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="21">
+                <narrative xml:lang="es">IECS - Instituto de Efectividad Clinica Y Sanitaria Asociacion Civil</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="3" />
+            <transaction-date iso-date="2026-06-30" />
+            <value currency="CAD" value-date="2026-06-30">71120.00</value>
+            <description>
+                <narrative xml:lang="en">Disbursement</narrative>
+                <narrative xml:lang="fr">Décaissement</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="21">
+                <narrative xml:lang="es">IECS - Instituto de Efectividad Clinica Y Sanitaria Asociacion Civil</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="3" />
+            <transaction-date iso-date="2024-03-31" />
+            <value currency="CAD" value-date="2024-03-31">129634.00</value>
+            <description>
+                <narrative xml:lang="en">Disbursement</narrative>
+                <narrative xml:lang="fr">Décaissement</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="21">
+                <narrative xml:lang="es">IECS - Instituto de Efectividad Clinica Y Sanitaria Asociacion Civil</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="3" />
+            <transaction-date iso-date="2025-06-30" />
+            <value currency="CAD" value-date="2025-06-30">207956.00</value>
+            <description>
+                <narrative xml:lang="en">Disbursement</narrative>
+                <narrative xml:lang="fr">Décaissement</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="21">
+                <narrative xml:lang="es">IECS - Instituto de Efectividad Clinica Y Sanitaria Asociacion Civil</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="3" />
+            <transaction-date iso-date="2024-09-30" />
+            <value currency="CAD" value-date="2024-09-30">129634.00</value>
+            <description>
+                <narrative xml:lang="en">Disbursement</narrative>
+                <narrative xml:lang="fr">Décaissement</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="21">
+                <narrative xml:lang="es">IECS - Instituto de Efectividad Clinica Y Sanitaria Asociacion Civil</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="3" />
+            <transaction-date iso-date="2025-09-30" />
+            <value currency="CAD" value-date="2025-09-30">207956.00</value>
+            <description>
+                <narrative xml:lang="en">Disbursement</narrative>
+                <narrative xml:lang="fr">Décaissement</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="21">
+                <narrative xml:lang="es">IECS - Instituto de Efectividad Clinica Y Sanitaria Asociacion Civil</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="3" />
+            <transaction-date iso-date="2023-03-31" />
+            <value currency="CAD" value-date="2023-03-31">134850.00</value>
+            <description>
+                <narrative xml:lang="en">Disbursement</narrative>
+                <narrative xml:lang="fr">Décaissement</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="21">
+                <narrative xml:lang="es">IECS - Instituto de Efectividad Clinica Y Sanitaria Asociacion Civil</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="2" />
+            <transaction-date iso-date="2023-09-30" />
+            <value currency="CAD" value-date="2023-09-30">134850.00</value>
+            <description>
+                <narrative xml:lang="en">Outgoing Commitment</narrative>
+                <narrative xml:lang="fr">Engagement sortant</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="21">
+                <narrative xml:lang="es">IECS - Instituto de Efectividad Clinica Y Sanitaria Asociacion Civil</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="2" />
+            <transaction-date iso-date="2026-06-30" />
+            <value currency="CAD" value-date="2026-06-30">71120.00</value>
+            <description>
+                <narrative xml:lang="en">Outgoing Commitment</narrative>
+                <narrative xml:lang="fr">Engagement sortant</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="21">
+                <narrative xml:lang="es">IECS - Instituto de Efectividad Clinica Y Sanitaria Asociacion Civil</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="2" />
+            <transaction-date iso-date="2024-03-31" />
+            <value currency="CAD" value-date="2024-03-31">129634.00</value>
+            <description>
+                <narrative xml:lang="en">Outgoing Commitment</narrative>
+                <narrative xml:lang="fr">Engagement sortant</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="21">
+                <narrative xml:lang="es">IECS - Instituto de Efectividad Clinica Y Sanitaria Asociacion Civil</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="2" />
+            <transaction-date iso-date="2025-06-30" />
+            <value currency="CAD" value-date="2025-06-30">207956.00</value>
+            <description>
+                <narrative xml:lang="en">Outgoing Commitment</narrative>
+                <narrative xml:lang="fr">Engagement sortant</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="21">
+                <narrative xml:lang="es">IECS - Instituto de Efectividad Clinica Y Sanitaria Asociacion Civil</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="2" />
+            <transaction-date iso-date="2024-09-30" />
+            <value currency="CAD" value-date="2024-09-30">129634.00</value>
+            <description>
+                <narrative xml:lang="en">Outgoing Commitment</narrative>
+                <narrative xml:lang="fr">Engagement sortant</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="21">
+                <narrative xml:lang="es">IECS - Instituto de Efectividad Clinica Y Sanitaria Asociacion Civil</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="2" />
+            <transaction-date iso-date="2025-09-30" />
+            <value currency="CAD" value-date="2025-09-30">207956.00</value>
+            <description>
+                <narrative xml:lang="en">Outgoing Commitment</narrative>
+                <narrative xml:lang="fr">Engagement sortant</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="21">
+                <narrative xml:lang="es">IECS - Instituto de Efectividad Clinica Y Sanitaria Asociacion Civil</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="2" />
+            <transaction-date iso-date="2023-03-31" />
+            <value currency="CAD" value-date="2023-03-31">134850.00</value>
+            <description>
+                <narrative xml:lang="en">Outgoing Commitment</narrative>
+                <narrative xml:lang="fr">Engagement sortant</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="21">
+                <narrative xml:lang="es">IECS - Instituto de Efectividad Clinica Y Sanitaria Asociacion Civil</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="11" />
+            <transaction-date iso-date="2023-03-31" />
+            <value currency="CAD" value-date="2023-03-31">1016000.00</value>
+            <description>
+                <narrative xml:lang="en">Incoming Commitment</narrative>
+                <narrative xml:lang="fr">Engagement entrant</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">Canada. Parliament</narrative>
+                <narrative xml:lang="fr">Canada. Parlement</narrative>
+                <narrative xml:lang="es">Canadá. Parlamento</narrative>
+            </provider-org>
+            <receiver-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <conditions attached="1">
+            <condition type="2">
+                <narrative xml:lang="en">Grant is conditional on completion of specified terms of reference, receipt of specified deliverables</narrative>
+                <narrative xml:lang="fr">La bourse est octroyée à condition de respecter le mandat établi et de livrer les résultats attendus</narrative>
+            </condition>
+            <condition type="3">
+                <narrative xml:lang="en">Grant is conditional on periodic submission of a detailed accounting of expenditure of funds received from IDRC accompanied by estimation of budget for the next reporting period</narrative>
+                <narrative xml:lang="fr">La bourse est octroyée à condition de périodiquement présenter une justification détaillée de l'utilisation des fonds versés par le CRDI ainsi qu'une estimation budgétaire de la période de rapport suivante</narrative>
+            </condition>
+        </conditions>
+    </iati-activity>
+
+    

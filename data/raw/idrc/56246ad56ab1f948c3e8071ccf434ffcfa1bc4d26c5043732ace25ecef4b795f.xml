@@ -1,0 +1,301 @@
+<iati-activity last-updated-datetime="2026-09-01T15:01:40Z" xml:lang="en">
+        <iati-identifier>XM-DAC-301-2-110460-001</iati-identifier>
+        <reporting-org type="15" ref="XM-DAC-301-2">
+            <narrative xml:lang="en">International Development Research Centre</narrative>
+            <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            <narrative xml:lang="es">Centro Internacional de Investigaciones para el Desarrollo</narrative>
+        </reporting-org>
+        <title>
+            <narrative xml:lang="en">Deep Learning Indaba artificial intelligence challenges</narrative>
+            <narrative xml:lang="fr">Portefeuille IAPD-FCDO : Deep Learning Indaba AI Challenges (défis d’IA de la conférence Deep Learning Indaba)</narrative>
+        </title>
+        <description type="1">
+            <narrative xml:lang="en">The Artificial Intelligence for Development (AI4D) program is a partnership between IDRC and the United Kingdom’s Foreign, Commonwealth and Development Office (FCDO). The partnership aims to create an inclusive and responsible artificial intelligence (AI) ecosystem through the scaling of AI innovations and policies that improve the quality of life for all in Africa and beyond. Effective capacity strengthening and knowledge sharing, which enhances the visibility, relevance and influence of the solutions AI4D will support, are critical to achieving this vision.   
+
+This project aims to strengthen the African machine learning and artificial intelligence community by supporting the Deep Learning Indaba (DLI) conference. The mission of DLI, an annual meeting of the African machine learning and AI community, is to ensure that Africans are not just observers and receivers of the ongoing advances in AI but are also active shapers and owners of these technological advances. This grassroots, African-led conference aims to address the significant gap between the technological advancements occurring globally and the local capacity and expertise to adapt and innovate using responsible AI technologies across Africa. This represents a significant expansion of the reach of the AI4D network and will enable progress to be made in promoting responsible AI innovation that addresses local and global challenges. It will make AI education and research accessible across the continent to the thousands of Africans and dozens of communities and local chapters that make up the Indaba community. 
+
+AI4D will support DLI with scholarships to ensure attendees, in particular women and people with disabilities, have access to the event without financial barriers. It will also support an “Ideathon” program to generate solutions to annually set development challenges in the region and provide the winning ideas with mentorship and a financial award. Finally, the project will enhance the sustainability of the event through multi-year support, which will provide greater advance planning capacity and ensure growth in operational capacity.</narrative>
+            <narrative xml:lang="fr">Le programme d’intelligence artificielle pour le développement (IAPD) est un partenariat entre le CRDI et le Foreign, Commonwealth and Development Office (FCDO) du Royaume-Uni. Ce partenariat vise à créer un écosystème de l’IA inclusif et responsable en mettant à l’échelle des innovations et en élaborant des politiques en matière d’IA qui améliorent la qualité de vie de toutes et de tous en Afrique et ailleurs. Un renforcement efficace des capacités et un échange de connaissances, qui renforcent la visibilité, la pertinence et l’influence des solutions que l’IAPD soutiendra, sont essentiels à la réalisation de cette vision. 
+
+Ce projet vise à renforcer la communauté africaine de l’apprentissage automatique et de l’intelligence artificielle en soutenant la conférence Deep Learning Indaba (DLI). La mission de DLI est de veiller à ce que les Africaines et les Africains ne soient pas seulement des observateurs et des bénéficiaires des progrès en cours dans le domaine de l’IA, mais qu’ils en soient aussi les créateurs actifs et les propriétaires. Cette conférence de proximité, dirigée par des Africaines et des Africains, vise à combler le fossé important qui existe entre les progrès technologiques réalisés à l’échelle mondiale et la capacité et l’expertise locales nécessaires pour s’adapter et innover en utilisant des technologies d’IA responsables dans toute l’Afrique. Cela représente une expansion significative de la portée du réseau IAPD et permettra de progresser dans la promotion d’une innovation responsable en matière d’IA qui réponde aux défis locaux et mondiaux. La conférence permettra aux milliers d’Africaines et d’Africains et aux dizaines de collectivités et de sections locales qui composent la communauté Indaba d’accéder à l’enseignement et à la recherche en matière d’IA sur l’ensemble du continent. 
+
+Le réseau IAPD soutiendra DLI avec des bourses pour s’assurer que les participantes et participants, en particulier les femmes et les personnes en situation de handicap, aient accès à l’événement sans obstacle financier. Il soutiendra aussi un programme d’Ideathon visant à trouver des solutions aux défis annuels de développement dans la région et fournira aux idées gagnantes un mentorat et une récompense financière. Enfin, ce projet renforcera la durabilité de l’événement grâce à un soutien pluriannuel, qui permettra de mieux planifier l’événement et d’assurer la croissance de la capacité opérationnelle.</narrative>
+        </description>
+        <participating-org role="2" type="21">
+            <narrative xml:lang="en">Deep Learning Indaba Limited</narrative>
+        </participating-org>
+        <participating-org role="3" type="15" ref="XM-DAC-301-2">
+            <narrative xml:lang="en">International Development Research Centre</narrative>
+            <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+        </participating-org>
+        <participating-org role="4" type="21">
+            <narrative xml:lang="en">Deep Learning Indaba Limited</narrative>
+        </participating-org>
+        <participating-org role="1" type="10" ref="XM-DAC-301-2">
+            <narrative xml:lang="en">Canada. Parliament</narrative>
+            <narrative xml:lang="fr">Canada. Parlement</narrative>
+            <narrative xml:lang="es">Canadá. Parlamento</narrative>
+        </participating-org>
+        <participating-org role="1" type="10" ref="GB-GOV-1" activity-id="GB-GOV-1-400191">
+            <narrative xml:lang="en">Great Britain. Foreign, Commonwealth &amp; Development Office</narrative>
+        </participating-org>
+        <activity-status code="2" />
+        <activity-date iso-date="2024-07-01" type="2" />
+        <activity-date iso-date="2028-07-01" type="3" />
+        <contact-info type="1">
+            <organisation>
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </organisation>
+            <telephone>(+1) 613-236-6163</telephone>
+            <email>info@idrc.ca</email>
+            <website>http://www.idrc.ca</website>
+            <mailing-address>
+                <narrative xml:lang="en">PO Box 8500, Ottawa ON Canada, K1G 3H9</narrative>
+                <narrative xml:lang="fr">CP 8500, Ottawa ON Canada, K1G 3H9</narrative>
+            </mailing-address>
+        </contact-info>
+        <activity-scope code="2" />
+        <recipient-region code="289" percentage="80" vocabulary="1" />
+        <recipient-region code="189" percentage="20" vocabulary="1" />
+        <sector vocabulary="1" code="43082" percentage="100" />
+        <policy-marker vocabulary="1" code="1" significance="1" />
+        <policy-marker vocabulary="1" code="2" significance="0" />
+        <policy-marker vocabulary="1" code="3" significance="0" />
+        <policy-marker vocabulary="1" code="4" significance="0" />
+        <policy-marker vocabulary="1" code="5" significance="0" />
+        <policy-marker vocabulary="1" code="6" significance="0" />
+        <policy-marker vocabulary="1" code="7" significance="0" />
+        <policy-marker vocabulary="1" code="8" significance="0" />
+        <policy-marker vocabulary="1" code="9" significance="0" />
+        <collaboration-type code="1" />
+        <default-flow-type code="10" />
+        <default-finance-type code="110" />
+        <default-aid-type code="C01" />
+        <default-tied-status code="5" />
+        <budget status="2" type="2">
+            <period-start iso-date="2026-04-01" />
+            <period-end iso-date="2027-03-31" />
+            <value currency="CAD" value-date="2027-03-31">0.00</value>
+        </budget>
+        <budget status="2" type="2">
+            <period-start iso-date="2025-04-01" />
+            <period-end iso-date="2026-03-31" />
+            <value currency="CAD" value-date="2026-03-31">0.00</value>
+        </budget>
+        <budget status="2" type="1">
+            <period-start iso-date="2024-04-01" />
+            <period-end iso-date="2025-03-31" />
+            <value currency="CAD" value-date="2025-03-31">398500.00</value>
+        </budget>
+        <planned-disbursement type="1">
+            <period-start iso-date="2024-04-01" />
+            <period-end iso-date="2025-03-31" />
+            <value currency="CAD" value-date="2024-04-01">200842.00</value>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="21">
+                <narrative xml:lang="en">Deep Learning Indaba Limited</narrative>
+            </receiver-org>
+        </planned-disbursement>
+        <planned-disbursement type="1">
+            <period-start iso-date="2027-04-01" />
+            <period-end iso-date="2028-03-31" />
+            <value currency="CAD" value-date="2027-04-01">19998.00</value>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="21">
+                <narrative xml:lang="en">Deep Learning Indaba Limited</narrative>
+            </receiver-org>
+        </planned-disbursement>
+        <planned-disbursement type="1">
+            <period-start iso-date="2026-04-01" />
+            <period-end iso-date="2027-03-31" />
+            <value currency="CAD" value-date="2026-04-01">51550.00</value>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="21">
+                <narrative xml:lang="en">Deep Learning Indaba Limited</narrative>
+            </receiver-org>
+        </planned-disbursement>
+        <planned-disbursement type="1">
+            <period-start iso-date="2025-04-01" />
+            <period-end iso-date="2026-03-31" />
+            <value currency="CAD" value-date="2025-04-01">86260.00</value>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="21">
+                <narrative xml:lang="en">Deep Learning Indaba Limited</narrative>
+            </receiver-org>
+        </planned-disbursement>
+        <planned-disbursement type="1">
+            <period-start iso-date="2028-04-01" />
+            <period-end iso-date="2029-03-31" />
+            <value currency="CAD" value-date="2028-04-01">39850.00</value>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="21">
+                <narrative xml:lang="en">Deep Learning Indaba Limited</narrative>
+            </receiver-org>
+        </planned-disbursement>
+        <transaction>
+            <transaction-type code="3" />
+            <transaction-date iso-date="2025-06-30" />
+            <value currency="CAD" value-date="2025-06-30">106442.00</value>
+            <description>
+                <narrative xml:lang="en">Disbursement</narrative>
+                <narrative xml:lang="fr">Décaissement</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="21">
+                <narrative xml:lang="en">Deep Learning Indaba Limited</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="3" />
+            <transaction-date iso-date="2024-09-30" />
+            <value currency="CAD" value-date="2024-09-30">94400.00</value>
+            <description>
+                <narrative xml:lang="en">Disbursement</narrative>
+                <narrative xml:lang="fr">Décaissement</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="21">
+                <narrative xml:lang="en">Deep Learning Indaba Limited</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="3" />
+            <transaction-date iso-date="2026-06-30" />
+            <value currency="CAD" value-date="2026-06-30">86260.00</value>
+            <description>
+                <narrative xml:lang="en">Disbursement</narrative>
+                <narrative xml:lang="fr">Décaissement</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="21">
+                <narrative xml:lang="en">Deep Learning Indaba Limited</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="2" />
+            <transaction-date iso-date="2025-06-30" />
+            <value currency="CAD" value-date="2025-06-30">106442.00</value>
+            <description>
+                <narrative xml:lang="en">Outgoing Commitment</narrative>
+                <narrative xml:lang="fr">Engagement sortant</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="21">
+                <narrative xml:lang="en">Deep Learning Indaba Limited</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="2" />
+            <transaction-date iso-date="2024-09-30" />
+            <value currency="CAD" value-date="2024-09-30">94400.00</value>
+            <description>
+                <narrative xml:lang="en">Outgoing Commitment</narrative>
+                <narrative xml:lang="fr">Engagement sortant</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="21">
+                <narrative xml:lang="en">Deep Learning Indaba Limited</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="2" />
+            <transaction-date iso-date="2026-06-30" />
+            <value currency="CAD" value-date="2026-06-30">86260.00</value>
+            <description>
+                <narrative xml:lang="en">Outgoing Commitment</narrative>
+                <narrative xml:lang="fr">Engagement sortant</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="21">
+                <narrative xml:lang="en">Deep Learning Indaba Limited</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="11" />
+            <transaction-date iso-date="2024-09-30" />
+            <value currency="CAD" value-date="2024-09-30">66416.63</value>
+            <description>
+                <narrative xml:lang="en">Incoming Commitment</narrative>
+                <narrative xml:lang="fr">Engagement entrant</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">Canada. Parliament</narrative>
+                <narrative xml:lang="fr">Canada. Parlement</narrative>
+                <narrative xml:lang="es">Canadá. Parlamento</narrative>
+            </provider-org>
+            <receiver-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="11" />
+            <transaction-date iso-date="2024-09-30" />
+            <value currency="CAD" value-date="2024-09-30">332083.37</value>
+            <description>
+                <narrative xml:lang="en">Incoming Commitment</narrative>
+                <narrative xml:lang="fr">Engagement entrant</narrative>
+            </description>
+            <provider-org type="10" provider-activity-id="GB-GOV-1-400191" ref="GB-GOV-1">
+                <narrative xml:lang="en">Great Britain. Foreign, Commonwealth &amp; Development Office</narrative>
+            </provider-org>
+            <receiver-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <conditions attached="1">
+            <condition type="2">
+                <narrative xml:lang="en">Grant is conditional on completion of specified terms of reference, receipt of specified deliverables</narrative>
+                <narrative xml:lang="fr">La bourse est octroyée à condition de respecter le mandat établi et de livrer les résultats attendus</narrative>
+            </condition>
+            <condition type="3">
+                <narrative xml:lang="en">Grant is conditional on periodic submission of a detailed accounting of expenditure of funds received from IDRC accompanied by estimation of budget for the next reporting period</narrative>
+                <narrative xml:lang="fr">La bourse est octroyée à condition de périodiquement présenter une justification détaillée de l'utilisation des fonds versés par le CRDI ainsi qu'une estimation budgétaire de la période de rapport suivante</narrative>
+            </condition>
+        </conditions>
+    </iati-activity>
+
+    

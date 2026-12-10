@@ -1,0 +1,132 @@
+<iati-activity last-updated-datetime="2026-08-28T17:28:29Z" xml:lang="en">
+        <iati-identifier>XM-DAC-301-2-110183-002</iati-identifier>
+        <reporting-org type="15" ref="XM-DAC-301-2">
+            <narrative xml:lang="en">International Development Research Centre</narrative>
+            <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            <narrative xml:lang="es">Centro Internacional de Investigaciones para el Desarrollo</narrative>
+        </reporting-org>
+        <title>
+            <narrative xml:lang="en">Organization of G20 conference under India Presidency and an impact analysis of IDRC completed projects in ASEAN and South Asia</narrative>
+            <narrative xml:lang="fr">Un programme de croissance verte pour l’économie mondiale : une conférence organisée sous l’égide de la présidence indienne du G20</narrative>
+        </title>
+        <description type="1">
+            <narrative xml:lang="en">In the current global context of overlapping crises – slowing growth, increasing debt, rising poverty, deepening food insecurity, climate change, ecosystem degradation and a possible international recession – the Government of India has requested IDRC and the Global Development Network (GDN) to jointly host an international conference in New Delhi in July 2023 focused on a sustainable growth paradigm under the aegis of India’s G20 Presidency. 
+
+The proposed event will gather leading experts from around the world to weigh in on the above issues and share insights on various facets of sustainable development. The goal is to assemble an eminent, diverse and inclusive group, both in terms of regions and themes, along with well-respected discussants from both the academic and policy communities worldwide. Invitees will include academics, government officials, international organizations, civil society groups and the private sector. The format of the conference will involve paper presentations and discussions in a roundtable format that will be subsequently synthesized in a publication. The key takeaways and recommendations will feed into the G20 communiqué ahead of the ministerial meeting in September 2023. 
+</narrative>
+            <narrative xml:lang="fr">Dans le contexte mondial actuel de crises qui se chevauchent – ralentissement de la croissance, augmentation de la dette, hausse de la pauvreté, aggravation de l’insécurité alimentaire, changements climatiques, dégradation des écosystèmes et possibilité d’une récession internationale – le gouvernement indien a demandé au CRDI et au Global Development Network (GDN) d’organiser conjointement une conférence internationale à New Delhi, en juillet 2023, axée sur un paradigme de croissance durable, sous l’égide de la présidence indienne du G20. 
+
+L’événement proposé réunira d’éminentes personnes expertes du monde entier qui se prononceront sur les questions susmentionnées et feront part de leurs points de vue au sujet des différentes facettes du développement durable. L’objectif est de réunir un groupe éminent, diversifié et inclusif, à la fois en termes de régions et de thèmes, ainsi que des parties prenantes très respectées issues des communautés universitaires et politiques du monde entier. Les personnes invitées seront des universitaires, des fonctionnaires, des personnes représentantes d’organisations internationales, de groupes de la société civile et du secteur privé. Le format de la conférence comprendra des présentations d’articles et des discussions en table ronde qui seront ensuite synthétisées dans le cadre d’une publication. Les principales conclusions et recommandations seront intégrées dans le communiqué du G20 avant la réunion ministérielle de septembre 2023. 
+</narrative>
+        </description>
+        <participating-org role="2" type="15" ref="XM-DAC-301-2">
+            <narrative xml:lang="en">International Development Research Centre</narrative>
+            <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            <narrative xml:lang="es">Centro Internacional de Investigaciones para el Desarrollo</narrative>
+        </participating-org>
+        <participating-org role="4" type="15" ref="XM-DAC-301-2">
+            <narrative xml:lang="en">International Development Research Centre</narrative>
+            <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            <narrative xml:lang="es">Centro Internacional de Investigaciones para el Desarrollo</narrative>
+        </participating-org>
+        <participating-org role="1" type="10" ref="XM-DAC-301-2">
+            <narrative xml:lang="en">Canada. Parliament</narrative>
+            <narrative xml:lang="fr">Canada. Parlement</narrative>
+            <narrative xml:lang="es">Canadá. Parlamento</narrative>
+        </participating-org>
+        <participating-org role="3" type="15" ref="XM-DAC-301-2">
+            <narrative xml:lang="en">International Development Research Centre</narrative>
+            <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+        </participating-org>
+        <activity-status code="4" />
+        <activity-date iso-date="2023-06-01" type="2" />
+        <activity-date iso-date="2025-06-01" type="3" />
+        <activity-date iso-date="2026-01-15" type="4" />
+        <contact-info type="1">
+            <organisation>
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </organisation>
+            <telephone>(+1) 613-236-6163</telephone>
+            <email>info@idrc.ca</email>
+            <website>http://www.idrc.ca</website>
+            <mailing-address>
+                <narrative xml:lang="en">PO Box 8500, Ottawa ON Canada, K1G 3H9</narrative>
+                <narrative xml:lang="fr">CP 8500, Ottawa ON Canada, K1G 3H9</narrative>
+            </mailing-address>
+        </contact-info>
+        <activity-scope code="1" />
+        <recipient-region code="998" percentage="100" vocabulary="1" />
+        <sector vocabulary="1" code="11110" percentage="100" />
+        <policy-marker vocabulary="1" code="1" significance="0" />
+        <policy-marker vocabulary="1" code="2" significance="0" />
+        <policy-marker vocabulary="1" code="3" significance="0" />
+        <policy-marker vocabulary="1" code="4" significance="0" />
+        <policy-marker vocabulary="1" code="5" significance="0" />
+        <policy-marker vocabulary="1" code="6" significance="0" />
+        <policy-marker vocabulary="1" code="7" significance="0" />
+        <policy-marker vocabulary="1" code="8" significance="0" />
+        <policy-marker vocabulary="1" code="9" significance="0" />
+        <collaboration-type code="1" />
+        <default-flow-type code="10" />
+        <default-finance-type code="110" />
+        <default-aid-type code="D02" />
+        <default-tied-status code="5" />
+        <budget status="2" type="2">
+            <period-start iso-date="2025-04-01" />
+            <period-end iso-date="2026-03-31" />
+            <value currency="CAD" value-date="2026-03-31">0.00</value>
+        </budget>
+        <budget status="2" type="2">
+            <period-start iso-date="2024-04-01" />
+            <period-end iso-date="2025-03-31" />
+            <value currency="CAD" value-date="2025-03-31">-46089.00</value>
+        </budget>
+        <budget status="2" type="1">
+            <period-start iso-date="2023-04-01" />
+            <period-end iso-date="2024-03-31" />
+            <value currency="CAD" value-date="2024-03-31">48600.00</value>
+        </budget>
+        <transaction>
+            <transaction-type code="11" />
+            <transaction-date iso-date="2023-06-30" />
+            <value currency="CAD" value-date="2023-06-30">48600.00</value>
+            <description>
+                <narrative xml:lang="en">Incoming Commitment</narrative>
+                <narrative xml:lang="fr">Engagement entrant</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">Canada. Parliament</narrative>
+                <narrative xml:lang="fr">Canada. Parlement</narrative>
+                <narrative xml:lang="es">Canadá. Parlamento</narrative>
+            </provider-org>
+            <receiver-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="11" />
+            <transaction-date iso-date="2025-03-31" />
+            <value currency="CAD" value-date="2025-03-31">-46089.00</value>
+            <description>
+                <narrative xml:lang="en">Incoming Commitment</narrative>
+                <narrative xml:lang="fr">Engagement entrant</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">Canada. Parliament</narrative>
+                <narrative xml:lang="fr">Canada. Parlement</narrative>
+                <narrative xml:lang="es">Canadá. Parlamento</narrative>
+            </provider-org>
+            <receiver-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <related-activity ref="XM-DAC-301-2-110183-001" type="3" />
+        <conditions attached="0" />
+    </iati-activity>
+
+    

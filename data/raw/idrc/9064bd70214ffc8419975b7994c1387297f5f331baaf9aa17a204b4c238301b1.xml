@@ -1,0 +1,251 @@
+<iati-activity last-updated-datetime="2026-09-01T15:01:40Z" xml:lang="en">
+        <iati-identifier>XM-DAC-301-2-110315-001</iati-identifier>
+        <reporting-org type="15" ref="XM-DAC-301-2">
+            <narrative xml:lang="en">International Development Research Centre</narrative>
+            <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            <narrative xml:lang="es">Centro Internacional de Investigaciones para el Desarrollo</narrative>
+        </reporting-org>
+        <title>
+            <narrative xml:lang="en">Scaling enhanced use of education data at sub-national level in support of greater equity and inclusion in Tanzanian schools</narrative>
+            <narrative xml:lang="fr">Amélioration de l’utilisation des données sur l’éducation au niveau infranational en vue d’une plus grande équité dans les écoles tanzaniennes</narrative>
+        </title>
+        <description type="1">
+            <narrative xml:lang="en">The reversal of the ban on new mothers returning to school in Tanzania signals an opportunity to drive greater equity and inclusion in schools. Yet despite the annual release of basic education statistics, minimal analysis of disaggregated education data at the sub-national level limits the understanding of the challenges to be addressed in retaining girls in school. CAMFED’s Data for Education Excellence model has proven to harness data and stakeholder capacity to target barriers to girls’ education. 
+
+This project aims to reduce school dropout rates and encourage re-enrolment of marginalized girls in Tanzania by strengthening national and sub-national data systems and their utilization. It will research how Tanzania’s education data systems can embed and adapt this model to enable greater responsiveness to marginalized students and enhance feedback loops to inform national policies, systems, structures and processes. The project will include: an assessment of the barriers to enhanced education data use at sub-national level; qualitative testing and participatory action research examining the extent to which the Data for Education Excellence model strengthens data use in both CAMFED partner and non-partner schools; and participatory research to support government stakeholders’ reflection on factors influencing the scaling of enhanced data use at sub-national level. 
+
+The project will: generate deeper knowledge of what it means to strengthen education data usage at sub-national level; strengthen the capacity of national government and school authorities to make informed decisions to adapt and scale tools for enhanced data use; build awareness among government and school stakeholders of how to use data to embed accountability; and deepen the development community’s understanding of what factors enable, incentivize and impede the use of data at the sub-national level. </narrative>
+            <narrative xml:lang="fr">L’annulation de l’interdiction faite aux nouvelles mères de retourner à l’école en Tanzanie est l’occasion de renforcer l’équité et l’inclusion dans les écoles. Pourtant, malgré la publication annuelle de statistiques sur l’éducation de base, l’analyse minimale des données désagrégées sur l’éducation au niveau infranational limite la compréhension des défis à relever pour maintenir les filles à l’école. Le modèle Data for Education Excellence (Des données pour l’excellence en éducation) de la CAMFED a prouvé qu’il était possible d’exploiter les données et la capacité des parties prenantes pour cibler les obstacles à l’éducation des filles. 
+
+Ce projet vise à réduire les taux d’abandon scolaire et à encourager la réinscription des filles marginalisées en Tanzanie en renforçant les systèmes de données nationaux et sous-national et leur utilisation. Il étudiera comment les systèmes de données sur l’éducation de la Tanzanie peuvent intégrer et adapter ce modèle pour permettre une plus grande réactivité vis-à-vis des élèves marginalisés et améliorer les boucles de rétroaction afin d’orienter les politiques, les systèmes, les structures et les processus nationaux. Le projet comprendra : une évaluation des obstacles à l’amélioration de l’utilisation des données éducatives au niveau infranational; des tests qualitatifs et une recherche-action participative examinant dans quelle mesure le modèle Data for Education Excellence renforce l’utilisation des données dans les écoles partenaires et non-partenaires de la CAMFED; et une recherche participative pour soutenir la réflexion des parties prenantes du gouvernement sur les facteurs influençant la mise à l’échelle de l’amélioration de l’utilisation des données au niveau infranational. 
+
+Le projet permettra d’approfondir les connaissances sur ce que signifie le renforcement de l’utilisation des données éducatives au niveau infranational; de renforcer la capacité du gouvernement national et des autorités scolaires à prendre des décisions éclairées pour adapter et développer des outils permettant une meilleure utilisation des données; de sensibiliser les parties prenantes du gouvernement et des écoles à la manière d’utiliser les données pour renforcer la responsabilité; et d’approfondir la compréhension de la communauté du développement sur les facteurs qui permettent, encouragent et entravent l’utilisation des données au niveau infranational.</narrative>
+        </description>
+        <participating-org role="2" type="21">
+            <narrative xml:lang="en">CAMFED Tanzania Limited</narrative>
+        </participating-org>
+        <participating-org role="3" type="15" ref="XM-DAC-301-2">
+            <narrative xml:lang="en">International Development Research Centre</narrative>
+            <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+        </participating-org>
+        <participating-org role="4" type="21">
+            <narrative xml:lang="en">CAMFED Tanzania Limited</narrative>
+        </participating-org>
+        <participating-org role="1" type="10" ref="XM-DAC-301-2">
+            <narrative xml:lang="en">Canada. Parliament</narrative>
+            <narrative xml:lang="fr">Canada. Parlement</narrative>
+            <narrative xml:lang="es">Canadá. Parlamento</narrative>
+        </participating-org>
+        <participating-org role="1" type="40" ref="44000">
+            <narrative xml:lang="en">World Bank</narrative>
+            <narrative xml:lang="fr">Banque mondiale</narrative>
+            <narrative xml:lang="es">Banco Mundial</narrative>
+        </participating-org>
+        <activity-status code="2" />
+        <activity-date iso-date="2024-04-01" type="2" />
+        <activity-date iso-date="2026-10-01" type="3" />
+        <contact-info type="1">
+            <organisation>
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </organisation>
+            <telephone>(+1) 613-236-6163</telephone>
+            <email>info@idrc.ca</email>
+            <website>http://www.idrc.ca</website>
+            <mailing-address>
+                <narrative xml:lang="en">PO Box 8500, Ottawa ON Canada, K1G 3H9</narrative>
+                <narrative xml:lang="fr">CP 8500, Ottawa ON Canada, K1G 3H9</narrative>
+            </mailing-address>
+        </contact-info>
+        <activity-scope code="4" />
+        <recipient-country code="TZ" percentage="100" />
+        <sector vocabulary="1" code="11110" percentage="100" />
+        <policy-marker vocabulary="1" code="1" significance="2" />
+        <policy-marker vocabulary="1" code="2" significance="0" />
+        <policy-marker vocabulary="1" code="3" significance="0" />
+        <policy-marker vocabulary="1" code="4" significance="0" />
+        <policy-marker vocabulary="1" code="5" significance="0" />
+        <policy-marker vocabulary="1" code="6" significance="0" />
+        <policy-marker vocabulary="1" code="7" significance="0" />
+        <policy-marker vocabulary="1" code="8" significance="0" />
+        <policy-marker vocabulary="1" code="9" significance="0" />
+        <collaboration-type code="1" />
+        <default-flow-type code="10" />
+        <default-finance-type code="110" />
+        <default-aid-type code="C01" />
+        <default-tied-status code="5" />
+        <budget status="2" type="2">
+            <period-start iso-date="2026-04-01" />
+            <period-end iso-date="2027-03-31" />
+            <value currency="CAD" value-date="2027-03-31">0.00</value>
+        </budget>
+        <budget status="2" type="1">
+            <period-start iso-date="2024-04-01" />
+            <period-end iso-date="2025-03-31" />
+            <value currency="CAD" value-date="2025-03-31">462800.00</value>
+        </budget>
+        <budget status="2" type="2">
+            <period-start iso-date="2025-04-01" />
+            <period-end iso-date="2026-03-31" />
+            <value currency="CAD" value-date="2026-03-31">0.00</value>
+        </budget>
+        <budget status="2" type="2">
+            <period-start iso-date="2023-04-01" />
+            <period-end iso-date="2024-03-31" />
+            <value currency="CAD" value-date="2024-03-31">0.00</value>
+        </budget>
+        <planned-disbursement type="1">
+            <period-start iso-date="2026-04-01" />
+            <period-end iso-date="2027-03-31" />
+            <value currency="CAD" value-date="2026-04-01">33700.00</value>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="21">
+                <narrative xml:lang="en">CAMFED Tanzania Limited</narrative>
+            </receiver-org>
+        </planned-disbursement>
+        <planned-disbursement type="1">
+            <period-start iso-date="2024-04-01" />
+            <period-end iso-date="2025-03-31" />
+            <value currency="CAD" value-date="2024-04-01">237200.00</value>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="21">
+                <narrative xml:lang="en">CAMFED Tanzania Limited</narrative>
+            </receiver-org>
+        </planned-disbursement>
+        <planned-disbursement type="1">
+            <period-start iso-date="2025-04-01" />
+            <period-end iso-date="2026-03-31" />
+            <value currency="CAD" value-date="2025-04-01">177770.00</value>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="21">
+                <narrative xml:lang="en">CAMFED Tanzania Limited</narrative>
+            </receiver-org>
+        </planned-disbursement>
+        <transaction>
+            <transaction-type code="3" />
+            <transaction-date iso-date="2024-06-30" />
+            <value currency="CAD" value-date="2024-06-30">237200.00</value>
+            <description>
+                <narrative xml:lang="en">Disbursement</narrative>
+                <narrative xml:lang="fr">Décaissement</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="21">
+                <narrative xml:lang="en">CAMFED Tanzania Limited</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="3" />
+            <transaction-date iso-date="2025-06-30" />
+            <value currency="CAD" value-date="2025-06-30">177770.00</value>
+            <description>
+                <narrative xml:lang="en">Disbursement</narrative>
+                <narrative xml:lang="fr">Décaissement</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="21">
+                <narrative xml:lang="en">CAMFED Tanzania Limited</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="2" />
+            <transaction-date iso-date="2024-06-30" />
+            <value currency="CAD" value-date="2024-06-30">237200.00</value>
+            <description>
+                <narrative xml:lang="en">Outgoing Commitment</narrative>
+                <narrative xml:lang="fr">Engagement sortant</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="21">
+                <narrative xml:lang="en">CAMFED Tanzania Limited</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="2" />
+            <transaction-date iso-date="2025-06-30" />
+            <value currency="CAD" value-date="2025-06-30">177770.00</value>
+            <description>
+                <narrative xml:lang="en">Outgoing Commitment</narrative>
+                <narrative xml:lang="fr">Engagement sortant</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="21">
+                <narrative xml:lang="en">CAMFED Tanzania Limited</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="11" />
+            <transaction-date iso-date="2024-06-30" />
+            <value currency="CAD" value-date="2024-06-30">42368.83</value>
+            <description>
+                <narrative xml:lang="en">Incoming Commitment</narrative>
+                <narrative xml:lang="fr">Engagement entrant</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">Canada. Parliament</narrative>
+                <narrative xml:lang="fr">Canada. Parlement</narrative>
+                <narrative xml:lang="es">Canadá. Parlamento</narrative>
+            </provider-org>
+            <receiver-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="11" />
+            <transaction-date iso-date="2024-06-30" />
+            <value currency="CAD" value-date="2024-06-30">420431.17</value>
+            <description>
+                <narrative xml:lang="en">Incoming Commitment</narrative>
+                <narrative xml:lang="fr">Engagement entrant</narrative>
+            </description>
+            <provider-org type="40" ref="44000">
+                <narrative xml:lang="en">World Bank</narrative>
+                <narrative xml:lang="fr">Banque mondiale</narrative>
+                <narrative xml:lang="es">Banco Mundial</narrative>
+            </provider-org>
+            <receiver-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <conditions attached="1">
+            <condition type="2">
+                <narrative xml:lang="en">Grant is conditional on completion of specified terms of reference, receipt of specified deliverables</narrative>
+                <narrative xml:lang="fr">La bourse est octroyée à condition de respecter le mandat établi et de livrer les résultats attendus</narrative>
+            </condition>
+            <condition type="3">
+                <narrative xml:lang="en">Grant is conditional on periodic submission of a detailed accounting of expenditure of funds received from IDRC accompanied by estimation of budget for the next reporting period</narrative>
+                <narrative xml:lang="fr">La bourse est octroyée à condition de périodiquement présenter une justification détaillée de l'utilisation des fonds versés par le CRDI ainsi qu'une estimation budgétaire de la période de rapport suivante</narrative>
+            </condition>
+        </conditions>
+    </iati-activity>
+
+    

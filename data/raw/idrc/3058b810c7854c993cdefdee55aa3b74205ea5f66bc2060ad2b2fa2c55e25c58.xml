@@ -1,0 +1,267 @@
+<iati-activity last-updated-datetime="2026-09-01T15:01:40Z" xml:lang="en">
+        <iati-identifier>XM-DAC-301-2-110801-001</iati-identifier>
+        <reporting-org type="15" ref="XM-DAC-301-2">
+            <narrative xml:lang="en">International Development Research Centre</narrative>
+            <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            <narrative xml:lang="es">Centro Internacional de Investigaciones para el Desarrollo</narrative>
+        </reporting-org>
+        <title>
+            <narrative xml:lang="en">Strengthening information integrity in the Global South</narrative>
+            <narrative xml:lang="fr">Renforcement de l’intégrité de l’information dans les pays du Sud</narrative>
+        </title>
+        <description type="1">
+            <narrative xml:lang="en">Rapid changes in social media platforms are posing profound implications for everyone, reinforcing political, religious and ethnic polarization, contributing to declining trust in independent media and increasing gender-based harassment, discrimination and hostility between communities.
+
+The increasing inability to discern misinformation and disinformation from facts is happening at the very moment when disruptive technologies are proliferating, platform regulation and accountability are diminishing and safety standards, content moderation and fact checking are disappearing.
+
+The impact of misinformation and disinformation on democratic resilience and development needs particular research to equip governments, organizations and individuals to be able to understand their impact. However, current efforts by organizations, researchers, journalists and activists to confront are occurring in isolated silos, limiting coordination across sectors and regions. Finding ways to pool technical expertise can help to find comprehensive solutions and increase the likelihood of success of individual interventions and policy responses. 
+
+This project will focus on how to counter misinformation and disinformation online so that people can access factual information in order to make informed decisions about their own lives and futures. By investigating and testing solutions to counter this escalating crisis, the Centre for Information Integrity in Africa will become a central hub that facilitates multidisciplinary and innovative research, collaboration, policy advocacy and capacity building within Africa and across regions. IDRC funding will bring researchers and technical experts together to investigate how media literacy, investigative journalism, online safety tools and policymaking can collaborate to equip organizations and communities to thrive in the information disorder, promote responsible government policies and hold global technology platforms accountable for rights respecting moderation and security.</narrative>
+            <narrative xml:lang="fr">Les changements rapides dans les plateformes de médias sociaux entraînent de profondes répercussions pour tout le monde, renforçant la polarisation politique, religieuse et ethnique, contribuant à la baisse de la confiance dans les médias indépendants et augmentant le harcèlement, la discrimination et l’hostilité fondés sur le sexe entre les communautés.
+
+L’incapacité croissante de discerner la désinformation des faits se produit au moment même où les technologies perturbatrices prolifèrent, où la réglementation et la responsabilité des plateformes diminuent, et où les normes de sécurité, la modération du contenu et la vérification des faits disparaissent.
+
+Les répercussions de la désinformation sur la résilience démocratique et le développement nécessitent des recherches particulières pour outiller les gouvernements, les organisations et les individus afin d’être en mesure d’en comprendre l’impact. Cependant, les efforts actuels des organisations, des chercheuses et chercheurs, des journalistes ainsi que des militantes et militants pour y faire face se déroulent en vase clos, ce qui limite la coordination entre les secteurs et les régions. 
+
+Ce projet se concentrera sur la façon de contrer la désinformation en ligne afin que les gens puissent accéder à de l’information factuelle pour prendre des décisions éclairées sur leur propre vie et leur avenir. En étudiant et en testant des solutions pour contrer cette crise croissante, le Centre for Information Integrity in Africa (Centre pour l’intégrité de l’information en Afrique) deviendra un centre central qui facilitera la recherche multidisciplinaire et innovante, la collaboration, la défense des politiques et le renforcement des capacités en Afrique et dans toutes les régions. Le financement du CRDI réunira des chercheuses et chercheurs ainsi que des spécialistes techniques pour étudier comment l’éducation aux médias, le journalisme d’enquête, les outils de sécurité en ligne et l’élaboration de politiques peuvent collaborer pour outiller les organisations et les communautés afin qu’elles puissent prospérer dans le désordre de l’information, promouvoir des politiques gouvernementales responsables et tenir les plateformes technologiques mondiales responsables des droits respectueux de la modération et de la sécurité.</narrative>
+        </description>
+        <participating-org role="2" type="80">
+            <narrative xml:lang="en">University of Stellenbosch</narrative>
+        </participating-org>
+        <participating-org role="3" type="15" ref="XM-DAC-301-2">
+            <narrative xml:lang="en">International Development Research Centre</narrative>
+            <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+        </participating-org>
+        <participating-org role="4" type="80">
+            <narrative xml:lang="en">University of Stellenbosch</narrative>
+        </participating-org>
+        <participating-org role="1" type="10" ref="XM-DAC-301-2">
+            <narrative xml:lang="en">Canada. Parliament</narrative>
+            <narrative xml:lang="fr">Canada. Parlement</narrative>
+            <narrative xml:lang="es">Canadá. Parlamento</narrative>
+        </participating-org>
+        <activity-status code="2" />
+        <activity-date iso-date="2025-08-01" type="2" />
+        <activity-date iso-date="2028-08-01" type="3" />
+        <contact-info type="1">
+            <organisation>
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </organisation>
+            <telephone>(+1) 613-236-6163</telephone>
+            <email>info@idrc.ca</email>
+            <website>http://www.idrc.ca</website>
+            <mailing-address>
+                <narrative xml:lang="en">PO Box 8500, Ottawa ON Canada, K1G 3H9</narrative>
+                <narrative xml:lang="fr">CP 8500, Ottawa ON Canada, K1G 3H9</narrative>
+            </mailing-address>
+        </contact-info>
+        <activity-scope code="1" />
+        <recipient-region code="998" percentage="100" vocabulary="1" />
+        <sector vocabulary="1" code="15153" percentage="100" />
+        <policy-marker vocabulary="1" code="1" significance="1" />
+        <policy-marker vocabulary="1" code="2" significance="0" />
+        <policy-marker vocabulary="1" code="3" significance="2" />
+        <policy-marker vocabulary="1" code="4" significance="0" />
+        <policy-marker vocabulary="1" code="5" significance="0" />
+        <policy-marker vocabulary="1" code="6" significance="0" />
+        <policy-marker vocabulary="1" code="7" significance="0" />
+        <policy-marker vocabulary="1" code="8" significance="0" />
+        <policy-marker vocabulary="1" code="9" significance="0" />
+        <collaboration-type code="1" />
+        <default-flow-type code="10" />
+        <default-finance-type code="110" />
+        <default-aid-type code="C01" />
+        <default-tied-status code="5" />
+        <budget status="2" type="1">
+            <period-start iso-date="2025-04-01" />
+            <period-end iso-date="2026-03-31" />
+            <value currency="CAD" value-date="2026-03-31">1600000.00</value>
+        </budget>
+        <budget status="2" type="2">
+            <period-start iso-date="2026-04-01" />
+            <period-end iso-date="2027-03-31" />
+            <value currency="CAD" value-date="2027-03-31">0.00</value>
+        </budget>
+        <planned-disbursement type="1">
+            <period-start iso-date="2026-04-01" />
+            <period-end iso-date="2027-03-31" />
+            <value currency="CAD" value-date="2026-04-01">650300.00</value>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="80">
+                <narrative xml:lang="en">University of Stellenbosch</narrative>
+            </receiver-org>
+        </planned-disbursement>
+        <planned-disbursement type="1">
+            <period-start iso-date="2025-04-01" />
+            <period-end iso-date="2026-03-31" />
+            <value currency="CAD" value-date="2025-04-01">380300.00</value>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="80">
+                <narrative xml:lang="en">University of Stellenbosch</narrative>
+            </receiver-org>
+        </planned-disbursement>
+        <planned-disbursement type="1">
+            <period-start iso-date="2027-04-01" />
+            <period-end iso-date="2028-03-31" />
+            <value currency="CAD" value-date="2027-04-01">489400.00</value>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="80">
+                <narrative xml:lang="en">University of Stellenbosch</narrative>
+            </receiver-org>
+        </planned-disbursement>
+        <planned-disbursement type="1">
+            <period-start iso-date="2028-04-01" />
+            <period-end iso-date="2029-03-31" />
+            <value currency="CAD" value-date="2028-04-01">80000.00</value>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="80">
+                <narrative xml:lang="en">University of Stellenbosch</narrative>
+            </receiver-org>
+        </planned-disbursement>
+        <transaction>
+            <transaction-type code="3" />
+            <transaction-date iso-date="2026-06-30" />
+            <value currency="CAD" value-date="2026-06-30">87800.00</value>
+            <description>
+                <narrative xml:lang="en">Disbursement</narrative>
+                <narrative xml:lang="fr">Décaissement</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="80">
+                <narrative xml:lang="en">University of Stellenbosch</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="3" />
+            <transaction-date iso-date="2026-03-31" />
+            <value currency="CAD" value-date="2026-03-31">87800.00</value>
+            <description>
+                <narrative xml:lang="en">Disbursement</narrative>
+                <narrative xml:lang="fr">Décaissement</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="80">
+                <narrative xml:lang="en">University of Stellenbosch</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="3" />
+            <transaction-date iso-date="2025-09-30" />
+            <value currency="CAD" value-date="2025-09-30">292500.00</value>
+            <description>
+                <narrative xml:lang="en">Disbursement</narrative>
+                <narrative xml:lang="fr">Décaissement</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="80">
+                <narrative xml:lang="en">University of Stellenbosch</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="2" />
+            <transaction-date iso-date="2026-06-30" />
+            <value currency="CAD" value-date="2026-06-30">87800.00</value>
+            <description>
+                <narrative xml:lang="en">Outgoing Commitment</narrative>
+                <narrative xml:lang="fr">Engagement sortant</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="80">
+                <narrative xml:lang="en">University of Stellenbosch</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="2" />
+            <transaction-date iso-date="2026-03-31" />
+            <value currency="CAD" value-date="2026-03-31">87800.00</value>
+            <description>
+                <narrative xml:lang="en">Outgoing Commitment</narrative>
+                <narrative xml:lang="fr">Engagement sortant</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="80">
+                <narrative xml:lang="en">University of Stellenbosch</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="2" />
+            <transaction-date iso-date="2025-09-30" />
+            <value currency="CAD" value-date="2025-09-30">292500.00</value>
+            <description>
+                <narrative xml:lang="en">Outgoing Commitment</narrative>
+                <narrative xml:lang="fr">Engagement sortant</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="80">
+                <narrative xml:lang="en">University of Stellenbosch</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="11" />
+            <transaction-date iso-date="2025-09-30" />
+            <value currency="CAD" value-date="2025-09-30">1600000.00</value>
+            <description>
+                <narrative xml:lang="en">Incoming Commitment</narrative>
+                <narrative xml:lang="fr">Engagement entrant</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">Canada. Parliament</narrative>
+                <narrative xml:lang="fr">Canada. Parlement</narrative>
+                <narrative xml:lang="es">Canadá. Parlamento</narrative>
+            </provider-org>
+            <receiver-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <conditions attached="1">
+            <condition type="2">
+                <narrative xml:lang="en">Grant is conditional on completion of specified terms of reference, receipt of specified deliverables</narrative>
+                <narrative xml:lang="fr">La bourse est octroyée à condition de respecter le mandat établi et de livrer les résultats attendus</narrative>
+            </condition>
+            <condition type="3">
+                <narrative xml:lang="en">Grant is conditional on periodic submission of a detailed accounting of expenditure of funds received from IDRC accompanied by estimation of budget for the next reporting period</narrative>
+                <narrative xml:lang="fr">La bourse est octroyée à condition de périodiquement présenter une justification détaillée de l'utilisation des fonds versés par le CRDI ainsi qu'une estimation budgétaire de la période de rapport suivante</narrative>
+            </condition>
+        </conditions>
+    </iati-activity>
+
+    

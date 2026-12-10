@@ -1,0 +1,246 @@
+<iati-activity last-updated-datetime="2026-09-01T15:01:40Z" xml:lang="en">
+        <iati-identifier>XM-DAC-301-2-110848-001</iati-identifier>
+        <reporting-org type="15" ref="XM-DAC-301-2">
+            <narrative xml:lang="en">International Development Research Centre</narrative>
+            <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            <narrative xml:lang="es">Centro Internacional de Investigaciones para el Desarrollo</narrative>
+        </reporting-org>
+        <title>
+            <narrative xml:lang="en">Transport Leadership Capacity Advancement Program for Africa – Trans CAP-Africa</narrative>
+            <narrative xml:lang="fr">Programme de renforcement des capacités de leadership en matière de transport pour l’Afrique</narrative>
+        </title>
+        <description type="1">
+            <narrative xml:lang="en">Africa’s transport sector faces persistent challenges that hinder regional integration, economic growth, and social equity. Despite decades of investment, the continent remains one of the least connected globally, with leadership gaps in planning, governance, and sustainability. The declaration of 2026–2035 as the UN Decade of Sustainable Transport and the implementation of the African Continental Free Trade Area (AfCFTA) underscore the urgent need for visionary leadership to drive inclusive, low-emission, and resilient mobility systems.
+ 
+This project responds to the critical deficit in transport leadership across Sub-Saharan Africa by developing and institutionalizing a pan-African MSc program in Transport Management and Leadership, alongside Continuing Professional Development (CPD) courses for mid- to senior-level professionals.  
+
+Led by Kwame Nkrumah University of Science and Technology (KNUST) through its Transport Research and Education Centre, Kumasi (TRECK), and in partnership with universities in South Africa, Tanzania, Nigeria, Togo, Djibouti, and Rwanda, the initiative aims to build a new generation of transport leaders equipped to manage complex sectoral challenges. 
+
+The project will begin with a comprehensive needs and capacity gap assessment across seven countries to inform curriculum (re)design. A hybrid delivery model will be adopted, integrating technical, managerial, and leadership training with emerging themes such as climate-smart transport, digital innovation, and inclusive governance. Modular content will be developed and deployed via a digital learning platform, supported by faculty training and mentorship programs. 
+
+Expected outcomes include: 
+•	A validated MSc curriculum and CPD modules. 
+•	Training of 45 MSc students and 60 CPD participants.
+•	Enhanced institutional capacity for transport education. 
+•	Increased participation of women and underrepresented groups. 
+•	Strengthened regional cooperation and knowledge exchange. 
+
+Long-term impact will be achieved through institutional integration, cost-recovery models, and strategic partnerships with government and industry. The initiative will contribute to achieving SDGs 9 and 11, and support Africa’s transport transformation under AfCFTA and the UN Decade of Sustainable Transport.</narrative>
+            <narrative xml:lang="fr">Le secteur des transports en Afrique est confronté à des défis persistants qui entravent l’intégration régionale, la croissance économique et l’équité sociale. Malgré des décennies d’investissements, le continent demeure l’un des pays les moins connectés au monde, avec des lacunes de leadership en matière de planification, de gouvernance et de durabilité. La désignation de la période 2026-2035 en tant que Décennie des Nations Unies pour le transport durable et la mise en œuvre de la Zone de libre-échange continentale africaine (ZLECA) soulignent le besoin urgent d’un leadership visionnaire pour promouvoir des systèmes de mobilité inclusifs, à faibles émissions et résilients.
+
+Ce projet vise à combler le déficit critique de leadership dans les transports en Afrique subsaharienne en élaborant et en institutionnalisant un programme panafricain de maîtrise ès sciences en gestion et leadership des transports, ainsi que des cours de perfectionnement professionnel continu pour les professionnelles et professionnels de niveau intermédiaire ou supérieur. Il commencera par une évaluation complète des besoins et de l’écart de capacité dans sept pays afin d’éclairer la (re)conception des programmes. Un modèle de prestation hybride sera adopté, intégrant la formation technique, en gestion et en leadership à des thèmes émergents tels que les transports adaptés aux changements climatiques, l’innovation numérique et la gouvernance inclusive. Le contenu modulaire sera élaboré et déployé au moyen d’une plateforme d’apprentissage numérique, appuyée par des programmes de formation et de mentorat du corps professoral.
+
+Les résultats attendus comprennent un programme de maîtrise ès sciences validé et des modules de perfectionnement professionnel; la formation de 45 étudiants à la maîtrise ès sciences et de 60 participants au perfectionnement professionnel; l’amélioration de la capacité institutionnelle en matière d’éducation sur le transport; une participation accrue des femmes et des groupes sous-représentés; et une coopération régionale et l’échange de connaissances renforcés. L’intégration institutionnelle, les modèles de recouvrement des coûts et les partenariats stratégiques avec les gouvernements et l’industrie auront une incidence à long terme.</narrative>
+        </description>
+        <participating-org role="2" type="80">
+            <narrative xml:lang="en">Kwame Nkrumah University of Science and Technology</narrative>
+        </participating-org>
+        <participating-org role="3" type="15" ref="XM-DAC-301-2">
+            <narrative xml:lang="en">International Development Research Centre</narrative>
+            <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+        </participating-org>
+        <participating-org role="4" type="80">
+            <narrative xml:lang="en">Kwame Nkrumah University of Science and Technology</narrative>
+        </participating-org>
+        <participating-org role="1" type="10" ref="XM-DAC-301-2">
+            <narrative xml:lang="en">Canada. Parliament</narrative>
+            <narrative xml:lang="fr">Canada. Parlement</narrative>
+            <narrative xml:lang="es">Canadá. Parlamento</narrative>
+        </participating-org>
+        <activity-status code="2" />
+        <activity-date iso-date="2025-12-01" type="2" />
+        <activity-date iso-date="2028-12-01" type="3" />
+        <contact-info type="1">
+            <organisation>
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </organisation>
+            <telephone>(+1) 613-236-6163</telephone>
+            <email>info@idrc.ca</email>
+            <website>http://www.idrc.ca</website>
+            <mailing-address>
+                <narrative xml:lang="en">PO Box 8500, Ottawa ON Canada, K1G 3H9</narrative>
+                <narrative xml:lang="fr">CP 8500, Ottawa ON Canada, K1G 3H9</narrative>
+            </mailing-address>
+        </contact-info>
+        <activity-scope code="3" />
+        <recipient-country code="ZA" percentage="10" />
+        <recipient-country code="TZ" percentage="10" />
+        <recipient-country code="GH" percentage="40" />
+        <recipient-country code="NG" percentage="10" />
+        <recipient-country code="RW" percentage="10" />
+        <recipient-country code="TG" percentage="10" />
+        <recipient-country code="DJ" percentage="10" />
+        <sector vocabulary="1" code="21010" percentage="100" />
+        <policy-marker vocabulary="1" code="1" significance="1" />
+        <policy-marker vocabulary="1" code="2" significance="1" />
+        <policy-marker vocabulary="1" code="3" significance="0" />
+        <policy-marker vocabulary="1" code="4" significance="0" />
+        <policy-marker vocabulary="1" code="5" significance="0" />
+        <policy-marker vocabulary="1" code="6" significance="1" />
+        <policy-marker vocabulary="1" code="7" significance="1" />
+        <policy-marker vocabulary="1" code="8" significance="0" />
+        <policy-marker vocabulary="1" code="9" significance="0" />
+        <collaboration-type code="1" />
+        <default-flow-type code="10" />
+        <default-finance-type code="110" />
+        <default-aid-type code="C01" />
+        <default-tied-status code="5" />
+        <budget status="2" type="1">
+            <period-start iso-date="2025-04-01" />
+            <period-end iso-date="2026-03-31" />
+            <value currency="CAD" value-date="2026-03-31">600000.00</value>
+        </budget>
+        <budget status="2" type="2">
+            <period-start iso-date="2026-04-01" />
+            <period-end iso-date="2027-03-31" />
+            <value currency="CAD" value-date="2027-03-31">0.00</value>
+        </budget>
+        <planned-disbursement type="1">
+            <period-start iso-date="2028-04-01" />
+            <period-end iso-date="2029-03-31" />
+            <value currency="CAD" value-date="2028-04-01">90600.00</value>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="80">
+                <narrative xml:lang="en">Kwame Nkrumah University of Science and Technology</narrative>
+            </receiver-org>
+        </planned-disbursement>
+        <planned-disbursement type="1">
+            <period-start iso-date="2025-04-01" />
+            <period-end iso-date="2026-03-31" />
+            <value currency="CAD" value-date="2025-04-01">74100.00</value>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="80">
+                <narrative xml:lang="en">Kwame Nkrumah University of Science and Technology</narrative>
+            </receiver-org>
+        </planned-disbursement>
+        <planned-disbursement type="1">
+            <period-start iso-date="2027-04-01" />
+            <period-end iso-date="2028-03-31" />
+            <value currency="CAD" value-date="2027-04-01">139600.00</value>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="80">
+                <narrative xml:lang="en">Kwame Nkrumah University of Science and Technology</narrative>
+            </receiver-org>
+        </planned-disbursement>
+        <planned-disbursement type="1">
+            <period-start iso-date="2026-04-01" />
+            <period-end iso-date="2027-03-31" />
+            <value currency="CAD" value-date="2026-04-01">295700.00</value>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="80">
+                <narrative xml:lang="en">Kwame Nkrumah University of Science and Technology</narrative>
+            </receiver-org>
+        </planned-disbursement>
+        <transaction>
+            <transaction-type code="3" />
+            <transaction-date iso-date="2026-03-31" />
+            <value currency="CAD" value-date="2026-03-31">74100.00</value>
+            <description>
+                <narrative xml:lang="en">Disbursement</narrative>
+                <narrative xml:lang="fr">Décaissement</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="80">
+                <narrative xml:lang="en">Kwame Nkrumah University of Science and Technology</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="3" />
+            <transaction-date iso-date="2026-06-30" />
+            <value currency="CAD" value-date="2026-06-30">216700.00</value>
+            <description>
+                <narrative xml:lang="en">Disbursement</narrative>
+                <narrative xml:lang="fr">Décaissement</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="80">
+                <narrative xml:lang="en">Kwame Nkrumah University of Science and Technology</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="2" />
+            <transaction-date iso-date="2026-03-31" />
+            <value currency="CAD" value-date="2026-03-31">74100.00</value>
+            <description>
+                <narrative xml:lang="en">Outgoing Commitment</narrative>
+                <narrative xml:lang="fr">Engagement sortant</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="80">
+                <narrative xml:lang="en">Kwame Nkrumah University of Science and Technology</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="2" />
+            <transaction-date iso-date="2026-06-30" />
+            <value currency="CAD" value-date="2026-06-30">216700.00</value>
+            <description>
+                <narrative xml:lang="en">Outgoing Commitment</narrative>
+                <narrative xml:lang="fr">Engagement sortant</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="80">
+                <narrative xml:lang="en">Kwame Nkrumah University of Science and Technology</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="11" />
+            <transaction-date iso-date="2025-12-31" />
+            <value currency="CAD" value-date="2025-12-31">600000.00</value>
+            <description>
+                <narrative xml:lang="en">Incoming Commitment</narrative>
+                <narrative xml:lang="fr">Engagement entrant</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">Canada. Parliament</narrative>
+                <narrative xml:lang="fr">Canada. Parlement</narrative>
+                <narrative xml:lang="es">Canadá. Parlamento</narrative>
+            </provider-org>
+            <receiver-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <conditions attached="1">
+            <condition type="2">
+                <narrative xml:lang="en">Grant is conditional on completion of specified terms of reference, receipt of specified deliverables</narrative>
+                <narrative xml:lang="fr">La bourse est octroyée à condition de respecter le mandat établi et de livrer les résultats attendus</narrative>
+            </condition>
+            <condition type="3">
+                <narrative xml:lang="en">Grant is conditional on periodic submission of a detailed accounting of expenditure of funds received from IDRC accompanied by estimation of budget for the next reporting period</narrative>
+                <narrative xml:lang="fr">La bourse est octroyée à condition de périodiquement présenter une justification détaillée de l'utilisation des fonds versés par le CRDI ainsi qu'une estimation budgétaire de la période de rapport suivante</narrative>
+            </condition>
+        </conditions>
+    </iati-activity>
+
+    

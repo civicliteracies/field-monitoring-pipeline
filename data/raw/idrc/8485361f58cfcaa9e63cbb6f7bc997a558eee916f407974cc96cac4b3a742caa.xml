@@ -1,0 +1,199 @@
+<iati-activity last-updated-datetime="2026-09-01T15:01:40Z" xml:lang="en">
+        <iati-identifier>XM-DAC-301-2-110800-001</iati-identifier>
+        <reporting-org type="15" ref="XM-DAC-301-2">
+            <narrative xml:lang="en">International Development Research Centre</narrative>
+            <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            <narrative xml:lang="es">Centro Internacional de Investigaciones para el Desarrollo</narrative>
+        </reporting-org>
+        <title>
+            <narrative xml:lang="en">The Eastern Africa Legal Empowerment Hub: Strengthening community power to address injustices in Eastern and Southern Africa</narrative>
+            <narrative xml:lang="fr">Le Centre d’autonomisation juridique de l’Afrique de l’Est : Renforcer le pouvoir communautaire pour lutter contre les injustices</narrative>
+        </title>
+        <description type="1">
+            <narrative xml:lang="en">Like many regions, the ability of people and communities to organize to promote democracy, respect for human rights and justice is backsliding in Eastern and Southern Africa. Administrative efforts to make it more difficult for genuine grassroots organizations to register, seek and find funding and promote democracy and democratic norms freely are increasingly being used across the region. Yet, individuals and groups who have been historically discriminated against, such as Indigenous people, residents of informal settlements, internally displaced persons, asylum seekers, refugees, women and children, need protection of the law more than ever. 
+
+Little research has been conducted in Eastern and Southern Africa to evaluate and propose strategies that are most effective for communities to organize to promote democracy, justice and respect for human rights. This project will fill that gap, supporting development of a regional knowledge hub for applied research on what collective action strategies are the most effective in Eastern and Southern Africa to advance rights for all, in particular for those most marginalized from the democratic process. It will support strengthened research capacity and generate evidence to document where backsliding exists and collaboratively develop strategies for defending democracy, access to justice and human rights. It will also undertake participatory research on scalable grassroots movement and coalition-building practices. With an emphasis on peer-to-peer and cross-regional learning, the project will collaborate with similar efforts in other regions.
+
+Outputs include comparative case studies, reports, policy briefs, journal articles and multimedia knowledge products like op-eds, blogs and newsletters. This will strengthen movement building while supporting evidence-based advocacy and the scaling of solutions on advancing rights in restrictive contexts.</narrative>
+            <narrative xml:lang="fr">Comme dans de nombreuses régions, la capacité des peuples et des communautés à s’organiser pour promouvoir la démocratie, le respect des droits humains et de la justice recule en Afrique de l’Est et du Sud. Les efforts administratifs visant à rendre de plus en plus difficile pour les organisations de base de demander, de rechercher et ultimement de trouver du financement, ainsi que de promouvoir de manière libre les enjeux relatifs à la démocratie et aux enjeux démocratiques, sont de plus en plus utilisés dans toute la région. Pourtant, les personnes et groupes historiquement discriminés, comme les peuples autochtones, les résidents de quartiers informels, les personnes déplacées à l’intérieur de leur propre pays, les personnes qui cherchent l’asile, les personnes réfugiées, les femmes et les enfants, ont plus que jamais besoin de la protection de la loi. 
+
+Peu de recherches ont été menées en Afrique de l’Est et du Sud pour évaluer et proposer des stratégies les plus efficaces pour que les communautés s’organisent afin de promouvoir la démocratie, la justice et le respect des droits humains. Ce projet comblera cette lacune, soutenant le développement d’un pôle régional de connaissances pour la recherche appliquée sur les stratégies d’action collective les plus efficaces en Afrique de l’Est et du Sud afin de faire progresser les droits pour tout le monde, en particulier pour les personnes qui sont les plus marginalisées par le processus démocratique. Il soutiendra le renforcement des capacités de recherche et générera des données probantes pour documenter où il y a des reculs et développer de manière collaborative des stratégies pour défendre la démocratie, l’accès à la justice et les droits humains. Cela mènera également des recherches participatives portant sur les mouvements de base et les pratiques de construction de coalitions qu’il est possible de mettre à l’échelle. Avec un accent interrégional et sur l’apprentissage entre pairs, le projet collaborera avec des efforts semblables dans d’autres régions.
+
+Les résultats comprennent des études de cas comparatives, des rapports, des notes politiques, des articles de revues et des produits de connaissances multimédias comme des éditoriaux, des blogues et des bulletins d’information. Cela renforcera la construction du mouvement tout en soutenant le plaidoyer fondé sur des données probantes et la mise à l’échelle des solutions pour faire avancer les droits dans des contextes restrictifs.</narrative>
+        </description>
+        <participating-org role="2" type="21">
+            <narrative xml:lang="en">Legal Advice Centre</narrative>
+        </participating-org>
+        <participating-org role="3" type="15" ref="XM-DAC-301-2">
+            <narrative xml:lang="en">International Development Research Centre</narrative>
+            <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+        </participating-org>
+        <participating-org role="4" type="21">
+            <narrative xml:lang="en">Legal Advice Centre</narrative>
+        </participating-org>
+        <participating-org role="1" type="10" ref="XM-DAC-301-2">
+            <narrative xml:lang="en">Canada. Parliament</narrative>
+            <narrative xml:lang="fr">Canada. Parlement</narrative>
+            <narrative xml:lang="es">Canadá. Parlamento</narrative>
+        </participating-org>
+        <activity-status code="2" />
+        <activity-date iso-date="2025-10-01" type="2" />
+        <activity-date iso-date="2028-10-01" type="3" />
+        <contact-info type="1">
+            <organisation>
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </organisation>
+            <telephone>(+1) 613-236-6163</telephone>
+            <email>info@idrc.ca</email>
+            <website>http://www.idrc.ca</website>
+            <mailing-address>
+                <narrative xml:lang="en">PO Box 8500, Ottawa ON Canada, K1G 3H9</narrative>
+                <narrative xml:lang="fr">CP 8500, Ottawa ON Canada, K1G 3H9</narrative>
+            </mailing-address>
+        </contact-info>
+        <activity-scope code="3" />
+        <recipient-country code="ZM" percentage="20" />
+        <recipient-country code="MW" percentage="20" />
+        <recipient-country code="RW" percentage="20" />
+        <recipient-country code="KE" percentage="20" />
+        <recipient-country code="TZ" percentage="20" />
+        <sector vocabulary="1" code="15150" percentage="100" />
+        <policy-marker vocabulary="1" code="1" significance="0" />
+        <policy-marker vocabulary="1" code="2" significance="0" />
+        <policy-marker vocabulary="1" code="3" significance="2" />
+        <policy-marker vocabulary="1" code="4" significance="0" />
+        <policy-marker vocabulary="1" code="5" significance="0" />
+        <policy-marker vocabulary="1" code="6" significance="0" />
+        <policy-marker vocabulary="1" code="7" significance="0" />
+        <policy-marker vocabulary="1" code="8" significance="0" />
+        <policy-marker vocabulary="1" code="9" significance="0" />
+        <collaboration-type code="1" />
+        <default-flow-type code="10" />
+        <default-finance-type code="110" />
+        <default-aid-type code="C01" />
+        <default-tied-status code="5" />
+        <budget status="2" type="1">
+            <period-start iso-date="2025-04-01" />
+            <period-end iso-date="2026-03-31" />
+            <value currency="CAD" value-date="2026-03-31">1598700.00</value>
+        </budget>
+        <budget status="2" type="2">
+            <period-start iso-date="2026-04-01" />
+            <period-end iso-date="2027-03-31" />
+            <value currency="CAD" value-date="2027-03-31">0.00</value>
+        </budget>
+        <planned-disbursement type="1">
+            <period-start iso-date="2025-04-01" />
+            <period-end iso-date="2026-03-31" />
+            <value currency="CAD" value-date="2025-04-01">107600.00</value>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="21">
+                <narrative xml:lang="en">Legal Advice Centre</narrative>
+            </receiver-org>
+        </planned-disbursement>
+        <planned-disbursement type="1">
+            <period-start iso-date="2026-04-01" />
+            <period-end iso-date="2027-03-31" />
+            <value currency="CAD" value-date="2026-04-01">595173.00</value>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="21">
+                <narrative xml:lang="en">Legal Advice Centre</narrative>
+            </receiver-org>
+        </planned-disbursement>
+        <planned-disbursement type="1">
+            <period-start iso-date="2028-04-01" />
+            <period-end iso-date="2029-03-31" />
+            <value currency="CAD" value-date="2028-04-01">405762.00</value>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="21">
+                <narrative xml:lang="en">Legal Advice Centre</narrative>
+            </receiver-org>
+        </planned-disbursement>
+        <planned-disbursement type="1">
+            <period-start iso-date="2027-04-01" />
+            <period-end iso-date="2028-03-31" />
+            <value currency="CAD" value-date="2027-04-01">490165.00</value>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="21">
+                <narrative xml:lang="en">Legal Advice Centre</narrative>
+            </receiver-org>
+        </planned-disbursement>
+        <transaction>
+            <transaction-type code="3" />
+            <transaction-date iso-date="2025-12-31" />
+            <value currency="CAD" value-date="2025-12-31">107600.00</value>
+            <description>
+                <narrative xml:lang="en">Disbursement</narrative>
+                <narrative xml:lang="fr">Décaissement</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="21">
+                <narrative xml:lang="en">Legal Advice Centre</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="2" />
+            <transaction-date iso-date="2025-12-31" />
+            <value currency="CAD" value-date="2025-12-31">107600.00</value>
+            <description>
+                <narrative xml:lang="en">Outgoing Commitment</narrative>
+                <narrative xml:lang="fr">Engagement sortant</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="21">
+                <narrative xml:lang="en">Legal Advice Centre</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="11" />
+            <transaction-date iso-date="2025-12-31" />
+            <value currency="CAD" value-date="2025-12-31">1598700.00</value>
+            <description>
+                <narrative xml:lang="en">Incoming Commitment</narrative>
+                <narrative xml:lang="fr">Engagement entrant</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">Canada. Parliament</narrative>
+                <narrative xml:lang="fr">Canada. Parlement</narrative>
+                <narrative xml:lang="es">Canadá. Parlamento</narrative>
+            </provider-org>
+            <receiver-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <conditions attached="1">
+            <condition type="2">
+                <narrative xml:lang="en">Grant is conditional on completion of specified terms of reference, receipt of specified deliverables</narrative>
+                <narrative xml:lang="fr">La bourse est octroyée à condition de respecter le mandat établi et de livrer les résultats attendus</narrative>
+            </condition>
+            <condition type="3">
+                <narrative xml:lang="en">Grant is conditional on periodic submission of a detailed accounting of expenditure of funds received from IDRC accompanied by estimation of budget for the next reporting period</narrative>
+                <narrative xml:lang="fr">La bourse est octroyée à condition de périodiquement présenter une justification détaillée de l'utilisation des fonds versés par le CRDI ainsi qu'une estimation budgétaire de la période de rapport suivante</narrative>
+            </condition>
+        </conditions>
+    </iati-activity>
+
+    

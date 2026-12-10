@@ -1,0 +1,464 @@
+<iati-activity last-updated-datetime="2026-08-28T17:28:29Z" xml:lang="en">
+        <iati-identifier>XM-DAC-301-2-110037-001</iati-identifier>
+        <reporting-org type="15" ref="XM-DAC-301-2">
+            <narrative xml:lang="en">International Development Research Centre</narrative>
+            <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            <narrative xml:lang="es">Centro Internacional de Investigaciones para el Desarrollo</narrative>
+        </reporting-org>
+        <title>
+            <narrative xml:lang="en">Protecting the rights of LGBTQI+ persons in situations of migration and forced displacement</narrative>
+            <narrative xml:lang="fr">Protéger les droits des personnes LGBTQI+ dans les situations de migration et de déplacement forcé</narrative>
+        </title>
+        <description type="1">
+            <narrative xml:lang="en">Most Latin American countries face high rates of social inequality and poverty that have increased during the COVID-19 pandemic. There is a general lack of access to fundamental rights such as employment, education, housing and health. The conditions for LGBTQI+ persons are even worse than for cis-gender and heterosexual persons. In addition to structural social exclusion, they face stigmatization, discrimination and rejection due to their sexual identity. Human rights violations are widespread, with transgender persons being particularly affected. Homicides and forced disappearances of LGBTQI+ persons are on the rise throughout the region.   
+
+This project will build evidence on the continued discrimination, exclusion, violence and lack of integration and access to justice and civic space that systematically affect LGBTQI + migrants, displaced people and refugees in Latin America (Colombia, Costa Rica, Ecuador, El Salvador, Guatemala, Honduras, Mexico, Peru) with a view to using this evidence to further policies that protect their human rights. The research will be jointly led by Dialogo Diverso from Ecuador and Colombia Diversa and seek to promote the integration of these populations in the host country with a focus on Venezuelan LGBTQI+ migrants. It will also explore experiences and good practices of strategic litigation to strengthen the rights of these populations and foster data and evidence systems on rights violations, with a focus on violent deaths and forced disappearances. The project will pursue a regional approach and support existing networks in several Latin American countries that are countries of origin/transit and return of LGBTQI+ migrants/displaced/refugees. The project will develop recommendations for policy and practice and promote their uptake with relevant public, private, multilateral, academic, media and civil society organizations.  
+ 
+
+</narrative>
+            <narrative xml:lang="fr">La plupart des pays d’Amérique latine connaissent des taux élevés d’inégalité sociale et de pauvreté, qui se sont accrus pendant la pandémie de COVID-19. Il existe un manque généralisé d’accès aux droits fondamentaux tels que l’emploi, l’éducation, le logement et la santé. Les conditions des personnes LGBTQI+ sont encore pires que celles des personnes cisgenres et hétérosexuelles. Outre l’exclusion sociale structurelle, elles sont confrontées à la stigmatisation, à la discrimination et au rejet en raison de leur identité sexuelle. Les violations des droits de la personne sont généralisées, les personnes transgenres étant particulièrement touchées. Les homicides et les disparitions forcées de personnes LGBTQI+ sont en augmentation dans toute la région. 
+
+Ce projet permettra de rassembler des preuves de la discrimination, de l’exclusion, de la violence et du manque d’intégration et d’accès à la justice et à l’espace civique qui affectent systématiquement les migrants, les personnes déplacées et les réfugiés LGBTQI+ en Amérique latine (Colombie, Costa Rica, Équateur, Salvador, Guatemala, Honduras, Mexique, Pérou), afin d’utiliser ces preuves pour promouvoir des politiques qui protègent leurs droits humains. La recherche sera menée conjointement par Dialogo Diverso (Équateur) et Colombia Diversa et visera à promouvoir l’intégration de ces populations dans le pays d’accueil, en mettant l’accent sur les migrants vénézuéliens LGBTQI+. Elle explorera également les expériences et les pratiques exemplaires en matière de litiges stratégiques pour renforcer les droits de ces populations et favoriser les systèmes de données et de données probantes sur les violations des droits, en mettant l’accent sur les morts violentes et les disparitions forcées. Le projet adoptera une approche régionale et soutiendra les réseaux existants dans plusieurs pays d’Amérique latine qui sont des pays d’origine/de transit et de retour des migrants/déplacés/réfugiés LGBTQI+. Le projet formulera des recommandations en matière de politique et de pratique et encouragera leur mise en œuvre auprès des organisations publiques, privées, multilatérales, universitaires, médiatiques et de la société civile concernées. 
+
+</narrative>
+        </description>
+        <participating-org role="2" type="22">
+            <narrative xml:lang="es">Fundación Diálogo Diverso</narrative>
+        </participating-org>
+        <participating-org role="4" type="22">
+            <narrative xml:lang="es">Fundación Diálogo Diverso</narrative>
+        </participating-org>
+        <participating-org role="1" type="10" ref="XM-DAC-301-2">
+            <narrative xml:lang="en">Canada. Parliament</narrative>
+            <narrative xml:lang="fr">Canada. Parlement</narrative>
+            <narrative xml:lang="es">Canadá. Parlamento</narrative>
+        </participating-org>
+        <participating-org role="3" type="15" ref="XM-DAC-301-2">
+            <narrative xml:lang="en">International Development Research Centre</narrative>
+            <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+        </participating-org>
+        <activity-status code="4" />
+        <activity-date iso-date="2023-01-01" type="2" />
+        <activity-date iso-date="2026-01-01" type="3" />
+        <activity-date iso-date="2026-03-18" type="4" />
+        <contact-info type="1">
+            <organisation>
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </organisation>
+            <telephone>(+1) 613-236-6163</telephone>
+            <email>info@idrc.ca</email>
+            <website>http://www.idrc.ca</website>
+            <mailing-address>
+                <narrative xml:lang="en">PO Box 8500, Ottawa ON Canada, K1G 3H9</narrative>
+                <narrative xml:lang="fr">CP 8500, Ottawa ON Canada, K1G 3H9</narrative>
+            </mailing-address>
+        </contact-info>
+        <activity-scope code="3" />
+        <recipient-country code="CR" percentage="10" />
+        <recipient-country code="MX" percentage="10" />
+        <recipient-country code="SV" percentage="10" />
+        <recipient-country code="GT" percentage="10" />
+        <recipient-country code="PE" percentage="10" />
+        <recipient-country code="HN" percentage="10" />
+        <recipient-country code="CO" percentage="15" />
+        <recipient-country code="EC" percentage="25" />
+        <sector vocabulary="1" code="15160" percentage="100" />
+        <policy-marker vocabulary="1" code="1" significance="2" />
+        <policy-marker vocabulary="1" code="2" significance="0" />
+        <policy-marker vocabulary="1" code="3" significance="2" />
+        <policy-marker vocabulary="1" code="4" significance="0" />
+        <policy-marker vocabulary="1" code="5" significance="0" />
+        <policy-marker vocabulary="1" code="6" significance="0" />
+        <policy-marker vocabulary="1" code="7" significance="0" />
+        <policy-marker vocabulary="1" code="8" significance="0" />
+        <policy-marker vocabulary="1" code="9" significance="0" />
+        <collaboration-type code="1" />
+        <default-flow-type code="10" />
+        <default-finance-type code="110" />
+        <default-aid-type code="C01" />
+        <default-tied-status code="5" />
+        <budget status="2" type="2">
+            <period-start iso-date="2023-04-01" />
+            <period-end iso-date="2024-03-31" />
+            <value currency="CAD" value-date="2024-03-31">0.00</value>
+        </budget>
+        <budget status="2" type="2">
+            <period-start iso-date="2024-04-01" />
+            <period-end iso-date="2025-03-31" />
+            <value currency="CAD" value-date="2025-03-31">0.00</value>
+        </budget>
+        <budget status="2" type="1">
+            <period-start iso-date="2022-04-01" />
+            <period-end iso-date="2023-03-31" />
+            <value currency="CAD" value-date="2023-03-31">950000.00</value>
+        </budget>
+        <budget status="2" type="2">
+            <period-start iso-date="2025-04-01" />
+            <period-end iso-date="2026-03-31" />
+            <value currency="CAD" value-date="2026-03-31">0.00</value>
+        </budget>
+        <planned-disbursement type="1">
+            <period-start iso-date="2023-04-01" />
+            <period-end iso-date="2024-03-31" />
+            <value currency="CAD" value-date="2023-04-01">359587.00</value>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="22">
+                <narrative xml:lang="es">Fundación Diálogo Diverso</narrative>
+            </receiver-org>
+        </planned-disbursement>
+        <planned-disbursement type="1">
+            <period-start iso-date="2022-04-01" />
+            <period-end iso-date="2023-03-31" />
+            <value currency="CAD" value-date="2022-04-01">121000.00</value>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="22">
+                <narrative xml:lang="es">Fundación Diálogo Diverso</narrative>
+            </receiver-org>
+        </planned-disbursement>
+        <planned-disbursement type="1">
+            <period-start iso-date="2026-04-01" />
+            <period-end iso-date="2027-03-31" />
+            <value currency="CAD" value-date="2026-04-01">37558.00</value>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="22">
+                <narrative xml:lang="es">Fundación Diálogo Diverso</narrative>
+            </receiver-org>
+        </planned-disbursement>
+        <planned-disbursement type="1">
+            <period-start iso-date="2024-04-01" />
+            <period-end iso-date="2025-03-31" />
+            <value currency="CAD" value-date="2024-04-01">305674.00</value>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="22">
+                <narrative xml:lang="es">Fundación Diálogo Diverso</narrative>
+            </receiver-org>
+        </planned-disbursement>
+        <planned-disbursement type="1">
+            <period-start iso-date="2025-04-01" />
+            <period-end iso-date="2026-03-31" />
+            <value currency="CAD" value-date="2025-04-01">116239.00</value>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="22">
+                <narrative xml:lang="es">Fundación Diálogo Diverso</narrative>
+            </receiver-org>
+        </planned-disbursement>
+        <transaction>
+            <transaction-type code="3" />
+            <transaction-date iso-date="2025-12-31" />
+            <value currency="CAD" value-date="2025-12-31">47500.00</value>
+            <description>
+                <narrative xml:lang="en">Disbursement</narrative>
+                <narrative xml:lang="fr">Décaissement</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="22">
+                <narrative xml:lang="es">Fundación Diálogo Diverso</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="3" />
+            <transaction-date iso-date="2024-03-31" />
+            <value currency="CAD" value-date="2024-03-31">219821.00</value>
+            <description>
+                <narrative xml:lang="en">Disbursement</narrative>
+                <narrative xml:lang="fr">Décaissement</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="22">
+                <narrative xml:lang="es">Fundación Diálogo Diverso</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="3" />
+            <transaction-date iso-date="2023-03-31" />
+            <value currency="CAD" value-date="2023-03-31">121000.00</value>
+            <description>
+                <narrative xml:lang="en">Disbursement</narrative>
+                <narrative xml:lang="fr">Décaissement</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="22">
+                <narrative xml:lang="es">Fundación Diálogo Diverso</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="3" />
+            <transaction-date iso-date="2025-03-31" />
+            <value currency="CAD" value-date="2025-03-31">196263.00</value>
+            <description>
+                <narrative xml:lang="en">Disbursement</narrative>
+                <narrative xml:lang="fr">Décaissement</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="22">
+                <narrative xml:lang="es">Fundación Diálogo Diverso</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="3" />
+            <transaction-date iso-date="2026-03-31" />
+            <value currency="CAD" value-date="2026-03-31">37558.00</value>
+            <description>
+                <narrative xml:lang="en">Disbursement</narrative>
+                <narrative xml:lang="fr">Décaissement</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="22">
+                <narrative xml:lang="es">Fundación Diálogo Diverso</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="3" />
+            <transaction-date iso-date="2023-09-30" />
+            <value currency="CAD" value-date="2023-09-30">139766.00</value>
+            <description>
+                <narrative xml:lang="en">Disbursement</narrative>
+                <narrative xml:lang="fr">Décaissement</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="22">
+                <narrative xml:lang="es">Fundación Diálogo Diverso</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="3" />
+            <transaction-date iso-date="2024-09-30" />
+            <value currency="CAD" value-date="2024-09-30">109411.00</value>
+            <description>
+                <narrative xml:lang="en">Disbursement</narrative>
+                <narrative xml:lang="fr">Décaissement</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="22">
+                <narrative xml:lang="es">Fundación Diálogo Diverso</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="3" />
+            <transaction-date iso-date="2025-09-30" />
+            <value currency="CAD" value-date="2025-09-30">68739.00</value>
+            <description>
+                <narrative xml:lang="en">Disbursement</narrative>
+                <narrative xml:lang="fr">Décaissement</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="22">
+                <narrative xml:lang="es">Fundación Diálogo Diverso</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="2" />
+            <transaction-date iso-date="2025-12-31" />
+            <value currency="CAD" value-date="2025-12-31">47500.00</value>
+            <description>
+                <narrative xml:lang="en">Outgoing Commitment</narrative>
+                <narrative xml:lang="fr">Engagement sortant</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="22">
+                <narrative xml:lang="es">Fundación Diálogo Diverso</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="2" />
+            <transaction-date iso-date="2024-03-31" />
+            <value currency="CAD" value-date="2024-03-31">219821.00</value>
+            <description>
+                <narrative xml:lang="en">Outgoing Commitment</narrative>
+                <narrative xml:lang="fr">Engagement sortant</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="22">
+                <narrative xml:lang="es">Fundación Diálogo Diverso</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="2" />
+            <transaction-date iso-date="2023-03-31" />
+            <value currency="CAD" value-date="2023-03-31">121000.00</value>
+            <description>
+                <narrative xml:lang="en">Outgoing Commitment</narrative>
+                <narrative xml:lang="fr">Engagement sortant</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="22">
+                <narrative xml:lang="es">Fundación Diálogo Diverso</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="2" />
+            <transaction-date iso-date="2025-03-31" />
+            <value currency="CAD" value-date="2025-03-31">196263.00</value>
+            <description>
+                <narrative xml:lang="en">Outgoing Commitment</narrative>
+                <narrative xml:lang="fr">Engagement sortant</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="22">
+                <narrative xml:lang="es">Fundación Diálogo Diverso</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="2" />
+            <transaction-date iso-date="2026-03-31" />
+            <value currency="CAD" value-date="2026-03-31">47500.00</value>
+            <description>
+                <narrative xml:lang="en">Outgoing Commitment</narrative>
+                <narrative xml:lang="fr">Engagement sortant</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="22">
+                <narrative xml:lang="es">Fundación Diálogo Diverso</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="2" />
+            <transaction-date iso-date="2023-09-30" />
+            <value currency="CAD" value-date="2023-09-30">139766.00</value>
+            <description>
+                <narrative xml:lang="en">Outgoing Commitment</narrative>
+                <narrative xml:lang="fr">Engagement sortant</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="22">
+                <narrative xml:lang="es">Fundación Diálogo Diverso</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="2" />
+            <transaction-date iso-date="2024-09-30" />
+            <value currency="CAD" value-date="2024-09-30">109411.00</value>
+            <description>
+                <narrative xml:lang="en">Outgoing Commitment</narrative>
+                <narrative xml:lang="fr">Engagement sortant</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="22">
+                <narrative xml:lang="es">Fundación Diálogo Diverso</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="2" />
+            <transaction-date iso-date="2025-09-30" />
+            <value currency="CAD" value-date="2025-09-30">68739.00</value>
+            <description>
+                <narrative xml:lang="en">Outgoing Commitment</narrative>
+                <narrative xml:lang="fr">Engagement sortant</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="22">
+                <narrative xml:lang="es">Fundación Diálogo Diverso</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="11" />
+            <transaction-date iso-date="2023-03-31" />
+            <value currency="CAD" value-date="2023-03-31">950000.00</value>
+            <description>
+                <narrative xml:lang="en">Incoming Commitment</narrative>
+                <narrative xml:lang="fr">Engagement entrant</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">Canada. Parliament</narrative>
+                <narrative xml:lang="fr">Canada. Parlement</narrative>
+                <narrative xml:lang="es">Canadá. Parlamento</narrative>
+            </provider-org>
+            <receiver-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <conditions attached="1">
+            <condition type="2">
+                <narrative xml:lang="en">Grant is conditional on completion of specified terms of reference, receipt of specified deliverables</narrative>
+                <narrative xml:lang="fr">La bourse est octroyée à condition de respecter le mandat établi et de livrer les résultats attendus</narrative>
+            </condition>
+            <condition type="3">
+                <narrative xml:lang="en">Grant is conditional on periodic submission of a detailed accounting of expenditure of funds received from IDRC accompanied by estimation of budget for the next reporting period</narrative>
+                <narrative xml:lang="fr">La bourse est octroyée à condition de périodiquement présenter une justification détaillée de l'utilisation des fonds versés par le CRDI ainsi qu'une estimation budgétaire de la période de rapport suivante</narrative>
+            </condition>
+        </conditions>
+    </iati-activity>
+
+    

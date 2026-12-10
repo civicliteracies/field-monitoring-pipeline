@@ -1,0 +1,264 @@
+<iati-activity last-updated-datetime="2026-09-01T15:01:40Z" xml:lang="en">
+        <iati-identifier>XM-DAC-301-2-110490-001</iati-identifier>
+        <reporting-org type="15" ref="XM-DAC-301-2">
+            <narrative xml:lang="en">International Development Research Centre</narrative>
+            <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            <narrative xml:lang="es">Centro Internacional de Investigaciones para el Desarrollo</narrative>
+        </reporting-org>
+        <title>
+            <narrative xml:lang="en">Fostering a Solidarity Network: Collective learning and action in support of gender equality</narrative>
+            <narrative xml:lang="fr">Favoriser un réseau de solidarité : actions et apprentissages collectifs en faveur de l’égalité des genres</narrative>
+        </title>
+        <description type="1">
+            <narrative xml:lang="en">The world is an increasingly hostile place for those who seek to promote women’s rights and LGBTQI+ rights, with several policy rollbacks taking place in the last few years. Gender justice advocates and their movements are facing growing backlash, both in physical as well as in digital spaces — including through the spreading of disinformation. A cohort of six action research projects funded by IDRC seeks to understand and address the specific nature of gender backlash within five regions: Asia, East and Southern Africa, Middle East and North Asia, West Africa, and South America. These projects are connected through common research agendas aimed at identifying the nature of gender backlash in various countries and working with women’s and LGTBQI+ groups to devise strategies to counter this gender backlash.
+
+The project will seek to establish an interconnected network of researchers and organizations supporting women’s and LGBTQI+ rights that are countering gender backlash. This community of practice — termed the Solidarity Network — will provide processes, time and space to the cohort of IDRC-funded projects to recognize the nature of backlash and what works to counter it; document and amplify what works; and revitalize feminist energies through healing care and support. The project will use feminist and participatory methods involving a cascade of conversations and activities that will be co-constructed with cohort members. These mutual and inclusive spaces of collective sharing and learning will help to amplify their voices and document pathways for building stronger alliances and webs of solidarity.</narrative>
+            <narrative xml:lang="fr">Le monde est de plus en plus hostile aux personnes qui cherchent à promouvoir les droits des femmes et les droits des personnes LGBTQI+, plusieurs reculs politiques ayant eu lieu ces dernières années. Les activistes qui défendent l’égalité des genres et leurs mouvements sont confrontés à des réactions de plus en plus vives, tant dans les espaces physiques que dans les espaces numériques, y compris par la diffusion de la désinformation. Une cohorte de six projets de recherche-action financés par le CRDI vise à comprendre et à traiter cette nature particulière des réactions négatives à l’égard du genre dans cinq régions : l’Asie; l’Afrique de l’Est et du Sud; le Moyen-Orient et l’Asie du Nord; l’Afrique de l’Ouest; et l’Amérique du Sud. Ces projets sont arrimés par des programmes de recherche communs visant à déterminer la nature de la réaction négative à l’égard du genre dans différents pays et à travailler avec des groupes de femmes et de personnes LGTBQI+ pour élaborer des stratégies visant à contrer cela.
+
+Ce projet vise à établir un réseau interconnecté de chercheures et chercheurs et d’organisations soutenant les droits des femmes et des personnes LGBTQI+ qui luttent contre les réactions négatives à l’égard du genre. Cette communauté de pratique – appelée Réseau de solidarité – fournira des processus, du temps et de l’espace à la cohorte de projets financés par le CRDI pour reconnaître la nature des réactions négatives à l’égard du genre et ce qui fonctionne pour les contrer; documenter et amplifier ce qui fonctionne; et revitaliser les énergies féministes au moyen de soins et de soutien curatifs. Le projet utilisera des méthodes féministes et participatives impliquant une cascade de conversations et d’activités qui seront co-construites avec les personnes membres de la cohorte. Ces espaces mutuels et inclusifs d’échanges et d’apprentissage collectif contribueront à amplifier leurs voix et à documenter les voies à suivre pour construire des alliances plus fortes et des réseaux de solidarité.</narrative>
+        </description>
+        <participating-org role="2" type="21" ref="GB-COH-877338">
+            <narrative xml:lang="en">Institute of Development Studies</narrative>
+        </participating-org>
+        <participating-org role="3" type="15" ref="XM-DAC-301-2">
+            <narrative xml:lang="en">International Development Research Centre</narrative>
+            <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+        </participating-org>
+        <participating-org role="4" type="21" ref="GB-COH-877338">
+            <narrative xml:lang="en">Institute of Development Studies</narrative>
+        </participating-org>
+        <participating-org role="1" type="10" ref="XM-DAC-301-2">
+            <narrative xml:lang="en">Canada. Parliament</narrative>
+            <narrative xml:lang="fr">Canada. Parlement</narrative>
+            <narrative xml:lang="es">Canadá. Parlamento</narrative>
+        </participating-org>
+        <activity-status code="2" />
+        <activity-date iso-date="2024-10-01" type="2" />
+        <activity-date iso-date="2027-10-01" type="3" />
+        <contact-info type="1">
+            <organisation>
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </organisation>
+            <telephone>(+1) 613-236-6163</telephone>
+            <email>info@idrc.ca</email>
+            <website>http://www.idrc.ca</website>
+            <mailing-address>
+                <narrative xml:lang="en">PO Box 8500, Ottawa ON Canada, K1G 3H9</narrative>
+                <narrative xml:lang="fr">CP 8500, Ottawa ON Canada, K1G 3H9</narrative>
+            </mailing-address>
+        </contact-info>
+        <activity-scope code="1" />
+        <recipient-region code="998" percentage="100" vocabulary="1" />
+        <sector vocabulary="1" code="15170" percentage="100" />
+        <policy-marker vocabulary="1" code="1" significance="2" />
+        <policy-marker vocabulary="1" code="2" significance="0" />
+        <policy-marker vocabulary="1" code="3" significance="1" />
+        <policy-marker vocabulary="1" code="4" significance="0" />
+        <policy-marker vocabulary="1" code="5" significance="0" />
+        <policy-marker vocabulary="1" code="6" significance="0" />
+        <policy-marker vocabulary="1" code="7" significance="0" />
+        <policy-marker vocabulary="1" code="8" significance="0" />
+        <policy-marker vocabulary="1" code="9" significance="0" />
+        <collaboration-type code="1" />
+        <default-flow-type code="10" />
+        <default-finance-type code="110" />
+        <default-aid-type code="C01" />
+        <default-tied-status code="5" />
+        <budget status="2" type="2">
+            <period-start iso-date="2026-04-01" />
+            <period-end iso-date="2027-03-31" />
+            <value currency="CAD" value-date="2027-03-31">0.00</value>
+        </budget>
+        <budget status="2" type="1">
+            <period-start iso-date="2024-04-01" />
+            <period-end iso-date="2025-03-31" />
+            <value currency="CAD" value-date="2025-03-31">406700.00</value>
+        </budget>
+        <budget status="2" type="2">
+            <period-start iso-date="2025-04-01" />
+            <period-end iso-date="2026-03-31" />
+            <value currency="CAD" value-date="2026-03-31">0.00</value>
+        </budget>
+        <planned-disbursement type="1">
+            <period-start iso-date="2027-04-01" />
+            <period-end iso-date="2028-03-31" />
+            <value currency="CAD" value-date="2027-04-01">96068.00</value>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="21" ref="GB-COH-877338">
+                <narrative xml:lang="en">Institute of Development Studies</narrative>
+            </receiver-org>
+        </planned-disbursement>
+        <planned-disbursement type="1">
+            <period-start iso-date="2025-04-01" />
+            <period-end iso-date="2026-03-31" />
+            <value currency="CAD" value-date="2025-04-01">126100.00</value>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="21" ref="GB-COH-877338">
+                <narrative xml:lang="en">Institute of Development Studies</narrative>
+            </receiver-org>
+        </planned-disbursement>
+        <planned-disbursement type="1">
+            <period-start iso-date="2026-04-01" />
+            <period-end iso-date="2027-03-31" />
+            <value currency="CAD" value-date="2026-04-01">75732.00</value>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="21" ref="GB-COH-877338">
+                <narrative xml:lang="en">Institute of Development Studies</narrative>
+            </receiver-org>
+        </planned-disbursement>
+        <planned-disbursement type="1">
+            <period-start iso-date="2024-04-01" />
+            <period-end iso-date="2025-03-31" />
+            <value currency="CAD" value-date="2024-04-01">108800.00</value>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="21" ref="GB-COH-877338">
+                <narrative xml:lang="en">Institute of Development Studies</narrative>
+            </receiver-org>
+        </planned-disbursement>
+        <transaction>
+            <transaction-type code="3" />
+            <transaction-date iso-date="2025-12-31" />
+            <value currency="CAD" value-date="2025-12-31">84500.00</value>
+            <description>
+                <narrative xml:lang="en">Disbursement</narrative>
+                <narrative xml:lang="fr">Décaissement</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="21" ref="GB-COH-877338">
+                <narrative xml:lang="en">Institute of Development Studies</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="3" />
+            <transaction-date iso-date="2025-06-30" />
+            <value currency="CAD" value-date="2025-06-30">41600.00</value>
+            <description>
+                <narrative xml:lang="en">Disbursement</narrative>
+                <narrative xml:lang="fr">Décaissement</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="21" ref="GB-COH-877338">
+                <narrative xml:lang="en">Institute of Development Studies</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="3" />
+            <transaction-date iso-date="2024-12-31" />
+            <value currency="CAD" value-date="2024-12-31">108800.00</value>
+            <description>
+                <narrative xml:lang="en">Disbursement</narrative>
+                <narrative xml:lang="fr">Décaissement</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="21" ref="GB-COH-877338">
+                <narrative xml:lang="en">Institute of Development Studies</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="2" />
+            <transaction-date iso-date="2025-12-31" />
+            <value currency="CAD" value-date="2025-12-31">84500.00</value>
+            <description>
+                <narrative xml:lang="en">Outgoing Commitment</narrative>
+                <narrative xml:lang="fr">Engagement sortant</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="21" ref="GB-COH-877338">
+                <narrative xml:lang="en">Institute of Development Studies</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="2" />
+            <transaction-date iso-date="2025-06-30" />
+            <value currency="CAD" value-date="2025-06-30">41600.00</value>
+            <description>
+                <narrative xml:lang="en">Outgoing Commitment</narrative>
+                <narrative xml:lang="fr">Engagement sortant</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="21" ref="GB-COH-877338">
+                <narrative xml:lang="en">Institute of Development Studies</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="2" />
+            <transaction-date iso-date="2024-12-31" />
+            <value currency="CAD" value-date="2024-12-31">108800.00</value>
+            <description>
+                <narrative xml:lang="en">Outgoing Commitment</narrative>
+                <narrative xml:lang="fr">Engagement sortant</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="21" ref="GB-COH-877338">
+                <narrative xml:lang="en">Institute of Development Studies</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="11" />
+            <transaction-date iso-date="2024-09-30" />
+            <value currency="CAD" value-date="2024-09-30">406700.00</value>
+            <description>
+                <narrative xml:lang="en">Incoming Commitment</narrative>
+                <narrative xml:lang="fr">Engagement entrant</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">Canada. Parliament</narrative>
+                <narrative xml:lang="fr">Canada. Parlement</narrative>
+                <narrative xml:lang="es">Canadá. Parlamento</narrative>
+            </provider-org>
+            <receiver-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <conditions attached="1">
+            <condition type="2">
+                <narrative xml:lang="en">Grant is conditional on completion of specified terms of reference, receipt of specified deliverables</narrative>
+                <narrative xml:lang="fr">La bourse est octroyée à condition de respecter le mandat établi et de livrer les résultats attendus</narrative>
+            </condition>
+            <condition type="3">
+                <narrative xml:lang="en">Grant is conditional on periodic submission of a detailed accounting of expenditure of funds received from IDRC accompanied by estimation of budget for the next reporting period</narrative>
+                <narrative xml:lang="fr">La bourse est octroyée à condition de périodiquement présenter une justification détaillée de l'utilisation des fonds versés par le CRDI ainsi qu'une estimation budgétaire de la période de rapport suivante</narrative>
+            </condition>
+        </conditions>
+    </iati-activity>
+
+    

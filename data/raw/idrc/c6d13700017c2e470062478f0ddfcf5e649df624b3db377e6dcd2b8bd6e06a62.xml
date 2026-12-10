@@ -1,0 +1,186 @@
+<iati-activity last-updated-datetime="2025-09-09T21:03:11Z" xml:lang="en">
+        <iati-identifier>XM-DAC-301-2-110054-001</iati-identifier>
+        <reporting-org type="15" ref="XM-DAC-301-2">
+            <narrative xml:lang="en">International Development Research Centre</narrative>
+            <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            <narrative xml:lang="es">Centro Internacional de Investigaciones para el Desarrollo</narrative>
+        </reporting-org>
+        <title>
+            <narrative xml:lang="en">AI4GH pathways to commercialization — LAC</narrative>
+            <narrative xml:lang="fr">Voies d’accès à la commercialisation de l’IASM – région ALC</narrative>
+        </title>
+        <description type="1">
+            <narrative xml:lang="en">Most health systems in low- and middle-income countries are composed of a mix of private and public service delivery and financing. Artificial intelligence (AI) solutions are poised to have a major impact on health systems by using large amounts of data to help systems with prediction, diagnosis, point-of-care service delivery and more. While AI technologies have the potential to improve healthcare and health systems in low-resource contexts that may struggle to fulfill demand and reach vulnerable communities, these innovations carry considerable risks when poorly designed or ill-conceived. Achieving high-quality and accessible care for all requires the active participation of the private sector. The essential role of the private sector in the development of AI technologies to solve public health issues is contingent on sufficient capacity to design and deliver AI solutions in responsible and ethical ways.  
+
+Through a funding call for small grants and an incubation and mentorship program, this project will catalyze an ecosystem of local, socially oriented entrepreneurs and innovators who are deploying AI for improved health systems. It will focus on sexual, reproductive and maternal health and epidemic and pandemic prevention, preparedness and response across Latin America and the Caribbean (LAC). It will strengthen the business models of five to seven start-ups, enhance capacities to deliver responsible AI solutions and scale their businesses for social impact. It will also build a network for AI-for-health start-ups with the local and regional entrepreneurship ecosystem, high-profile companies and investors, and other relevant actors and mentors in digital health globally.
+
+This project is part of a collaborative investment between IDRC’s Education and Sciences and Global Health teams on Artificial Intelligence for Global Health (AI4GH).
+</narrative>
+            <narrative xml:lang="fr">La plupart des systèmes de santé des pays à faible revenu et à revenu intermédiaire (PFR-PRI) se composent d’un mélange de prestations de services et de financement privés et publics. Les solutions faisant appel à l’intelligence artificielle (IA) sont sur le point d’avoir des répercussions majeures sur les systèmes de santé en utilisant de grandes quantités de données afin d’aider les systèmes en matière de prédiction, de diagnostic, de prestation de services au point de service et bien plus encore. Si les technologies faisant appel à l’IA ont le potentiel d’améliorer les soins de santé et les systèmes de santé dans des contextes à faibles ressources qui peuvent avoir du mal à répondre à la demande et à atteindre les communautés vulnérables, ces innovations comportent des risques considérables lorsqu’elles sont mal conçues ou anticipées. La réalisation de soins de qualité et accessibles à toutes et à tous nécessite la participation active du secteur privé. Le rôle essentiel du secteur privé dans le développement des technologies faisant appel à l’IA pour résoudre les problèmes de santé publique est subordonné à une capacité suffisante pour concevoir et fournir des solutions faisant appel à l’IA de manière responsable et éthique.  
+
+Ce projet permettra de catalyser un écosystème d’entrepreneures, d’entrepreneurs et d’innovatrices et innovateurs locaux à orientation sociale qui déploient des solutions faisant appel à l’IA en vue d’améliorer les systèmes de santé. Il sera axé sur la santé sexuelle, reproductive et maternelle ainsi que sur la prévention, la préparation et la réponse aux épidémies et aux pandémies dans toute l’Amérique latine et les Caraïbes (région ALC). Il renforcera les modèles d’entreprise de cinq à sept jeunes entreprises, améliorera les capacités à fournir des solutions faisant appel à l’IA responsables et fera évoluer leurs entreprises pour des répercussions sociales. Il permettra également de créer un réseau pour les jeunes entreprises dans le secteur de l’IA pour la santé avec l’écosystème d’entrepreneuriat local et régional, des entreprises et des investisseures et investisseurs de haut niveau, ainsi que d’autres parties prenantes et mentores et mentors pertinents dans le domaine de la santé numérique à l’échelle mondiale.
+
+Ce projet s’inscrit dans le cadre d’un investissement collaboratif entre les équipes Éducation et Sciences et Santé mondiale du CRDI portant sur l’intelligence artificielle au service de la santé mondiale (IASM).
+</narrative>
+        </description>
+        <participating-org role="1" type="10" ref="XM-DAC-301-2">
+            <narrative xml:lang="en">Canada. Parliament</narrative>
+            <narrative xml:lang="fr">Canada. Parlement</narrative>
+            <narrative xml:lang="es">Canadá. Parlamento</narrative>
+        </participating-org>
+        <participating-org role="2" type="80">
+            <narrative xml:lang="es">Instituto Tecnológico y de Estudios Superiores de Monterrey</narrative>
+        </participating-org>
+        <participating-org role="3" type="15" ref="XM-DAC-301-2">
+            <narrative xml:lang="en">International Development Research Centre</narrative>
+            <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+        </participating-org>
+        <participating-org role="4" type="80">
+            <narrative xml:lang="es">Instituto Tecnológico y de Estudios Superiores de Monterrey</narrative>
+        </participating-org>
+        <activity-status code="4" />
+        <activity-date iso-date="2022-11-01" type="2" />
+        <activity-date iso-date="2023-08-01" type="3" />
+        <activity-date iso-date="2025-01-23" type="4" />
+        <contact-info type="1">
+            <organisation>
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </organisation>
+            <telephone>(+1) 613-236-6163</telephone>
+            <email>info@idrc.ca</email>
+            <website>http://www.idrc.ca</website>
+            <mailing-address>
+                <narrative xml:lang="en">PO Box 8500, Ottawa ON Canada, K1G 3H9</narrative>
+                <narrative xml:lang="fr">CP 8500, Ottawa ON Canada, K1G 3H9</narrative>
+            </mailing-address>
+        </contact-info>
+        <activity-scope code="2" />
+        <recipient-country code="MX" percentage="50" />
+        <recipient-country code="BZ" percentage="25" />
+        <recipient-region code="489" percentage="25" vocabulary="1" />
+        <sector vocabulary="1" code="25030" percentage="100" />
+        <policy-marker vocabulary="1" code="1" significance="0" />
+        <policy-marker vocabulary="1" code="2" significance="0" />
+        <policy-marker vocabulary="1" code="3" significance="0" />
+        <policy-marker vocabulary="1" code="4" significance="0" />
+        <policy-marker vocabulary="1" code="5" significance="0" />
+        <policy-marker vocabulary="1" code="6" significance="0" />
+        <policy-marker vocabulary="1" code="7" significance="0" />
+        <policy-marker vocabulary="1" code="8" significance="0" />
+        <policy-marker vocabulary="1" code="9" significance="0" />
+        <collaboration-type code="1" />
+        <default-flow-type code="10" />
+        <default-finance-type code="110" />
+        <default-aid-type code="C01" />
+        <default-tied-status code="5" />
+        <budget status="2" type="2">
+            <period-start iso-date="2023-04-01" />
+            <period-end iso-date="2024-03-31" />
+            <value currency="CAD" value-date="2024-03-31">0.00</value>
+        </budget>
+        <budget status="2" type="1">
+            <period-start iso-date="2022-04-01" />
+            <period-end iso-date="2023-03-31" />
+            <value currency="CAD" value-date="2023-03-31">265000.00</value>
+        </budget>
+        <budget status="2" type="2">
+            <period-start iso-date="2024-04-01" />
+            <period-end iso-date="2025-03-31" />
+            <value currency="CAD" value-date="2025-03-31">0.00</value>
+        </budget>
+        <planned-disbursement type="1">
+            <period-start iso-date="2022-04-01" />
+            <period-end iso-date="2023-03-31" />
+            <value currency="CAD" value-date="2022-04-01">251750.00</value>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="80">
+                <narrative xml:lang="es">Instituto Tecnológico y de Estudios Superiores de Monterrey</narrative>
+            </receiver-org>
+        </planned-disbursement>
+        <transaction>
+            <transaction-type code="11" />
+            <transaction-date iso-date="2022-12-31" />
+            <value currency="CAD" value-date="2022-12-31">265000.00</value>
+            <description>
+                <narrative xml:lang="en">Incoming Commitment</narrative>
+                <narrative xml:lang="fr">Engagement entrant</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">Canada. Parliament</narrative>
+                <narrative xml:lang="fr">Canada. Parlement</narrative>
+                <narrative xml:lang="es">Canadá. Parlamento</narrative>
+            </provider-org>
+            <receiver-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="3" />
+            <transaction-date iso-date="2023-03-31" />
+            <value currency="CAD" value-date="2023-03-31">251750.00</value>
+            <description>
+                <narrative xml:lang="en">Disbursement</narrative>
+                <narrative xml:lang="fr">Décaissement</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="80">
+                <narrative xml:lang="es">Instituto Tecnológico y de Estudios Superiores de Monterrey</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="2" />
+            <transaction-date iso-date="2023-03-31" />
+            <value currency="CAD" value-date="2023-03-31">251750.00</value>
+            <description>
+                <narrative xml:lang="en">Outgoing Commitment</narrative>
+                <narrative xml:lang="fr">Engagement sortant</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="80">
+                <narrative xml:lang="es">Instituto Tecnológico y de Estudios Superiores de Monterrey</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="2" />
+            <transaction-date iso-date="2023-09-30" />
+            <value currency="CAD" value-date="2023-09-30">13250.00</value>
+            <description>
+                <narrative xml:lang="en">Outgoing Commitment</narrative>
+                <narrative xml:lang="fr">Engagement sortant</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="80">
+                <narrative xml:lang="es">Instituto Tecnológico y de Estudios Superiores de Monterrey</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <conditions attached="1">
+            <condition type="2">
+                <narrative xml:lang="en">Grant is conditional on completion of specified terms of reference, receipt of specified deliverables</narrative>
+                <narrative xml:lang="fr">La bourse est octroyée à condition de respecter le mandat établi et de livrer les résultats attendus</narrative>
+            </condition>
+            <condition type="3">
+                <narrative xml:lang="en">Grant is conditional on periodic submission of a detailed accounting of expenditure of funds received from IDRC accompanied by estimation of budget for the next reporting period</narrative>
+                <narrative xml:lang="fr">La bourse est octroyée à condition de périodiquement présenter une justification détaillée de l'utilisation des fonds versés par le CRDI ainsi qu'une estimation budgétaire de la période de rapport suivante</narrative>
+            </condition>
+        </conditions>
+    </iati-activity>
+
+    

@@ -1,0 +1,333 @@
+<iati-activity last-updated-datetime="2026-09-01T15:01:40Z" xml:lang="en">
+        <iati-identifier>XM-DAC-301-2-110363-001</iati-identifier>
+        <reporting-org type="15" ref="XM-DAC-301-2">
+            <narrative xml:lang="en">International Development Research Centre</narrative>
+            <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            <narrative xml:lang="es">Centro Internacional de Investigaciones para el Desarrollo</narrative>
+        </reporting-org>
+        <title>
+            <narrative xml:lang="en">Advancing gender equity justice through care-inclusive farmer field and business schools</narrative>
+            <narrative xml:lang="fr">Faire progresser la justice en matière d’équité entre les genres grâce à des écoles d’agriculture et de commerce axées sur les soins</narrative>
+        </title>
+        <description type="1">
+            <narrative xml:lang="en">Tanzanian women spend an average of four hours daily on unpaid domestic work, in contrast to one hour for men. Gendered inequalities are also present in the agricultural sector, where although women constitute nearly half of the agricultural workforce, a significant productivity gap remains. In rural areas, women are often expected to work as unpaid family farm labourers and their productivity and income from agricultural activities is constrained by limited access to men’s labour, low income to invest in productivity-enhancing inputs, and pressure to prioritize subsistence crops over cash crops. 
+
+This project aims to address these interconnected issues by providing access to affordable, time-saving technologies and care infrastructure, redistributing unpaid care work within households through gender dialogues, and transforming community structures through collective investments and engagement with government departments. 
+
+The project will implement the farmer field business school (FFBS) approach in the Iringa District in Tanzania. FFBS enhances small-scale women farmers’ productivity and profitability through a gender-transformative, market-oriented and nutrition-sensitive training curriculum. This practical approach fosters knowledge-sharing, experimentation and peer learning, and incorporates feedback mechanisms for communities to hold their extension service providers accountable. The project will also address the intersection of care work, gender norms and power dynamics and how these drive differences in household earnings, expenditures and decision-making. It will also generate evidence at the intersection of food systems and unpaid care work, which can inform the development of gender-responsive agricultural policies and programs. 
+
+The project is supported under the Scaling Care Innovations in Africa partnership co-funded by Global Affairs Canada and IDRC. Scaling Care Innovations is a five-year partnership aimed at scaling tested and locally grounded policy and program innovations to redress gender inequalities in unpaid care work in sub-Saharan Africa.</narrative>
+            <narrative xml:lang="fr">Les femmes tanzaniennes consacrent en moyenne quatre heures par jour au travail domestique non rémunéré, contre une heure pour les hommes. Les inégalités de genre sont également présentes dans le secteur agricole où, bien que les femmes représentent près de la moitié de la main-d’œuvre agricole, un écart de productivité important subsiste. Dans les zones rurales, les femmes sont souvent censées travailler comme ouvrières agricoles familiales non rémunérées et leur productivité et leurs revenus issus des activités agricoles sont limités par l’accès restreint à la main-d’œuvre masculine, par la faiblesse des revenus permettant d’investir dans des intrants améliorant la productivité et par la pression exercée pour donner la priorité aux cultures de subsistance plutôt qu’aux cultures de rapport. 
+
+Ce projet vise à résoudre ces problèmes interdépendants en fournissant un accès à des technologies et à des infrastructures de soins abordables qui permettent de gagner du temps, en redistribuant le travail de soins non rémunéré au sein des ménages au moyen de dialogues sur l’égalité des genres et en transformant les structures communautaires grâce à des investissements collectifs et à une interaction avec les services gouvernementaux. 
+
+Le projet mettra en œuvre cette approche d’école d’agriculture de terrain dans le district d’Iringa en Tanzanie. L’école d’agriculture de terrain améliore la productivité et la rentabilité des petites agricultrices grâce à un programme de formation sexospécifique, axé sur le marché et sensible à la nutrition. Cette approche pratique favorise l’échange des connaissances, l’expérimentation et l’apprentissage par les pairs, et intègre des mécanismes de retour d’information permettant aux communautés de demander des comptes à leurs prestataires de services de vulgarisation. Le projet s’intéressera également à l’intersection entre le travail de soins, les normes de genre et de la dynamique du pouvoir, ainsi qu’à la manière dont ces éléments déterminent les différences de revenus, de dépenses et de prise de décision au sein des ménages. Il produira également des données à l’intersection des systèmes alimentaires et du travail non rémunéré, qui pourront servir de base à l’élaboration de politiques et de programmes agricoles tenant compte de la dimension de genre. 
+
+Le projet est soutenu par l’initiative Mettre à l’échelle les innovations en soins en Afrique, cofinancé par Affaires mondiales Canada et le CRDI. L’initiative Mettre à l’échelle les innovations en soins en Afrique, est un partenariat quinquennal visant à mettre à l’échelle les innovations en matière de politiques et de programmes mises à l’essai et ancrées localement afin de corriger les inégalités entre les genres dans le domaine des soins non rémunérés en Afrique subsaharienne.</narrative>
+        </description>
+        <participating-org role="3" type="15" ref="XM-DAC-301-2">
+            <narrative xml:lang="en">International Development Research Centre</narrative>
+            <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+        </participating-org>
+        <participating-org role="4" type="21">
+            <narrative xml:lang="en">CARE International</narrative>
+        </participating-org>
+        <participating-org role="1" type="10" ref="XM-DAC-301-2">
+            <narrative xml:lang="en">Canada. Parliament</narrative>
+            <narrative xml:lang="fr">Canada. Parlement</narrative>
+            <narrative xml:lang="es">Canadá. Parlamento</narrative>
+        </participating-org>
+        <participating-org role="1" type="11" ref="CA-3">
+            <narrative xml:lang="en">Canada. Global Affairs Canada</narrative>
+            <narrative xml:lang="fr">Canada. Affaires mondiales Canada</narrative>
+        </participating-org>
+        <participating-org role="2" type="21">
+            <narrative xml:lang="en">CARE International</narrative>
+        </participating-org>
+        <activity-status code="2" />
+        <activity-date iso-date="2024-05-01" type="2" />
+        <activity-date iso-date="2027-05-01" type="3" />
+        <contact-info type="1">
+            <organisation>
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </organisation>
+            <telephone>(+1) 613-236-6163</telephone>
+            <email>info@idrc.ca</email>
+            <website>http://www.idrc.ca</website>
+            <mailing-address>
+                <narrative xml:lang="en">PO Box 8500, Ottawa ON Canada, K1G 3H9</narrative>
+                <narrative xml:lang="fr">CP 8500, Ottawa ON Canada, K1G 3H9</narrative>
+            </mailing-address>
+        </contact-info>
+        <activity-scope code="4" />
+        <recipient-country code="TZ" percentage="100" />
+        <sector vocabulary="1" code="31110" percentage="100" />
+        <policy-marker vocabulary="1" code="1" significance="2" />
+        <policy-marker vocabulary="1" code="2" significance="0" />
+        <policy-marker vocabulary="1" code="3" significance="0" />
+        <policy-marker vocabulary="1" code="4" significance="0" />
+        <policy-marker vocabulary="1" code="5" significance="0" />
+        <policy-marker vocabulary="1" code="6" significance="0" />
+        <policy-marker vocabulary="1" code="7" significance="0" />
+        <policy-marker vocabulary="1" code="8" significance="0" />
+        <policy-marker vocabulary="1" code="9" significance="0" />
+        <collaboration-type code="1" />
+        <default-flow-type code="10" />
+        <default-finance-type code="110" />
+        <default-aid-type code="C01" />
+        <default-tied-status code="5" />
+        <budget status="2" type="2">
+            <period-start iso-date="2026-04-01" />
+            <period-end iso-date="2027-03-31" />
+            <value currency="CAD" value-date="2027-03-31">0.00</value>
+        </budget>
+        <budget status="2" type="2">
+            <period-start iso-date="2023-04-01" />
+            <period-end iso-date="2024-03-31" />
+            <value currency="CAD" value-date="2024-03-31">0.00</value>
+        </budget>
+        <budget status="2" type="1">
+            <period-start iso-date="2024-04-01" />
+            <period-end iso-date="2025-03-31" />
+            <value currency="CAD" value-date="2025-03-31">1250000.00</value>
+        </budget>
+        <budget status="2" type="2">
+            <period-start iso-date="2025-04-01" />
+            <period-end iso-date="2026-03-31" />
+            <value currency="CAD" value-date="2026-03-31">0.00</value>
+        </budget>
+        <planned-disbursement type="1">
+            <period-start iso-date="2027-04-01" />
+            <period-end iso-date="2028-03-31" />
+            <value currency="CAD" value-date="2027-04-01">87500.00</value>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="21">
+                <narrative xml:lang="en">CARE International</narrative>
+            </receiver-org>
+        </planned-disbursement>
+        <planned-disbursement type="1">
+            <period-start iso-date="2026-04-01" />
+            <period-end iso-date="2027-03-31" />
+            <value currency="CAD" value-date="2026-04-01">368299.00</value>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="21">
+                <narrative xml:lang="en">CARE International</narrative>
+            </receiver-org>
+        </planned-disbursement>
+        <planned-disbursement type="1">
+            <period-start iso-date="2025-04-01" />
+            <period-end iso-date="2026-03-31" />
+            <value currency="CAD" value-date="2025-04-01">239501.00</value>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="21">
+                <narrative xml:lang="en">CARE International</narrative>
+            </receiver-org>
+        </planned-disbursement>
+        <planned-disbursement type="1">
+            <period-start iso-date="2024-04-01" />
+            <period-end iso-date="2025-03-31" />
+            <value currency="CAD" value-date="2024-04-01">554700.00</value>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="21">
+                <narrative xml:lang="en">CARE International</narrative>
+            </receiver-org>
+        </planned-disbursement>
+        <transaction>
+            <transaction-type code="2" />
+            <transaction-date iso-date="2025-09-30" />
+            <value currency="CAD" value-date="2025-09-30">119751.00</value>
+            <description>
+                <narrative xml:lang="en">Outgoing Commitment</narrative>
+                <narrative xml:lang="fr">Engagement sortant</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="21">
+                <narrative xml:lang="en">CARE International</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="2" />
+            <transaction-date iso-date="2024-12-31" />
+            <value currency="CAD" value-date="2024-12-31">455100.00</value>
+            <description>
+                <narrative xml:lang="en">Outgoing Commitment</narrative>
+                <narrative xml:lang="fr">Engagement sortant</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="21">
+                <narrative xml:lang="en">CARE International</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="2" />
+            <transaction-date iso-date="2025-12-31" />
+            <value currency="CAD" value-date="2025-12-31">119750.00</value>
+            <description>
+                <narrative xml:lang="en">Outgoing Commitment</narrative>
+                <narrative xml:lang="fr">Engagement sortant</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="21">
+                <narrative xml:lang="en">CARE International</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="2" />
+            <transaction-date iso-date="2024-06-30" />
+            <value currency="CAD" value-date="2024-06-30">99600.00</value>
+            <description>
+                <narrative xml:lang="en">Outgoing Commitment</narrative>
+                <narrative xml:lang="fr">Engagement sortant</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="21">
+                <narrative xml:lang="en">CARE International</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="11" />
+            <transaction-date iso-date="2024-06-30" />
+            <value currency="CAD" value-date="2024-06-30">250000.00</value>
+            <description>
+                <narrative xml:lang="en">Incoming Commitment</narrative>
+                <narrative xml:lang="fr">Engagement entrant</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">Canada. Parliament</narrative>
+                <narrative xml:lang="fr">Canada. Parlement</narrative>
+                <narrative xml:lang="es">Canadá. Parlamento</narrative>
+            </provider-org>
+            <receiver-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="11" />
+            <transaction-date iso-date="2024-06-30" />
+            <value currency="CAD" value-date="2024-06-30">1000000.00</value>
+            <description>
+                <narrative xml:lang="en">Incoming Commitment</narrative>
+                <narrative xml:lang="fr">Engagement entrant</narrative>
+            </description>
+            <provider-org type="11" ref="CA-3">
+                <narrative xml:lang="en">Canada. Global Affairs Canada</narrative>
+                <narrative xml:lang="fr">Canada. Affaires mondiales Canada</narrative>
+            </provider-org>
+            <receiver-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="3" />
+            <transaction-date iso-date="2025-09-30" />
+            <value currency="CAD" value-date="2025-09-30">119751.00</value>
+            <description>
+                <narrative xml:lang="en">Disbursement</narrative>
+                <narrative xml:lang="fr">Décaissement</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="21">
+                <narrative xml:lang="en">CARE International</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="3" />
+            <transaction-date iso-date="2024-12-31" />
+            <value currency="CAD" value-date="2024-12-31">455100.00</value>
+            <description>
+                <narrative xml:lang="en">Disbursement</narrative>
+                <narrative xml:lang="fr">Décaissement</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="21">
+                <narrative xml:lang="en">CARE International</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="3" />
+            <transaction-date iso-date="2025-12-31" />
+            <value currency="CAD" value-date="2025-12-31">119750.00</value>
+            <description>
+                <narrative xml:lang="en">Disbursement</narrative>
+                <narrative xml:lang="fr">Décaissement</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="21">
+                <narrative xml:lang="en">CARE International</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="3" />
+            <transaction-date iso-date="2024-06-30" />
+            <value currency="CAD" value-date="2024-06-30">99600.00</value>
+            <description>
+                <narrative xml:lang="en">Disbursement</narrative>
+                <narrative xml:lang="fr">Décaissement</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="21">
+                <narrative xml:lang="en">CARE International</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <conditions attached="1">
+            <condition type="3">
+                <narrative xml:lang="en">Grant is conditional on periodic submission of a detailed accounting of expenditure of funds received from IDRC accompanied by estimation of budget for the next reporting period</narrative>
+                <narrative xml:lang="fr">La bourse est octroyée à condition de périodiquement présenter une justification détaillée de l'utilisation des fonds versés par le CRDI ainsi qu'une estimation budgétaire de la période de rapport suivante</narrative>
+            </condition>
+            <condition type="2">
+                <narrative xml:lang="en">Grant is conditional on completion of specified terms of reference, receipt of specified deliverables</narrative>
+                <narrative xml:lang="fr">La bourse est octroyée à condition de respecter le mandat établi et de livrer les résultats attendus</narrative>
+            </condition>
+        </conditions>
+    </iati-activity>
+
+    

@@ -1,0 +1,108 @@
+<iati-activity last-updated-datetime="2026-09-01T15:01:40Z" xml:lang="en">
+        <iati-identifier>XM-DAC-301-2-110686-001</iati-identifier>
+        <reporting-org type="15" ref="XM-DAC-301-2">
+            <narrative xml:lang="en">International Development Research Centre</narrative>
+            <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            <narrative xml:lang="es">Centro Internacional de Investigaciones para el Desarrollo</narrative>
+        </reporting-org>
+        <title>
+            <narrative xml:lang="en">Empowering communities: Leveraging research to strengthen voices and advance rights in Rio de Janeiro's favelas</narrative>
+            <narrative xml:lang="fr">Autonomiser les communautés : tirer parti de la recherche pour renforcer les voix et faire progresser les droits dans les favelas de Rio de Janeiro</narrative>
+        </title>
+        <description type="1">
+            <narrative xml:lang="en">In the favelas, or slums, of Rio de Janeiro, Brazil, inequalities manifest themselves daily in the lack of access to decent housing, health and education for the residents. A recent project, the Active Citizenship and Access to Justice initiative, studied how legal empowerment approaches can address existing and new forms of insecurity. Community members and organizations successfully used the results of community perceptions and public data to identify priority action areas to improve social conditions. By integrating legal strategies into their advocacy, community members were also better equipped to demand justice, exemplifying the transformative potential of legal empowerment at the grassroots level.    
+
+In this new phase, the project will seek to consolidate progress and expand access to human rights in the territories of Jardim Gramacho, located in the city of Duque de Caxias, Metropolitan Region of Rio de Janeiro State, and the favelas of the Tijuca neighbourhood, North Zone of Rio de Janeiro City. It will strengthen the capacity of community leaders to use tools and mechanisms for accessing justice and defending their rights while seeking to mobilize the executive, legislative and judicial sectors of Rio de Janeiro to become more receptive and committed to ensuring rights in these territories. Targeted communication and advocacy efforts will also be made to promote the participation of community representatives in broader forums across Brazil to discuss rights violations, thus amplifying the voices and visibility of historical inequalities affecting residents of Rio’s favelas.</narrative>
+            <narrative xml:lang="fr">Dans les favelas, ou bidonvilles, de Rio de Janeiro, au Brésil, les inégalités se manifestent quotidiennement par le manque d'accès à un logement décent, à la santé et à l'éducation pour les résidents. Un projet récent, l'initiative Citoyenneté active et accès à la justice, a étudié comment les approches d'autonomisation juridique peuvent remédier aux formes d'insécurité existantes et nouvelles. Les membres et les organisations communautaires ont utilisé avec succès les résultats des perceptions communautaires et les données du public afin de déterminer les domaines d'action prioritaires pour améliorer les conditions sociales. En intégrant des stratégies juridiques dans leur plaidoyer, les membres de la communauté étaient également mieux outillés pour exiger justice, illustrant ainsi le potentiel transformateur de l'autonomisation juridique au niveau local.   
+ 
+Dans cette nouvelle phase, le projet cherchera à consolider les progrès et à élargir l'accès aux droits humains dans les territoires de Jardim Gramacho, situé dans la ville de Duque de Caxias, région métropolitaine de l'État de Rio de Janeiro, et les favelas du quartier de Tijuca, zone nord de la ville de Rio de Janeiro. Il renforcera la capacité des leaders communautaires à utiliser des outils et des mécanismes d'accès à la justice et de défense de leurs droits tout en cherchant à mobiliser les secteurs exécutif, législatif et judiciaire de Rio de Janeiro pour qu'ils deviennent plus réceptifs et engagés à garantir les droits dans ces territoires. On déploiera également des efforts ciblés de communication et de plaidoyer pour promouvoir la participation de représentants communautaires à des forums plus généraux dans tout le Brésil pour discuter des violations des droits, amplifiant ainsi les voix et la visibilité des inégalités historiques affectant les résidents des favelas de Rio.</narrative>
+        </description>
+        <participating-org role="3" type="15" ref="XM-DAC-301-2">
+            <narrative xml:lang="en">International Development Research Centre</narrative>
+            <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+        </participating-org>
+        <participating-org role="1" type="10" ref="XM-DAC-301-2">
+            <narrative xml:lang="en">Canada. Parliament</narrative>
+            <narrative xml:lang="fr">Canada. Parlement</narrative>
+            <narrative xml:lang="es">Canadá. Parlamento</narrative>
+        </participating-org>
+        <activity-status code="2" />
+        <activity-date iso-date="2025-02-01" type="2" />
+        <activity-date iso-date="2026-08-01" type="3" />
+        <contact-info type="1">
+            <organisation>
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </organisation>
+            <telephone>(+1) 613-236-6163</telephone>
+            <email>info@idrc.ca</email>
+            <website>http://www.idrc.ca</website>
+            <mailing-address>
+                <narrative xml:lang="en">PO Box 8500, Ottawa ON Canada, K1G 3H9</narrative>
+                <narrative xml:lang="fr">CP 8500, Ottawa ON Canada, K1G 3H9</narrative>
+            </mailing-address>
+        </contact-info>
+        <activity-scope code="4" />
+        <recipient-country code="BR" percentage="100" />
+        <sector vocabulary="1" code="15150" percentage="100" />
+        <policy-marker vocabulary="1" code="1" significance="1" />
+        <policy-marker vocabulary="1" code="2" significance="0" />
+        <policy-marker vocabulary="1" code="3" significance="2" />
+        <policy-marker vocabulary="1" code="4" significance="0" />
+        <policy-marker vocabulary="1" code="5" significance="0" />
+        <policy-marker vocabulary="1" code="6" significance="0" />
+        <policy-marker vocabulary="1" code="7" significance="0" />
+        <policy-marker vocabulary="1" code="8" significance="0" />
+        <policy-marker vocabulary="1" code="9" significance="0" />
+        <collaboration-type code="1" />
+        <default-flow-type code="10" />
+        <default-finance-type code="110" />
+        <default-aid-type code="C01" />
+        <default-tied-status code="5" />
+        <budget status="2" type="1">
+            <period-start iso-date="2024-04-01" />
+            <period-end iso-date="2025-03-31" />
+            <value currency="CAD" value-date="2025-03-31">199000.00</value>
+        </budget>
+        <budget status="2" type="2">
+            <period-start iso-date="2026-04-01" />
+            <period-end iso-date="2027-03-31" />
+            <value currency="CAD" value-date="2027-03-31">0.00</value>
+        </budget>
+        <budget status="2" type="2">
+            <period-start iso-date="2025-04-01" />
+            <period-end iso-date="2026-03-31" />
+            <value currency="CAD" value-date="2026-03-31">0.00</value>
+        </budget>
+        <transaction>
+            <transaction-type code="11" />
+            <transaction-date iso-date="2025-03-31" />
+            <value currency="CAD" value-date="2025-03-31">199000.00</value>
+            <description>
+                <narrative xml:lang="en">Incoming Commitment</narrative>
+                <narrative xml:lang="fr">Engagement entrant</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">Canada. Parliament</narrative>
+                <narrative xml:lang="fr">Canada. Parlement</narrative>
+                <narrative xml:lang="es">Canadá. Parlamento</narrative>
+            </provider-org>
+            <receiver-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <conditions attached="1">
+            <condition type="3">
+                <narrative xml:lang="en">Grant is conditional on periodic submission of a detailed accounting of expenditure of funds received from IDRC accompanied by estimation of budget for the next reporting period</narrative>
+                <narrative xml:lang="fr">La bourse est octroyée à condition de périodiquement présenter une justification détaillée de l'utilisation des fonds versés par le CRDI ainsi qu'une estimation budgétaire de la période de rapport suivante</narrative>
+            </condition>
+            <condition type="2">
+                <narrative xml:lang="en">Grant is conditional on completion of specified terms of reference, receipt of specified deliverables</narrative>
+                <narrative xml:lang="fr">La bourse est octroyée à condition de respecter le mandat établi et de livrer les résultats attendus</narrative>
+            </condition>
+        </conditions>
+    </iati-activity>
+
+    

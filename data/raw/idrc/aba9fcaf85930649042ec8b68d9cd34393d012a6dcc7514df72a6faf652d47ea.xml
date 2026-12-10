@@ -1,0 +1,215 @@
+<iati-activity last-updated-datetime="2026-09-01T15:01:40Z" xml:lang="en">
+        <iati-identifier>XM-DAC-301-2-110463-001</iati-identifier>
+        <reporting-org type="15" ref="XM-DAC-301-2">
+            <narrative xml:lang="en">International Development Research Centre</narrative>
+            <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            <narrative xml:lang="es">Centro Internacional de Investigaciones para el Desarrollo</narrative>
+        </reporting-org>
+        <title>
+            <narrative xml:lang="en">AI4D Research and Innovation for Climate Hub</narrative>
+            <narrative xml:lang="fr">Recherche et innovation en IAPD pour le Pôle sur les changements climatiques</narrative>
+        </title>
+        <description type="1">
+            <narrative xml:lang="en">Africa loses an estimated two to five percent of its gross domestic product each year due to climate shocks, yet it emits less than four percent of global emissions. While artificial intelligence (AI) could help strengthen climate resilience and support the Sustainable Development Goal on combating climate change and its impacts, its advantages often miss vulnerable populations. In addition, AI's resource demands and data biases may worsen existing inequalities. 
+
+This project will support establishment of an AI Climate Innovation Hub, which aims to support the responsible scaling of locally led AI-driven climate solutions by facilitating mentorship, access to relevant data, strategic partnerships and catalytic resources. It will generate interdisciplinary evidence at the intersection of climate science and responsible AI, examining both the environmental trade-offs and the transformative potential of AI to strengthen climate resilience. The hub will seek to drive policy engagement to ensure African perspectives shape the responsible development and deployment of climate AI innovations for equitable and sustainable impact. 
+
+This project is a part of the Artificial Intelligence for Development program (AI4D), a five-year partnership between IDRC and the United Kingdom’s Foreign, Commonwealth and Development Office to support policy, innovations and expanded leadership to spur safe and responsible AI development and use in Africa.</narrative>
+            <narrative xml:lang="fr">L’Afrique perd environ deux à cinq pour cent de son produit intérieur brut chaque année à cause des chocs climatiques, mais elle émet moins de quatre pour cent des émissions mondiales. Bien que l’intelligence artificielle (IA) puisse aider à renforcer la résilience climatique et soutenir l’Objectif de développement durable des Nations Unies pour lutter contre les changements climatiques et leurs répercussions, ses avantages passent souvent à côté des populations vulnérables. De plus, la demande en ressources en IA et les préjugés liés aux données peuvent exacerber les inégalités existantes. 
+
+Ce projet soutiendra la création d’un Pôle d’innovation en IA sur les changements climatiques, qui vise à soutenir la mise à l’échelle responsable des solutions climatiques pilotées localement au moyen de l’IA en facilitant le mentorat, l’accès à des données pertinentes, des partenariats stratégiques et des ressources catalytiques. Il générera des données probantes interdisciplinaires à l’intersection de la science du climat et de l’IA responsable, examinant à la fois les compromis environnementaux et le potentiel transformateur de l’IA pour renforcer la résilience climatique. Le pôle cherchera à stimuler l’interaction avec la sphère des politiques afin de garantir que les perspectives africaines façonnent le développement responsable et le déploiement des innovations climatiques en IA pour des répercussions équitables et durables. 
+
+Ce projet s’inscrit dans le cadre du programme Intelligence artificielle pour le développement (IAPD), un partenariat quinquennal entre le CRDI et le Foreign, Commonwealth &amp; Development Office du Royaume-Uni visant à soutenir les politiques, les innovations et un leadership élargi afin de stimuler l’utilisation et le développement sûrs et responsables de l’IA en Afrique et en Asie.</narrative>
+        </description>
+        <participating-org role="2" type="23">
+            <narrative xml:lang="en">Local Development Research Institute</narrative>
+        </participating-org>
+        <participating-org role="3" type="15" ref="XM-DAC-301-2">
+            <narrative xml:lang="en">International Development Research Centre</narrative>
+            <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+        </participating-org>
+        <participating-org role="4" type="23">
+            <narrative xml:lang="en">Local Development Research Institute</narrative>
+        </participating-org>
+        <participating-org role="1" type="10" ref="XM-DAC-301-2">
+            <narrative xml:lang="en">Canada. Parliament</narrative>
+            <narrative xml:lang="fr">Canada. Parlement</narrative>
+            <narrative xml:lang="es">Canadá. Parlamento</narrative>
+        </participating-org>
+        <participating-org role="1" type="10" ref="GB-GOV-1" activity-id="GB-GOV-1-400191">
+            <narrative xml:lang="en">Great Britain. Foreign, Commonwealth &amp; Development Office</narrative>
+        </participating-org>
+        <activity-status code="2" />
+        <activity-date iso-date="2025-10-01" type="2" />
+        <activity-date iso-date="2028-10-01" type="3" />
+        <contact-info type="1">
+            <organisation>
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </organisation>
+            <telephone>(+1) 613-236-6163</telephone>
+            <email>info@idrc.ca</email>
+            <website>http://www.idrc.ca</website>
+            <mailing-address>
+                <narrative xml:lang="en">PO Box 8500, Ottawa ON Canada, K1G 3H9</narrative>
+                <narrative xml:lang="fr">CP 8500, Ottawa ON Canada, K1G 3H9</narrative>
+            </mailing-address>
+        </contact-info>
+        <activity-scope code="2" />
+        <recipient-region code="289" percentage="100" vocabulary="1" />
+        <sector vocabulary="1" code="43082" percentage="100" />
+        <policy-marker vocabulary="1" code="1" significance="1" />
+        <policy-marker vocabulary="1" code="2" significance="2" />
+        <policy-marker vocabulary="1" code="3" significance="0" />
+        <policy-marker vocabulary="1" code="4" significance="0" />
+        <policy-marker vocabulary="1" code="5" significance="1" />
+        <policy-marker vocabulary="1" code="6" significance="2" />
+        <policy-marker vocabulary="1" code="7" significance="2" />
+        <policy-marker vocabulary="1" code="8" significance="1" />
+        <policy-marker vocabulary="1" code="9" significance="0" />
+        <collaboration-type code="1" />
+        <default-flow-type code="10" />
+        <default-finance-type code="110" />
+        <default-aid-type code="C01" />
+        <default-tied-status code="5" />
+        <budget status="2" type="2">
+            <period-start iso-date="2026-04-01" />
+            <period-end iso-date="2027-03-31" />
+            <value currency="CAD" value-date="2027-03-31">0.00</value>
+        </budget>
+        <budget status="2" type="1">
+            <period-start iso-date="2025-04-01" />
+            <period-end iso-date="2026-03-31" />
+            <value currency="CAD" value-date="2026-03-31">1990000.00</value>
+        </budget>
+        <planned-disbursement type="1">
+            <period-start iso-date="2025-04-01" />
+            <period-end iso-date="2026-03-31" />
+            <value currency="CAD" value-date="2025-04-01">375500.00</value>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="23">
+                <narrative xml:lang="en">Local Development Research Institute</narrative>
+            </receiver-org>
+        </planned-disbursement>
+        <planned-disbursement type="1">
+            <period-start iso-date="2027-04-01" />
+            <period-end iso-date="2028-03-31" />
+            <value currency="CAD" value-date="2027-04-01">541200.00</value>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="23">
+                <narrative xml:lang="en">Local Development Research Institute</narrative>
+            </receiver-org>
+        </planned-disbursement>
+        <planned-disbursement type="1">
+            <period-start iso-date="2026-04-01" />
+            <period-end iso-date="2027-03-31" />
+            <value currency="CAD" value-date="2026-04-01">773984.00</value>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="23">
+                <narrative xml:lang="en">Local Development Research Institute</narrative>
+            </receiver-org>
+        </planned-disbursement>
+        <planned-disbursement type="1">
+            <period-start iso-date="2028-04-01" />
+            <period-end iso-date="2029-03-31" />
+            <value currency="CAD" value-date="2028-04-01">299316.00</value>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="23">
+                <narrative xml:lang="en">Local Development Research Institute</narrative>
+            </receiver-org>
+        </planned-disbursement>
+        <transaction>
+            <transaction-type code="3" />
+            <transaction-date iso-date="2025-12-31" />
+            <value currency="CAD" value-date="2025-12-31">375500.00</value>
+            <description>
+                <narrative xml:lang="en">Disbursement</narrative>
+                <narrative xml:lang="fr">Décaissement</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="23">
+                <narrative xml:lang="en">Local Development Research Institute</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="2" />
+            <transaction-date iso-date="2025-12-31" />
+            <value currency="CAD" value-date="2025-12-31">375500.00</value>
+            <description>
+                <narrative xml:lang="en">Outgoing Commitment</narrative>
+                <narrative xml:lang="fr">Engagement sortant</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="23">
+                <narrative xml:lang="en">Local Development Research Institute</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="11" />
+            <transaction-date iso-date="2025-12-31" />
+            <value currency="CAD" value-date="2025-12-31">331667.45</value>
+            <description>
+                <narrative xml:lang="en">Incoming Commitment</narrative>
+                <narrative xml:lang="fr">Engagement entrant</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">Canada. Parliament</narrative>
+                <narrative xml:lang="fr">Canada. Parlement</narrative>
+                <narrative xml:lang="es">Canadá. Parlamento</narrative>
+            </provider-org>
+            <receiver-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="11" />
+            <transaction-date iso-date="2025-12-31" />
+            <value currency="CAD" value-date="2025-12-31">1658332.55</value>
+            <description>
+                <narrative xml:lang="en">Incoming Commitment</narrative>
+                <narrative xml:lang="fr">Engagement entrant</narrative>
+            </description>
+            <provider-org type="10" provider-activity-id="GB-GOV-1-400191" ref="GB-GOV-1">
+                <narrative xml:lang="en">Great Britain. Foreign, Commonwealth &amp; Development Office</narrative>
+            </provider-org>
+            <receiver-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <conditions attached="1">
+            <condition type="2">
+                <narrative xml:lang="en">Grant is conditional on completion of specified terms of reference, receipt of specified deliverables</narrative>
+                <narrative xml:lang="fr">La bourse est octroyée à condition de respecter le mandat établi et de livrer les résultats attendus</narrative>
+            </condition>
+            <condition type="3">
+                <narrative xml:lang="en">Grant is conditional on periodic submission of a detailed accounting of expenditure of funds received from IDRC accompanied by estimation of budget for the next reporting period</narrative>
+                <narrative xml:lang="fr">La bourse est octroyée à condition de périodiquement présenter une justification détaillée de l'utilisation des fonds versés par le CRDI ainsi qu'une estimation budgétaire de la période de rapport suivante</narrative>
+            </condition>
+        </conditions>
+    </iati-activity>
+
+    

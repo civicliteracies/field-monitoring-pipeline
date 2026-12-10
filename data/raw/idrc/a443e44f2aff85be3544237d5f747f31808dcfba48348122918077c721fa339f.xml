@@ -1,0 +1,192 @@
+<iati-activity last-updated-datetime="2026-08-28T17:28:29Z" xml:lang="en">
+        <iati-identifier>XM-DAC-301-2-110457-001</iati-identifier>
+        <reporting-org type="15" ref="XM-DAC-301-2">
+            <narrative xml:lang="en">International Development Research Centre</narrative>
+            <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            <narrative xml:lang="es">Centro Internacional de Investigaciones para el Desarrollo</narrative>
+        </reporting-org>
+        <title>
+            <narrative xml:lang="en">FAIR regional convening: Consolidating the feminist AI research and innovation ecosystem in LAC</narrative>
+            <narrative xml:lang="fr">Réunion régionale du réseau FAIR : Consolidation de l’écosystème féministe de recherche et d’innovation en matière d’IA dans la région ALC</narrative>
+        </title>
+        <description type="1">
+            <narrative xml:lang="en">Data and AI ecosystems in Latin America and the Caribbean exhibit some of the global patterns that exclude marginalized communities. However, after three years of collaboration with scholars, technologists, policymakers, advocates and community organizers within the Feminist AI Research Network (FAIR), it is clear that Latin America and the Caribbean has great potential to overcome historical, systemic and structural challenges with tailored responses that address the specific needs of local communities. The evidence gathered over these years demonstrates the possibilities of expanding the ecosystem of feminist artificial intelligence (AI) to address major societal issues.
+
+This project is supporting the FAIR hub for Latin America and the Caribbean’s regional convening of network members upon the closing of the first phase of the initiative. The goal of this meeting is to consolidate lessons, maintain network momentum and develop an action plan for the second phase of the initiative to ensure inclusive AI innovations are supported as they move toward use and scale.</narrative>
+            <narrative xml:lang="fr">Les écosystèmes de données et d’intelligence artificielle (IA) en Amérique latine et dans les Caraïbes (région ALC) présentent certains des schémas globaux qui excluent les communautés marginalisées. Cependant, après trois années de collaboration avec des universitaires, des technologues, des décisionnaires politiques, des activistes et des organisateurs communautaires au sein de FAIR (Feminist AI Research Network), un réseau de recherche féministe sur l’IA, il est clair que l’Amérique latine et les Caraïbes ont un grand potentiel pour surmonter les défis historiques, systémiques et structurels avec des réponses adaptées qui répondent aux besoins spécifiques des communautés locales. Les données probantes recueillies au cours de ces années démontrent qu’il est possible d’élargir l’écosystème de l’IA féministe pour répondre à des problèmes sociétaux majeurs.
+
+Ce projet soutient la réunion régionale des membres de FAIR, un réseau de recherche sur l’IA féministe pour l’Amérique latine et les Caraïbes, à l’issue de la première phase de l’initiative. L’objectif de cette réunion est à la fois de consolider les enseignements, de maintenir la dynamique du réseau et d’élaborer un plan d’action pour la deuxième phase de l’initiative afin de s’assurer que les innovations en matière d’IA sont soutenues au fur et à mesure qu’elles sont utilisées et mises à l’échelle.</narrative>
+        </description>
+        <participating-org role="4" type="80">
+            <narrative xml:lang="es">Instituto Tecnológico y de Estudios Superiores de Monterrey</narrative>
+        </participating-org>
+        <participating-org role="1" type="10" ref="XM-DAC-301-2">
+            <narrative xml:lang="en">Canada. Parliament</narrative>
+            <narrative xml:lang="fr">Canada. Parlement</narrative>
+            <narrative xml:lang="es">Canadá. Parlamento</narrative>
+        </participating-org>
+        <participating-org role="3" type="15" ref="XM-DAC-301-2">
+            <narrative xml:lang="en">International Development Research Centre</narrative>
+            <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+        </participating-org>
+        <participating-org role="2" type="80">
+            <narrative xml:lang="es">Instituto Tecnológico y de Estudios Superiores de Monterrey</narrative>
+        </participating-org>
+        <activity-status code="4" />
+        <activity-date iso-date="2024-12-01" type="2" />
+        <activity-date iso-date="2025-06-01" type="3" />
+        <activity-date iso-date="2025-08-05" type="4" />
+        <contact-info type="1">
+            <organisation>
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </organisation>
+            <telephone>(+1) 613-236-6163</telephone>
+            <email>info@idrc.ca</email>
+            <website>http://www.idrc.ca</website>
+            <mailing-address>
+                <narrative xml:lang="en">PO Box 8500, Ottawa ON Canada, K1G 3H9</narrative>
+                <narrative xml:lang="fr">CP 8500, Ottawa ON Canada, K1G 3H9</narrative>
+            </mailing-address>
+        </contact-info>
+        <activity-scope code="2" />
+        <recipient-country code="MX" percentage="50" />
+        <recipient-region code="389" percentage="25" vocabulary="1" />
+        <recipient-region code="489" percentage="25" vocabulary="1" />
+        <sector vocabulary="1" code="43082" percentage="100" />
+        <policy-marker vocabulary="1" code="1" significance="2" />
+        <policy-marker vocabulary="1" code="2" significance="0" />
+        <policy-marker vocabulary="1" code="3" significance="1" />
+        <policy-marker vocabulary="1" code="4" significance="0" />
+        <policy-marker vocabulary="1" code="5" significance="0" />
+        <policy-marker vocabulary="1" code="6" significance="0" />
+        <policy-marker vocabulary="1" code="7" significance="0" />
+        <policy-marker vocabulary="1" code="8" significance="0" />
+        <policy-marker vocabulary="1" code="9" significance="0" />
+        <collaboration-type code="1" />
+        <default-flow-type code="10" />
+        <default-finance-type code="110" />
+        <default-aid-type code="C01" />
+        <default-tied-status code="5" />
+        <budget status="2" type="2">
+            <period-start iso-date="2025-04-01" />
+            <period-end iso-date="2026-03-31" />
+            <value currency="CAD" value-date="2026-03-31">0.00</value>
+        </budget>
+        <budget status="2" type="1">
+            <period-start iso-date="2024-04-01" />
+            <period-end iso-date="2025-03-31" />
+            <value currency="CAD" value-date="2025-03-31">64200.00</value>
+        </budget>
+        <planned-disbursement type="1">
+            <period-start iso-date="2024-04-01" />
+            <period-end iso-date="2025-03-31" />
+            <value currency="CAD" value-date="2024-04-01">60990.00</value>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="80">
+                <narrative xml:lang="es">Instituto Tecnológico y de Estudios Superiores de Monterrey</narrative>
+            </receiver-org>
+        </planned-disbursement>
+        <transaction>
+            <transaction-type code="2" />
+            <transaction-date iso-date="2025-03-31" />
+            <value currency="CAD" value-date="2025-03-31">60990.00</value>
+            <description>
+                <narrative xml:lang="en">Outgoing Commitment</narrative>
+                <narrative xml:lang="fr">Engagement sortant</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="80">
+                <narrative xml:lang="es">Instituto Tecnológico y de Estudios Superiores de Monterrey</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="2" />
+            <transaction-date iso-date="2025-09-30" />
+            <value currency="CAD" value-date="2025-09-30">3210.00</value>
+            <description>
+                <narrative xml:lang="en">Outgoing Commitment</narrative>
+                <narrative xml:lang="fr">Engagement sortant</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="80">
+                <narrative xml:lang="es">Instituto Tecnológico y de Estudios Superiores de Monterrey</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="11" />
+            <transaction-date iso-date="2024-12-31" />
+            <value currency="CAD" value-date="2024-12-31">64200.00</value>
+            <description>
+                <narrative xml:lang="en">Incoming Commitment</narrative>
+                <narrative xml:lang="fr">Engagement entrant</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">Canada. Parliament</narrative>
+                <narrative xml:lang="fr">Canada. Parlement</narrative>
+                <narrative xml:lang="es">Canadá. Parlamento</narrative>
+            </provider-org>
+            <receiver-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="3" />
+            <transaction-date iso-date="2025-03-31" />
+            <value currency="CAD" value-date="2025-03-31">60990.00</value>
+            <description>
+                <narrative xml:lang="en">Disbursement</narrative>
+                <narrative xml:lang="fr">Décaissement</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="80">
+                <narrative xml:lang="es">Instituto Tecnológico y de Estudios Superiores de Monterrey</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="3" />
+            <transaction-date iso-date="2025-09-30" />
+            <value currency="CAD" value-date="2025-09-30">3210.00</value>
+            <description>
+                <narrative xml:lang="en">Disbursement</narrative>
+                <narrative xml:lang="fr">Décaissement</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="80">
+                <narrative xml:lang="es">Instituto Tecnológico y de Estudios Superiores de Monterrey</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <conditions attached="1">
+            <condition type="3">
+                <narrative xml:lang="en">Grant is conditional on periodic submission of a detailed accounting of expenditure of funds received from IDRC accompanied by estimation of budget for the next reporting period</narrative>
+                <narrative xml:lang="fr">La bourse est octroyée à condition de périodiquement présenter une justification détaillée de l'utilisation des fonds versés par le CRDI ainsi qu'une estimation budgétaire de la période de rapport suivante</narrative>
+            </condition>
+            <condition type="2">
+                <narrative xml:lang="en">Grant is conditional on completion of specified terms of reference, receipt of specified deliverables</narrative>
+                <narrative xml:lang="fr">La bourse est octroyée à condition de respecter le mandat établi et de livrer les résultats attendus</narrative>
+            </condition>
+        </conditions>
+    </iati-activity>
+
+    

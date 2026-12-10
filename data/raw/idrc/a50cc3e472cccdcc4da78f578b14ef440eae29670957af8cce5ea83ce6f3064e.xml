@@ -1,0 +1,246 @@
+<iati-activity last-updated-datetime="2026-09-01T15:01:40Z" xml:lang="en">
+        <iati-identifier>XM-DAC-301-2-110554-001</iati-identifier>
+        <reporting-org type="15" ref="XM-DAC-301-2">
+            <narrative xml:lang="en">International Development Research Centre</narrative>
+            <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            <narrative xml:lang="es">Centro Internacional de Investigaciones para el Desarrollo</narrative>
+        </reporting-org>
+        <title>
+            <narrative xml:lang="en">AI Solutions for One Health approaches to epidemic and pandemic prevention and response: Scale, inclusion and impact</narrative>
+            <narrative xml:lang="fr">Solutions faisant appel à l’IA concernant les approches « Une seule santé » pour la prévention et la réponse aux épidémies et aux pandémies</narrative>
+        </title>
+        <description type="1">
+            <narrative xml:lang="en">In every corner of the planet, disease outbreaks are increasing in both severity and frequency. Across the Global South in particular, climate change is exacerbating existing health and social inequities by increasing the vulnerability of climate “hotspots” to the emergence and re-emergence of infectious diseases such as malaria, dengue fever and zika. Additionally, a growing number of these diseases are spreading from animals to humans due to factors such as increasing human encroachment into natural landscapes. This connection between animal, human and environmental health is known as “One Health”. Data science and artificial intelligence (AI) solutions are increasingly being used to identify risks, conduct predictive modeling and provide evidence-based recommendations for public health policy and action. 
+
+In 2023, IDRC’s AI for Global Health Initiative supported the Global South AI for Pandemic and Epidemic Preparedness and Response Network (AI4PEP). This new project will support and scale innovations that have been shown to improve public health preparedness and response to emerging and re-emerging infectious disease outbreaks, paying particular attention to underrepresented populations. It builds on the ongoing AI4PEP efforts to support responsible AI solutions to be scaled and sustained through continued collaborations with communities, researchers and policymakers. 
+
+This project is part of the Artificial Intelligence for Development (AI4D) program, a five-year partnership between IDRC and the United Kingdom’s Foreign, Commonwealth and Development Office to support policy, innovations and expanded leadership to spur safe and responsible AI development and use in Africa. The vision of the new partnership is to support an inclusive, responsible AI ecosystem that improves quality of life for all.</narrative>
+            <narrative xml:lang="fr">Aux quatre coins de la planète, les flambées de maladies sont de plus en plus graves et de plus en plus fréquentes. Dans les pays du Sud, en particulier, les changements climatiques exacerbent les inégalités sanitaires et sociales existantes en augmentant la vulnérabilité des points névralgiques climatiques à l’émergence et à la réémergence des maladies infectieuses comme le paludisme, la dengue et le virus Zika. En outre, un nombre croissant de ces maladies se transmettent des animaux aux humains, en raison de facteurs tels que l’empiétement croissant des personnes sur les habitats naturels. Ce lien entre la santé animale, humaine et environnementale est connu sous le nom d’« Une seule santé ». La science des données et les solutions faisant appel à l’intelligence artificielle (IA) sont de plus en plus utilisées pour déterminer les risques, effectuer des modélisations prédictives et fournir des recommandations fondées sur des données probantes pour les politiques et les actions de santé publique. 
+
+En 2023, l’initiative IA au service de la santé mondiale du CRDI a soutenu le réseau Global South AI for Pandemic Preparedness and Response (AI4PEP). Ce nouveau projet soutiendra et mettra à l’échelle les innovations qui ont fait leurs preuves pour améliorer la préparation et la réponse de la santé publique aux éclosions de maladies infectieuses émergentes et réémergentes, en accordant une attention particulière aux populations sous-représentées. Il s’appuie sur les efforts actuels de l’AI4PEP pour soutenir les solutions faisant appel à l’IA responsable qui doivent être mises à l’échelle et soutenues grâce à des collaborations continues avec les communautés, les chercheures et chercheurs et les décisionnaires politiques. 
+
+Ce projet s’inscrit dans le cadre du programme d’intelligence artificielle pour le développement (IAPD), un partenariat de cinq ans entre le CRDI et le Foreign, Commonwealth and Development Office du Royaume-Uni visant à soutenir les politiques, les innovations et un leadership élargi afin de stimuler l’utilisation et le développement sûrs et responsables de l’IA en Afrique. La vision de ce nouveau partenariat est de soutenir un écosystème d’IA inclusif et responsable qui améliore la qualité de vie de toutes et de tous.</narrative>
+        </description>
+        <participating-org role="2" type="80">
+            <narrative xml:lang="en">The Governing Council of the University of Toronto</narrative>
+        </participating-org>
+        <participating-org role="3" type="15" ref="XM-DAC-301-2">
+            <narrative xml:lang="en">International Development Research Centre</narrative>
+            <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+        </participating-org>
+        <participating-org role="4" type="80">
+            <narrative xml:lang="en">The Governing Council of the University of Toronto</narrative>
+        </participating-org>
+        <participating-org role="1" type="10" ref="XM-DAC-301-2">
+            <narrative xml:lang="en">Canada. Parliament</narrative>
+            <narrative xml:lang="fr">Canada. Parlement</narrative>
+            <narrative xml:lang="es">Canadá. Parlamento</narrative>
+        </participating-org>
+        <participating-org role="1" type="10" ref="GB-GOV-1" activity-id="GB-GOV-1-400191">
+            <narrative xml:lang="en">Great Britain. Foreign, Commonwealth &amp; Development Office</narrative>
+        </participating-org>
+        <activity-status code="2" />
+        <activity-date iso-date="2024-09-01" type="2" />
+        <activity-date iso-date="2028-09-01" type="3" />
+        <contact-info type="1">
+            <organisation>
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </organisation>
+            <telephone>(+1) 613-236-6163</telephone>
+            <email>info@idrc.ca</email>
+            <website>http://www.idrc.ca</website>
+            <mailing-address>
+                <narrative xml:lang="en">PO Box 8500, Ottawa ON Canada, K1G 3H9</narrative>
+                <narrative xml:lang="fr">CP 8500, Ottawa ON Canada, K1G 3H9</narrative>
+            </mailing-address>
+        </contact-info>
+        <activity-scope code="2" />
+        <recipient-region code="489" percentage="20" vocabulary="1" />
+        <recipient-region code="679" percentage="20" vocabulary="1" />
+        <recipient-region code="589" percentage="20" vocabulary="1" />
+        <recipient-region code="289" percentage="20" vocabulary="1" />
+        <recipient-region code="189" percentage="20" vocabulary="1" />
+        <sector vocabulary="1" code="12110" percentage="100" />
+        <policy-marker vocabulary="1" code="1" significance="0" />
+        <policy-marker vocabulary="1" code="2" significance="0" />
+        <policy-marker vocabulary="1" code="3" significance="0" />
+        <policy-marker vocabulary="1" code="4" significance="0" />
+        <policy-marker vocabulary="1" code="5" significance="0" />
+        <policy-marker vocabulary="1" code="6" significance="0" />
+        <policy-marker vocabulary="1" code="7" significance="0" />
+        <policy-marker vocabulary="1" code="8" significance="0" />
+        <policy-marker vocabulary="1" code="9" significance="0" />
+        <collaboration-type code="1" />
+        <default-flow-type code="10" />
+        <default-finance-type code="110" />
+        <default-aid-type code="C01" />
+        <default-tied-status code="5" />
+        <budget status="2" type="2">
+            <period-start iso-date="2026-04-01" />
+            <period-end iso-date="2027-03-31" />
+            <value currency="CAD" value-date="2027-03-31">0.00</value>
+        </budget>
+        <budget status="2" type="1">
+            <period-start iso-date="2024-04-01" />
+            <period-end iso-date="2025-03-31" />
+            <value currency="CAD" value-date="2025-03-31">2150000.00</value>
+        </budget>
+        <budget status="2" type="2">
+            <period-start iso-date="2025-04-01" />
+            <period-end iso-date="2026-03-31" />
+            <value currency="CAD" value-date="2026-03-31">0.00</value>
+        </budget>
+        <planned-disbursement type="1">
+            <period-start iso-date="2028-04-01" />
+            <period-end iso-date="2029-03-31" />
+            <value currency="CAD" value-date="2028-04-01">107500.00</value>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="80">
+                <narrative xml:lang="en">The Governing Council of the University of Toronto</narrative>
+            </receiver-org>
+        </planned-disbursement>
+        <planned-disbursement type="1">
+            <period-start iso-date="2024-04-01" />
+            <period-end iso-date="2025-03-31" />
+            <value currency="CAD" value-date="2024-04-01">218184.00</value>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="80">
+                <narrative xml:lang="en">The Governing Council of the University of Toronto</narrative>
+            </receiver-org>
+        </planned-disbursement>
+        <planned-disbursement type="1">
+            <period-start iso-date="2025-04-01" />
+            <period-end iso-date="2026-03-31" />
+            <value currency="CAD" value-date="2025-04-01">1824316.00</value>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="80">
+                <narrative xml:lang="en">The Governing Council of the University of Toronto</narrative>
+            </receiver-org>
+        </planned-disbursement>
+        <transaction>
+            <transaction-type code="3" />
+            <transaction-date iso-date="2024-12-31" />
+            <value currency="CAD" value-date="2024-12-31">218184.00</value>
+            <description>
+                <narrative xml:lang="en">Disbursement</narrative>
+                <narrative xml:lang="fr">Décaissement</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="80">
+                <narrative xml:lang="en">The Governing Council of the University of Toronto</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="3" />
+            <transaction-date iso-date="2025-03-31" />
+            <value currency="CAD" value-date="2025-03-31">1824316.00</value>
+            <description>
+                <narrative xml:lang="en">Disbursement</narrative>
+                <narrative xml:lang="fr">Décaissement</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="80">
+                <narrative xml:lang="en">The Governing Council of the University of Toronto</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="2" />
+            <transaction-date iso-date="2024-12-31" />
+            <value currency="CAD" value-date="2024-12-31">218184.00</value>
+            <description>
+                <narrative xml:lang="en">Outgoing Commitment</narrative>
+                <narrative xml:lang="fr">Engagement sortant</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="80">
+                <narrative xml:lang="en">The Governing Council of the University of Toronto</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="2" />
+            <transaction-date iso-date="2025-03-31" />
+            <value currency="CAD" value-date="2025-03-31">1824316.00</value>
+            <description>
+                <narrative xml:lang="en">Outgoing Commitment</narrative>
+                <narrative xml:lang="fr">Engagement sortant</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="80">
+                <narrative xml:lang="en">The Governing Council of the University of Toronto</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="11" />
+            <transaction-date iso-date="2024-12-31" />
+            <value currency="CAD" value-date="2024-12-31">1791666.73</value>
+            <description>
+                <narrative xml:lang="en">Incoming Commitment</narrative>
+                <narrative xml:lang="fr">Engagement entrant</narrative>
+            </description>
+            <provider-org type="10" provider-activity-id="GB-GOV-1-400191" ref="GB-GOV-1">
+                <narrative xml:lang="en">Great Britain. Foreign, Commonwealth &amp; Development Office</narrative>
+            </provider-org>
+            <receiver-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="11" />
+            <transaction-date iso-date="2024-12-31" />
+            <value currency="CAD" value-date="2024-12-31">358333.27</value>
+            <description>
+                <narrative xml:lang="en">Incoming Commitment</narrative>
+                <narrative xml:lang="fr">Engagement entrant</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">Canada. Parliament</narrative>
+                <narrative xml:lang="fr">Canada. Parlement</narrative>
+                <narrative xml:lang="es">Canadá. Parlamento</narrative>
+            </provider-org>
+            <receiver-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <conditions attached="1">
+            <condition type="2">
+                <narrative xml:lang="en">Grant is conditional on completion of specified terms of reference, receipt of specified deliverables</narrative>
+                <narrative xml:lang="fr">La bourse est octroyée à condition de respecter le mandat établi et de livrer les résultats attendus</narrative>
+            </condition>
+            <condition type="3">
+                <narrative xml:lang="en">Grant is conditional on periodic submission of a detailed accounting of expenditure of funds received from IDRC accompanied by estimation of budget for the next reporting period</narrative>
+                <narrative xml:lang="fr">La bourse est octroyée à condition de périodiquement présenter une justification détaillée de l'utilisation des fonds versés par le CRDI ainsi qu'une estimation budgétaire de la période de rapport suivante</narrative>
+            </condition>
+        </conditions>
+    </iati-activity>
+
+    

@@ -1,0 +1,196 @@
+<iati-activity last-updated-datetime="2026-09-01T15:01:40Z" xml:lang="en">
+        <iati-identifier>XM-DAC-301-2-110876-001</iati-identifier>
+        <reporting-org type="15" ref="XM-DAC-301-2">
+            <narrative xml:lang="en">International Development Research Centre</narrative>
+            <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            <narrative xml:lang="es">Centro Internacional de Investigaciones para el Desarrollo</narrative>
+        </reporting-org>
+        <title>
+            <narrative xml:lang="en">Evaluating artificial intelligence for development use cases</narrative>
+            <narrative xml:lang="fr">Évaluation de l’intelligence artificielle pour des cas d’utilisation dans le domaine du développement</narrative>
+        </title>
+        <description type="1">
+            <narrative xml:lang="en">Artificial intelligence (AI) is rapidly changing how governments, organizations and individuals deliver services and make decisions. While AI has the potential to improve lives by expanding access to health care, supporting education, boosting productivity and strengthening climate resilience, it also carries risks, including bias, exclusion and unequal benefits. In low- and middle-income countries, where regulatory frameworks and research capacity may be limited, there is an urgent need for rigorous evidence to guide responsible and inclusive AI innovation.  
+
+This project will generate and share actionable research on how AI affects development outcomes, with a focus on Africa and Asia. It will fund and support a portfolio of experimental evaluations to understand which AI tools work, which do not, and for whom they work. The initiative will also strengthen local African and Asian research leadership and capacity and ensure that findings are translated into clear guidance for policymakers and practitioners. It will convene key stakeholders in the AI-for-development ecosystem to share insights from the AI Governance and Safety Institute, facilitate connections that can accelerate evidence use and generation and set the future research and funding agenda.  
+
+The goal is to build an evidence base to help shape AI investments and governance in low- and middle-income countries. By working closely with researchers, governments and innovators, this initiative will help ensure that AI technologies are used in ways that can be responsibly implemented at scale while achieving inclusive benefits.
+
+This project is part of the Artificial Intelligence for Development program, a five-year partnership between IDRC and the United Kingdom’s Foreign, Commonwealth and Development Office to support policy, innovations and expanded leadership to spur safe and responsible AI development and use in Africa and Asia.</narrative>
+            <narrative xml:lang="fr">L’intelligence artificielle (IA) change rapidement la façon dont les gouvernements, les organisations et les personnes fournissent leurs services et prennent des décisions. Bien que l’IA ait le potentiel d’améliorer la vie en élargissant l’accès aux soins de santé, en soutenant l’éducation, en augmentant la productivité et en renforçant la résilience climatique, elle comporte aussi des risques, notamment des préjugés, de l’exclusion et des avantages inégaux. Dans les pays à faible revenu et à revenu intermédiaire, où les cadres réglementaires et la capacité de recherche peuvent être limités, il est urgent de disposer de données probantes rigoureuses pour guider une innovation responsable et inclusive en IA. 
+
+Ce projet permettra de générer et de mutualiser des recherches concrètes portant sur les répercussions de l’IA sur les résultats du développement, en mettant l’accent sur l’Afrique et l’Asie. Il financera et soutiendra un portefeuille d’évaluations expérimentales pour comprendre quels outils faisant appel à l’IA fonctionnent, lesquels ne fonctionnent pas, et pour qui ils fonctionnent. L’initiative renforcera également le leadership et la capacité de recherche ancrée localement en Afrique et en Asie, et veillera à ce que les résultats soient traduits en directives claires pour les décisionnaires et praticiennes et praticiens. Cela permettra de réunir les principales parties prenantes de l’écosystème IA-Développement afin de mutualiser les perspectives de l’Institut de gouvernance et de sécurité de l’IA, faciliter des liens qui peuvent accélérer l’utilisation et la génération de données probantes et définir le programme futur de recherche et de financement. 
+
+L’objectif est de bâtir une base de données probantes pour aider à façonner les investissements et la gouvernance de l’IA dans les pays à faible revenu et à revenu intermédiaire. En travaillant en étroite collaboration avec les chercheuses et chercheurs, les gouvernements, ainsi que les innovatrices et innovateurs, cette initiative aidera à s’assurer que les technologies qui font appel à l’IA sont utilisées de manière responsable et qu’elles sont mises à l’échelle, et ce, tout en générant des avantages inclusifs.
+
+Ce projet s’inscrit dans le cadre du programme Intelligence artificielle pour le développement, un partenariat quinquennal entre le CRDI et le Foreign, Commonwealth and Development Office du Royaume-Uni visant à soutenir les politiques, les innovations et un leadership élargi afin de stimuler l’utilisation et le développement sûrs et responsables de l’IA en Afrique et en Asie.</narrative>
+        </description>
+        <participating-org role="2" type="80">
+            <narrative xml:lang="en">Massachusetts Institute of Technology</narrative>
+        </participating-org>
+        <participating-org role="3" type="15" ref="XM-DAC-301-2">
+            <narrative xml:lang="en">International Development Research Centre</narrative>
+            <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+        </participating-org>
+        <participating-org role="4" type="80">
+            <narrative xml:lang="en">Massachusetts Institute of Technology</narrative>
+        </participating-org>
+        <participating-org role="1" type="10" ref="XM-DAC-301-2">
+            <narrative xml:lang="en">Canada. Parliament</narrative>
+            <narrative xml:lang="fr">Canada. Parlement</narrative>
+            <narrative xml:lang="es">Canadá. Parlamento</narrative>
+        </participating-org>
+        <participating-org role="1" type="10" ref="GB-GOV-1" activity-id="GB-GOV-1-400191">
+            <narrative xml:lang="en">Great Britain. Foreign, Commonwealth &amp; Development Office</narrative>
+        </participating-org>
+        <activity-status code="2" />
+        <activity-date iso-date="2025-12-01" type="2" />
+        <activity-date iso-date="2029-04-01" type="3" />
+        <contact-info type="1">
+            <organisation>
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </organisation>
+            <telephone>(+1) 613-236-6163</telephone>
+            <email>info@idrc.ca</email>
+            <website>http://www.idrc.ca</website>
+            <mailing-address>
+                <narrative xml:lang="en">PO Box 8500, Ottawa ON Canada, K1G 3H9</narrative>
+                <narrative xml:lang="fr">CP 8500, Ottawa ON Canada, K1G 3H9</narrative>
+            </mailing-address>
+        </contact-info>
+        <activity-scope code="2" />
+        <recipient-region code="289" percentage="50" vocabulary="1" />
+        <recipient-region code="679" percentage="50" vocabulary="1" />
+        <sector vocabulary="1" code="43082" percentage="100" />
+        <policy-marker vocabulary="1" code="1" significance="1" />
+        <policy-marker vocabulary="1" code="2" significance="0" />
+        <policy-marker vocabulary="1" code="3" significance="0" />
+        <policy-marker vocabulary="1" code="4" significance="0" />
+        <policy-marker vocabulary="1" code="5" significance="0" />
+        <policy-marker vocabulary="1" code="6" significance="0" />
+        <policy-marker vocabulary="1" code="7" significance="0" />
+        <policy-marker vocabulary="1" code="8" significance="0" />
+        <policy-marker vocabulary="1" code="9" significance="0" />
+        <collaboration-type code="1" />
+        <default-flow-type code="10" />
+        <default-finance-type code="110" />
+        <default-aid-type code="C01" />
+        <default-tied-status code="5" />
+        <budget status="2" type="1">
+            <period-start iso-date="2025-04-01" />
+            <period-end iso-date="2026-03-31" />
+            <value currency="CAD" value-date="2026-03-31">1365300.00</value>
+        </budget>
+        <budget status="2" type="2">
+            <period-start iso-date="2026-04-01" />
+            <period-end iso-date="2027-03-31" />
+            <value currency="CAD" value-date="2027-03-31">0.00</value>
+        </budget>
+        <planned-disbursement type="1">
+            <period-start iso-date="2025-04-01" />
+            <period-end iso-date="2026-03-31" />
+            <value currency="CAD" value-date="2025-04-01">1297035.00</value>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="80">
+                <narrative xml:lang="en">Massachusetts Institute of Technology</narrative>
+            </receiver-org>
+        </planned-disbursement>
+        <planned-disbursement type="1">
+            <period-start iso-date="2029-04-01" />
+            <period-end iso-date="2030-03-31" />
+            <value currency="CAD" value-date="2029-04-01">68265.00</value>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="80">
+                <narrative xml:lang="en">Massachusetts Institute of Technology</narrative>
+            </receiver-org>
+        </planned-disbursement>
+        <transaction>
+            <transaction-type code="3" />
+            <transaction-date iso-date="2025-12-31" />
+            <value currency="CAD" value-date="2025-12-31">1297035.00</value>
+            <description>
+                <narrative xml:lang="en">Disbursement</narrative>
+                <narrative xml:lang="fr">Décaissement</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="80">
+                <narrative xml:lang="en">Massachusetts Institute of Technology</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="2" />
+            <transaction-date iso-date="2025-12-31" />
+            <value currency="CAD" value-date="2025-12-31">1297035.00</value>
+            <description>
+                <narrative xml:lang="en">Outgoing Commitment</narrative>
+                <narrative xml:lang="fr">Engagement sortant</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="80">
+                <narrative xml:lang="en">Massachusetts Institute of Technology</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="11" />
+            <transaction-date iso-date="2025-12-31" />
+            <value currency="CAD" value-date="2025-12-31">236686.65</value>
+            <description>
+                <narrative xml:lang="en">Incoming Commitment</narrative>
+                <narrative xml:lang="fr">Engagement entrant</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">Canada. Parliament</narrative>
+                <narrative xml:lang="fr">Canada. Parlement</narrative>
+                <narrative xml:lang="es">Canadá. Parlamento</narrative>
+            </provider-org>
+            <receiver-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="11" />
+            <transaction-date iso-date="2025-12-31" />
+            <value currency="CAD" value-date="2025-12-31">1128613.35</value>
+            <description>
+                <narrative xml:lang="en">Incoming Commitment</narrative>
+                <narrative xml:lang="fr">Engagement entrant</narrative>
+            </description>
+            <provider-org type="10" provider-activity-id="GB-GOV-1-400191" ref="GB-GOV-1">
+                <narrative xml:lang="en">Great Britain. Foreign, Commonwealth &amp; Development Office</narrative>
+            </provider-org>
+            <receiver-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <conditions attached="1">
+            <condition type="2">
+                <narrative xml:lang="en">Grant is conditional on completion of specified terms of reference, receipt of specified deliverables</narrative>
+                <narrative xml:lang="fr">La bourse est octroyée à condition de respecter le mandat établi et de livrer les résultats attendus</narrative>
+            </condition>
+            <condition type="3">
+                <narrative xml:lang="en">Grant is conditional on periodic submission of a detailed accounting of expenditure of funds received from IDRC accompanied by estimation of budget for the next reporting period</narrative>
+                <narrative xml:lang="fr">La bourse est octroyée à condition de périodiquement présenter une justification détaillée de l'utilisation des fonds versés par le CRDI ainsi qu'une estimation budgétaire de la période de rapport suivante</narrative>
+            </condition>
+        </conditions>
+    </iati-activity>
+
+    

@@ -1,0 +1,1888 @@
+<iati-activity last-updated-datetime="2026-08-28T17:28:29Z" xml:lang="en">
+        <iati-identifier>XM-DAC-301-2-109574-902</iati-identifier>
+        <reporting-org type="15" ref="XM-DAC-301-2">
+            <narrative xml:lang="en">International Development Research Centre</narrative>
+            <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            <narrative xml:lang="es">Centro Internacional de Investigaciones para el Desarrollo</narrative>
+        </reporting-org>
+        <title>
+            <narrative xml:lang="en">Artificial Intelligence for Development Africa: Capacity development</narrative>
+            <narrative xml:lang="fr">Intelligence artificielle pour le développement en Afrique : développement des capacités</narrative>
+        </title>
+        <description type="1">
+            <narrative xml:lang="en">This project will support the Artificial Intelligence for Development Africa (AI4D Africa) partnership by covering the operational costs for the partnership, including salaries and benefits, office costs, and travel for IDRC staff. Separate project approval documents will authorize the execution of individual research projects and activities related to program governance, communication, and evaluation. 
+
+AI4D Africa is a partnership between the Swedish International Cooperation Development Agency and IDRC, with a joint investment of CA$18.1 million over four years. AI4D Africa supports policy, innovations, and expanded leadership to spur responsible AI development in Africa. The vision of the program is one where AI empowers Africans to have a more inclusive, prosperous, and greener future.
+ 
+</narrative>
+            <narrative xml:lang="fr">Ce projet soutiendra le partenariat Intelligence artificielle pour le développement en Afrique (IAPD Afrique) en couvrant les coûts opérationnels du partenariat, y compris les salaires et les avantages sociaux, les frais de bureau et les déplacements du personnel du CRDI. Des documents d’approbation de projet distincts autoriseront l’exécution de projets de recherche et d’activités individuels liés à la gouvernance, à la communication et à l’évaluation des programmes. 
+
+IAPD Afrique est un partenariat entre l’Agence suédoise de coopération au développement international et le CRDI qui prévoit un investissement conjoint de 18,1 millions CAD sur quatre ans. Ce partenariat offre un soutien à l’élaboration de politiques et aux innovations, ainsi qu’un leadership élargi pour stimuler un développement responsable de l’IA en Afrique. La vision du programme est celle d’une IA qui donne aux Africains les moyens d’avoir un avenir plus inclusif, plus prospère et plus écologique.
+</narrative>
+        </description>
+        <participating-org role="2" type="15" ref="XM-DAC-301-2">
+            <narrative xml:lang="en">International Development Research Centre</narrative>
+            <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            <narrative xml:lang="es">Centro Internacional de Investigaciones para el Desarrollo</narrative>
+        </participating-org>
+        <participating-org role="4" type="15" ref="XM-DAC-301-2">
+            <narrative xml:lang="en">International Development Research Centre</narrative>
+            <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            <narrative xml:lang="es">Centro Internacional de Investigaciones para el Desarrollo</narrative>
+        </participating-org>
+        <participating-org role="1" type="10" ref="SE-0">
+            <narrative xml:lang="en">Swedish International Development Cooperation Agency</narrative>
+            <narrative xml:lang="fr">Agence suédoise de coopération internationale au développement</narrative>
+            <narrative xml:lang="es">Agencia Sueca de Cooperación Internacional para el Desarrollo</narrative>
+        </participating-org>
+        <participating-org role="1" type="10" ref="XM-DAC-301-2">
+            <narrative xml:lang="en">Canada. Parliament</narrative>
+            <narrative xml:lang="fr">Canada. Parlement</narrative>
+            <narrative xml:lang="es">Canadá. Parlamento</narrative>
+        </participating-org>
+        <participating-org role="3" type="15" ref="XM-DAC-301-2">
+            <narrative xml:lang="en">International Development Research Centre</narrative>
+            <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+        </participating-org>
+        <activity-status code="4" />
+        <activity-date iso-date="2020-07-01" type="2" />
+        <activity-date iso-date="2024-07-01" type="3" />
+        <activity-date iso-date="2025-11-28" type="4" />
+        <contact-info type="1">
+            <organisation>
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </organisation>
+            <telephone>(+1) 613-236-6163</telephone>
+            <email>info@idrc.ca</email>
+            <website>http://www.idrc.ca</website>
+            <mailing-address>
+                <narrative xml:lang="en">PO Box 8500, Ottawa ON Canada, K1G 3H9</narrative>
+                <narrative xml:lang="fr">CP 8500, Ottawa ON Canada, K1G 3H9</narrative>
+            </mailing-address>
+        </contact-info>
+        <activity-scope code="2" />
+        <recipient-region code="289" percentage="100" vocabulary="1" />
+        <sector vocabulary="1" code="43082" percentage="100" />
+        <policy-marker vocabulary="1" code="1" significance="0" />
+        <policy-marker vocabulary="1" code="2" significance="0" />
+        <policy-marker vocabulary="1" code="3" significance="1" />
+        <policy-marker vocabulary="1" code="4" significance="0" />
+        <policy-marker vocabulary="1" code="5" significance="0" />
+        <policy-marker vocabulary="1" code="6" significance="0" />
+        <policy-marker vocabulary="1" code="7" significance="0" />
+        <policy-marker vocabulary="1" code="8" significance="0" />
+        <policy-marker vocabulary="1" code="9" significance="0" />
+        <collaboration-type code="1" />
+        <default-flow-type code="10" />
+        <default-finance-type code="110" />
+        <default-aid-type code="D02" />
+        <default-tied-status code="5" />
+        <budget status="2" type="2">
+            <period-start iso-date="2021-04-01" />
+            <period-end iso-date="2022-03-31" />
+            <value currency="CAD" value-date="2022-03-31">95229.00</value>
+        </budget>
+        <budget status="2" type="2">
+            <period-start iso-date="2025-04-01" />
+            <period-end iso-date="2026-03-31" />
+            <value currency="CAD" value-date="2026-03-31">-767.36</value>
+        </budget>
+        <budget status="2" type="2">
+            <period-start iso-date="2023-04-01" />
+            <period-end iso-date="2024-03-31" />
+            <value currency="CAD" value-date="2024-03-31">109000.00</value>
+        </budget>
+        <budget status="2" type="2">
+            <period-start iso-date="2024-04-01" />
+            <period-end iso-date="2025-03-31" />
+            <value currency="CAD" value-date="2025-03-31">225616.00</value>
+        </budget>
+        <budget status="2" type="2">
+            <period-start iso-date="2022-04-01" />
+            <period-end iso-date="2023-03-31" />
+            <value currency="CAD" value-date="2023-03-31">127891.00</value>
+        </budget>
+        <budget status="2" type="1">
+            <period-start iso-date="2020-04-01" />
+            <period-end iso-date="2021-03-31" />
+            <value currency="CAD" value-date="2021-03-31">155900.00</value>
+        </budget>
+        <transaction>
+            <transaction-type code="11" />
+            <transaction-date iso-date="2025-03-31" />
+            <value currency="CAD" value-date="2025-03-31">18637.81</value>
+            <description>
+                <narrative xml:lang="en">Incoming Commitment</narrative>
+                <narrative xml:lang="fr">Engagement entrant</narrative>
+            </description>
+            <provider-org type="10" ref="SE-0">
+                <narrative xml:lang="en">Swedish International Development Cooperation Agency</narrative>
+                <narrative xml:lang="fr">Agence suédoise de coopération internationale au développement</narrative>
+                <narrative xml:lang="es">Agencia Sueca de Cooperación Internacional para el Desarrollo</narrative>
+            </provider-org>
+            <receiver-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="11" />
+            <transaction-date iso-date="2025-03-31" />
+            <value currency="CAD" value-date="2025-03-31">16662.19</value>
+            <description>
+                <narrative xml:lang="en">Incoming Commitment</narrative>
+                <narrative xml:lang="fr">Engagement entrant</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">Canada. Parliament</narrative>
+                <narrative xml:lang="fr">Canada. Parlement</narrative>
+                <narrative xml:lang="es">Canadá. Parlamento</narrative>
+            </provider-org>
+            <receiver-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="11" />
+            <transaction-date iso-date="2022-06-30" />
+            <value currency="CAD" value-date="2022-06-30">60366.75</value>
+            <description>
+                <narrative xml:lang="en">Incoming Commitment</narrative>
+                <narrative xml:lang="fr">Engagement entrant</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">Canada. Parliament</narrative>
+                <narrative xml:lang="fr">Canada. Parlement</narrative>
+                <narrative xml:lang="es">Canadá. Parlamento</narrative>
+            </provider-org>
+            <receiver-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="11" />
+            <transaction-date iso-date="2022-06-30" />
+            <value currency="CAD" value-date="2022-06-30">67524.25</value>
+            <description>
+                <narrative xml:lang="en">Incoming Commitment</narrative>
+                <narrative xml:lang="fr">Engagement entrant</narrative>
+            </description>
+            <provider-org type="10" ref="SE-0">
+                <narrative xml:lang="en">Swedish International Development Cooperation Agency</narrative>
+                <narrative xml:lang="fr">Agence suédoise de coopération internationale au développement</narrative>
+                <narrative xml:lang="es">Agencia Sueca de Cooperación Internacional para el Desarrollo</narrative>
+            </provider-org>
+            <receiver-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="11" />
+            <transaction-date iso-date="2024-06-30" />
+            <value currency="CAD" value-date="2024-06-30">89809.47</value>
+            <description>
+                <narrative xml:lang="en">Incoming Commitment</narrative>
+                <narrative xml:lang="fr">Engagement entrant</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">Canada. Parliament</narrative>
+                <narrative xml:lang="fr">Canada. Parlement</narrative>
+                <narrative xml:lang="es">Canadá. Parlamento</narrative>
+            </provider-org>
+            <receiver-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="11" />
+            <transaction-date iso-date="2024-06-30" />
+            <value currency="CAD" value-date="2024-06-30">100506.53</value>
+            <description>
+                <narrative xml:lang="en">Incoming Commitment</narrative>
+                <narrative xml:lang="fr">Engagement entrant</narrative>
+            </description>
+            <provider-org type="10" ref="SE-0">
+                <narrative xml:lang="en">Swedish International Development Cooperation Agency</narrative>
+                <narrative xml:lang="fr">Agence suédoise de coopération internationale au développement</narrative>
+                <narrative xml:lang="es">Agencia Sueca de Cooperación Internacional para el Desarrollo</narrative>
+            </provider-org>
+            <receiver-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="11" />
+            <transaction-date iso-date="2022-03-31" />
+            <value currency="CAD" value-date="2022-03-31">-3167.90</value>
+            <description>
+                <narrative xml:lang="en">Incoming Commitment</narrative>
+                <narrative xml:lang="fr">Engagement entrant</narrative>
+            </description>
+            <provider-org type="10" ref="SE-0">
+                <narrative xml:lang="en">Swedish International Development Cooperation Agency</narrative>
+                <narrative xml:lang="fr">Agence suédoise de coopération internationale au développement</narrative>
+                <narrative xml:lang="es">Agencia Sueca de Cooperación Internacional para el Desarrollo</narrative>
+            </provider-org>
+            <receiver-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="11" />
+            <transaction-date iso-date="2022-03-31" />
+            <value currency="CAD" value-date="2022-03-31">-2832.10</value>
+            <description>
+                <narrative xml:lang="en">Incoming Commitment</narrative>
+                <narrative xml:lang="fr">Engagement entrant</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">Canada. Parliament</narrative>
+                <narrative xml:lang="fr">Canada. Parlement</narrative>
+                <narrative xml:lang="es">Canadá. Parlamento</narrative>
+            </provider-org>
+            <receiver-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="11" />
+            <transaction-date iso-date="2023-06-30" />
+            <value currency="CAD" value-date="2023-06-30">45785.66</value>
+            <description>
+                <narrative xml:lang="en">Incoming Commitment</narrative>
+                <narrative xml:lang="fr">Engagement entrant</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">Canada. Parliament</narrative>
+                <narrative xml:lang="fr">Canada. Parlement</narrative>
+                <narrative xml:lang="es">Canadá. Parlamento</narrative>
+            </provider-org>
+            <receiver-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="11" />
+            <transaction-date iso-date="2023-06-30" />
+            <value currency="CAD" value-date="2023-06-30">51214.34</value>
+            <description>
+                <narrative xml:lang="en">Incoming Commitment</narrative>
+                <narrative xml:lang="fr">Engagement entrant</narrative>
+            </description>
+            <provider-org type="10" ref="SE-0">
+                <narrative xml:lang="en">Swedish International Development Cooperation Agency</narrative>
+                <narrative xml:lang="fr">Agence suédoise de coopération internationale au développement</narrative>
+                <narrative xml:lang="es">Agencia Sueca de Cooperación Internacional para el Desarrollo</narrative>
+            </provider-org>
+            <receiver-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="11" />
+            <transaction-date iso-date="2025-06-30" />
+            <value currency="CAD" value-date="2025-06-30">-362.17</value>
+            <description>
+                <narrative xml:lang="en">Incoming Commitment</narrative>
+                <narrative xml:lang="fr">Engagement entrant</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">Canada. Parliament</narrative>
+                <narrative xml:lang="fr">Canada. Parlement</narrative>
+                <narrative xml:lang="es">Canadá. Parlamento</narrative>
+            </provider-org>
+            <receiver-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="11" />
+            <transaction-date iso-date="2025-06-30" />
+            <value currency="CAD" value-date="2025-06-30">-405.19</value>
+            <description>
+                <narrative xml:lang="en">Incoming Commitment</narrative>
+                <narrative xml:lang="fr">Engagement entrant</narrative>
+            </description>
+            <provider-org type="10" ref="SE-0">
+                <narrative xml:lang="en">Swedish International Development Cooperation Agency</narrative>
+                <narrative xml:lang="fr">Agence suédoise de coopération internationale au développement</narrative>
+                <narrative xml:lang="es">Agencia Sueca de Cooperación Internacional para el Desarrollo</narrative>
+            </provider-org>
+            <receiver-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="11" />
+            <transaction-date iso-date="2024-03-31" />
+            <value currency="CAD" value-date="2024-03-31">6390.00</value>
+            <description>
+                <narrative xml:lang="en">Incoming Commitment</narrative>
+                <narrative xml:lang="fr">Engagement entrant</narrative>
+            </description>
+            <provider-org type="10" ref="SE-0">
+                <narrative xml:lang="en">Swedish International Development Cooperation Agency</narrative>
+                <narrative xml:lang="fr">Agence suédoise de coopération internationale au développement</narrative>
+                <narrative xml:lang="es">Agencia Sueca de Cooperación Internacional para el Desarrollo</narrative>
+            </provider-org>
+            <receiver-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="11" />
+            <transaction-date iso-date="2024-03-31" />
+            <value currency="CAD" value-date="2024-03-31">5610.00</value>
+            <description>
+                <narrative xml:lang="en">Incoming Commitment</narrative>
+                <narrative xml:lang="fr">Engagement entrant</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">Canada. Parliament</narrative>
+                <narrative xml:lang="fr">Canada. Parlement</narrative>
+                <narrative xml:lang="es">Canadá. Parlamento</narrative>
+            </provider-org>
+            <receiver-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="11" />
+            <transaction-date iso-date="2020-09-30" />
+            <value currency="CAD" value-date="2020-09-30">73587.42</value>
+            <description>
+                <narrative xml:lang="en">Incoming Commitment</narrative>
+                <narrative xml:lang="fr">Engagement entrant</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">Canada. Parliament</narrative>
+                <narrative xml:lang="fr">Canada. Parlement</narrative>
+                <narrative xml:lang="es">Canadá. Parlamento</narrative>
+            </provider-org>
+            <receiver-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="11" />
+            <transaction-date iso-date="2020-09-30" />
+            <value currency="CAD" value-date="2020-09-30">82312.58</value>
+            <description>
+                <narrative xml:lang="en">Incoming Commitment</narrative>
+                <narrative xml:lang="fr">Engagement entrant</narrative>
+            </description>
+            <provider-org type="10" ref="SE-0">
+                <narrative xml:lang="en">Swedish International Development Cooperation Agency</narrative>
+                <narrative xml:lang="fr">Agence suédoise de coopération internationale au développement</narrative>
+                <narrative xml:lang="es">Agencia Sueca de Cooperación Internacional para el Desarrollo</narrative>
+            </provider-org>
+            <receiver-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="11" />
+            <transaction-date iso-date="2021-06-30" />
+            <value currency="CAD" value-date="2021-06-30">47781.79</value>
+            <description>
+                <narrative xml:lang="en">Incoming Commitment</narrative>
+                <narrative xml:lang="fr">Engagement entrant</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">Canada. Parliament</narrative>
+                <narrative xml:lang="fr">Canada. Parlement</narrative>
+                <narrative xml:lang="es">Canadá. Parlamento</narrative>
+            </provider-org>
+            <receiver-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="11" />
+            <transaction-date iso-date="2021-06-30" />
+            <value currency="CAD" value-date="2021-06-30">53447.21</value>
+            <description>
+                <narrative xml:lang="en">Incoming Commitment</narrative>
+                <narrative xml:lang="fr">Engagement entrant</narrative>
+            </description>
+            <provider-org type="10" ref="SE-0">
+                <narrative xml:lang="en">Swedish International Development Cooperation Agency</narrative>
+                <narrative xml:lang="fr">Agence suédoise de coopération internationale au développement</narrative>
+                <narrative xml:lang="es">Agencia Sueca de Cooperación Internacional para el Desarrollo</narrative>
+            </provider-org>
+            <receiver-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="4" />
+            <transaction-date iso-date="2024-09-30" />
+            <value currency="CAD" value-date="2024-09-30">49809.66</value>
+            <description>
+                <narrative xml:lang="en">Overseas Education Allowances</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="90">
+                <narrative xml:lang="en">Various Suppliers</narrative>
+                <narrative xml:lang="fr">Divers fournisseurs</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="4" />
+            <transaction-date iso-date="2024-03-31" />
+            <value currency="CAD" value-date="2024-03-31">1054.18</value>
+            <description>
+                <narrative xml:lang="en">Other Overseas Allowances</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="90">
+                <narrative xml:lang="en">Various Suppliers</narrative>
+                <narrative xml:lang="fr">Divers fournisseurs</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="4" />
+            <transaction-date iso-date="2024-03-31" />
+            <value currency="CAD" value-date="2024-03-31">969.02</value>
+            <description>
+                <narrative xml:lang="en">Overseas Transportation Allowances</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="90">
+                <narrative xml:lang="en">Various Suppliers</narrative>
+                <narrative xml:lang="fr">Divers fournisseurs</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="4" />
+            <transaction-date iso-date="2024-06-30" />
+            <value currency="CAD" value-date="2024-06-30">3898.60</value>
+            <description>
+                <narrative xml:lang="en">Overseas Allowances and Premium</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="90">
+                <narrative xml:lang="en">Various Suppliers</narrative>
+                <narrative xml:lang="fr">Divers fournisseurs</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="4" />
+            <transaction-date iso-date="2024-06-30" />
+            <value currency="CAD" value-date="2024-06-30">1107.12</value>
+            <description>
+                <narrative xml:lang="en">Other Overseas Allowances</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="90">
+                <narrative xml:lang="en">Various Suppliers</narrative>
+                <narrative xml:lang="fr">Divers fournisseurs</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="4" />
+            <transaction-date iso-date="2022-12-31" />
+            <value currency="CAD" value-date="2022-12-31">3686.96</value>
+            <description>
+                <narrative xml:lang="en">Overseas Rent and Utility Allowances</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="90">
+                <narrative xml:lang="en">Various Suppliers</narrative>
+                <narrative xml:lang="fr">Divers fournisseurs</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="4" />
+            <transaction-date iso-date="2023-06-30" />
+            <value currency="CAD" value-date="2023-06-30">5991.31</value>
+            <description>
+                <narrative xml:lang="en">Overseas Rent and Utility Allowances</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="90">
+                <narrative xml:lang="en">Various Suppliers</narrative>
+                <narrative xml:lang="fr">Divers fournisseurs</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="4" />
+            <transaction-date iso-date="2023-06-30" />
+            <value currency="CAD" value-date="2023-06-30">969.02</value>
+            <description>
+                <narrative xml:lang="en">Overseas Transportation Allowances</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="90">
+                <narrative xml:lang="en">Various Suppliers</narrative>
+                <narrative xml:lang="fr">Divers fournisseurs</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="4" />
+            <transaction-date iso-date="2023-09-30" />
+            <value currency="CAD" value-date="2023-09-30">2781.23</value>
+            <description>
+                <narrative xml:lang="en">Overseas Allowances and Premium</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="90">
+                <narrative xml:lang="en">Various Suppliers</narrative>
+                <narrative xml:lang="fr">Divers fournisseurs</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="4" />
+            <transaction-date iso-date="2022-12-31" />
+            <value currency="CAD" value-date="2022-12-31">596.32</value>
+            <description>
+                <narrative xml:lang="en">Overseas Transportation Allowances</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="90">
+                <narrative xml:lang="en">Various Suppliers</narrative>
+                <narrative xml:lang="fr">Divers fournisseurs</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="4" />
+            <transaction-date iso-date="2022-12-31" />
+            <value currency="CAD" value-date="2022-12-31">2420.47</value>
+            <description>
+                <narrative xml:lang="en">Overseas Allowances and Premium</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="90">
+                <narrative xml:lang="en">Various Suppliers</narrative>
+                <narrative xml:lang="fr">Divers fournisseurs</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="4" />
+            <transaction-date iso-date="2023-03-31" />
+            <value currency="CAD" value-date="2023-03-31">4004.78</value>
+            <description>
+                <narrative xml:lang="en">Overseas Allowances and Premium</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="90">
+                <narrative xml:lang="en">Various Suppliers</narrative>
+                <narrative xml:lang="fr">Divers fournisseurs</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="4" />
+            <transaction-date iso-date="2023-06-30" />
+            <value currency="CAD" value-date="2023-06-30">2613.22</value>
+            <description>
+                <narrative xml:lang="en">Other Overseas Allowances</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="90">
+                <narrative xml:lang="en">Various Suppliers</narrative>
+                <narrative xml:lang="fr">Divers fournisseurs</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="4" />
+            <transaction-date iso-date="2023-09-30" />
+            <value currency="CAD" value-date="2023-09-30">5891.89</value>
+            <description>
+                <narrative xml:lang="en">Overseas Rent and Utility Allowances</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="90">
+                <narrative xml:lang="en">Various Suppliers</narrative>
+                <narrative xml:lang="fr">Divers fournisseurs</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="4" />
+            <transaction-date iso-date="2023-12-31" />
+            <value currency="CAD" value-date="2023-12-31">2912.25</value>
+            <description>
+                <narrative xml:lang="en">Overseas Allowances and Premium</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="90">
+                <narrative xml:lang="en">Various Suppliers</narrative>
+                <narrative xml:lang="fr">Divers fournisseurs</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="4" />
+            <transaction-date iso-date="2024-06-30" />
+            <value currency="CAD" value-date="2024-06-30">5701.61</value>
+            <description>
+                <narrative xml:lang="en">Overseas Rent and Utility Allowances</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="90">
+                <narrative xml:lang="en">Various Suppliers</narrative>
+                <narrative xml:lang="fr">Divers fournisseurs</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="4" />
+            <transaction-date iso-date="2024-09-30" />
+            <value currency="CAD" value-date="2024-09-30">5415.86</value>
+            <description>
+                <narrative xml:lang="en">Overseas Rent and Utility Allowances</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="90">
+                <narrative xml:lang="en">Various Suppliers</narrative>
+                <narrative xml:lang="fr">Divers fournisseurs</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="4" />
+            <transaction-date iso-date="2024-09-30" />
+            <value currency="CAD" value-date="2024-09-30">4410.97</value>
+            <description>
+                <narrative xml:lang="en">Overseas Allowances and Premium</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="90">
+                <narrative xml:lang="en">Various Suppliers</narrative>
+                <narrative xml:lang="fr">Divers fournisseurs</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="4" />
+            <transaction-date iso-date="2024-03-31" />
+            <value currency="CAD" value-date="2024-03-31">5193.14</value>
+            <description>
+                <narrative xml:lang="en">Overseas Rent and Utility Allowances</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="90">
+                <narrative xml:lang="en">Various Suppliers</narrative>
+                <narrative xml:lang="fr">Divers fournisseurs</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="4" />
+            <transaction-date iso-date="2023-06-30" />
+            <value currency="CAD" value-date="2023-06-30">3371.05</value>
+            <description>
+                <narrative xml:lang="en">Overseas Allowances and Premium</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="90">
+                <narrative xml:lang="en">Various Suppliers</narrative>
+                <narrative xml:lang="fr">Divers fournisseurs</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="4" />
+            <transaction-date iso-date="2024-03-31" />
+            <value currency="CAD" value-date="2024-03-31">3239.78</value>
+            <description>
+                <narrative xml:lang="en">Overseas Allowances and Premium</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="90">
+                <narrative xml:lang="en">Various Suppliers</narrative>
+                <narrative xml:lang="fr">Divers fournisseurs</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="4" />
+            <transaction-date iso-date="2024-09-30" />
+            <value currency="CAD" value-date="2024-09-30">1169.93</value>
+            <description>
+                <narrative xml:lang="en">Other Overseas Allowances</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="90">
+                <narrative xml:lang="en">Various Suppliers</narrative>
+                <narrative xml:lang="fr">Divers fournisseurs</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="4" />
+            <transaction-date iso-date="2025-03-31" />
+            <value currency="CAD" value-date="2025-03-31">5197.17</value>
+            <description>
+                <narrative xml:lang="en">Overseas Allowances and Premium</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="90">
+                <narrative xml:lang="en">Various Suppliers</narrative>
+                <narrative xml:lang="fr">Divers fournisseurs</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="4" />
+            <transaction-date iso-date="2023-03-31" />
+            <value currency="CAD" value-date="2023-03-31">782.40</value>
+            <description>
+                <narrative xml:lang="en">Other Overseas Allowances</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="90">
+                <narrative xml:lang="en">Various Suppliers</narrative>
+                <narrative xml:lang="fr">Divers fournisseurs</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="4" />
+            <transaction-date iso-date="2023-03-31" />
+            <value currency="CAD" value-date="2023-03-31">5991.31</value>
+            <description>
+                <narrative xml:lang="en">Overseas Rent and Utility Allowances</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="90">
+                <narrative xml:lang="en">Various Suppliers</narrative>
+                <narrative xml:lang="fr">Divers fournisseurs</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="4" />
+            <transaction-date iso-date="2023-09-30" />
+            <value currency="CAD" value-date="2023-09-30">1078.61</value>
+            <description>
+                <narrative xml:lang="en">Other Overseas Allowances</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="90">
+                <narrative xml:lang="en">Various Suppliers</narrative>
+                <narrative xml:lang="fr">Divers fournisseurs</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="4" />
+            <transaction-date iso-date="2023-12-31" />
+            <value currency="CAD" value-date="2023-12-31">969.02</value>
+            <description>
+                <narrative xml:lang="en">Overseas Transportation Allowances</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="90">
+                <narrative xml:lang="en">Various Suppliers</narrative>
+                <narrative xml:lang="fr">Divers fournisseurs</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="4" />
+            <transaction-date iso-date="2023-12-31" />
+            <value currency="CAD" value-date="2023-12-31">1161.32</value>
+            <description>
+                <narrative xml:lang="en">Other Overseas Allowances</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="90">
+                <narrative xml:lang="en">Various Suppliers</narrative>
+                <narrative xml:lang="fr">Divers fournisseurs</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="4" />
+            <transaction-date iso-date="2023-03-31" />
+            <value currency="CAD" value-date="2023-03-31">969.02</value>
+            <description>
+                <narrative xml:lang="en">Overseas Transportation Allowances</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="90">
+                <narrative xml:lang="en">Various Suppliers</narrative>
+                <narrative xml:lang="fr">Divers fournisseurs</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="4" />
+            <transaction-date iso-date="2023-09-30" />
+            <value currency="CAD" value-date="2023-09-30">969.02</value>
+            <description>
+                <narrative xml:lang="en">Overseas Transportation Allowances</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="90">
+                <narrative xml:lang="en">Various Suppliers</narrative>
+                <narrative xml:lang="fr">Divers fournisseurs</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="4" />
+            <transaction-date iso-date="2024-06-30" />
+            <value currency="CAD" value-date="2024-06-30">969.02</value>
+            <description>
+                <narrative xml:lang="en">Overseas Transportation Allowances</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="90">
+                <narrative xml:lang="en">Various Suppliers</narrative>
+                <narrative xml:lang="fr">Divers fournisseurs</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="4" />
+            <transaction-date iso-date="2022-12-31" />
+            <value currency="CAD" value-date="2022-12-31">481.49</value>
+            <description>
+                <narrative xml:lang="en">Other Overseas Allowances</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="90">
+                <narrative xml:lang="en">Various Suppliers</narrative>
+                <narrative xml:lang="fr">Divers fournisseurs</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="4" />
+            <transaction-date iso-date="2023-12-31" />
+            <value currency="CAD" value-date="2023-12-31">5747.33</value>
+            <description>
+                <narrative xml:lang="en">Overseas Rent and Utility Allowances</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="90">
+                <narrative xml:lang="en">Various Suppliers</narrative>
+                <narrative xml:lang="fr">Divers fournisseurs</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="4" />
+            <transaction-date iso-date="2024-09-30" />
+            <value currency="CAD" value-date="2024-09-30">983.93</value>
+            <description>
+                <narrative xml:lang="en">Overseas Transportation Allowances</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="90">
+                <narrative xml:lang="en">Various Suppliers</narrative>
+                <narrative xml:lang="fr">Divers fournisseurs</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="4" />
+            <transaction-date iso-date="2025-03-31" />
+            <value currency="CAD" value-date="2025-03-31">5200.06</value>
+            <description>
+                <narrative xml:lang="en">Overseas Rent and Utility Allowances</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="90">
+                <narrative xml:lang="en">Various Suppliers</narrative>
+                <narrative xml:lang="fr">Divers fournisseurs</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="4" />
+            <transaction-date iso-date="2024-12-31" />
+            <value currency="CAD" value-date="2024-12-31">4616.47</value>
+            <description>
+                <narrative xml:lang="en">Overseas Allowances and Premium</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="90">
+                <narrative xml:lang="en">Various Suppliers</narrative>
+                <narrative xml:lang="fr">Divers fournisseurs</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="4" />
+            <transaction-date iso-date="2025-03-31" />
+            <value currency="CAD" value-date="2025-03-31">1268.42</value>
+            <description>
+                <narrative xml:lang="en">Other Overseas Allowances</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="90">
+                <narrative xml:lang="en">Various Suppliers</narrative>
+                <narrative xml:lang="fr">Divers fournisseurs</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="4" />
+            <transaction-date iso-date="2025-03-31" />
+            <value currency="CAD" value-date="2025-03-31">954.11</value>
+            <description>
+                <narrative xml:lang="en">Overseas Transportation Allowances</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="90">
+                <narrative xml:lang="en">Various Suppliers</narrative>
+                <narrative xml:lang="fr">Divers fournisseurs</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="4" />
+            <transaction-date iso-date="2025-06-30" />
+            <value currency="CAD" value-date="2025-06-30">0.00</value>
+            <description>
+                <narrative xml:lang="en">Other Overseas Allowances</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="90">
+                <narrative xml:lang="en">Various Suppliers</narrative>
+                <narrative xml:lang="fr">Divers fournisseurs</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="4" />
+            <transaction-date iso-date="2023-09-30" />
+            <value currency="CAD" value-date="2023-09-30">7264.00</value>
+            <description>
+                <narrative xml:lang="en">Overseas Education Allowances</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="90">
+                <narrative xml:lang="en">Various Suppliers</narrative>
+                <narrative xml:lang="fr">Divers fournisseurs</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="4" />
+            <transaction-date iso-date="2023-06-30" />
+            <value currency="CAD" value-date="2023-06-30">0.00</value>
+            <description>
+                <narrative xml:lang="en">Travel Expenses - Employees</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="90">
+                <narrative xml:lang="en">Various Suppliers</narrative>
+                <narrative xml:lang="fr">Divers fournisseurs</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="4" />
+            <transaction-date iso-date="2023-06-30" />
+            <value currency="CAD" value-date="2023-06-30">6290.88</value>
+            <description>
+                <narrative xml:lang="en">Employee Benefits</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="90">
+                <narrative xml:lang="en">Various Suppliers</narrative>
+                <narrative xml:lang="fr">Divers fournisseurs</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="4" />
+            <transaction-date iso-date="2024-12-31" />
+            <value currency="CAD" value-date="2024-12-31">1397.11</value>
+            <description>
+                <narrative xml:lang="en">Other Overseas Allowances</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="90">
+                <narrative xml:lang="en">Various Suppliers</narrative>
+                <narrative xml:lang="fr">Divers fournisseurs</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="4" />
+            <transaction-date iso-date="2024-12-31" />
+            <value currency="CAD" value-date="2024-12-31">983.93</value>
+            <description>
+                <narrative xml:lang="en">Overseas Transportation Allowances</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="90">
+                <narrative xml:lang="en">Various Suppliers</narrative>
+                <narrative xml:lang="fr">Divers fournisseurs</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="4" />
+            <transaction-date iso-date="2024-12-31" />
+            <value currency="CAD" value-date="2024-12-31">5403.57</value>
+            <description>
+                <narrative xml:lang="en">Overseas Rent and Utility Allowances</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="90">
+                <narrative xml:lang="en">Various Suppliers</narrative>
+                <narrative xml:lang="fr">Divers fournisseurs</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="4" />
+            <transaction-date iso-date="2023-03-31" />
+            <value currency="CAD" value-date="2023-03-31">13361.75</value>
+            <description>
+                <narrative xml:lang="en">Overseas Education Allowances</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="90">
+                <narrative xml:lang="en">Various Suppliers</narrative>
+                <narrative xml:lang="fr">Divers fournisseurs</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="4" />
+            <transaction-date iso-date="2023-03-31" />
+            <value currency="CAD" value-date="2023-03-31">0.00</value>
+            <description>
+                <narrative xml:lang="en">Travel Expenses - Employees</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="90">
+                <narrative xml:lang="en">Various Suppliers</narrative>
+                <narrative xml:lang="fr">Divers fournisseurs</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="4" />
+            <transaction-date iso-date="2020-12-31" />
+            <value currency="CAD" value-date="2020-12-31">31434.83</value>
+            <description>
+                <narrative xml:lang="en">Salaries</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="90">
+                <narrative xml:lang="en">Various Suppliers</narrative>
+                <narrative xml:lang="fr">Divers fournisseurs</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="4" />
+            <transaction-date iso-date="2020-12-31" />
+            <value currency="CAD" value-date="2020-12-31">4347.93</value>
+            <description>
+                <narrative xml:lang="en">Employee Benefits</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="90">
+                <narrative xml:lang="en">Various Suppliers</narrative>
+                <narrative xml:lang="fr">Divers fournisseurs</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="4" />
+            <transaction-date iso-date="2020-09-30" />
+            <value currency="CAD" value-date="2020-09-30">5423.07</value>
+            <description>
+                <narrative xml:lang="en">Salaries</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="90">
+                <narrative xml:lang="en">Various Suppliers</narrative>
+                <narrative xml:lang="fr">Divers fournisseurs</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="4" />
+            <transaction-date iso-date="2020-09-30" />
+            <value currency="CAD" value-date="2020-09-30">1004.23</value>
+            <description>
+                <narrative xml:lang="en">Employee Benefits</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="90">
+                <narrative xml:lang="en">Various Suppliers</narrative>
+                <narrative xml:lang="fr">Divers fournisseurs</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="4" />
+            <transaction-date iso-date="2024-09-30" />
+            <value currency="CAD" value-date="2024-09-30">5998.16</value>
+            <description>
+                <narrative xml:lang="en">Employee Benefits</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="90">
+                <narrative xml:lang="en">Various Suppliers</narrative>
+                <narrative xml:lang="fr">Divers fournisseurs</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="4" />
+            <transaction-date iso-date="2021-06-30" />
+            <value currency="CAD" value-date="2021-06-30">25063.75</value>
+            <description>
+                <narrative xml:lang="en">Salaries</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="90">
+                <narrative xml:lang="en">Various Suppliers</narrative>
+                <narrative xml:lang="fr">Divers fournisseurs</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="4" />
+            <transaction-date iso-date="2021-09-30" />
+            <value currency="CAD" value-date="2021-09-30">4596.59</value>
+            <description>
+                <narrative xml:lang="en">Employee Benefits</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="90">
+                <narrative xml:lang="en">Various Suppliers</narrative>
+                <narrative xml:lang="fr">Divers fournisseurs</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="4" />
+            <transaction-date iso-date="2023-09-30" />
+            <value currency="CAD" value-date="2023-09-30">26437.13</value>
+            <description>
+                <narrative xml:lang="en">Salaries</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="90">
+                <narrative xml:lang="en">Various Suppliers</narrative>
+                <narrative xml:lang="fr">Divers fournisseurs</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="4" />
+            <transaction-date iso-date="2023-12-31" />
+            <value currency="CAD" value-date="2023-12-31">20082.28</value>
+            <description>
+                <narrative xml:lang="en">Salaries</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="90">
+                <narrative xml:lang="en">Various Suppliers</narrative>
+                <narrative xml:lang="fr">Divers fournisseurs</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="4" />
+            <transaction-date iso-date="2024-12-31" />
+            <value currency="CAD" value-date="2024-12-31">26176.51</value>
+            <description>
+                <narrative xml:lang="en">Salaries</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="90">
+                <narrative xml:lang="en">Various Suppliers</narrative>
+                <narrative xml:lang="fr">Divers fournisseurs</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="4" />
+            <transaction-date iso-date="2023-12-31" />
+            <value currency="CAD" value-date="2023-12-31">6792.02</value>
+            <description>
+                <narrative xml:lang="en">Employee Benefits</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="90">
+                <narrative xml:lang="en">Various Suppliers</narrative>
+                <narrative xml:lang="fr">Divers fournisseurs</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="4" />
+            <transaction-date iso-date="2022-09-30" />
+            <value currency="CAD" value-date="2022-09-30">3611.88</value>
+            <description>
+                <narrative xml:lang="en">Employee Benefits</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="90">
+                <narrative xml:lang="en">Various Suppliers</narrative>
+                <narrative xml:lang="fr">Divers fournisseurs</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="4" />
+            <transaction-date iso-date="2024-09-30" />
+            <value currency="CAD" value-date="2024-09-30">23821.42</value>
+            <description>
+                <narrative xml:lang="en">Salaries</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="90">
+                <narrative xml:lang="en">Various Suppliers</narrative>
+                <narrative xml:lang="fr">Divers fournisseurs</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="4" />
+            <transaction-date iso-date="2025-03-31" />
+            <value currency="CAD" value-date="2025-03-31">5607.68</value>
+            <description>
+                <narrative xml:lang="en">Employee Benefits</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="90">
+                <narrative xml:lang="en">Various Suppliers</narrative>
+                <narrative xml:lang="fr">Divers fournisseurs</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="4" />
+            <transaction-date iso-date="2022-03-31" />
+            <value currency="CAD" value-date="2022-03-31">5327.72</value>
+            <description>
+                <narrative xml:lang="en">Employee Benefits</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="90">
+                <narrative xml:lang="en">Various Suppliers</narrative>
+                <narrative xml:lang="fr">Divers fournisseurs</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="4" />
+            <transaction-date iso-date="2024-03-31" />
+            <value currency="CAD" value-date="2024-03-31">4929.54</value>
+            <description>
+                <narrative xml:lang="en">Employee Benefits</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="90">
+                <narrative xml:lang="en">Various Suppliers</narrative>
+                <narrative xml:lang="fr">Divers fournisseurs</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="4" />
+            <transaction-date iso-date="2023-03-31" />
+            <value currency="CAD" value-date="2023-03-31">19415.30</value>
+            <description>
+                <narrative xml:lang="en">Salaries</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="90">
+                <narrative xml:lang="en">Various Suppliers</narrative>
+                <narrative xml:lang="fr">Divers fournisseurs</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="4" />
+            <transaction-date iso-date="2022-09-30" />
+            <value currency="CAD" value-date="2022-09-30">20543.21</value>
+            <description>
+                <narrative xml:lang="en">Salaries</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="90">
+                <narrative xml:lang="en">Various Suppliers</narrative>
+                <narrative xml:lang="fr">Divers fournisseurs</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="4" />
+            <transaction-date iso-date="2022-12-31" />
+            <value currency="CAD" value-date="2022-12-31">3707.29</value>
+            <description>
+                <narrative xml:lang="en">Employee Benefits</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="90">
+                <narrative xml:lang="en">Various Suppliers</narrative>
+                <narrative xml:lang="fr">Divers fournisseurs</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="4" />
+            <transaction-date iso-date="2024-06-30" />
+            <value currency="CAD" value-date="2024-06-30">26496.41</value>
+            <description>
+                <narrative xml:lang="en">Salaries</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="90">
+                <narrative xml:lang="en">Various Suppliers</narrative>
+                <narrative xml:lang="fr">Divers fournisseurs</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="4" />
+            <transaction-date iso-date="2021-03-31" />
+            <value currency="CAD" value-date="2021-03-31">24757.12</value>
+            <description>
+                <narrative xml:lang="en">Salaries</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="90">
+                <narrative xml:lang="en">Various Suppliers</narrative>
+                <narrative xml:lang="fr">Divers fournisseurs</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="4" />
+            <transaction-date iso-date="2022-06-30" />
+            <value currency="CAD" value-date="2022-06-30">24437.01</value>
+            <description>
+                <narrative xml:lang="en">Salaries</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="90">
+                <narrative xml:lang="en">Various Suppliers</narrative>
+                <narrative xml:lang="fr">Divers fournisseurs</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="4" />
+            <transaction-date iso-date="2022-03-31" />
+            <value currency="CAD" value-date="2022-03-31">25374.40</value>
+            <description>
+                <narrative xml:lang="en">Salaries</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="90">
+                <narrative xml:lang="en">Various Suppliers</narrative>
+                <narrative xml:lang="fr">Divers fournisseurs</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="4" />
+            <transaction-date iso-date="2022-06-30" />
+            <value currency="CAD" value-date="2022-06-30">5384.60</value>
+            <description>
+                <narrative xml:lang="en">Employee Benefits</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="90">
+                <narrative xml:lang="en">Various Suppliers</narrative>
+                <narrative xml:lang="fr">Divers fournisseurs</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="4" />
+            <transaction-date iso-date="2021-09-30" />
+            <value currency="CAD" value-date="2021-09-30">21251.94</value>
+            <description>
+                <narrative xml:lang="en">Salaries</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="90">
+                <narrative xml:lang="en">Various Suppliers</narrative>
+                <narrative xml:lang="fr">Divers fournisseurs</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="4" />
+            <transaction-date iso-date="2021-12-31" />
+            <value currency="CAD" value-date="2021-12-31">4226.75</value>
+            <description>
+                <narrative xml:lang="en">Employee Benefits</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="90">
+                <narrative xml:lang="en">Various Suppliers</narrative>
+                <narrative xml:lang="fr">Divers fournisseurs</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="4" />
+            <transaction-date iso-date="2025-03-31" />
+            <value currency="CAD" value-date="2025-03-31">24124.16</value>
+            <description>
+                <narrative xml:lang="en">Salaries</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="90">
+                <narrative xml:lang="en">Various Suppliers</narrative>
+                <narrative xml:lang="fr">Divers fournisseurs</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="4" />
+            <transaction-date iso-date="2023-03-31" />
+            <value currency="CAD" value-date="2023-03-31">3440.45</value>
+            <description>
+                <narrative xml:lang="en">Employee Benefits</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="90">
+                <narrative xml:lang="en">Various Suppliers</narrative>
+                <narrative xml:lang="fr">Divers fournisseurs</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="4" />
+            <transaction-date iso-date="2023-09-30" />
+            <value currency="CAD" value-date="2023-09-30">4595.59</value>
+            <description>
+                <narrative xml:lang="en">Employee Benefits</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="90">
+                <narrative xml:lang="en">Various Suppliers</narrative>
+                <narrative xml:lang="fr">Divers fournisseurs</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="4" />
+            <transaction-date iso-date="2024-06-30" />
+            <value currency="CAD" value-date="2024-06-30">7631.20</value>
+            <description>
+                <narrative xml:lang="en">Employee Benefits</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="90">
+                <narrative xml:lang="en">Various Suppliers</narrative>
+                <narrative xml:lang="fr">Divers fournisseurs</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="4" />
+            <transaction-date iso-date="2024-12-31" />
+            <value currency="CAD" value-date="2024-12-31">5240.21</value>
+            <description>
+                <narrative xml:lang="en">Employee Benefits</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="90">
+                <narrative xml:lang="en">Various Suppliers</narrative>
+                <narrative xml:lang="fr">Divers fournisseurs</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="4" />
+            <transaction-date iso-date="2021-12-31" />
+            <value currency="CAD" value-date="2021-12-31">24396.28</value>
+            <description>
+                <narrative xml:lang="en">Salaries</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="90">
+                <narrative xml:lang="en">Various Suppliers</narrative>
+                <narrative xml:lang="fr">Divers fournisseurs</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="4" />
+            <transaction-date iso-date="2021-06-30" />
+            <value currency="CAD" value-date="2021-06-30">5423.20</value>
+            <description>
+                <narrative xml:lang="en">Employee Benefits</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="90">
+                <narrative xml:lang="en">Various Suppliers</narrative>
+                <narrative xml:lang="fr">Divers fournisseurs</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="4" />
+            <transaction-date iso-date="2024-03-31" />
+            <value currency="CAD" value-date="2024-03-31">29451.16</value>
+            <description>
+                <narrative xml:lang="en">Salaries</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="90">
+                <narrative xml:lang="en">Various Suppliers</narrative>
+                <narrative xml:lang="fr">Divers fournisseurs</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="4" />
+            <transaction-date iso-date="2023-06-30" />
+            <value currency="CAD" value-date="2023-06-30">22144.98</value>
+            <description>
+                <narrative xml:lang="en">Salaries</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="90">
+                <narrative xml:lang="en">Various Suppliers</narrative>
+                <narrative xml:lang="fr">Divers fournisseurs</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="4" />
+            <transaction-date iso-date="2022-12-31" />
+            <value currency="CAD" value-date="2022-12-31">15459.06</value>
+            <description>
+                <narrative xml:lang="en">Salaries</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="90">
+                <narrative xml:lang="en">Various Suppliers</narrative>
+                <narrative xml:lang="fr">Divers fournisseurs</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="4" />
+            <transaction-date iso-date="2021-03-31" />
+            <value currency="CAD" value-date="2021-03-31">5465.27</value>
+            <description>
+                <narrative xml:lang="en">Employee Benefits</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="90">
+                <narrative xml:lang="en">Various Suppliers</narrative>
+                <narrative xml:lang="fr">Divers fournisseurs</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <related-activity ref="XM-DAC-301-2-109574-903" type="3" />
+        <related-activity ref="XM-DAC-301-2-109574-904" type="3" />
+        <related-activity ref="XM-DAC-301-2-109574-905" type="3" />
+        <related-activity ref="XM-DAC-301-2-109574-901" type="3" />
+        <conditions attached="0" />
+    </iati-activity>
+
+    

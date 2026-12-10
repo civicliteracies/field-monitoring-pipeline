@@ -1,0 +1,104 @@
+<iati-activity last-updated-datetime="2026-10-26T07:45:04Z" xml:lang="en" default-currency="USD">
+    <iati-identifier>US-EIN-941655673-2022-01850-GRA</iati-identifier>
+    <reporting-org ref="US-EIN-941655673" type="60">
+      <narrative>The William and Flora Hewlett Foundation</narrative>
+    </reporting-org>
+    <title>
+      <narrative>for the International Aid Transparency Initiative</narrative>
+    </title>
+    <description>
+      <narrative>The International Aid Transparency Initiative (IATI) is a voluntary, multistakeholder effort to improve the transparency of development and humanitarian assistance. With support from a technical advisory group, the secretariat of the initiative maintains and updates the data standard for sharing aid information, assists funding organizations in publishing to the IATI data standard, and promotes the use of the data. This grant will cover the Hewlett Foundation’s annual membership dues through 2026. For this period, the initiative has set out three mutually reinforcing objectives. These are improving the quality of IATI data that is published; promoting the use of data by development and humanitarian actors; and strengthening IATI’s data standard and reinvigorating its community of publishers and members. (Strategy: Inclusive Governance).</narrative>
+    </description>
+    <participating-org role="1" type="60" ref="US-EIN-941655673">
+      <narrative>The William and Flora Hewlett Foundation</narrative>
+    </participating-org>
+    <participating-org role="4" ref="null">
+      <narrative>United Nations Office for Project Services</narrative>
+    </participating-org>
+    <other-identifier ref="2022-01850-GRA" type="A1" />
+    <activity-status code="2" />
+    <activity-date type="1" iso-date="2023-01-01" />
+    <activity-date type="3" iso-date="2027-01-01" />
+    <contact-info>
+      <organisation>
+        <narrative>United Nations Office for Project Services</narrative>
+      </organisation>
+      <telephone>None</telephone>
+      <website>www.unops.org</website>
+      <mailing-address>
+        <narrative>None</narrative>
+      </mailing-address>
+    </contact-info>
+    <recipient-region code="998" percentage="100.0">
+      <narrative>International</narrative>
+    </recipient-region>
+    <sector vocabulary="99" percentage="100.0" code="998">
+      <narrative>Gender Equity &amp; Governance</narrative>
+    </sector>
+    <collaboration-type code="3" />
+    <default-flow-type code="30" />
+    <default-finance-type code="110" />
+    <default-aid-type code="B03" />
+    <default-tied-status code="5" />
+    <transaction>
+      <transaction-type code="2" />
+      <transaction-date iso-date="2022-12-09" />
+      <value value-date="2022-12-09">340000</value>
+      <provider-org ref="US-EIN-941655673">
+        <narrative>The William and Flora Hewlett Foundation</narrative>
+      </provider-org>
+      <receiver-org ref="null">
+        <narrative>United Nations Office for Project Services</narrative>
+      </receiver-org>
+      <disbursement-channel code="2" />
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2023-01-23" />
+      <value value-date="2023-01-23">85000</value>
+      <provider-org ref="US-EIN-941655673">
+        <narrative>The William and Flora Hewlett Foundation</narrative>
+      </provider-org>
+      <receiver-org ref="null">
+        <narrative>United Nations Office for Project Services</narrative>
+      </receiver-org>
+      <disbursement-channel code="2" />
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2024-04-08" />
+      <value value-date="2024-04-08">85000</value>
+      <provider-org ref="US-EIN-941655673">
+        <narrative>The William and Flora Hewlett Foundation</narrative>
+      </provider-org>
+      <receiver-org ref="null">
+        <narrative>United Nations Office for Project Services</narrative>
+      </receiver-org>
+      <disbursement-channel code="2" />
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2025-02-10" />
+      <value value-date="2025-02-10">85000</value>
+      <provider-org ref="US-EIN-941655673">
+        <narrative>The William and Flora Hewlett Foundation</narrative>
+      </provider-org>
+      <receiver-org ref="null">
+        <narrative>United Nations Office for Project Services</narrative>
+      </receiver-org>
+      <disbursement-channel code="2" />
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2026-02-09" />
+      <value value-date="2026-02-09">85000</value>
+      <provider-org ref="US-EIN-941655673">
+        <narrative>The William and Flora Hewlett Foundation</narrative>
+      </provider-org>
+      <receiver-org ref="null">
+        <narrative>United Nations Office for Project Services</narrative>
+      </receiver-org>
+      <disbursement-channel code="2" />
+    </transaction>
+  </iati-activity>
+  

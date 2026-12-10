@@ -1,0 +1,334 @@
+<iati-activity last-updated-datetime="2026-09-01T15:01:40Z" xml:lang="en">
+        <iati-identifier>XM-DAC-301-2-110002-004</iati-identifier>
+        <reporting-org type="15" ref="XM-DAC-301-2">
+            <narrative xml:lang="en">International Development Research Centre</narrative>
+            <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            <narrative xml:lang="es">Centro Internacional de Investigaciones para el Desarrollo</narrative>
+        </reporting-org>
+        <title>
+            <narrative xml:lang="en">Pan-African and transdisciplinary lens on the margins: Tackling the risks of extreme events (PALM-TREES)</narrative>
+            <narrative xml:lang="fr">Regard panafricain et transdisciplinaire à la périphérie de l'Afrique : Faire face aux risques d'événements extrêmes (PALM-TREES)</narrative>
+        </title>
+        <description type="1">
+            <narrative xml:lang="en">According to the last Intergovernmental Panel on Climate Change report, over 20 million people are displaced annually and many more are affected by floods, drought and heatwaves. Such extreme events are followed by negative impacts on mental health and well-being and overlap with internal conflict, security risks, and multiple forms of vulnerability. Limited access to resources, aid and services during and after climate shocks in sub-Saharan African is pushing communities to the margins of society and limiting their ability to adapt.
+
+This project addresses stakeholder and community needs across six countries to identify the consequences of extreme events as experienced by marginalized people. The project will extend beyond the characterization and modelling of physical anomalies (which consider extreme events in terms of their occurrence, intensity and frequency) to examining when and why these events are considered “extreme” by the communities and how they contribute to vulnerability. This knowledge will be integrated into the work of the local stakeholders in charge of preparedness and adaptation plans and into their inclusive design and implementation. The hypothesis is that more inclusive implementation of these plans will contribute to reducing inequalities rather than perpetrating them. 
+
+Research will be on flooding in Kitui and Turkana counties in Kenya; the dynamics of flooding and gender-based violence (and responses) in KwaZulu-Natal in South Africa; the impact of flood and drought on the agricultural productivity of women in Guider and Fombot in Cameroon and Mbanza-Ngungu provinces in the Democratic Republic of Congo; the impact of heat stress on the health and livelihoods of communities in informal settlements in Lagos, Nigeria; and the impacts of droughts, floods and water management on diverse communities in the Volta River basins and Accra in Ghana.
+
+This work combines participatory social science with the physical science of climate modelling to assess the impacts of more frequent climate extremes as compound risk. This knowledge will also test the usefulness of the next generation of climate models. 
+
+The project forms part of the Climate Adaptation and Resilience (CLARE) initiative, co-funded by the UK’s Foreign, Commonwealth and Development Office and IDRC. This five-year, CAD120 million initiative supports inclusive and sustainable action to build resilience to climate change and natural hazards for people across Africa and Asia-Pacific.</narrative>
+            <narrative xml:lang="fr">Selon le dernier rapport du Groupe d'experts intergouvernemental sur l'évolution du climat, plus de 20 millions de personnes sont déplacées chaque année et de nombreuses autres sont touchées par les inondations, la sécheresse et les vagues de chaleur. Ces événements extrêmes sont suivis d'effets négatifs sur la santé mentale et le bien-être et se recoupent avec les conflits internes, les risques sécuritaires et les multiples formes de vulnérabilité. L'accès limité aux ressources, à l'aide et aux services pendant et après les chocs climatiques en Afrique subsaharienne pousse les communautés en marge de la société et limite leur capacité d'adaptation.
+
+Ce projet répond aux besoins des parties prenantes et des communautés dans six pays afin de déterminer les conséquences des événements extrêmes comme elles sont vécues par les personnes marginalisées. Le projet ira au-delà de la caractérisation et de la modélisation des anomalies physiques (qui estiment les événements extrêmes en termes d'occurrence, d'intensité et de fréquence) pour examiner quand et pourquoi ces événements sont estimés comme « extrêmes » par les communautés et comment ils contribuent à la vulnérabilité. Ces connaissances seront intégrées dans le travail des parties prenantes locales responsables des plans de préparation et d'adaptation et dans leur conception et leur mise en œuvre inclusives. 
+
+Les recherches porteront sur les inondations dans les comtés de Kitui et de Turkana au Kenya; la dynamique des inondations et la violence fondée sur le genre  dans le KwaZulu-Natal en Afrique du Sud; les répercussions des inondations et de la sécheresse sur la productivité agricole des femmes au Cameroun et de Mbanza-Ngungu en République démocratique du Congo; les répercussions du stress thermique sur la santé et les moyens de subsistance des communautés dans les quartiers informels de Lagos, au Nigeria; et les répercussions des sécheresses, des inondations et de la gestion de l'eau sur diverses communautés dans les bassins de la Volta et à Accra, au Ghana.
+
+Ce projet fait partie de l'initiative Adaptation aux changements climatiques et résilience (CLARE) cofinancée par le Foreign, Commonwealth and Development Office du Royaume-Uni et le CRDI. Cette initiative quinquennale de 120 millions de dollars canadiens vise à permettre une action durable et socialement inclusive afin de renforcer la résilience face aux changements climatiques et aux risques naturels pour les pays d'Afrique et d'Asie-Pacifique.
+</narrative>
+        </description>
+        <participating-org role="2" type="23">
+            <narrative xml:lang="fr">Association Jeunesse Verte du Cameroun</narrative>
+        </participating-org>
+        <participating-org role="3" type="15" ref="XM-DAC-301-2">
+            <narrative xml:lang="en">International Development Research Centre</narrative>
+            <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+        </participating-org>
+        <participating-org role="4" type="23">
+            <narrative xml:lang="fr">Association Jeunesse Verte du Cameroun</narrative>
+        </participating-org>
+        <participating-org role="1" type="10" ref="XM-DAC-301-2">
+            <narrative xml:lang="en">Canada. Parliament</narrative>
+            <narrative xml:lang="fr">Canada. Parlement</narrative>
+            <narrative xml:lang="es">Canadá. Parlamento</narrative>
+        </participating-org>
+        <participating-org role="1" type="10" ref="GB-GOV-1" activity-id="GB-GOV-1-300126">
+            <narrative xml:lang="en">Great Britain. Foreign, Commonwealth &amp; Development Office</narrative>
+        </participating-org>
+        <activity-status code="2" />
+        <activity-date iso-date="2024-10-01" type="2" />
+        <activity-date iso-date="2027-01-01" type="3" />
+        <contact-info type="1">
+            <organisation>
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </organisation>
+            <telephone>(+1) 613-236-6163</telephone>
+            <email>info@idrc.ca</email>
+            <website>http://www.idrc.ca</website>
+            <mailing-address>
+                <narrative xml:lang="en">PO Box 8500, Ottawa ON Canada, K1G 3H9</narrative>
+                <narrative xml:lang="fr">CP 8500, Ottawa ON Canada, K1G 3H9</narrative>
+            </mailing-address>
+        </contact-info>
+        <activity-scope code="4" />
+        <recipient-country code="CM" percentage="100" />
+        <sector vocabulary="1" code="43060" percentage="100" />
+        <policy-marker vocabulary="1" code="1" significance="2" />
+        <policy-marker vocabulary="1" code="2" significance="2" />
+        <policy-marker vocabulary="1" code="3" significance="0" />
+        <policy-marker vocabulary="1" code="4" significance="0" />
+        <policy-marker vocabulary="1" code="5" significance="0" />
+        <policy-marker vocabulary="1" code="6" significance="0" />
+        <policy-marker vocabulary="1" code="7" significance="2" />
+        <policy-marker vocabulary="1" code="8" significance="0" />
+        <policy-marker vocabulary="1" code="9" significance="0" />
+        <collaboration-type code="1" />
+        <default-flow-type code="10" />
+        <default-finance-type code="110" />
+        <default-aid-type code="C01" />
+        <default-tied-status code="5" />
+        <budget status="2" type="2">
+            <period-start iso-date="2026-04-01" />
+            <period-end iso-date="2027-03-31" />
+            <value currency="CAD" value-date="2027-03-31">0.00</value>
+        </budget>
+        <budget status="2" type="2">
+            <period-start iso-date="2025-04-01" />
+            <period-end iso-date="2026-03-31" />
+            <value currency="CAD" value-date="2026-03-31">327800.00</value>
+        </budget>
+        <budget status="2" type="1">
+            <period-start iso-date="2024-04-01" />
+            <period-end iso-date="2025-03-31" />
+            <value currency="CAD" value-date="2025-03-31">620600.00</value>
+        </budget>
+        <planned-disbursement type="1">
+            <period-start iso-date="2024-04-01" />
+            <period-end iso-date="2025-03-31" />
+            <value currency="CAD" value-date="2024-04-01">282700.00</value>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="23">
+                <narrative xml:lang="fr">Association Jeunesse Verte du Cameroun</narrative>
+            </receiver-org>
+        </planned-disbursement>
+        <planned-disbursement type="1">
+            <period-start iso-date="2027-04-01" />
+            <period-end iso-date="2028-03-31" />
+            <value currency="CAD" value-date="2027-04-01">94840.00</value>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="23">
+                <narrative xml:lang="fr">Association Jeunesse Verte du Cameroun</narrative>
+            </receiver-org>
+        </planned-disbursement>
+        <planned-disbursement type="1">
+            <period-start iso-date="2026-04-01" />
+            <period-end iso-date="2027-03-31" />
+            <value currency="CAD" value-date="2026-04-01">123658.00</value>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="23">
+                <narrative xml:lang="fr">Association Jeunesse Verte du Cameroun</narrative>
+            </receiver-org>
+        </planned-disbursement>
+        <planned-disbursement type="1">
+            <period-start iso-date="2025-04-01" />
+            <period-end iso-date="2026-03-31" />
+            <value currency="CAD" value-date="2025-04-01">447202.00</value>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="23">
+                <narrative xml:lang="fr">Association Jeunesse Verte du Cameroun</narrative>
+            </receiver-org>
+        </planned-disbursement>
+        <transaction>
+            <transaction-type code="3" />
+            <transaction-date iso-date="2024-12-31" />
+            <value currency="CAD" value-date="2024-12-31">282700.00</value>
+            <description>
+                <narrative xml:lang="en">Disbursement</narrative>
+                <narrative xml:lang="fr">Décaissement</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="23">
+                <narrative xml:lang="fr">Association Jeunesse Verte du Cameroun</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="3" />
+            <transaction-date iso-date="2025-09-30" />
+            <value currency="CAD" value-date="2025-09-30">275840.00</value>
+            <description>
+                <narrative xml:lang="en">Disbursement</narrative>
+                <narrative xml:lang="fr">Décaissement</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="23">
+                <narrative xml:lang="fr">Association Jeunesse Verte du Cameroun</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="3" />
+            <transaction-date iso-date="2025-12-31" />
+            <value currency="CAD" value-date="2025-12-31">171362.00</value>
+            <description>
+                <narrative xml:lang="en">Disbursement</narrative>
+                <narrative xml:lang="fr">Décaissement</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="23">
+                <narrative xml:lang="fr">Association Jeunesse Verte du Cameroun</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="2" />
+            <transaction-date iso-date="2024-12-31" />
+            <value currency="CAD" value-date="2024-12-31">282700.00</value>
+            <description>
+                <narrative xml:lang="en">Outgoing Commitment</narrative>
+                <narrative xml:lang="fr">Engagement sortant</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="23">
+                <narrative xml:lang="fr">Association Jeunesse Verte du Cameroun</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="2" />
+            <transaction-date iso-date="2025-09-30" />
+            <value currency="CAD" value-date="2025-09-30">275840.00</value>
+            <description>
+                <narrative xml:lang="en">Outgoing Commitment</narrative>
+                <narrative xml:lang="fr">Engagement sortant</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="23">
+                <narrative xml:lang="fr">Association Jeunesse Verte du Cameroun</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="2" />
+            <transaction-date iso-date="2025-12-31" />
+            <value currency="CAD" value-date="2025-12-31">171362.00</value>
+            <description>
+                <narrative xml:lang="en">Outgoing Commitment</narrative>
+                <narrative xml:lang="fr">Engagement sortant</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="23">
+                <narrative xml:lang="fr">Association Jeunesse Verte du Cameroun</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="11" />
+            <transaction-date iso-date="2025-12-31" />
+            <value currency="CAD" value-date="2025-12-31">49274.70</value>
+            <description>
+                <narrative xml:lang="en">Incoming Commitment</narrative>
+                <narrative xml:lang="fr">Engagement entrant</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">Canada. Parliament</narrative>
+                <narrative xml:lang="fr">Canada. Parlement</narrative>
+                <narrative xml:lang="es">Canadá. Parlamento</narrative>
+            </provider-org>
+            <receiver-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="11" />
+            <transaction-date iso-date="2025-12-31" />
+            <value currency="CAD" value-date="2025-12-31">278525.30</value>
+            <description>
+                <narrative xml:lang="en">Incoming Commitment</narrative>
+                <narrative xml:lang="fr">Engagement entrant</narrative>
+            </description>
+            <provider-org type="10" provider-activity-id="GB-GOV-1-300126" ref="GB-GOV-1">
+                <narrative xml:lang="en">Great Britain. Foreign, Commonwealth &amp; Development Office</narrative>
+            </provider-org>
+            <receiver-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="11" />
+            <transaction-date iso-date="2024-09-30" />
+            <value currency="CAD" value-date="2024-09-30">527311.78</value>
+            <description>
+                <narrative xml:lang="en">Incoming Commitment</narrative>
+                <narrative xml:lang="fr">Engagement entrant</narrative>
+            </description>
+            <provider-org type="10" provider-activity-id="GB-GOV-1-300126" ref="GB-GOV-1">
+                <narrative xml:lang="en">Great Britain. Foreign, Commonwealth &amp; Development Office</narrative>
+            </provider-org>
+            <receiver-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="11" />
+            <transaction-date iso-date="2024-09-30" />
+            <value currency="CAD" value-date="2024-09-30">93288.22</value>
+            <description>
+                <narrative xml:lang="en">Incoming Commitment</narrative>
+                <narrative xml:lang="fr">Engagement entrant</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">Canada. Parliament</narrative>
+                <narrative xml:lang="fr">Canada. Parlement</narrative>
+                <narrative xml:lang="es">Canadá. Parlamento</narrative>
+            </provider-org>
+            <receiver-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <related-activity ref="XM-DAC-301-2-110002-005" type="3" />
+        <related-activity ref="XM-DAC-301-2-110002-003" type="3" />
+        <related-activity ref="XM-DAC-301-2-110002-001" type="3" />
+        <conditions attached="1">
+            <condition type="2">
+                <narrative xml:lang="en">Grant is conditional on completion of specified terms of reference, receipt of specified deliverables</narrative>
+                <narrative xml:lang="fr">La bourse est octroyée à condition de respecter le mandat établi et de livrer les résultats attendus</narrative>
+            </condition>
+            <condition type="3">
+                <narrative xml:lang="en">Grant is conditional on periodic submission of a detailed accounting of expenditure of funds received from IDRC accompanied by estimation of budget for the next reporting period</narrative>
+                <narrative xml:lang="fr">La bourse est octroyée à condition de périodiquement présenter une justification détaillée de l'utilisation des fonds versés par le CRDI ainsi qu'une estimation budgétaire de la période de rapport suivante</narrative>
+            </condition>
+        </conditions>
+    </iati-activity>
+
+    

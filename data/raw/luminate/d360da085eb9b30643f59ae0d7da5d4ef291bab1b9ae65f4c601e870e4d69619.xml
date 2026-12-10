@@ -1,0 +1,67 @@
+<iati-activity default-currency="USD" xml:lang="en">
+    <iati-identifier>US-EIN-82-3941326-1559</iati-identifier>
+    <reporting-org ref="US-EIN-82-3941326" type="60">
+      <narrative>Luminate Foundation</narrative>
+    </reporting-org>
+    <title>
+      <narrative>Media Legal Defence Initiative (MLDI) 2022 Sunset Grant</narrative>
+    </title>
+    <description>
+      <narrative>To provide unrestricted funding to support Media Defense in advancing their strategic objectives around providing legal defense to journalists under threat.</narrative>
+    </description>
+    <participating-org ref="US-EIN-82-3941326" role="1" type="60">
+      <narrative>Luminate Foundation</narrative>
+    </participating-org>
+    <participating-org role="4">
+      <narrative>Media Legal Defence Initiative</narrative>
+    </participating-org>
+    <activity-status code="2" />
+    <activity-date iso-date="2022-05-15" type="2" />
+    <activity-date iso-date="2025-05-15" type="3" />
+    <contact-info type="1">
+      <organisation>
+        <narrative>Luminate Foundation</narrative>
+      </organisation>
+      <person-name>
+        <narrative>Luminate Funding Operations</narrative>
+      </person-name>
+      <email>iati@luminategroup.com</email>
+      <website>https://luminategroup.com/</website>
+      <mailing-address>
+        <narrative>1200 17th ST NW, STE 501, Washington, DC, United States</narrative>
+      </mailing-address>
+    </contact-info>
+    <activity-scope code="1" />
+    <recipient-region code="998" percentage="100" />
+    <sector code="151" vocabulary="2" />
+    <collaboration-type code="1" />
+    <default-flow-type code="10" />
+    <default-finance-type code="110" />
+    <default-aid-type code="B01" />
+    <default-tied-status code="5" />
+    <transaction>
+      <transaction-type code="2" />
+      <transaction-date iso-date="2022-05-15" />
+      <value value-date="2022-05-15">800000</value>
+      <provider-org ref="US-EIN-82-3941326">
+        <narrative>Luminate Foundation</narrative>
+      </provider-org>
+      <receiver-org>
+        <narrative>Media Legal Defence Initiative</narrative>
+      </receiver-org>
+      <disbursement-channel code="2" />
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2022-05-27" />
+      <value value-date="2022-05-27">260000</value>
+      <provider-org ref="US-EIN-82-3941326">
+        <narrative>Luminate Foundation</narrative>
+      </provider-org>
+      <receiver-org>
+        <narrative>Media Legal Defence Initiative (MLDI)</narrative>
+      </receiver-org>
+      <disbursement-channel code="2" />
+    </transaction>
+  </iati-activity>
+  

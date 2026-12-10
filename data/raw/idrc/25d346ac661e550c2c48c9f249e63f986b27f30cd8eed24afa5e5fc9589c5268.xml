@@ -1,0 +1,240 @@
+<iati-activity last-updated-datetime="2026-09-01T15:01:40Z" xml:lang="en">
+        <iati-identifier>XM-DAC-301-2-110034-001</iati-identifier>
+        <reporting-org type="15" ref="XM-DAC-301-2">
+            <narrative xml:lang="en">International Development Research Centre</narrative>
+            <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            <narrative xml:lang="es">Centro Internacional de Investigaciones para el Desarrollo</narrative>
+        </reporting-org>
+        <title>
+            <narrative xml:lang="en">Legal empowerment for environmental justice in Latin America</narrative>
+            <narrative xml:lang="fr">Autonomisation juridique pour la justice environnementale en Amérique latine</narrative>
+        </title>
+        <description type="1">
+            <narrative xml:lang="en">Historically marginalized communities in Latin America are the most likely to be affected by environmental damage and climate change. They face longstanding barriers in securing their rights and participating in decision-making related to environmental justice and policy despite often being at the front line in defending the environment and natural resources. Although women bear a disproportionate burden of environmental impacts and exclusion, they are playing a leadership role in environmental movements across Latin America. These realities persist in the face of relatively strong legal and constitutional safeguards to protect the environment in countries across the region. 
+
+This project will study how legal empowerment tools can assist affected communities in Argentina, Chile and Mexico to ensure existing environmental laws and rights are enforced and respond to community needs. Case studies in each country will build action research processes around pre-existing support to affected communities. For example, in Argentina, the project will work with informal settlement communities along the Matanza Riachuelo River Basin to study strategies to secure the implementation a 2008 Supreme Court ruling to uphold the communities’ environmental rights, as part of larger orders for the clean-up of one of Latin America’s most polluted rivers. Other studies include support to Indigenous communities in Chile and Mexico that are working to protect traditional lands and waterways from environmental damage related to commercial expansion.  
+
+Findings and lessons learned in this project will feed into current knowledge about how legal empowerment can increase the voice and leadership of vulnerable and excluded groups to claim their rights, and to improve public accountability and systemic change to tackle inequality and exclusion. It will also contribute to enhancing the impact of legal empowerment organizations and strengthening policy engagement and action across the region. </narrative>
+            <narrative xml:lang="fr">Les communautés historiquement marginalisées d’Amérique latine sont les plus susceptibles d’être touchées par les dommages environnementaux et le changement climatique. Elles se heurtent à des obstacles de longue date pour faire valoir leurs droits et participer à la prise de décision en matière de justice et de politique environnementales, alors qu’ils sont souvent en première ligne pour défendre l’environnement et les ressources naturelles. Bien que les femmes supportent un poids disproportionné des impacts environnementaux et de l’exclusion, elles jouent un rôle de premier plan dans les mouvements environnementaux à travers l’Amérique latine. Ces réalités persistent malgré des garanties légales et constitutionnelles relativement fortes pour protéger l’environnement dans les pays de la région. 
+
+Ce projet étudiera comment les outils d’autonomisation juridique peuvent aider les communautés touchées en Argentine, au Chili et au Mexique à faire en sorte que les lois et les droits environnementaux existants soient appliqués et répondent à leurs besoins. Des études de cas dans chaque pays permettront de construire des processus de recherche-action autour du soutien préexistant aux communautés touchées. Par exemple, en Argentine, le projet travaillera avec des communautés de peuplement informel le long du bassin de la rivière Matanza Riachuelo afin d’étudier des stratégies visant à garantir la mise en œuvre d’un arrêt de la Cour suprême de 2008 confirmant les droits environnementaux des collectivités, dans le cadre d’ordres plus larges pour le nettoyage de l’une des rivières les plus polluées d’Amérique latine. D’autres études portent sur le soutien aux communautés indigènes du Chili et du Mexique qui s’efforcent de protéger les terres et les cours d’eau traditionnels contre les dommages environnementaux liés à l’expansion commerciale. 
+
+Les conclusions et les leçons tirées de ce projet alimenteront les connaissances actuelles sur la façon dont l’autonomisation juridique peut accroître la voix et le leadership des groupes vulnérables et exclus pour revendiquer leurs droits, et améliorer la responsabilité publique et le changement systémique pour lutter contre l’inégalité et l’exclusion. Il contribuera également à améliorer l’impact des organisations d’autonomisation juridique et à renforcer l’engagement et l’action politiques dans toute la région. </narrative>
+        </description>
+        <participating-org role="2" type="21">
+            <narrative xml:lang="en">Namati, Inc.</narrative>
+        </participating-org>
+        <participating-org role="3" type="15" ref="XM-DAC-301-2">
+            <narrative xml:lang="en">International Development Research Centre</narrative>
+            <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+        </participating-org>
+        <participating-org role="4" type="21">
+            <narrative xml:lang="en">Namati, Inc.</narrative>
+        </participating-org>
+        <participating-org role="1" type="10" ref="XM-DAC-301-2">
+            <narrative xml:lang="en">Canada. Parliament</narrative>
+            <narrative xml:lang="fr">Canada. Parlement</narrative>
+            <narrative xml:lang="es">Canadá. Parlamento</narrative>
+        </participating-org>
+        <activity-status code="4" />
+        <activity-date iso-date="2022-10-01" type="2" />
+        <activity-date iso-date="2026-01-01" type="3" />
+        <activity-date iso-date="2026-06-02" type="4" />
+        <contact-info type="1">
+            <organisation>
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </organisation>
+            <telephone>(+1) 613-236-6163</telephone>
+            <email>info@idrc.ca</email>
+            <website>http://www.idrc.ca</website>
+            <mailing-address>
+                <narrative xml:lang="en">PO Box 8500, Ottawa ON Canada, K1G 3H9</narrative>
+                <narrative xml:lang="fr">CP 8500, Ottawa ON Canada, K1G 3H9</narrative>
+            </mailing-address>
+        </contact-info>
+        <activity-scope code="2" />
+        <recipient-country code="MX" percentage="30" />
+        <recipient-country code="AR" percentage="30" />
+        <recipient-region code="489" percentage="40" vocabulary="1" />
+        <sector vocabulary="1" code="41010" percentage="100" />
+        <policy-marker vocabulary="1" code="1" significance="2" />
+        <policy-marker vocabulary="1" code="2" significance="2" />
+        <policy-marker vocabulary="1" code="3" significance="0" />
+        <policy-marker vocabulary="1" code="4" significance="0" />
+        <policy-marker vocabulary="1" code="5" significance="0" />
+        <policy-marker vocabulary="1" code="6" significance="0" />
+        <policy-marker vocabulary="1" code="7" significance="0" />
+        <policy-marker vocabulary="1" code="8" significance="0" />
+        <policy-marker vocabulary="1" code="9" significance="0" />
+        <collaboration-type code="1" />
+        <default-flow-type code="10" />
+        <default-finance-type code="110" />
+        <default-aid-type code="C01" />
+        <default-tied-status code="5" />
+        <budget status="2" type="2">
+            <period-start iso-date="2025-04-01" />
+            <period-end iso-date="2026-03-31" />
+            <value currency="CAD" value-date="2026-03-31">0.00</value>
+        </budget>
+        <budget status="2" type="2">
+            <period-start iso-date="2023-04-01" />
+            <period-end iso-date="2024-03-31" />
+            <value currency="CAD" value-date="2024-03-31">0.00</value>
+        </budget>
+        <budget status="2" type="2">
+            <period-start iso-date="2024-04-01" />
+            <period-end iso-date="2025-03-31" />
+            <value currency="CAD" value-date="2025-03-31">0.00</value>
+        </budget>
+        <budget status="2" type="2">
+            <period-start iso-date="2026-04-01" />
+            <period-end iso-date="2027-03-31" />
+            <value currency="CAD" value-date="2027-03-31">0.00</value>
+        </budget>
+        <budget status="2" type="1">
+            <period-start iso-date="2022-04-01" />
+            <period-end iso-date="2023-03-31" />
+            <value currency="CAD" value-date="2023-03-31">1745800.00</value>
+        </budget>
+        <planned-disbursement type="1">
+            <period-start iso-date="2026-04-01" />
+            <period-end iso-date="2027-03-31" />
+            <value currency="CAD" value-date="2026-04-01">14487.00</value>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="21">
+                <narrative xml:lang="en">Namati, Inc.</narrative>
+            </receiver-org>
+        </planned-disbursement>
+        <planned-disbursement type="1">
+            <period-start iso-date="2022-04-01" />
+            <period-end iso-date="2023-03-31" />
+            <value currency="CAD" value-date="2022-04-01">1658510.00</value>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="21">
+                <narrative xml:lang="en">Namati, Inc.</narrative>
+            </receiver-org>
+        </planned-disbursement>
+        <transaction>
+            <transaction-type code="3" />
+            <transaction-date iso-date="2026-06-30" />
+            <value currency="CAD" value-date="2026-06-30">14487.00</value>
+            <description>
+                <narrative xml:lang="en">Disbursement</narrative>
+                <narrative xml:lang="fr">Décaissement</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="21">
+                <narrative xml:lang="en">Namati, Inc.</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="3" />
+            <transaction-date iso-date="2022-09-30" />
+            <value currency="CAD" value-date="2022-09-30">1658510.00</value>
+            <description>
+                <narrative xml:lang="en">Disbursement</narrative>
+                <narrative xml:lang="fr">Décaissement</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="21">
+                <narrative xml:lang="en">Namati, Inc.</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="2" />
+            <transaction-date iso-date="2026-06-30" />
+            <value currency="CAD" value-date="2026-06-30">14487.00</value>
+            <description>
+                <narrative xml:lang="en">Outgoing Commitment</narrative>
+                <narrative xml:lang="fr">Engagement sortant</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="21">
+                <narrative xml:lang="en">Namati, Inc.</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="2" />
+            <transaction-date iso-date="2026-03-31" />
+            <value currency="CAD" value-date="2026-03-31">72803.00</value>
+            <description>
+                <narrative xml:lang="en">Outgoing Commitment</narrative>
+                <narrative xml:lang="fr">Engagement sortant</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="21">
+                <narrative xml:lang="en">Namati, Inc.</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="2" />
+            <transaction-date iso-date="2022-09-30" />
+            <value currency="CAD" value-date="2022-09-30">1658510.00</value>
+            <description>
+                <narrative xml:lang="en">Outgoing Commitment</narrative>
+                <narrative xml:lang="fr">Engagement sortant</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="21">
+                <narrative xml:lang="en">Namati, Inc.</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="11" />
+            <transaction-date iso-date="2022-09-30" />
+            <value currency="CAD" value-date="2022-09-30">1745800.00</value>
+            <description>
+                <narrative xml:lang="en">Incoming Commitment</narrative>
+                <narrative xml:lang="fr">Engagement entrant</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">Canada. Parliament</narrative>
+                <narrative xml:lang="fr">Canada. Parlement</narrative>
+                <narrative xml:lang="es">Canadá. Parlamento</narrative>
+            </provider-org>
+            <receiver-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <conditions attached="1">
+            <condition type="2">
+                <narrative xml:lang="en">Grant is conditional on completion of specified terms of reference, receipt of specified deliverables</narrative>
+                <narrative xml:lang="fr">La bourse est octroyée à condition de respecter le mandat établi et de livrer les résultats attendus</narrative>
+            </condition>
+            <condition type="3">
+                <narrative xml:lang="en">Grant is conditional on periodic submission of a detailed accounting of expenditure of funds received from IDRC accompanied by estimation of budget for the next reporting period</narrative>
+                <narrative xml:lang="fr">La bourse est octroyée à condition de périodiquement présenter une justification détaillée de l'utilisation des fonds versés par le CRDI ainsi qu'une estimation budgétaire de la période de rapport suivante</narrative>
+            </condition>
+        </conditions>
+    </iati-activity>
+
+    

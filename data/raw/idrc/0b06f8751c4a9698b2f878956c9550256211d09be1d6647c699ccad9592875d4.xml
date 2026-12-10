@@ -1,0 +1,128 @@
+<iati-activity last-updated-datetime="2026-08-28T17:28:29Z" xml:lang="en">
+        <iati-identifier>XM-DAC-301-2-109798-001</iati-identifier>
+        <reporting-org type="15" ref="XM-DAC-301-2">
+            <narrative xml:lang="en">International Development Research Centre</narrative>
+            <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            <narrative xml:lang="es">Centro Internacional de Investigaciones para el Desarrollo</narrative>
+        </reporting-org>
+        <title>
+            <narrative xml:lang="en">Latin American open data for gender-equality policies focusing on leadership in STEM</narrative>
+            <narrative xml:lang="fr">Données ouvertes d’Amérique latine pour les politiques d’égalité des genres axées sur le leadership dans les STIM</narrative>
+        </title>
+        <description type="1">
+            <narrative xml:lang="en">A lack of recent and reliable data is partly to blame for gender gaps in science, technology, engineering, and mathematics (STEM) in Latin America. This project aims to contribute to the generation of cross-country comparable data to assess policies and interventions to reduce the gender gap in STEM, especially by increasing the number of female leaders in universities, industries, and public institutions. 
+
+The project team will map the factors that influence the career development of women in STEM, document and analyze successful and less successful initiatives, and identify lessons learned. An open-data infrastructure will be used to map the information and build a platform for improved collaboration between those in education, government, and industry seeking to reduce the STEM gender gap in Latin America. The platform initially will be available in three languages (Spanish, Portuguese, and English), starting with the three countries participating in the consortium – Brazil, Bolivia, and Peru – with a view to future expansion to other countries in the region and elsewhere.
+
+This project is part of a cohort of seven projects that were selected following IDRC’s call for proposals to the Gender in Science, Technology, Engineering, and Mathematics (STEM) Research Initiative. The aim of the cohort is to increase the contribution of science to gender equality. It seeks to advance women’s leadership and participation in STEM, and to increase gender analysis in STEM research.
+
+</narrative>
+            <narrative xml:lang="fr">Le manque de données récentes et fiables est en partie responsable des écarts entre les sexes dans les domaines des sciences, des technologies, de l’ingénierie et des mathématiques (STIM) en Amérique latine. Ce projet vise à contribuer à la production de données transnationales comparables pour évaluer les politiques et les interventions visant à réduire l’écart entre les sexes dans les STIM, notamment en augmentant le nombre de femmes leaders dans les universités, les industries et les institutions publiques. 
+
+L’équipe du projet cartographiera les facteurs qui influencent le développement professionnel des femmes dans les STIM, documentera et analysera les initiatives réussies et moins réussies, et déterminera les leçons apprises. Une infrastructure de données ouvertes sera utilisée pour cartographier les renseignements et construire une plateforme permettant d’améliorer la collaboration entre les acteurs de l’éducation, du gouvernement et de l’industrie qui cherchent à réduire l’écart entre les sexes dans le domaine des STIM en Amérique latine. Au départ, la plateforme sera disponible dans trois langues (espagnol, portugais et anglais), en commençant par les trois pays participant au consortium – le Brésil, la Bolivie et le Pérou – en vue d’une application future à d’autres pays de la région et d’ailleurs.
+
+Ce projet fait partie d’une série de sept projets qui ont été sélectionnés à la suite de l’appel de propositions du CRDI dans le cadre de l’Initiative de recherche sur la dimension de genre dans les sciences, la technologie, l’ingénierie et les mathématiques (STIM). Ces projets ont pour objectif d’accroître la contribution de la science à l’égalité des genres. Plus précisément, ils visent à promouvoir le leadership et la participation des femmes dans les STIM), et à promouvoir l’analyse comparative entre les genres dans la recherche en STIM.
+</narrative>
+        </description>
+        <participating-org role="1" type="10" ref="XM-DAC-301-2">
+            <narrative xml:lang="en">Canada. Parliament</narrative>
+            <narrative xml:lang="fr">Canada. Parlement</narrative>
+            <narrative xml:lang="es">Canadá. Parlamento</narrative>
+        </participating-org>
+        <participating-org role="3" type="15" ref="XM-DAC-301-2">
+            <narrative xml:lang="en">International Development Research Centre</narrative>
+            <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+        </participating-org>
+        <activity-status code="4" />
+        <activity-date iso-date="2022-02-01" type="2" />
+        <activity-date iso-date="2025-08-01" type="3" />
+        <activity-date iso-date="2025-12-29" type="4" />
+        <contact-info type="1">
+            <organisation>
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </organisation>
+            <telephone>(+1) 613-236-6163</telephone>
+            <email>info@idrc.ca</email>
+            <website>http://www.idrc.ca</website>
+            <mailing-address>
+                <narrative xml:lang="en">PO Box 8500, Ottawa ON Canada, K1G 3H9</narrative>
+                <narrative xml:lang="fr">CP 8500, Ottawa ON Canada, K1G 3H9</narrative>
+            </mailing-address>
+        </contact-info>
+        <activity-scope code="3" />
+        <recipient-country code="BR" percentage="60" />
+        <recipient-country code="BO" percentage="20" />
+        <recipient-country code="PE" percentage="20" />
+        <sector vocabulary="1" code="11110" percentage="100" />
+        <policy-marker vocabulary="1" code="1" significance="2" />
+        <policy-marker vocabulary="1" code="2" significance="0" />
+        <policy-marker vocabulary="1" code="3" significance="0" />
+        <policy-marker vocabulary="1" code="4" significance="0" />
+        <policy-marker vocabulary="1" code="5" significance="0" />
+        <policy-marker vocabulary="1" code="6" significance="0" />
+        <policy-marker vocabulary="1" code="7" significance="0" />
+        <policy-marker vocabulary="1" code="8" significance="0" />
+        <policy-marker vocabulary="1" code="9" significance="0" />
+        <collaboration-type code="1" />
+        <default-flow-type code="10" />
+        <default-finance-type code="110" />
+        <default-aid-type code="C01" />
+        <default-tied-status code="5" />
+        <budget status="2" type="2">
+            <period-start iso-date="2025-04-01" />
+            <period-end iso-date="2026-03-31" />
+            <value currency="CAD" value-date="2026-03-31">0.00</value>
+        </budget>
+        <budget status="2" type="2">
+            <period-start iso-date="2024-04-01" />
+            <period-end iso-date="2025-03-31" />
+            <value currency="CAD" value-date="2025-03-31">0.00</value>
+        </budget>
+        <budget status="2" type="2">
+            <period-start iso-date="2022-04-01" />
+            <period-end iso-date="2023-03-31" />
+            <value currency="CAD" value-date="2023-03-31">0.00</value>
+        </budget>
+        <budget status="2" type="1">
+            <period-start iso-date="2021-04-01" />
+            <period-end iso-date="2022-03-31" />
+            <value currency="CAD" value-date="2022-03-31">1248600.00</value>
+        </budget>
+        <budget status="2" type="2">
+            <period-start iso-date="2023-04-01" />
+            <period-end iso-date="2024-03-31" />
+            <value currency="CAD" value-date="2024-03-31">0.00</value>
+        </budget>
+        <transaction>
+            <transaction-type code="11" />
+            <transaction-date iso-date="2022-03-31" />
+            <value currency="CAD" value-date="2022-03-31">1248600.00</value>
+            <description>
+                <narrative xml:lang="en">Incoming Commitment</narrative>
+                <narrative xml:lang="fr">Engagement entrant</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">Canada. Parliament</narrative>
+                <narrative xml:lang="fr">Canada. Parlement</narrative>
+                <narrative xml:lang="es">Canadá. Parlamento</narrative>
+            </provider-org>
+            <receiver-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <conditions attached="1">
+            <condition type="2">
+                <narrative xml:lang="en">Grant is conditional on completion of specified terms of reference, receipt of specified deliverables</narrative>
+                <narrative xml:lang="fr">La bourse est octroyée à condition de respecter le mandat établi et de livrer les résultats attendus</narrative>
+            </condition>
+            <condition type="3">
+                <narrative xml:lang="en">Grant is conditional on periodic submission of a detailed accounting of expenditure of funds received from IDRC accompanied by estimation of budget for the next reporting period</narrative>
+                <narrative xml:lang="fr">La bourse est octroyée à condition de périodiquement présenter une justification détaillée de l'utilisation des fonds versés par le CRDI ainsi qu'une estimation budgétaire de la période de rapport suivante</narrative>
+            </condition>
+        </conditions>
+    </iati-activity>
+
+    

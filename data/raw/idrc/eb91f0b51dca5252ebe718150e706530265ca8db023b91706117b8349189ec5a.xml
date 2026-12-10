@@ -1,0 +1,250 @@
+<iati-activity last-updated-datetime="2026-09-01T15:01:40Z" xml:lang="en">
+        <iati-identifier>XM-DAC-301-2-110318-001</iati-identifier>
+        <reporting-org type="15" ref="XM-DAC-301-2">
+            <narrative xml:lang="en">International Development Research Centre</narrative>
+            <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            <narrative xml:lang="es">Centro Internacional de Investigaciones para el Desarrollo</narrative>
+        </reporting-org>
+        <title>
+            <narrative xml:lang="en">Data Must Speak to strengthen education capacity and advance local evidence use (DMS SCALE)</narrative>
+            <narrative xml:lang="fr">L’initiative Data Must Speak pour renforcer les capacités éducatives et promouvoir l’utilisation locale de données probantes</narrative>
+        </title>
+        <description type="1">
+            <narrative xml:lang="en">Inadequate use of education data in policymaking hampers progress in improving learning outcomes and promoting equity. More research is necessary to understand data use and how to bridge the data-implementation gap, especially at the local level. This project adapts and further scales a successful initiative, Data Must Speak (DMS), that integrates data sets to identify districts and schools that outperform others and then investigates how to scale the factors that led to those successes. 
+
+This project seeks to strengthen the capacities of central policymakers and local officials in understanding the value of their data for designing, implementing and monitoring policies. It aims to increase the sustainability of the approach by developing practical tools to also address future policy questions. DMS SCALE incorporates impact evaluations to further understand and generate evidence on the benefits of knowledge co-production and dissemination at both central and local levels. By documenting critical success factors in its four partner countries — Chad, the Democratic Republic of the Congo, Madagascar and Nepal— the project promotes and facilitates future scaling in different contexts. 
+
+This project is funded under the Global Partnership for Education Knowledge and Innovation Exchange (KIX), a joint endeavour between the Global Partnership for Education (GPE) and IDRC to connect expertise, innovation and knowledge to help low- and middle-income countries build stronger and more inclusive education systems and accelerate progress toward the Sustainable Development Goal of education for all.</narrative>
+            <narrative xml:lang="fr">L’utilisation inadéquate des données sur l’éducation dans le cadre de l’élaboration des politiques entrave les progrès dans l’amélioration des résultats de l’apprentissage et la promotion de l’équité. Des recherches supplémentaires sont nécessaires pour comprendre l’utilisation des données et la manière de combler le fossé entre les données et leur mise en œuvre, en particulier au niveau local. Ce projet vise à adapter et mettre à l’échelle une initiative de l’UNICEF couronnée de succès, Data Must Speak (les données doivent parler, DMS), qui intègre des ensembles de données afin de déterminer les districts et les écoles qui obtiennent de meilleurs résultats que les autres, puis étudie la manière de mettre à l’échelle les facteurs qui ont conduit à ces succès. 
+
+Ce projet vise à renforcer les capacités des principaux décisionnaires et des fonctionnaires locaux en vue de les amener à comprendre la valeur de leurs données pour la conception, la mise en œuvre et le suivi des politiques. Il vise à accroître la durabilité de l’approche en développant des outils pratiques pour répondre également aux questions politiques futures. L’initiative DMS SCALE intègre des évaluations de répercussions afin à la fois de mieux comprendre et de générer des données probantes relatives aux avantages de la coproduction et de la diffusion des connaissances à l’échelle centrale et locale. En documentant les facteurs essentiels de succès dans ses quatre pays partenaires – le Tchad, la République démocratique du Congo, Madagascar et le Népal – le projet fait la promotion et facilite la mise à l’échelle dans différents contextes. 
+
+Ce projet est financé dans le cadre du programme Partage de connaissances et d’innovations (KIX) du Partenariat mondial pour l’éducation (GPE), une initiative conjointe du GPE et du CRDI visant à mettre en relation l’expertise, l’innovation et les connaissances afin d’aider les pays à faible revenu et à revenu intermédiaire à mettre en place des systèmes éducatifs plus solides et davantage inclusifs, ainsi qu’à accélérer les progrès vers l’Objectif de développement durable en matière d’éducation pour toutes et tous.</narrative>
+        </description>
+        <participating-org role="2" type="40">
+            <narrative xml:lang="en">United Nations Children's Fund</narrative>
+            <narrative xml:lang="fr">Fond des Nations Unies pour les enfants</narrative>
+        </participating-org>
+        <participating-org role="3" type="15" ref="XM-DAC-301-2">
+            <narrative xml:lang="en">International Development Research Centre</narrative>
+            <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+        </participating-org>
+        <participating-org role="4" type="40">
+            <narrative xml:lang="en">United Nations Children's Fund</narrative>
+            <narrative xml:lang="fr">Fond des Nations Unies pour les enfants</narrative>
+        </participating-org>
+        <participating-org role="1" type="40" ref="44000">
+            <narrative xml:lang="en">World Bank</narrative>
+            <narrative xml:lang="fr">Banque mondiale</narrative>
+            <narrative xml:lang="es">Banco Mundial</narrative>
+        </participating-org>
+        <participating-org role="1" type="10" ref="XM-DAC-301-2">
+            <narrative xml:lang="en">Canada. Parliament</narrative>
+            <narrative xml:lang="fr">Canada. Parlement</narrative>
+            <narrative xml:lang="es">Canadá. Parlamento</narrative>
+        </participating-org>
+        <activity-status code="2" />
+        <activity-date iso-date="2024-02-01" type="2" />
+        <activity-date iso-date="2027-04-01" type="3" />
+        <contact-info type="1">
+            <organisation>
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </organisation>
+            <telephone>(+1) 613-236-6163</telephone>
+            <email>info@idrc.ca</email>
+            <website>http://www.idrc.ca</website>
+            <mailing-address>
+                <narrative xml:lang="en">PO Box 8500, Ottawa ON Canada, K1G 3H9</narrative>
+                <narrative xml:lang="fr">CP 8500, Ottawa ON Canada, K1G 3H9</narrative>
+            </mailing-address>
+        </contact-info>
+        <activity-scope code="3" />
+        <recipient-country code="MG" percentage="25" />
+        <recipient-country code="TD" percentage="25" />
+        <recipient-country code="TG" percentage="25" />
+        <recipient-country code="NP" percentage="25" />
+        <sector vocabulary="1" code="11110" percentage="100" />
+        <policy-marker vocabulary="1" code="1" significance="1" />
+        <policy-marker vocabulary="1" code="2" significance="0" />
+        <policy-marker vocabulary="1" code="3" significance="0" />
+        <policy-marker vocabulary="1" code="4" significance="0" />
+        <policy-marker vocabulary="1" code="5" significance="0" />
+        <policy-marker vocabulary="1" code="6" significance="0" />
+        <policy-marker vocabulary="1" code="7" significance="0" />
+        <policy-marker vocabulary="1" code="8" significance="0" />
+        <policy-marker vocabulary="1" code="9" significance="0" />
+        <collaboration-type code="1" />
+        <default-flow-type code="10" />
+        <default-finance-type code="110" />
+        <default-aid-type code="C01" />
+        <default-tied-status code="5" />
+        <budget status="2" type="2">
+            <period-start iso-date="2024-04-01" />
+            <period-end iso-date="2025-03-31" />
+            <value currency="CAD" value-date="2025-03-31">0.00</value>
+        </budget>
+        <budget status="2" type="1">
+            <period-start iso-date="2023-04-01" />
+            <period-end iso-date="2024-03-31" />
+            <value currency="CAD" value-date="2024-03-31">2500000.00</value>
+        </budget>
+        <budget status="2" type="2">
+            <period-start iso-date="2026-04-01" />
+            <period-end iso-date="2027-03-31" />
+            <value currency="CAD" value-date="2027-03-31">0.00</value>
+        </budget>
+        <budget status="2" type="2">
+            <period-start iso-date="2025-04-01" />
+            <period-end iso-date="2026-03-31" />
+            <value currency="CAD" value-date="2026-03-31">0.00</value>
+        </budget>
+        <planned-disbursement type="1">
+            <period-start iso-date="2026-04-01" />
+            <period-end iso-date="2027-03-31" />
+            <value currency="CAD" value-date="2026-04-01">506863.01</value>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="40">
+                <narrative xml:lang="en">United Nations Children's Fund</narrative>
+                <narrative xml:lang="fr">Fond des Nations Unies pour les enfants</narrative>
+            </receiver-org>
+        </planned-disbursement>
+        <planned-disbursement type="1">
+            <period-start iso-date="2023-04-01" />
+            <period-end iso-date="2024-03-31" />
+            <value currency="CAD" value-date="2023-04-01">1902302.06</value>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="40">
+                <narrative xml:lang="en">United Nations Children's Fund</narrative>
+                <narrative xml:lang="fr">Fond des Nations Unies pour les enfants</narrative>
+            </receiver-org>
+        </planned-disbursement>
+        <transaction>
+            <transaction-type code="3" />
+            <transaction-date iso-date="2026-06-30" />
+            <value currency="CAD" value-date="2026-06-30">506863.01</value>
+            <description>
+                <narrative xml:lang="en">Disbursement</narrative>
+                <narrative xml:lang="fr">Décaissement</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="40">
+                <narrative xml:lang="en">United Nations Children's Fund</narrative>
+                <narrative xml:lang="fr">Fond des Nations Unies pour les enfants</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="3" />
+            <transaction-date iso-date="2024-03-31" />
+            <value currency="CAD" value-date="2024-03-31">1902302.06</value>
+            <description>
+                <narrative xml:lang="en">Disbursement</narrative>
+                <narrative xml:lang="fr">Décaissement</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="40">
+                <narrative xml:lang="en">United Nations Children's Fund</narrative>
+                <narrative xml:lang="fr">Fond des Nations Unies pour les enfants</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="2" />
+            <transaction-date iso-date="2026-06-30" />
+            <value currency="CAD" value-date="2026-06-30">506863.01</value>
+            <description>
+                <narrative xml:lang="en">Outgoing Commitment</narrative>
+                <narrative xml:lang="fr">Engagement sortant</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="40">
+                <narrative xml:lang="en">United Nations Children's Fund</narrative>
+                <narrative xml:lang="fr">Fond des Nations Unies pour les enfants</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="2" />
+            <transaction-date iso-date="2024-03-31" />
+            <value currency="CAD" value-date="2024-03-31">1902302.06</value>
+            <description>
+                <narrative xml:lang="en">Outgoing Commitment</narrative>
+                <narrative xml:lang="fr">Engagement sortant</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="40">
+                <narrative xml:lang="en">United Nations Children's Fund</narrative>
+                <narrative xml:lang="fr">Fond des Nations Unies pour les enfants</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="11" />
+            <transaction-date iso-date="2024-03-31" />
+            <value currency="CAD" value-date="2024-03-31">228874.67</value>
+            <description>
+                <narrative xml:lang="en">Incoming Commitment</narrative>
+                <narrative xml:lang="fr">Engagement entrant</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">Canada. Parliament</narrative>
+                <narrative xml:lang="fr">Canada. Parlement</narrative>
+                <narrative xml:lang="es">Canadá. Parlamento</narrative>
+            </provider-org>
+            <receiver-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="11" />
+            <transaction-date iso-date="2024-03-31" />
+            <value currency="CAD" value-date="2024-03-31">2271125.33</value>
+            <description>
+                <narrative xml:lang="en">Incoming Commitment</narrative>
+                <narrative xml:lang="fr">Engagement entrant</narrative>
+            </description>
+            <provider-org type="40" ref="44000">
+                <narrative xml:lang="en">World Bank</narrative>
+                <narrative xml:lang="fr">Banque mondiale</narrative>
+                <narrative xml:lang="es">Banco Mundial</narrative>
+            </provider-org>
+            <receiver-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <conditions attached="1">
+            <condition type="2">
+                <narrative xml:lang="en">Grant is conditional on completion of specified terms of reference, receipt of specified deliverables</narrative>
+                <narrative xml:lang="fr">La bourse est octroyée à condition de respecter le mandat établi et de livrer les résultats attendus</narrative>
+            </condition>
+            <condition type="3">
+                <narrative xml:lang="en">Grant is conditional on periodic submission of a detailed accounting of expenditure of funds received from IDRC accompanied by estimation of budget for the next reporting period</narrative>
+                <narrative xml:lang="fr">La bourse est octroyée à condition de périodiquement présenter une justification détaillée de l'utilisation des fonds versés par le CRDI ainsi qu'une estimation budgétaire de la période de rapport suivante</narrative>
+            </condition>
+        </conditions>
+    </iati-activity>
+
+    

@@ -1,0 +1,136 @@
+<iati-activity last-updated-datetime="2026-09-01T15:01:40Z" xml:lang="en">
+        <iati-identifier>XM-DAC-301-2-110699-002</iati-identifier>
+        <reporting-org type="15" ref="XM-DAC-301-2">
+            <narrative xml:lang="en">International Development Research Centre</narrative>
+            <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            <narrative xml:lang="es">Centro Internacional de Investigaciones para el Desarrollo</narrative>
+        </reporting-org>
+        <title>
+            <narrative xml:lang="en">AI4D-FCDO labs: Ethiopia</narrative>
+            <narrative xml:lang="fr">Laboratoires d'Intelligence artificielle pour le développement du Foreign, Commonwealth and Development Office : Éthiopie</narrative>
+        </title>
+        <description type="1">
+            <narrative xml:lang="en">Ethiopia, a geographically vast, low-income country with a rapidly growing population, has significant agricultural resources. However, it faces critical challenges in achieving sustainable development goals. Ethiopia is working to transform into a middle-income, knowledge-based economy as part of its national development agenda and its alignment with the UN Sustainable Development Goals. Artificial intelligence (AI) potentially offers Ethiopia a cost-effective and scalable solution to address these developmental challenges. However, the country faces critical gaps in technical expertise, data infrastructure and equitable technology access, which hinder its ability to harness AI’s potential effectively. 
+
+This project will build capacity by training masters and PhD students in interdisciplinary AI applications with a strong emphasis on gender equity and the inclusion of marginalized groups. These efforts will address the critical shortage of AI expertise in Ethiopia while fostering a new generation of innovators equipped to tackle complex development challenges. Local stakeholders, including farmers, health-care workers and policymakers, will actively participate in co-creating solutions to ensure their relevance and adoption. The lab aims to deliver transformative outcomes, including improved health-care access and patient outcomes, enhanced food security through sustainable agricultural practices, more transparent and efficient governance systems, and optimized energy resource management.  
+
+By leveraging Ethiopia’s strategic position as the headquarters of the African Union, the lab also aims to position the country as a hub for responsible AI, fostering sustainable and inclusive growth.
+
+This project is a part of the Artificial Intelligence for Development (AI4D) program, a five-year partnership between IDRC and the United Kingdom’s Foreign, Commonwealth and Development Office to support policy, innovations and expanded leadership to spur safe and responsible AI development and use in Africa.</narrative>
+            <narrative xml:lang="fr">L'Éthiopie, un pays géographiquement vaste et à faible revenu, avec une population en croissance rapide, possède d'importantes ressources agricoles. Cependant, le pays fait face à des défis critiques pour atteindre les Objectifs de développement durable des Nations Unies (ODD). L'Éthiopie s'efforce de se transformer en une économie à revenu intermédiaire fondée sur le savoir dans le cadre de son programme de développement national et de son harmonisation avec les ODD. L'intelligence artificielle (IA) offre potentiellement à l'Éthiopie une solution à la fois rentable et évolutive afin de relever ces défis en matière de développement. Cependant, le pays fait également face à des lacunes critiques en matière d'expertise technique, d'infrastructure de données et d'accès équitable à la technologie, ce qui entrave sa capacité à exploiter efficacement le potentiel de l'IA. 
+
+Ce projet permettra de renforcer les capacités en formant des étudiantes et étudiants à la maîtrise et au doctorat aux applications interdisciplinaires de l'IA en mettant l'accent sur l'égalité des genres, l'équité et l'inclusion des groupes marginalisés. Ces efforts permettront notamment de remédier à la pénurie critique d'expertise en IA en Éthiopie tout en favorisant une nouvelle génération de spécialistes de l'innovation en mesure de relever des défis complexes en matière de développement. Les parties prenantes locales, y compris les agricultrices et les agriculteurs, les travailleuses et travailleurs de la santé et les décisionnaires, participeront activement à la création conjointe de solutions pour en assurer la pertinence et l'adoption. Le laboratoire vise notamment à produire des résultats transformateurs, notamment un meilleur accès aux soins de santé et aux résultats pour les patients, une sécurité alimentaire accrue grâce à des pratiques agricoles durables, des systèmes de gouvernance plus transparents et plus efficaces et une gestion optimisée des ressources énergétiques. 
+
+En tirant parti de la position stratégique de l'Éthiopie en tant que siège de l'Union africaine, le laboratoire vise également à positionner le pays comme une plaque tournante de l'IA responsable, favorisant ainsi une croissance durable et inclusive.
+
+Ce projet s'inscrit dans le cadre du programme Intelligence artificielle pour le développement, un partenariat quinquennal entre le CRDI et le Foreign, Commonwealth &amp; Development Office du Royaume-Uni visant à soutenir les politiques, les innovations et un leadership élargi afin de stimuler l'utilisation et le développement sûrs et responsables de l'IA en Afrique.</narrative>
+        </description>
+        <participating-org role="2" type="24">
+            <narrative xml:lang="en">Recipient(s) to be Determined -- Holding Tank</narrative>
+            <narrative xml:lang="fr">Bénéficiaire(s) non spécifié(s) -- Réservoir</narrative>
+        </participating-org>
+        <participating-org role="3" type="15" ref="XM-DAC-301-2">
+            <narrative xml:lang="en">International Development Research Centre</narrative>
+            <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+        </participating-org>
+        <participating-org role="4" type="24">
+            <narrative xml:lang="en">Recipient(s) to be Determined -- Holding Tank</narrative>
+            <narrative xml:lang="fr">Bénéficiaire(s) non spécifié(s) -- Réservoir</narrative>
+        </participating-org>
+        <participating-org role="1" type="10" ref="GB-GOV-1" activity-id="GB-GOV-1-400191">
+            <narrative xml:lang="en">Great Britain. Foreign, Commonwealth &amp; Development Office</narrative>
+        </participating-org>
+        <participating-org role="1" type="10" ref="XM-DAC-301-2">
+            <narrative xml:lang="en">Canada. Parliament</narrative>
+            <narrative xml:lang="fr">Canada. Parlement</narrative>
+            <narrative xml:lang="es">Canadá. Parlamento</narrative>
+        </participating-org>
+        <activity-status code="2" />
+        <activity-date iso-date="2025-03-01" type="2" />
+        <activity-date iso-date="2027-03-01" type="3" />
+        <contact-info type="1">
+            <organisation>
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </organisation>
+            <telephone>(+1) 613-236-6163</telephone>
+            <email>info@idrc.ca</email>
+            <website>http://www.idrc.ca</website>
+            <mailing-address>
+                <narrative xml:lang="en">PO Box 8500, Ottawa ON Canada, K1G 3H9</narrative>
+                <narrative xml:lang="fr">CP 8500, Ottawa ON Canada, K1G 3H9</narrative>
+            </mailing-address>
+        </contact-info>
+        <activity-scope code="4" />
+        <recipient-country code="ET" percentage="100" />
+        <sector vocabulary="1" code="43082" percentage="100" />
+        <policy-marker vocabulary="1" code="1" significance="1" />
+        <policy-marker vocabulary="1" code="2" significance="0" />
+        <policy-marker vocabulary="1" code="3" significance="0" />
+        <policy-marker vocabulary="1" code="4" significance="0" />
+        <policy-marker vocabulary="1" code="5" significance="0" />
+        <policy-marker vocabulary="1" code="6" significance="0" />
+        <policy-marker vocabulary="1" code="7" significance="0" />
+        <policy-marker vocabulary="1" code="8" significance="0" />
+        <policy-marker vocabulary="1" code="9" significance="0" />
+        <collaboration-type code="1" />
+        <default-flow-type code="10" />
+        <default-finance-type code="110" />
+        <default-aid-type code="C01" />
+        <default-tied-status code="5" />
+        <budget status="2" type="1">
+            <period-start iso-date="2025-04-01" />
+            <period-end iso-date="2026-03-31" />
+            <value currency="CAD" value-date="2026-03-31">388300.00</value>
+        </budget>
+        <budget status="2" type="2">
+            <period-start iso-date="2026-04-01" />
+            <period-end iso-date="2027-03-31" />
+            <value currency="CAD" value-date="2027-03-31">0.00</value>
+        </budget>
+        <budget status="2" type="2">
+            <period-start iso-date="2024-04-01" />
+            <period-end iso-date="2025-03-31" />
+            <value currency="CAD" value-date="2025-03-31">0.00</value>
+        </budget>
+        <transaction>
+            <transaction-type code="11" />
+            <transaction-date iso-date="2025-06-30" />
+            <value currency="CAD" value-date="2025-06-30">365979.91</value>
+            <description>
+                <narrative xml:lang="en">Incoming Commitment</narrative>
+                <narrative xml:lang="fr">Engagement entrant</narrative>
+            </description>
+            <provider-org type="10" provider-activity-id="GB-GOV-1-400191" ref="GB-GOV-1">
+                <narrative xml:lang="en">Great Britain. Foreign, Commonwealth &amp; Development Office</narrative>
+            </provider-org>
+            <receiver-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="11" />
+            <transaction-date iso-date="2025-06-30" />
+            <value currency="CAD" value-date="2025-06-30">22320.09</value>
+            <description>
+                <narrative xml:lang="en">Incoming Commitment</narrative>
+                <narrative xml:lang="fr">Engagement entrant</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">Canada. Parliament</narrative>
+                <narrative xml:lang="fr">Canada. Parlement</narrative>
+                <narrative xml:lang="es">Canadá. Parlamento</narrative>
+            </provider-org>
+            <receiver-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <related-activity ref="XM-DAC-301-2-110699-001" type="3" />
+        <conditions attached="0" />
+    </iati-activity>
+
+    

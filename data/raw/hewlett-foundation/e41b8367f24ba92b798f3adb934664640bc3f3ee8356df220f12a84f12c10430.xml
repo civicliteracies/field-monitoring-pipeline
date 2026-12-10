@@ -1,0 +1,92 @@
+<iati-activity last-updated-datetime="2026-08-26T13:05:55Z" xml:lang="en" default-currency="USD">
+    <iati-identifier>US-EIN-941655673-2022-00748-GRA</iati-identifier>
+    <reporting-org ref="US-EIN-941655673" type="60">
+      <narrative>The William and Flora Hewlett Foundation</narrative>
+    </reporting-org>
+    <title>
+      <narrative>for support of the SRHR advocacy of CSOs and feminist activists in Francophone West Africa</narrative>
+    </title>
+    <description>
+      <narrative>This grant will support Equilibres &amp; Populations, an advocacy organization that combines social and political mobilization and solid partnerships with actors of change to improve the rights and health of women and girls around the world. Through core funding, technical assistance, and strategic exchanges, Equilibres &amp; Populations and partners will strengthen the sexual and reproductive health and rights (SRHR) ecosystem in Francophone West Africa to ensure that feminist activists and civil society organizations are well positioned to advance transformative and sustained policy and social change. During the grant period, Equipop and partners will work closely with donors to advocate for more and better funding for SRHR activism in Francophone West Africa. (Strategy: Global Reproductive Equity)</narrative>
+    </description>
+    <participating-org role="1" type="60" ref="US-EIN-941655673">
+      <narrative>The William and Flora Hewlett Foundation</narrative>
+    </participating-org>
+    <participating-org role="4" ref="null">
+      <narrative>Equipop</narrative>
+    </participating-org>
+    <other-identifier ref="2022-00748-GRA" type="A1" />
+    <activity-status code="2" />
+    <activity-date type="1" iso-date="2022-03-14" />
+    <activity-date type="3" iso-date="2027-03-14" />
+    <contact-info>
+      <organisation>
+        <narrative>Equipop</narrative>
+      </organisation>
+      <telephone>None</telephone>
+      <website>http://www.equipop.org</website>
+      <mailing-address>
+        <narrative>None</narrative>
+      </mailing-address>
+    </contact-info>
+    <recipient-region code="298" percentage="100.0">
+      <narrative>International &gt; Africa &gt; Western Africa</narrative>
+    </recipient-region>
+    <sector vocabulary="99" percentage="100.0" code="998">
+      <narrative>Gender Equity &amp; Governance</narrative>
+    </sector>
+    <collaboration-type code="3" />
+    <default-flow-type code="30" />
+    <default-finance-type code="110" />
+    <default-aid-type code="B03" />
+    <default-tied-status code="5" />
+    <transaction>
+      <transaction-type code="2" />
+      <transaction-date iso-date="2022-03-14" />
+      <value value-date="2022-03-14">2500000</value>
+      <provider-org ref="US-EIN-941655673">
+        <narrative>The William and Flora Hewlett Foundation</narrative>
+      </provider-org>
+      <receiver-org ref="null">
+        <narrative>Equipop</narrative>
+      </receiver-org>
+      <disbursement-channel code="2" />
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2022-03-28" />
+      <value value-date="2022-03-28">1500000</value>
+      <provider-org ref="US-EIN-941655673">
+        <narrative>The William and Flora Hewlett Foundation</narrative>
+      </provider-org>
+      <receiver-org ref="null">
+        <narrative>Equipop</narrative>
+      </receiver-org>
+      <disbursement-channel code="2" />
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2023-06-05" />
+      <value value-date="2023-06-05">500000</value>
+      <provider-org ref="US-EIN-941655673">
+        <narrative>The William and Flora Hewlett Foundation</narrative>
+      </provider-org>
+      <receiver-org ref="null">
+        <narrative>Equipop</narrative>
+      </receiver-org>
+      <disbursement-channel code="2" />
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2024-06-03" />
+      <value value-date="2024-06-03">500000</value>
+      <provider-org ref="US-EIN-941655673">
+        <narrative>The William and Flora Hewlett Foundation</narrative>
+      </provider-org>
+      <receiver-org ref="null">
+        <narrative>Equipop</narrative>
+      </receiver-org>
+      <disbursement-channel code="2" />
+    </transaction>
+  </iati-activity>
+  

@@ -1,0 +1,81 @@
+<iati-activity last-updated-datetime="2026-11-02T13:30:10Z" xml:lang="en" default-currency="USD">
+    <iati-identifier>US-EIN-941655673-2024-04581-GRA</iati-identifier>
+    <reporting-org ref="US-EIN-941655673" type="60">
+      <narrative>The William and Flora Hewlett Foundation</narrative>
+    </reporting-org>
+    <title>
+      <narrative>for general operating support</narrative>
+    </title>
+    <description>
+      <narrative>The National Coalition of Human Rights Defenders in Kenya works to strengthen the capacity of human rights defenders (HRDs) to work effectively and to reduce their vulnerability to the risk of persecution by advocating for a favorable legal and policy environment in Kenya. The coalition’s focus areas are informed by the need to address the intersecting issues and power that perpetuate violations of the rights of HRDs. It thus centers its work around these critical pathways: advocacy toward conducive operating environment; appropriate and rapid responses to the protection needs of HRDs; as well as offering capacity development, knowledge-management support, and movement building. (Strategy: Inclusive Governance)</narrative>
+    </description>
+    <participating-org role="1" type="60" ref="US-EIN-941655673">
+      <narrative>The William and Flora Hewlett Foundation</narrative>
+    </participating-org>
+    <participating-org role="4" ref="null">
+      <narrative>National Coalition of Human Rights Defenders</narrative>
+    </participating-org>
+    <other-identifier ref="2024-04581-GRA" type="A1" />
+    <activity-status code="2" />
+    <activity-date type="1" iso-date="2024-11-01" />
+    <activity-date type="3" iso-date="2026-11-01" />
+    <contact-info>
+      <organisation>
+        <narrative>National Coalition of Human Rights Defenders</narrative>
+      </organisation>
+      <telephone>None</telephone>
+      <website>https://defenderscoalition.org/</website>
+      <mailing-address>
+        <narrative>None</narrative>
+      </mailing-address>
+    </contact-info>
+    <recipient-country code="KE" percentage="100.0" />
+    <recipient-region code="298" percentage="100.0">
+      <narrative>International &gt; Africa &gt; Eastern Africa &gt; Kenya</narrative>
+    </recipient-region>
+    <sector vocabulary="99" percentage="100.0" code="998">
+      <narrative>Gender Equity &amp; Governance</narrative>
+    </sector>
+    <collaboration-type code="3" />
+    <default-flow-type code="30" />
+    <default-finance-type code="110" />
+    <default-aid-type code="B01" />
+    <default-tied-status code="5" />
+    <transaction>
+      <transaction-type code="2" />
+      <transaction-date iso-date="2024-10-16" />
+      <value value-date="2024-10-16">400000</value>
+      <provider-org ref="US-EIN-941655673">
+        <narrative>The William and Flora Hewlett Foundation</narrative>
+      </provider-org>
+      <receiver-org ref="null">
+        <narrative>National Coalition of Human Rights Defenders</narrative>
+      </receiver-org>
+      <disbursement-channel code="2" />
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2024-10-28" />
+      <value value-date="2024-10-28">200000</value>
+      <provider-org ref="US-EIN-941655673">
+        <narrative>The William and Flora Hewlett Foundation</narrative>
+      </provider-org>
+      <receiver-org ref="null">
+        <narrative>National Coalition of Human Rights Defenders</narrative>
+      </receiver-org>
+      <disbursement-channel code="2" />
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2025-02-24" />
+      <value value-date="2025-02-24">200000</value>
+      <provider-org ref="US-EIN-941655673">
+        <narrative>The William and Flora Hewlett Foundation</narrative>
+      </provider-org>
+      <receiver-org ref="null">
+        <narrative>National Coalition of Human Rights Defenders</narrative>
+      </receiver-org>
+      <disbursement-channel code="2" />
+    </transaction>
+  </iati-activity>
+  

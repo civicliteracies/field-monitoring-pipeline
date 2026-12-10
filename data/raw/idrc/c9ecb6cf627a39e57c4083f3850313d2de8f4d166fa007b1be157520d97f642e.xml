@@ -1,0 +1,196 @@
+<iati-activity last-updated-datetime="2026-09-01T15:01:40Z" xml:lang="en">
+        <iati-identifier>XM-DAC-301-2-110792-001</iati-identifier>
+        <reporting-org type="15" ref="XM-DAC-301-2">
+            <narrative xml:lang="en">International Development Research Centre</narrative>
+            <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            <narrative xml:lang="es">Centro Internacional de Investigaciones para el Desarrollo</narrative>
+        </reporting-org>
+        <title>
+            <narrative xml:lang="en">Afghanistan Research Initiative, Phase 2</narrative>
+            <narrative xml:lang="fr">Initiative de recherche afghane, phase 2</narrative>
+        </title>
+        <description type="1">
+            <narrative xml:lang="en">With the fall of the Afghan government in August 2021, visions for a future of promise and freedom for all Afghans came under severe threat, including the dismantling of research infrastructure, restrictions on freedom of expression, and threats to the personal safety of students, researchers and practitioners. Many Afghans with the skills and education needed to govern in the future were forced to flee. Researchers and scholars with experience and talent found themselves in exile, yet still committed to returning home with time. 
+
+IDRC set up the Afghanistan Research Initiative (ARI) with the University of Central Asia soon after these events. ARI has supported higher education students in the diaspora and provided research fellowships to Afghan PhD students and grants to Afghan scholars for research projects relevant to the future of Afghanistan. ARI has also hosted a valuable online network of more than 1,000 Afghan scholars worldwide, where they could exchange resources and give peer support through various research and policy leadership opportunities.
+
+There is an urgent need for research that both supports the voices of Afghans who wish to return to Afghanistan and also documents how the diaspora can contribute to the country’s future governance in times of crisis. This project builds on early successes and examines how to support the critical thinking of scholars and researchers who are committed to a democratic future for Afghanistan. Through research grants and fellowships for Afghan students, researchers and human rights advocates, Afghan perspectives are being strengthened, including the vital work of women scholars. Afghan-led research fosters an exchange between Afghan scholars and international actors to ensure that Afghan voices remain central to international analysis and studies about Afghanistan. This research will, in turn, inform the wider work of IDRC as to how it supports new Southern-led visions for civic space and democratic opportunities in countries in crisis.</narrative>
+            <narrative xml:lang="fr">Avec la chute du gouvernement afghan en août 2021, les visions d’un avenir prometteur et de liberté pour tous les Afghanes et Afghans ont été gravement menacées, notamment le démantèlement des infrastructures de recherche, les restrictions à la liberté d’expression et les menaces pour la sécurité personnelle des étudiantes et étudiants, des chercheuses et chercheurs et des praticiennes et praticiens. Un grand nombre d’Afghanes et d’Afghans possédant les compétences et l’éducation nécessaires pour gouverner à l’avenir ont été forcés de fuir. Des chercheuses et chercheurs et des universitaires expérimentés et talentueux se sont retrouvés en exil, mais toujours déterminés à rentrer chez eux au fil du temps. 
+
+Le CRDI a mis sur pied l’initiative de recherche afghane (IRA) avec l’Université d’Asie centrale peu après ces événements. L’IRA a soutenu des étudiantes et étudiants de l’enseignement supérieur dans la diaspora et a offert des bourses de recherche à des doctorantes et doctorants afghans et des subventions à des universitaires originaires d’Afghanistan pour des projets de recherche pertinents pour l’avenir de l’Afghanistan. L’IRA a également hébergé un précieux réseau en ligne de plus de 1 000 universitaires originaires d’Afghanistan dans le monde entier, où ils ont pu échanger des ressources et offrir un soutien par les pairs grâce à diverses possibilités de recherche et de leadership politique.
+
+Il y a un besoin urgent de recherches qui appuient les voix des Afghanes et Afghans qui souhaitent retourner en Afghanistan et documentent également comment la diaspora peut contribuer à la gouvernance future du pays en temps de crise. Ce projet s’appuie sur les premiers succès et examine comment soutenir la pensée critique des universitaires et des chercheuses et chercheurs qui s’engagent à assurer un avenir démocratique pour l’Afghanistan. Grâce à des subventions et des bourses de recherche pour des étudiantes et étudiants, des chercheuses et chercheurs et des défenseuses et défenseurs des droits de la personne afghans, les perspectives afghanes sont renforcées, y compris le travail essentiel des femmes universitaires. La recherche dirigée par les Afghanes et Afghans favorise l’échange entre les universitaires afghans et les parties prenantes internationales afin de s’assurer que les voix afghanes demeurent au cœur des analyses et des études internationales sur l’Afghanistan. Cette recherche éclairera le travail plus large du CRDI sur la façon dont il appuie les nouvelles visions du Sud en matière d’espace civique et de possibilités démocratiques dans les pays en crise.</narrative>
+        </description>
+        <participating-org role="2" type="80">
+            <narrative xml:lang="en">University of Central Asia</narrative>
+        </participating-org>
+        <participating-org role="3" type="15" ref="XM-DAC-301-2">
+            <narrative xml:lang="en">International Development Research Centre</narrative>
+            <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+        </participating-org>
+        <participating-org role="4" type="80">
+            <narrative xml:lang="en">University of Central Asia</narrative>
+        </participating-org>
+        <participating-org role="1" type="10" ref="XM-DAC-301-2">
+            <narrative xml:lang="en">Canada. Parliament</narrative>
+            <narrative xml:lang="fr">Canada. Parlement</narrative>
+            <narrative xml:lang="es">Canadá. Parlamento</narrative>
+        </participating-org>
+        <activity-status code="2" />
+        <activity-date iso-date="2025-07-01" type="2" />
+        <activity-date iso-date="2028-07-01" type="3" />
+        <contact-info type="1">
+            <organisation>
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </organisation>
+            <telephone>(+1) 613-236-6163</telephone>
+            <email>info@idrc.ca</email>
+            <website>http://www.idrc.ca</website>
+            <mailing-address>
+                <narrative xml:lang="en">PO Box 8500, Ottawa ON Canada, K1G 3H9</narrative>
+                <narrative xml:lang="fr">CP 8500, Ottawa ON Canada, K1G 3H9</narrative>
+            </mailing-address>
+        </contact-info>
+        <activity-scope code="3" />
+        <recipient-country code="KG" percentage="20" />
+        <recipient-country code="AF" percentage="80" />
+        <sector vocabulary="1" code="15150" percentage="100" />
+        <policy-marker vocabulary="1" code="1" significance="1" />
+        <policy-marker vocabulary="1" code="2" significance="0" />
+        <policy-marker vocabulary="1" code="3" significance="2" />
+        <policy-marker vocabulary="1" code="4" significance="0" />
+        <policy-marker vocabulary="1" code="5" significance="0" />
+        <policy-marker vocabulary="1" code="6" significance="0" />
+        <policy-marker vocabulary="1" code="7" significance="0" />
+        <policy-marker vocabulary="1" code="8" significance="0" />
+        <policy-marker vocabulary="1" code="9" significance="0" />
+        <collaboration-type code="1" />
+        <default-flow-type code="10" />
+        <default-finance-type code="110" />
+        <default-aid-type code="C01" />
+        <default-tied-status code="5" />
+        <budget status="2" type="1">
+            <period-start iso-date="2025-04-01" />
+            <period-end iso-date="2026-03-31" />
+            <value currency="CAD" value-date="2026-03-31">850000.00</value>
+        </budget>
+        <budget status="2" type="2">
+            <period-start iso-date="2026-04-01" />
+            <period-end iso-date="2027-03-31" />
+            <value currency="CAD" value-date="2027-03-31">0.00</value>
+        </budget>
+        <planned-disbursement type="1">
+            <period-start iso-date="2026-04-01" />
+            <period-end iso-date="2027-03-31" />
+            <value currency="CAD" value-date="2026-04-01">473008.00</value>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="80">
+                <narrative xml:lang="en">University of Central Asia</narrative>
+            </receiver-org>
+        </planned-disbursement>
+        <planned-disbursement type="1">
+            <period-start iso-date="2027-04-01" />
+            <period-end iso-date="2028-03-31" />
+            <value currency="CAD" value-date="2027-04-01">202892.00</value>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="80">
+                <narrative xml:lang="en">University of Central Asia</narrative>
+            </receiver-org>
+        </planned-disbursement>
+        <planned-disbursement type="1">
+            <period-start iso-date="2025-04-01" />
+            <period-end iso-date="2026-03-31" />
+            <value currency="CAD" value-date="2025-04-01">89100.00</value>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="80">
+                <narrative xml:lang="en">University of Central Asia</narrative>
+            </receiver-org>
+        </planned-disbursement>
+        <planned-disbursement type="1">
+            <period-start iso-date="2028-04-01" />
+            <period-end iso-date="2029-03-31" />
+            <value currency="CAD" value-date="2028-04-01">85000.00</value>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="80">
+                <narrative xml:lang="en">University of Central Asia</narrative>
+            </receiver-org>
+        </planned-disbursement>
+        <transaction>
+            <transaction-type code="3" />
+            <transaction-date iso-date="2025-09-30" />
+            <value currency="CAD" value-date="2025-09-30">89100.00</value>
+            <description>
+                <narrative xml:lang="en">Disbursement</narrative>
+                <narrative xml:lang="fr">Décaissement</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="80">
+                <narrative xml:lang="en">University of Central Asia</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="2" />
+            <transaction-date iso-date="2025-09-30" />
+            <value currency="CAD" value-date="2025-09-30">89100.00</value>
+            <description>
+                <narrative xml:lang="en">Outgoing Commitment</narrative>
+                <narrative xml:lang="fr">Engagement sortant</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="80">
+                <narrative xml:lang="en">University of Central Asia</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="11" />
+            <transaction-date iso-date="2025-09-30" />
+            <value currency="CAD" value-date="2025-09-30">850000.00</value>
+            <description>
+                <narrative xml:lang="en">Incoming Commitment</narrative>
+                <narrative xml:lang="fr">Engagement entrant</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">Canada. Parliament</narrative>
+                <narrative xml:lang="fr">Canada. Parlement</narrative>
+                <narrative xml:lang="es">Canadá. Parlamento</narrative>
+            </provider-org>
+            <receiver-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <conditions attached="1">
+            <condition type="2">
+                <narrative xml:lang="en">Grant is conditional on completion of specified terms of reference, receipt of specified deliverables</narrative>
+                <narrative xml:lang="fr">La bourse est octroyée à condition de respecter le mandat établi et de livrer les résultats attendus</narrative>
+            </condition>
+            <condition type="3">
+                <narrative xml:lang="en">Grant is conditional on periodic submission of a detailed accounting of expenditure of funds received from IDRC accompanied by estimation of budget for the next reporting period</narrative>
+                <narrative xml:lang="fr">La bourse est octroyée à condition de périodiquement présenter une justification détaillée de l'utilisation des fonds versés par le CRDI ainsi qu'une estimation budgétaire de la période de rapport suivante</narrative>
+            </condition>
+        </conditions>
+    </iati-activity>
+
+    

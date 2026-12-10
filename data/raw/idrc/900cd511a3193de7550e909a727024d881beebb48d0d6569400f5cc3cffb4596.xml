@@ -1,0 +1,205 @@
+<iati-activity last-updated-datetime="2026-09-01T15:01:40Z" xml:lang="en">
+        <iati-identifier>XM-DAC-301-2-110727-001</iati-identifier>
+        <reporting-org type="15" ref="XM-DAC-301-2">
+            <narrative xml:lang="en">International Development Research Centre</narrative>
+            <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            <narrative xml:lang="es">Centro Internacional de Investigaciones para el Desarrollo</narrative>
+        </reporting-org>
+        <title>
+            <narrative xml:lang="en">Creation of the Leaders Action Network for Environmental Activists and Defenders</narrative>
+            <narrative xml:lang="fr">Création de Leadership pour l’environnement et le développement</narrative>
+        </title>
+        <description type="1">
+            <narrative xml:lang="en">Environmental human rights defenders (EHRDs) — individuals and groups working to protect human rights related to the environment — are the most targeted group of human rights defenders worldwide. They face high levels of violence, harassment, stigmatization and criminalization for their work. In addition, they are increasingly becoming the target of new legislation that restricts their civic space and right to participation, particularly in the context of the climate emergency. A combination of insufficient legal protection, limited implementation of international standards and repressive measures at national and transnational levels exacerbates the threats faced by EHRDs and limits their ability to advocate for their rights, their lands and their communities.   
+
+This project aims to advance the recognition, protection and participation of EHRDs through the co-creation of the global multi-stakeholder Leaders Initiative for Environmental Activists and Defenders (LEAD). This network aims to initiate dialogue and action to address EHRDs’ needs when developing climate policies, upholding their rights and freedoms and tackling barriers which impede their ability to take part in climate processes. 
+
+The project will include activities such as research-based advocacy for knowledge uptake from EHRDs by global decision-makers, dialogue sessions with multiple stakeholders, publication of white papers, and capacity building at the global, regional and national levels. The project will promote the inclusion and participation of a broad and diverse coalition of EHRDs in key climate policy spaces. It will also drive forward action to protect their spaces to exercise human rights and freedoms of association, assembly and expression by securing strong EHRD-focused language in international decision-making texts and national-level policies.</narrative>
+            <narrative xml:lang="fr">Les activistes qui défendent les droits de la personne en matière d’environnement (ADPE) – des personnes et des groupes qui œuvrent à la protection des droits de la personne liés à l’environnement – sont le groupe d’activistes défendant les droits de la personne le plus ciblé dans le monde. Ces personnes font face à des niveaux élevés de violence, de harcèlement, de stigmatisation et de criminalisation pour leur travail. De plus, elles deviennent de plus en plus la cible de nouvelles lois qui restreignent leur espace civique et leur droit à la participation, en particulier dans le contexte de l’urgence climatique. La combinaison d’une protection juridique insuffisante, d’une mise en œuvre limitée des normes internationales et de mesures répressives aux niveaux national et transnational exacerbe les menaces auxquelles sont confrontés les ADPE et limite leur capacité à défendre leurs droits, leurs terres et leurs communautés. 
+
+Ce projet vise à faire progresser la reconnaissance, la protection et la participation des ADPE grâce à la création mixte multipartite mondiale de Leadership pour l’environnement et le développement (LEAD). Ce réseau vise à initier le dialogue et l’action pour répondre aux besoins des ADPE lorsque les activistes élaborent des politiques climatiques, défendent leurs droits et libertés et s’attaquent aux obstacles qui les empêchent de participer aux processus climatiques. 
+
+Le projet comprendra des activités telles que la sensibilisation basée sur la recherche pour l’adoption des connaissances émanant des ADPE par les décisionnaires à l’échelle mondiale, des séances de dialogue avec de multiples parties prenantes, la publication de livres blancs et le renforcement des capacités sur les plans mondial, régional et national. Le projet favorisera donc l’inclusion et la participation d’une coalition large et diversifiée de ADPE dans les principaux domaines de la politique climatique. Il fera également avancer les mesures visant à protéger leurs espaces d’exercice des droits de la personne et des libertés d’association, de réunion et d’expression en assurant un libellé fort axé sur les ADPE dans les textes décisionnels internationaux et les politiques nationales.</narrative>
+        </description>
+        <participating-org role="2" type="73">
+            <narrative xml:lang="en">Global Witness</narrative>
+        </participating-org>
+        <participating-org role="3" type="15" ref="XM-DAC-301-2">
+            <narrative xml:lang="en">International Development Research Centre</narrative>
+            <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+        </participating-org>
+        <participating-org role="4" type="73">
+            <narrative xml:lang="en">Global Witness</narrative>
+        </participating-org>
+        <participating-org role="1" type="10" ref="XM-DAC-301-2">
+            <narrative xml:lang="en">Canada. Parliament</narrative>
+            <narrative xml:lang="fr">Canada. Parlement</narrative>
+            <narrative xml:lang="es">Canadá. Parlamento</narrative>
+        </participating-org>
+        <activity-status code="2" />
+        <activity-date iso-date="2025-08-01" type="2" />
+        <activity-date iso-date="2026-08-01" type="3" />
+        <contact-info type="1">
+            <organisation>
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </organisation>
+            <telephone>(+1) 613-236-6163</telephone>
+            <email>info@idrc.ca</email>
+            <website>http://www.idrc.ca</website>
+            <mailing-address>
+                <narrative xml:lang="en">PO Box 8500, Ottawa ON Canada, K1G 3H9</narrative>
+                <narrative xml:lang="fr">CP 8500, Ottawa ON Canada, K1G 3H9</narrative>
+            </mailing-address>
+        </contact-info>
+        <activity-scope code="1" />
+        <recipient-region code="998" percentage="100" vocabulary="1" />
+        <sector vocabulary="1" code="15160" percentage="100" />
+        <policy-marker vocabulary="1" code="1" significance="1" />
+        <policy-marker vocabulary="1" code="2" significance="2" />
+        <policy-marker vocabulary="1" code="3" significance="2" />
+        <policy-marker vocabulary="1" code="4" significance="0" />
+        <policy-marker vocabulary="1" code="5" significance="0" />
+        <policy-marker vocabulary="1" code="6" significance="0" />
+        <policy-marker vocabulary="1" code="7" significance="0" />
+        <policy-marker vocabulary="1" code="8" significance="0" />
+        <policy-marker vocabulary="1" code="9" significance="0" />
+        <collaboration-type code="1" />
+        <default-flow-type code="10" />
+        <default-finance-type code="110" />
+        <default-aid-type code="C01" />
+        <default-tied-status code="5" />
+        <budget status="2" type="1">
+            <period-start iso-date="2025-04-01" />
+            <period-end iso-date="2026-03-31" />
+            <value currency="CAD" value-date="2026-03-31">149900.00</value>
+        </budget>
+        <budget status="2" type="2">
+            <period-start iso-date="2026-04-01" />
+            <period-end iso-date="2027-03-31" />
+            <value currency="CAD" value-date="2027-03-31">0.00</value>
+        </budget>
+        <planned-disbursement type="1">
+            <period-start iso-date="2026-04-01" />
+            <period-end iso-date="2027-03-31" />
+            <value currency="CAD" value-date="2026-04-01">10493.00</value>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="73">
+                <narrative xml:lang="en">Global Witness</narrative>
+            </receiver-org>
+        </planned-disbursement>
+        <planned-disbursement type="1">
+            <period-start iso-date="2025-04-01" />
+            <period-end iso-date="2026-03-31" />
+            <value currency="CAD" value-date="2025-04-01">139407.00</value>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="73">
+                <narrative xml:lang="en">Global Witness</narrative>
+            </receiver-org>
+        </planned-disbursement>
+        <transaction>
+            <transaction-type code="3" />
+            <transaction-date iso-date="2025-09-30" />
+            <value currency="CAD" value-date="2025-09-30">81500.00</value>
+            <description>
+                <narrative xml:lang="en">Disbursement</narrative>
+                <narrative xml:lang="fr">Décaissement</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="73">
+                <narrative xml:lang="en">Global Witness</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="3" />
+            <transaction-date iso-date="2026-03-31" />
+            <value currency="CAD" value-date="2026-03-31">57907.00</value>
+            <description>
+                <narrative xml:lang="en">Disbursement</narrative>
+                <narrative xml:lang="fr">Décaissement</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="73">
+                <narrative xml:lang="en">Global Witness</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="2" />
+            <transaction-date iso-date="2025-09-30" />
+            <value currency="CAD" value-date="2025-09-30">81500.00</value>
+            <description>
+                <narrative xml:lang="en">Outgoing Commitment</narrative>
+                <narrative xml:lang="fr">Engagement sortant</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="73">
+                <narrative xml:lang="en">Global Witness</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="2" />
+            <transaction-date iso-date="2026-03-31" />
+            <value currency="CAD" value-date="2026-03-31">57907.00</value>
+            <description>
+                <narrative xml:lang="en">Outgoing Commitment</narrative>
+                <narrative xml:lang="fr">Engagement sortant</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="73">
+                <narrative xml:lang="en">Global Witness</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="11" />
+            <transaction-date iso-date="2025-09-30" />
+            <value currency="CAD" value-date="2025-09-30">149900.00</value>
+            <description>
+                <narrative xml:lang="en">Incoming Commitment</narrative>
+                <narrative xml:lang="fr">Engagement entrant</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">Canada. Parliament</narrative>
+                <narrative xml:lang="fr">Canada. Parlement</narrative>
+                <narrative xml:lang="es">Canadá. Parlamento</narrative>
+            </provider-org>
+            <receiver-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <conditions attached="1">
+            <condition type="2">
+                <narrative xml:lang="en">Grant is conditional on completion of specified terms of reference, receipt of specified deliverables</narrative>
+                <narrative xml:lang="fr">La bourse est octroyée à condition de respecter le mandat établi et de livrer les résultats attendus</narrative>
+            </condition>
+            <condition type="3">
+                <narrative xml:lang="en">Grant is conditional on periodic submission of a detailed accounting of expenditure of funds received from IDRC accompanied by estimation of budget for the next reporting period</narrative>
+                <narrative xml:lang="fr">La bourse est octroyée à condition de périodiquement présenter une justification détaillée de l'utilisation des fonds versés par le CRDI ainsi qu'une estimation budgétaire de la période de rapport suivante</narrative>
+            </condition>
+        </conditions>
+    </iati-activity>
+
+    

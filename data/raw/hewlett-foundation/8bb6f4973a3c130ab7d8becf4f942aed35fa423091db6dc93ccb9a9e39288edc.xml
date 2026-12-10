@@ -1,0 +1,80 @@
+<iati-activity last-updated-datetime="2026-10-09T22:51:14Z" xml:lang="en" default-currency="USD">
+    <iati-identifier>US-EIN-941655673-2024-04064-GRA</iati-identifier>
+    <reporting-org ref="US-EIN-941655673" type="60">
+      <narrative>The William and Flora Hewlett Foundation</narrative>
+    </reporting-org>
+    <title>
+      <narrative>for the Centre for Intellectual Property and Information Technology Law</narrative>
+    </title>
+    <description>
+      <narrative>The Centre for Intellectual Property and Information Technology Law (CIPIT) is an academic research and policy center based in Nairobi, Kenya, and housed under Strathmore University. Its mission is to develop a body of evidence-based research on emerging technologies and digital landscapes in Africa that is accessible to policymakers and may be used to shape the continent’s information communication technology (ICT) and intellectual property (IP) governance structures, legislation, and policies; to strengthen Africa’s research community in these fields; and to train the next generation of African thought leaders and researchers in these fields. Given the growing interdependencies between data governance, artificial intelligence (AI), intellectual property, and other related issues in the space, this grant renews support to CIPIT and expands the support to all four of its departments: an Artificial Intelligence for Development (AI4D) Policy Centre, a Data Policy Centre, an IP department, and an ICT department. (Previous grants had been limited to the Data Policy Centre). This broader and more flexible support will sustain the ongoing data governance work, while exploring intersections with (and expanding into) critical research on artificial intelligence law and policy in Africa, the evolution and enforcement of intellectual property rights, as well as digital rights. (Strategy: Evidence-Informed Policymaking)</narrative>
+    </description>
+    <participating-org role="1" type="60" ref="US-EIN-941655673">
+      <narrative>The William and Flora Hewlett Foundation</narrative>
+    </participating-org>
+    <participating-org role="4" ref="null">
+      <narrative>Strathmore University</narrative>
+    </participating-org>
+    <other-identifier ref="2024-04064-GRA" type="A1" />
+    <activity-status code="2" />
+    <activity-date type="1" iso-date="2024-11-01" />
+    <activity-date type="3" iso-date="2026-11-01" />
+    <contact-info>
+      <organisation>
+        <narrative>Strathmore University</narrative>
+      </organisation>
+      <telephone>None</telephone>
+      <website>https://strathmore.edu/</website>
+      <mailing-address>
+        <narrative>None</narrative>
+      </mailing-address>
+    </contact-info>
+    <recipient-region code="298" percentage="100.0">
+      <narrative>International &gt; Africa &gt; Eastern Africa</narrative>
+    </recipient-region>
+    <sector vocabulary="99" percentage="100.0" code="998">
+      <narrative>Gender Equity &amp; Governance</narrative>
+    </sector>
+    <collaboration-type code="3" />
+    <default-flow-type code="30" />
+    <default-finance-type code="110" />
+    <default-aid-type code="B03" />
+    <default-tied-status code="5" />
+    <transaction>
+      <transaction-type code="2" />
+      <transaction-date iso-date="2024-10-30" />
+      <value value-date="2024-10-30">300000</value>
+      <provider-org ref="US-EIN-941655673">
+        <narrative>The William and Flora Hewlett Foundation</narrative>
+      </provider-org>
+      <receiver-org ref="null">
+        <narrative>Strathmore University</narrative>
+      </receiver-org>
+      <disbursement-channel code="2" />
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2024-12-09" />
+      <value value-date="2024-12-09">150000</value>
+      <provider-org ref="US-EIN-941655673">
+        <narrative>The William and Flora Hewlett Foundation</narrative>
+      </provider-org>
+      <receiver-org ref="null">
+        <narrative>Strathmore University</narrative>
+      </receiver-org>
+      <disbursement-channel code="2" />
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2025-12-17" />
+      <value value-date="2025-12-17">150000</value>
+      <provider-org ref="US-EIN-941655673">
+        <narrative>The William and Flora Hewlett Foundation</narrative>
+      </provider-org>
+      <receiver-org ref="null">
+        <narrative>Strathmore University</narrative>
+      </receiver-org>
+      <disbursement-channel code="2" />
+    </transaction>
+  </iati-activity>
+  

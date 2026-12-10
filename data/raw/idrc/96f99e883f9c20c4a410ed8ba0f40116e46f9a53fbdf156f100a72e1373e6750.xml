@@ -1,0 +1,261 @@
+<iati-activity last-updated-datetime="2026-08-28T17:28:29Z" xml:lang="en">
+        <iati-identifier>XM-DAC-301-2-109617-002</iati-identifier>
+        <reporting-org type="15" ref="XM-DAC-301-2">
+            <narrative xml:lang="en">International Development Research Centre</narrative>
+            <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            <narrative xml:lang="es">Centro Internacional de Investigaciones para el Desarrollo</narrative>
+        </reporting-org>
+        <title>
+            <narrative xml:lang="en">Initiative for the Development of Artificial Intelligence (IDIA): Francophone Policy Research Network</narrative>
+            <narrative xml:lang="fr">Initiative pour le Développement de l’Intelligence Artificielle (IDIA) : Réseau francophone de recherche sur les politiques</narrative>
+        </title>
+        <description type="1">
+            <narrative xml:lang="en">In Francophone Africa, Artificial Intelligence (AI) is at a precarious stage and remains virtually untapped. Little known to decision-makers, it nevertheless has an essential role to play in improving the efficiency of processes and the quality of decision-making. Institutions such as AFRIA (Francophone Agency for Artificial Intelligence) are working to establish public policies that stimulate digital technology and transform AI challenges into development opportunities. This is an important step, but one that remains insufficient to push governments to give more importance to AI and its solutions.
+
+The Initiative for the Development of Artificial Intelligence (IDIA) is a research project that aims to address the lack of data and evidence on AI in French-speaking Africa. It will contribute to the adoption of responsible AI in French-speaking Africa through research that informs national and regional strategies and policies. IDIA will provide concrete avenues for public policies and strategies in French-speaking Africa that consider all the issues surrounding responsible AI through research conducted by committed and complementary institutions and in collaboration with decision-makers.
+
+To do this, the project will establish a French-speaking network of researchers working on AI policies, will strive to strengthen the capacities of research teams and policymakers in French-speaking Africa, and will support teams of researchers in the production of contextual, targeted. and demand-driven research with input from policymakers. The evidence produced as well as the commitment of decision-makers upstream of the project will be key to influencing the development and adoption of responsible AI policies and strategies. To support this desired change, the research elements and products (intermediate and final) will be positioned on the pan-African and international scene, policy documents will be produced and published, and civil society will be called upon to ensure equitable participation from all walks of life.
+
+This project is supported through the Artificial Intelligence for Development in Africa (AI4D) program, a joint investment from IDRC and the Swedish International Development Cooperation Agency, which focuses on three main pillars: capacity strengthening and amplifying AI talent and communities in Africa, supporting rights and inclusion through the development of responsible AI policy, and advancing AI innovation networks to address Africa's development challenges.
+
+</narrative>
+            <narrative xml:lang="fr">L’Intelligence artificielle (IA) en Afrique Francophone est à un stade précaire et demeure quasi-inexploitée. Méconnue des décideurs, elle a pourtant un rôle essentiel à jouer dans l’amélioration de l’efficacité des processus et la qualité de la prise de décision. Des institutions telles que l’Agence Francophone pour l'Intelligence Artificielle (AFRIA) oeuvrent à la mise en place des politiques publiques qui stimulent le numérique et la transformation des défis de l’IA en opportunités de développement. Un pas certes, mais qui demeure insuffisant pour pousser les gouvernements à accorder plus d’importance à l’IA et ses solutions.
+
+L’Initiative pour le Développement de l’Intelligence Artificielle (IDIA) est un projet de recherche qui vise à répondre au manque de données et d’évidences probantes sur l’IA en Afrique francophone et contribuera à l’adoption d’une IA responsable en Afrique francophone à travers des recherches qui informent des stratégies et politiques nationales et régionales. Il fournira des pistes concrètes de politiques publiques et stratégies en Afrique francophone qui prennent en compte tous les enjeux autour d'une IA responsable, à travers une recherche conduite par des institutions engagées et complémentaires et en collaboration avec les décideurs.
+
+Le projet mettra en place un réseau francophone de chercheurs travaillant sur les politiques d’IA, s’attèlera à renforcer les capacités d'équipes de recherche et de décideurs politiques en Afrique francophone et accompagnera les équipes de chercheurs dans la production d’une recherche contextuelle, ciblée et orientée par la demande, avec la contribution des décideurs politiques. Les évidences produites ainsi que l’engagement des décideurs en amont du projet seront clé pour influencer le développement et l’adoption de politiques et stratégies sur l'IA responsable. Pour appuyer ce changement recherché les éléments et produits de recherche (intermédiaires et finaux) seront positionnés sur la scène panafricaine et internationale, des documents de politiques seront produits et publiés et la société civile sera mise à contribution pour s’assurer d’une participation équitable de toutes les couches de la société́.
+
+Ce projet est soutenu par le programme Intelligence artificielle pour le développement en Afrique (IAPD Afrique), un investissement conjoint du CRDI et de l’Agence suédoise de coopération au développement international (ASDI) qui se concentre sur trois piliers principaux : le renforcement des capacités et l’amplification des talents et des communautés de l’IA en Afrique, le soutien des droits et de l’inclusion par l’élaboration d’une politique responsable en matière d’IA, et l’avancement des réseaux d’innovation en IA pour relever les défis du développement en Afrique.
+</narrative>
+        </description>
+        <participating-org role="2" type="72">
+            <narrative xml:lang="en">NIYEL SUARL</narrative>
+            <narrative xml:lang="fr">NIYEL SUARL</narrative>
+        </participating-org>
+        <participating-org role="4" type="72">
+            <narrative xml:lang="en">NIYEL SUARL</narrative>
+            <narrative xml:lang="fr">NIYEL SUARL</narrative>
+        </participating-org>
+        <participating-org role="1" type="10" ref="SE-0">
+            <narrative xml:lang="en">Swedish International Development Cooperation Agency</narrative>
+            <narrative xml:lang="fr">Agence suédoise de coopération internationale au développement</narrative>
+            <narrative xml:lang="es">Agencia Sueca de Cooperación Internacional para el Desarrollo</narrative>
+        </participating-org>
+        <participating-org role="3" type="15" ref="XM-DAC-301-2">
+            <narrative xml:lang="en">International Development Research Centre</narrative>
+            <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+        </participating-org>
+        <activity-status code="4" />
+        <activity-date iso-date="2021-03-09" type="2" />
+        <activity-date iso-date="2024-09-09" type="3" />
+        <activity-date iso-date="2025-06-02" type="4" />
+        <contact-info type="1">
+            <organisation>
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </organisation>
+            <telephone>(+1) 613-236-6163</telephone>
+            <email>info@idrc.ca</email>
+            <website>http://www.idrc.ca</website>
+            <mailing-address>
+                <narrative xml:lang="en">PO Box 8500, Ottawa ON Canada, K1G 3H9</narrative>
+                <narrative xml:lang="fr">CP 8500, Ottawa ON Canada, K1G 3H9</narrative>
+            </mailing-address>
+        </contact-info>
+        <activity-scope code="2" />
+        <recipient-region code="289" percentage="100" vocabulary="1" />
+        <sector vocabulary="1" code="43082" percentage="100" />
+        <policy-marker vocabulary="1" code="1" significance="0" />
+        <policy-marker vocabulary="1" code="2" significance="0" />
+        <policy-marker vocabulary="1" code="3" significance="0" />
+        <policy-marker vocabulary="1" code="4" significance="0" />
+        <policy-marker vocabulary="1" code="5" significance="0" />
+        <policy-marker vocabulary="1" code="6" significance="0" />
+        <policy-marker vocabulary="1" code="7" significance="0" />
+        <policy-marker vocabulary="1" code="8" significance="0" />
+        <policy-marker vocabulary="1" code="9" significance="0" />
+        <collaboration-type code="1" />
+        <default-flow-type code="10" />
+        <default-finance-type code="110" />
+        <default-aid-type code="C01" />
+        <default-tied-status code="5" />
+        <budget status="2" type="2">
+            <period-start iso-date="2023-04-01" />
+            <period-end iso-date="2024-03-31" />
+            <value currency="CAD" value-date="2024-03-31">0.00</value>
+        </budget>
+        <budget status="2" type="1">
+            <period-start iso-date="2020-04-01" />
+            <period-end iso-date="2021-03-31" />
+            <value currency="CAD" value-date="2021-03-31">81900.00</value>
+        </budget>
+        <budget status="2" type="2">
+            <period-start iso-date="2021-04-01" />
+            <period-end iso-date="2022-03-31" />
+            <value currency="CAD" value-date="2022-03-31">0.00</value>
+        </budget>
+        <budget status="2" type="2">
+            <period-start iso-date="2022-04-01" />
+            <period-end iso-date="2023-03-31" />
+            <value currency="CAD" value-date="2023-03-31">0.00</value>
+        </budget>
+        <budget status="2" type="2">
+            <period-start iso-date="2025-04-01" />
+            <period-end iso-date="2026-03-31" />
+            <value currency="CAD" value-date="2026-03-31">0.00</value>
+        </budget>
+        <budget status="2" type="2">
+            <period-start iso-date="2024-04-01" />
+            <period-end iso-date="2025-03-31" />
+            <value currency="CAD" value-date="2025-03-31">-28393.00</value>
+        </budget>
+        <planned-disbursement type="1">
+            <period-start iso-date="2024-04-01" />
+            <period-end iso-date="2025-03-31" />
+            <value currency="CAD" value-date="2024-04-01">-20203.00</value>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="72">
+                <narrative xml:lang="en">NIYEL SUARL</narrative>
+                <narrative xml:lang="fr">NIYEL SUARL</narrative>
+            </receiver-org>
+        </planned-disbursement>
+        <planned-disbursement type="1">
+            <period-start iso-date="2021-04-01" />
+            <period-end iso-date="2022-03-31" />
+            <value currency="CAD" value-date="2021-04-01">73710.00</value>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="72">
+                <narrative xml:lang="en">NIYEL SUARL</narrative>
+                <narrative xml:lang="fr">NIYEL SUARL</narrative>
+            </receiver-org>
+        </planned-disbursement>
+        <transaction>
+            <transaction-type code="3" />
+            <transaction-date iso-date="2025-06-30" />
+            <value currency="CAD" value-date="2025-06-30">-20203.00</value>
+            <description>
+                <narrative xml:lang="en">Disbursement</narrative>
+                <narrative xml:lang="fr">Décaissement</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="72">
+                <narrative xml:lang="en">NIYEL SUARL</narrative>
+                <narrative xml:lang="fr">NIYEL SUARL</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="3" />
+            <transaction-date iso-date="2022-03-31" />
+            <value currency="CAD" value-date="2022-03-31">73710.00</value>
+            <description>
+                <narrative xml:lang="en">Disbursement</narrative>
+                <narrative xml:lang="fr">Décaissement</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="72">
+                <narrative xml:lang="en">NIYEL SUARL</narrative>
+                <narrative xml:lang="fr">NIYEL SUARL</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="2" />
+            <transaction-date iso-date="2025-06-30" />
+            <value currency="CAD" value-date="2025-06-30">-20203.00</value>
+            <description>
+                <narrative xml:lang="en">Outgoing Commitment</narrative>
+                <narrative xml:lang="fr">Engagement sortant</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="72">
+                <narrative xml:lang="en">NIYEL SUARL</narrative>
+                <narrative xml:lang="fr">NIYEL SUARL</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="2" />
+            <transaction-date iso-date="2022-03-31" />
+            <value currency="CAD" value-date="2022-03-31">73710.00</value>
+            <description>
+                <narrative xml:lang="en">Outgoing Commitment</narrative>
+                <narrative xml:lang="fr">Engagement sortant</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="72">
+                <narrative xml:lang="en">NIYEL SUARL</narrative>
+                <narrative xml:lang="fr">NIYEL SUARL</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="11" />
+            <transaction-date iso-date="2025-03-31" />
+            <value currency="CAD" value-date="2025-03-31">-28393.00</value>
+            <description>
+                <narrative xml:lang="en">Incoming Commitment</narrative>
+                <narrative xml:lang="fr">Engagement entrant</narrative>
+            </description>
+            <provider-org type="10" ref="SE-0">
+                <narrative xml:lang="en">Swedish International Development Cooperation Agency</narrative>
+                <narrative xml:lang="fr">Agence suédoise de coopération internationale au développement</narrative>
+                <narrative xml:lang="es">Agencia Sueca de Cooperación Internacional para el Desarrollo</narrative>
+            </provider-org>
+            <receiver-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="11" />
+            <transaction-date iso-date="2021-03-31" />
+            <value currency="CAD" value-date="2021-03-31">81900.00</value>
+            <description>
+                <narrative xml:lang="en">Incoming Commitment</narrative>
+                <narrative xml:lang="fr">Engagement entrant</narrative>
+            </description>
+            <provider-org type="10" ref="SE-0">
+                <narrative xml:lang="en">Swedish International Development Cooperation Agency</narrative>
+                <narrative xml:lang="fr">Agence suédoise de coopération internationale au développement</narrative>
+                <narrative xml:lang="es">Agencia Sueca de Cooperación Internacional para el Desarrollo</narrative>
+            </provider-org>
+            <receiver-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <related-activity ref="XM-DAC-301-2-109617-001" type="3" />
+        <conditions attached="1">
+            <condition type="2">
+                <narrative xml:lang="en">Grant is conditional on completion of specified terms of reference, receipt of specified deliverables</narrative>
+                <narrative xml:lang="fr">La bourse est octroyée à condition de respecter le mandat établi et de livrer les résultats attendus</narrative>
+            </condition>
+            <condition type="3">
+                <narrative xml:lang="en">Grant is conditional on periodic submission of a detailed accounting of expenditure of funds received from IDRC accompanied by estimation of budget for the next reporting period</narrative>
+                <narrative xml:lang="fr">La bourse est octroyée à condition de périodiquement présenter une justification détaillée de l'utilisation des fonds versés par le CRDI ainsi qu'une estimation budgétaire de la période de rapport suivante</narrative>
+            </condition>
+        </conditions>
+    </iati-activity>
+
+    

@@ -1,0 +1,127 @@
+<iati-activity last-updated-datetime="2026-09-01T15:01:40Z" xml:lang="en">
+        <iati-identifier>XM-DAC-301-2-110732-002</iati-identifier>
+        <reporting-org type="15" ref="XM-DAC-301-2">
+            <narrative xml:lang="en">International Development Research Centre</narrative>
+            <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            <narrative xml:lang="es">Centro Internacional de Investigaciones para el Desarrollo</narrative>
+        </reporting-org>
+        <title>
+            <narrative xml:lang="en">The Masakhane AI languages hub</narrative>
+            <narrative xml:lang="fr">Le carrefour d’IA de Masakhane pour les langues</narrative>
+        </title>
+        <description type="1">
+            <narrative xml:lang="en">Artificial intelligence (AI) systems are only as robust and equitable as the data they are trained on. However, African languages remain grossly underrepresented in the foundational datasets powering modern AI. Despite accounting for over one billion speakers across more than 2,000 languages, African linguistic and cultural diversity is largely absent from large-scale language models, speech systems and generative AI platforms. This exclusion not only limits the performance and usability of AI tools in African contexts, it also deepens digital inequities, particularly for rural populations, women and speakers of indigenous or unwritten languages. 
+
+The Masakhane AI Hub for African Languages is a strategic response to this foundational gap. It will develop comprehensive, open-source, culturally grounded multimodal datasets across 40 African languages covering text, speech and visual datasets. There will be a deliberate focus on gender balance, cultural/regional diversity and bias mitigation. This will enable the development of inclusive AI tools tailored to African realities — like speech-based services in health care, multilingual education platforms and local language assistants in agriculture. By anchoring this work in Masakhane, which is a grassroots, expert-led organization that champions participatory methods, the project aims to shift Africa from being a data-poor consumer of AI technologies to a globally recognized contributor to ethical and inclusive AI innovation.  
+
+This project is a part of the Artificial Intelligence for Development program, a five-year partnership between IDRC and the United Kingdom’s Foreign, Commonwealth and Development Office to support policy, innovations and expanded leadership to spur safe and responsible AI development and use in Africa. The vision of the new partnership is to support an inclusive responsible AI ecosystem that improves quality of life for all in Africa and beyond.</narrative>
+            <narrative xml:lang="fr">Les systèmes d’intelligence artificielle (IA) s’avèrent aussi robustes et équitables que les données sur lesquelles ils sont entraînés. Cependant, les langues africaines restent largement sous-représentées dans les ensembles de données fondamentaux qui alimentent l’IA moderne. Forte de plus d’un milliard de locutrices et locuteurs utilisant plus de 2 000 langues, la diversité linguistique et culturelle africaine est largement absente des modèles linguistiques à grande échelle, des systèmes de parole et des plateformes d’IA générative. Cette exclusion limite non seulement le rendement et la convivialité des outils d’IA dans les contextes africains, mais elle aggrave également les inégalités numériques, en particulier pour les populations rurales, les femmes et les personnes de langues autochtones ou non écrites. 
+
+Le Carrefour d’IA de Masakhane pour les langues africaines constitue une réponse stratégique à cette lacune fondamentale. Il développera des ensembles de données multimodaux complets, à source ouverte et culturellement ancrés dans 40 langues africaines couvrant des ensembles de données textuelles, vocales et visuelles. L’accent sera délibérément mis sur l’équilibre entre les sexes, la diversité culturelle et régionale ainsi que sur l’atténuation des préjugés. Il permettra le développement d’outils d’IA inclusifs adaptés aux réalités africaines, comme les services de parole dans les soins de santé, les plateformes d’éducation multilingues et les assistants linguistiques locaux dans l’agriculture. En basant ce travail à Masakhane, qui est une organisation locale dirigée par des spécialistes défendant les méthodes participatives, le projet vise à faire passer l’Afrique d’une consommatrice de technologies d’IA pauvre en données à une contributrice mondialement reconnue à l’innovation éthique et inclusive en matière d’IA. 
+
+Ce projet s’inscrit dans le cadre du programme Intelligence artificielle pour le développement, un partenariat quinquennal entre le CRDI et le Foreign, Commonwealth and Development Office du Royaume-Uni visant à soutenir les politiques, les innovations et un leadership élargi afin de stimuler l’utilisation et le développement sûrs et responsables de l’IA en Afrique. Le nouveau partenariat vise à soutenir un écosystème d’IA inclusif et responsable qui améliore la qualité de vie pour tout le monde en Afrique et ailleurs.</narrative>
+        </description>
+        <participating-org role="2" type="24">
+            <narrative xml:lang="en">Recipient(s) to be Determined -- Holding Tank</narrative>
+            <narrative xml:lang="fr">Bénéficiaire(s) non spécifié(s) -- Réservoir</narrative>
+        </participating-org>
+        <participating-org role="3" type="15" ref="XM-DAC-301-2">
+            <narrative xml:lang="en">International Development Research Centre</narrative>
+            <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+        </participating-org>
+        <participating-org role="4" type="24">
+            <narrative xml:lang="en">Recipient(s) to be Determined -- Holding Tank</narrative>
+            <narrative xml:lang="fr">Bénéficiaire(s) non spécifié(s) -- Réservoir</narrative>
+        </participating-org>
+        <participating-org role="1" type="10" ref="GB-GOV-1" activity-id="GB-GOV-1-400191">
+            <narrative xml:lang="en">Great Britain. Foreign, Commonwealth &amp; Development Office</narrative>
+        </participating-org>
+        <participating-org role="1" type="10" ref="XM-DAC-301-2">
+            <narrative xml:lang="en">Canada. Parliament</narrative>
+            <narrative xml:lang="fr">Canada. Parlement</narrative>
+            <narrative xml:lang="es">Canadá. Parlamento</narrative>
+        </participating-org>
+        <activity-status code="2" />
+        <activity-date iso-date="2025-09-01" type="2" />
+        <activity-date iso-date="2027-09-01" type="3" />
+        <contact-info type="1">
+            <organisation>
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </organisation>
+            <telephone>(+1) 613-236-6163</telephone>
+            <email>info@idrc.ca</email>
+            <website>http://www.idrc.ca</website>
+            <mailing-address>
+                <narrative xml:lang="en">PO Box 8500, Ottawa ON Canada, K1G 3H9</narrative>
+                <narrative xml:lang="fr">CP 8500, Ottawa ON Canada, K1G 3H9</narrative>
+            </mailing-address>
+        </contact-info>
+        <activity-scope code="2" />
+        <recipient-region code="289" percentage="100" vocabulary="1" />
+        <sector vocabulary="1" code="43082" percentage="100" />
+        <policy-marker vocabulary="1" code="1" significance="1" />
+        <policy-marker vocabulary="1" code="2" significance="0" />
+        <policy-marker vocabulary="1" code="3" significance="0" />
+        <policy-marker vocabulary="1" code="4" significance="0" />
+        <policy-marker vocabulary="1" code="5" significance="0" />
+        <policy-marker vocabulary="1" code="6" significance="0" />
+        <policy-marker vocabulary="1" code="7" significance="0" />
+        <policy-marker vocabulary="1" code="8" significance="0" />
+        <policy-marker vocabulary="1" code="9" significance="0" />
+        <collaboration-type code="1" />
+        <default-flow-type code="10" />
+        <default-finance-type code="110" />
+        <default-aid-type code="C01" />
+        <default-tied-status code="5" />
+        <budget status="2" type="1">
+            <period-start iso-date="2025-04-01" />
+            <period-end iso-date="2026-03-31" />
+            <value currency="CAD" value-date="2026-03-31">1766000.00</value>
+        </budget>
+        <budget status="2" type="2">
+            <period-start iso-date="2026-04-01" />
+            <period-end iso-date="2027-03-31" />
+            <value currency="CAD" value-date="2027-03-31">0.00</value>
+        </budget>
+        <transaction>
+            <transaction-type code="11" />
+            <transaction-date iso-date="2025-09-30" />
+            <value currency="CAD" value-date="2025-09-30">1471666.56</value>
+            <description>
+                <narrative xml:lang="en">Incoming Commitment</narrative>
+                <narrative xml:lang="fr">Engagement entrant</narrative>
+            </description>
+            <provider-org type="10" provider-activity-id="GB-GOV-1-400191" ref="GB-GOV-1">
+                <narrative xml:lang="en">Great Britain. Foreign, Commonwealth &amp; Development Office</narrative>
+            </provider-org>
+            <receiver-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="11" />
+            <transaction-date iso-date="2025-09-30" />
+            <value currency="CAD" value-date="2025-09-30">294333.44</value>
+            <description>
+                <narrative xml:lang="en">Incoming Commitment</narrative>
+                <narrative xml:lang="fr">Engagement entrant</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">Canada. Parliament</narrative>
+                <narrative xml:lang="fr">Canada. Parlement</narrative>
+                <narrative xml:lang="es">Canadá. Parlamento</narrative>
+            </provider-org>
+            <receiver-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <related-activity ref="XM-DAC-301-2-110732-001" type="3" />
+        <conditions attached="0" />
+    </iati-activity>
+
+    

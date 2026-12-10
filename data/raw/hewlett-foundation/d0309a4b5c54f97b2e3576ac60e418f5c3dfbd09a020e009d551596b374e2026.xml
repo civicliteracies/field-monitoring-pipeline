@@ -1,0 +1,71 @@
+<iati-activity last-updated-datetime="2026-10-29T14:00:16Z" xml:lang="en" default-currency="USD">
+    <iati-identifier>US-EIN-941655673-2026-06771-GRA</iati-identifier>
+    <reporting-org ref="US-EIN-941655673" type="60">
+      <narrative>The William and Flora Hewlett Foundation</narrative>
+    </reporting-org>
+    <title>
+      <narrative>for general operating support</narrative>
+    </title>
+    <description>
+      <narrative>Open Data Watch works with governments, international institutions, and civil society to strengthen open, inclusive, and trustworthy development data systems worldwide — ensuring that policymaking, accountability, and sustainable development are rooted in data systems that are transparent, resilient, and responsive to the needs of countries and the people they serve.</narrative>
+    </description>
+    <participating-org role="1" type="60" ref="US-EIN-941655673">
+      <narrative>The William and Flora Hewlett Foundation</narrative>
+    </participating-org>
+    <participating-org role="4" ref="US-EIN-463036686">
+      <narrative>Open Data Watch</narrative>
+    </participating-org>
+    <other-identifier ref="2026-06771-GRA" type="A1" />
+    <activity-status code="2" />
+    <activity-date type="1" iso-date="2026-05-01" />
+    <activity-date type="3" iso-date="2029-05-01" />
+    <contact-info>
+      <organisation>
+        <narrative>Open Data Watch</narrative>
+      </organisation>
+      <telephone>None</telephone>
+      <website>http://www.opendatawatch.com</website>
+      <mailing-address>
+        <narrative>None</narrative>
+      </mailing-address>
+    </contact-info>
+    <recipient-region code="998" percentage="100.0">
+      <narrative>International</narrative>
+    </recipient-region>
+    <sector vocabulary="99" percentage="48.717948717948717949" code="998">
+      <narrative>Gender Equity &amp; Governance</narrative>
+    </sector>
+    <sector vocabulary="99" percentage="51.282051282051282051" code="998">
+      <narrative>Gender Equity &amp; Governance</narrative>
+    </sector>
+    <collaboration-type code="3" />
+    <default-flow-type code="30" />
+    <default-finance-type code="110" />
+    <default-aid-type code="B01" />
+    <default-tied-status code="5" />
+    <transaction>
+      <transaction-type code="2" />
+      <transaction-date iso-date="2026-03-16" />
+      <value value-date="2026-03-16">1950000</value>
+      <provider-org ref="US-EIN-941655673">
+        <narrative>The William and Flora Hewlett Foundation</narrative>
+      </provider-org>
+      <receiver-org ref="US-EIN-463036686">
+        <narrative>Open Data Watch</narrative>
+      </receiver-org>
+      <disbursement-channel code="2" />
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2026-03-30" />
+      <value value-date="2026-03-30">815000</value>
+      <provider-org ref="US-EIN-941655673">
+        <narrative>The William and Flora Hewlett Foundation</narrative>
+      </provider-org>
+      <receiver-org ref="US-EIN-463036686">
+        <narrative>Open Data Watch</narrative>
+      </receiver-org>
+      <disbursement-channel code="2" />
+    </transaction>
+  </iati-activity>
+  

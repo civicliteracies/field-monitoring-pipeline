@@ -1,0 +1,71 @@
+<iati-activity last-updated-datetime="2026-11-23T19:00:10Z" xml:lang="en" default-currency="USD">
+    <iati-identifier>US-EIN-941655673-2025-06275-GRA</iati-identifier>
+    <reporting-org ref="US-EIN-941655673" type="60">
+      <narrative>The William and Flora Hewlett Foundation</narrative>
+    </reporting-org>
+    <title>
+      <narrative>for support of the Transparency and Accountability Initiative: Gender Just Economy Collaborative Learning Platform</narrative>
+    </title>
+    <description>
+      <narrative>The Transparency and Accountability Initiative, a fiscally sponsored project of Capital for Good, coordinates research among donors focused on good governance for just societies. This grant will support the initiative’s work with the learning community of practice for the Gender Just Economy Collaborative.</narrative>
+    </description>
+    <participating-org role="1" type="60" ref="US-EIN-941655673">
+      <narrative>The William and Flora Hewlett Foundation</narrative>
+    </participating-org>
+    <participating-org role="4" ref="US-EIN-270915757">
+      <narrative>Capital for Good</narrative>
+    </participating-org>
+    <other-identifier ref="2025-06275-GRA" type="A1" />
+    <activity-status code="2" />
+    <activity-date type="1" iso-date="2025-11-01" />
+    <activity-date type="3" iso-date="2028-12-31" />
+    <contact-info>
+      <organisation>
+        <narrative>Capital for Good</narrative>
+      </organisation>
+      <telephone>None</telephone>
+      <website>https://www.capitalforgood.org</website>
+      <mailing-address>
+        <narrative>None</narrative>
+      </mailing-address>
+    </contact-info>
+    <recipient-region code="298" percentage="50.0">
+      <narrative>International &gt; Africa &gt; Eastern Africa</narrative>
+    </recipient-region>
+    <recipient-region code="298" percentage="50.0">
+      <narrative>International &gt; Africa &gt; Western Africa</narrative>
+    </recipient-region>
+    <sector vocabulary="99" percentage="100.0" code="998">
+      <narrative>Gender Equity &amp; Governance</narrative>
+    </sector>
+    <collaboration-type code="3" />
+    <default-flow-type code="30" />
+    <default-finance-type code="110" />
+    <default-aid-type code="C01" />
+    <default-tied-status code="5" />
+    <transaction>
+      <transaction-type code="2" />
+      <transaction-date iso-date="2025-09-14" />
+      <value value-date="2025-09-14">450000</value>
+      <provider-org ref="US-EIN-941655673">
+        <narrative>The William and Flora Hewlett Foundation</narrative>
+      </provider-org>
+      <receiver-org ref="US-EIN-270915757">
+        <narrative>Capital for Good</narrative>
+      </receiver-org>
+      <disbursement-channel code="2" />
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2025-09-29" />
+      <value value-date="2025-09-29">140000</value>
+      <provider-org ref="US-EIN-941655673">
+        <narrative>The William and Flora Hewlett Foundation</narrative>
+      </provider-org>
+      <receiver-org ref="US-EIN-270915757">
+        <narrative>Capital for Good</narrative>
+      </receiver-org>
+      <disbursement-channel code="2" />
+    </transaction>
+  </iati-activity>
+  

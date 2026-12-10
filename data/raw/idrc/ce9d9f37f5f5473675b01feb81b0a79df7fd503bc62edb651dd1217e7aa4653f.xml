@@ -1,0 +1,198 @@
+<iati-activity last-updated-datetime="2026-09-01T15:01:40Z" xml:lang="en">
+        <iati-identifier>XM-DAC-301-2-110879-001</iati-identifier>
+        <reporting-org type="15" ref="XM-DAC-301-2">
+            <narrative xml:lang="en">International Development Research Centre</narrative>
+            <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            <narrative xml:lang="es">Centro Internacional de Investigaciones para el Desarrollo</narrative>
+        </reporting-org>
+        <title>
+            <narrative xml:lang="en">AI and digital governance: A view from the Global South</narrative>
+            <narrative xml:lang="fr">IA et gouvernance numérique : Une perspective des pays du Sud</narrative>
+        </title>
+        <description type="1">
+            <narrative xml:lang="en">This project is a part of the Artificial Intelligence for Development program, a five-year partnership between IDRC and the United Kingdom’s Foreign, Commonwealth and Development Office to support policy, innovations and expanded leadership to spur safe and responsible artificial development (AI) development and use in Africa. The vision of the partnership is to support an inclusive, responsible AI ecosystem that improves quality of life for all in Africa and beyond.  
+
+This project comes at a time when many African governments and societies are grappling with how best to respond to rapidly evolving technological landscapes. In particular, the continent is witnessing a critical moment: policymakers are establishing foundational rules for the digital domain, shaping the balance of power among states, corporations and civil society for years to come. Yet, evidence-based, context-specific research to inform these decisions remains limited. 
+
+To help fill this gap, this project will develop a curated volume of scholarly papers based on research from scholars and practitioners across the Global South. These papers will cover a broad spectrum of political, strategic and administrative questions related to AI and digital governance from Southern perspectives.  
+
+The project is expected to generate original, evidence-based research on AI and digital governance, specifically rooted in the political and institutional realities of the Global South. Building on this research, the initiative will facilitate strategic policy engagement by using the working papers as a platform for informed policy dialogues, targeted communications efforts and the development of actionable recommendations tailored for decision-makers, regional bodies and multilateral institutions.</narrative>
+            <narrative xml:lang="fr">Ce projet s’inscrit dans le cadre de l’initiative Intelligence artificielle pour le développement (IAPD), un partenariat quinquennal entre le CRDI et le Foreign, Commonwealth and Development Office du Royaume-Uni visant à soutenir les politiques, les innovations et un leadership élargi afin de stimuler l’utilisation et le développement sûrs et responsables de l’intelligence artificielle (IA) en Afrique. Le partenariat vise à soutenir un écosystème où l’IA est inclusive et responsable, et ce, en vue d’améliorer la qualité de vie pour tout le monde en Afrique et ailleurs.  
+
+Ce projet intervient à un moment où de nombreux gouvernements et sociétés d’Afrique cherchent comment répondre au mieux à des paysages technologiques en rapide évolution. En particulier, le continent vit un moment critique : les décisionnaires établissent des règles fondamentales pour le domaine numérique, façonnant l’équilibre des pouvoirs entre les États, les entreprises et la société civile pour les années à venir. Pourtant, la recherche fondée sur des données probantes et propres au contexte pour éclairer ces décisions demeure limitée. 
+
+Pour combler cette lacune, ce projet élaborera un ensemble sélectionné d’articles scientifiques basés sur des recherches de chercheuses et chercheurs et de praticiennes et praticiens des pays du Sud. Ces documents couvriront un large éventail de questions politiques, stratégiques et administratives liées à l’IA et à la gouvernance numérique du point de vue des pays du Sud. 
+
+Le projet devrait générer des recherches originales fondées sur des données probantes portant sur l’IA et la gouvernance numérique, précisément ancrées dans les réalités politiques et institutionnelles des pays du Sud. S’appuyant sur cette recherche, l’initiative facilitera l’interaction avec la sphère des politiques sur le plan stratégique en utilisant les documents de travail comme plateforme pour des dialogues politiques éclairés, des efforts de communication ciblés et l’élaboration de recommandations concrètes adaptées aux décisionnaires, aux organismes régionaux et aux institutions multilatérales.</narrative>
+        </description>
+        <participating-org role="3" type="15" ref="XM-DAC-301-2">
+            <narrative xml:lang="en">International Development Research Centre</narrative>
+            <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+        </participating-org>
+        <participating-org role="4" type="80">
+            <narrative xml:lang="en">University of the Witwatersrand</narrative>
+        </participating-org>
+        <participating-org role="1" type="10" ref="XM-DAC-301-2">
+            <narrative xml:lang="en">Canada. Parliament</narrative>
+            <narrative xml:lang="fr">Canada. Parlement</narrative>
+            <narrative xml:lang="es">Canadá. Parlamento</narrative>
+        </participating-org>
+        <participating-org role="1" type="10" ref="GB-GOV-1" activity-id="GB-GOV-1-400191">
+            <narrative xml:lang="en">Great Britain. Foreign, Commonwealth &amp; Development Office</narrative>
+        </participating-org>
+        <participating-org role="2" type="80">
+            <narrative xml:lang="en">WITS Commercial Enterprise (Proprietary) Limited</narrative>
+        </participating-org>
+        <activity-status code="2" />
+        <activity-date iso-date="2025-09-01" type="2" />
+        <activity-date iso-date="2026-09-01" type="3" />
+        <contact-info type="1">
+            <organisation>
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </organisation>
+            <telephone>(+1) 613-236-6163</telephone>
+            <email>info@idrc.ca</email>
+            <website>http://www.idrc.ca</website>
+            <mailing-address>
+                <narrative xml:lang="en">PO Box 8500, Ottawa ON Canada, K1G 3H9</narrative>
+                <narrative xml:lang="fr">CP 8500, Ottawa ON Canada, K1G 3H9</narrative>
+            </mailing-address>
+        </contact-info>
+        <activity-scope code="2" />
+        <recipient-country code="IN" percentage="5" />
+        <recipient-region code="289" percentage="85" vocabulary="1" />
+        <recipient-region code="489" percentage="5" vocabulary="1" />
+        <recipient-region code="589" percentage="5" vocabulary="1" />
+        <sector vocabulary="1" code="43082" percentage="100" />
+        <policy-marker vocabulary="1" code="1" significance="1" />
+        <policy-marker vocabulary="1" code="2" significance="0" />
+        <policy-marker vocabulary="1" code="3" significance="2" />
+        <policy-marker vocabulary="1" code="4" significance="0" />
+        <policy-marker vocabulary="1" code="5" significance="0" />
+        <policy-marker vocabulary="1" code="6" significance="1" />
+        <policy-marker vocabulary="1" code="7" significance="1" />
+        <policy-marker vocabulary="1" code="8" significance="0" />
+        <policy-marker vocabulary="1" code="9" significance="0" />
+        <collaboration-type code="1" />
+        <default-flow-type code="10" />
+        <default-finance-type code="110" />
+        <default-aid-type code="C01" />
+        <default-tied-status code="5" />
+        <budget status="2" type="2">
+            <period-start iso-date="2026-04-01" />
+            <period-end iso-date="2027-03-31" />
+            <value currency="CAD" value-date="2027-03-31">0.00</value>
+        </budget>
+        <budget status="2" type="1">
+            <period-start iso-date="2025-04-01" />
+            <period-end iso-date="2026-03-31" />
+            <value currency="CAD" value-date="2026-03-31">134000.00</value>
+        </budget>
+        <planned-disbursement type="1">
+            <period-start iso-date="2026-04-01" />
+            <period-end iso-date="2027-03-31" />
+            <value currency="CAD" value-date="2026-04-01">9380.00</value>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="80">
+                <narrative xml:lang="en">University of the Witwatersrand</narrative>
+            </receiver-org>
+        </planned-disbursement>
+        <planned-disbursement type="1">
+            <period-start iso-date="2025-04-01" />
+            <period-end iso-date="2026-03-31" />
+            <value currency="CAD" value-date="2025-04-01">124620.00</value>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="80">
+                <narrative xml:lang="en">University of the Witwatersrand</narrative>
+            </receiver-org>
+        </planned-disbursement>
+        <transaction>
+            <transaction-type code="2" />
+            <transaction-date iso-date="2025-09-30" />
+            <value currency="CAD" value-date="2025-09-30">124620.00</value>
+            <description>
+                <narrative xml:lang="en">Outgoing Commitment</narrative>
+                <narrative xml:lang="fr">Engagement sortant</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="80">
+                <narrative xml:lang="en">University of the Witwatersrand</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="11" />
+            <transaction-date iso-date="2025-09-30" />
+            <value currency="CAD" value-date="2025-09-30">22333.33</value>
+            <description>
+                <narrative xml:lang="en">Incoming Commitment</narrative>
+                <narrative xml:lang="fr">Engagement entrant</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">Canada. Parliament</narrative>
+                <narrative xml:lang="fr">Canada. Parlement</narrative>
+                <narrative xml:lang="es">Canadá. Parlamento</narrative>
+            </provider-org>
+            <receiver-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="11" />
+            <transaction-date iso-date="2025-09-30" />
+            <value currency="CAD" value-date="2025-09-30">111666.67</value>
+            <description>
+                <narrative xml:lang="en">Incoming Commitment</narrative>
+                <narrative xml:lang="fr">Engagement entrant</narrative>
+            </description>
+            <provider-org type="10" provider-activity-id="GB-GOV-1-400191" ref="GB-GOV-1">
+                <narrative xml:lang="en">Great Britain. Foreign, Commonwealth &amp; Development Office</narrative>
+            </provider-org>
+            <receiver-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="3" />
+            <transaction-date iso-date="2025-09-30" />
+            <value currency="CAD" value-date="2025-09-30">124620.00</value>
+            <description>
+                <narrative xml:lang="en">Disbursement</narrative>
+                <narrative xml:lang="fr">Décaissement</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="80">
+                <narrative xml:lang="en">University of the Witwatersrand</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <conditions attached="1">
+            <condition type="3">
+                <narrative xml:lang="en">Grant is conditional on periodic submission of a detailed accounting of expenditure of funds received from IDRC accompanied by estimation of budget for the next reporting period</narrative>
+                <narrative xml:lang="fr">La bourse est octroyée à condition de périodiquement présenter une justification détaillée de l'utilisation des fonds versés par le CRDI ainsi qu'une estimation budgétaire de la période de rapport suivante</narrative>
+            </condition>
+            <condition type="2">
+                <narrative xml:lang="en">Grant is conditional on completion of specified terms of reference, receipt of specified deliverables</narrative>
+                <narrative xml:lang="fr">La bourse est octroyée à condition de respecter le mandat établi et de livrer les résultats attendus</narrative>
+            </condition>
+        </conditions>
+    </iati-activity>
+
+    

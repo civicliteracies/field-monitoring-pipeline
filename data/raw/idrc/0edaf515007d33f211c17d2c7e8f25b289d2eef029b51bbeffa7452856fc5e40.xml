@@ -1,0 +1,263 @@
+<iati-activity last-updated-datetime="2026-09-01T15:01:40Z" xml:lang="en">
+        <iati-identifier>XM-DAC-301-2-110244-001</iati-identifier>
+        <reporting-org type="15" ref="XM-DAC-301-2">
+            <narrative xml:lang="en">International Development Research Centre</narrative>
+            <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            <narrative xml:lang="es">Centro Internacional de Investigaciones para el Desarrollo</narrative>
+        </reporting-org>
+        <title>
+            <narrative xml:lang="en">Combatting climate change by strengthening the participation of environmental defenders in Liberia</narrative>
+            <narrative xml:lang="fr">Lutter contre les changements climatiques en renforçant la participation des activistes qui défendent l'environnement au Liberia</narrative>
+        </title>
+        <description type="1">
+            <narrative xml:lang="en">Liberia has witnessed a widespread abuse of Indigenous community rights in concessions for palm oil plantations, logging, mining and large agribusiness companies across the country. All too frequently, local Indigenous communities suffer from a range of human rights violations including displacement, denial of their livelihoods and destruction of property. Human rights abuses, corruption and violence are risks faced daily by environmental defenders who focus on protecting their communities, land, natural resources and rights. In many instances, arbitrary arrest and detention, frivolous criminal charges, false accusations and unfair trials of community leaders and human rights defenders take place.  
+
+The Land Rights Act signed in 2018 asserts the right to what is known as customary land –territory that can be claimed through oral testimony and community agreement. However, the Act is not retroactive for those living on the quarter of the country’s land set aside for concessions. In addition to land and human rights issues, climate change is threatening traditional livelihoods in Indigenous communities. Unfortunately, most discussions on land, natural resources and climate change have not included local communities and environmental defenders. 
+
+This project aims to contribute to the empowerment of environmental defenders and their communities to actively and effectively participate in land, climate and natural resource governance in the context of climate change. It will assess the threats faced by environmental defenders in Liberia and strengthen their capacities to push back against attacks and harassment. It will also generate and promote local knowledge to advance community-driven preservation of biodiversity and sustainable livelihood practices and boost climate adaptation and resilience. It will further seek to equip Indigenous communities with advocacy and legal aid so they can claim their rights and ultimately inform the development and implementation of national policies related to land, environmental and climate sustainability.</narrative>
+            <narrative xml:lang="fr">Le Liberia a été témoin d'une violation généralisée des droits des communautés autochtones dans les concessions pour les plantations d'huile de palme, l'exploitation forestière, l'exploitation minière ainsi que les grandes entreprises agroalimentaires à l'échelle du pays. Les violations des droits humains, la corruption et la violence sont des risques auxquels sont confrontées quotidiennement les personnes activistes qui défendent l'environnement et qui s'attachent à protéger leurs communautés, leurs terres, leurs ressources naturelles et leurs droits. Dans de nombreux cas, les leaders communautaires et les activistes qui défendent des droits humains font l'objet d'arrestations et de détentions arbitraires, d'accusations criminelles futiles, de fausses accusations et de procès inéquitables. 
+
+La loi sur les droits fonciers (Land Rights Act) adoptée en 2018 affirme le droit à ce que l'on appelle les terres coutumières – un territoire qui peut être revendiqué au moyen d'un témoignage oral et d'un accord communautaire. Toutefois, la Loi n'est pas rétroactive pour les personnes vivant sur le quart des terres du pays réservées aux concessions. Outre les questions relatives à la terre et aux droits humains, les changements climatiques menacent les moyens de subsistance traditionnels des communautés autochtones. Malheureusement, la plupart des discussions portant sur la terre, les ressources naturelles et les changements climatiques n'ont pas inclus les communautés locales et les activistes qui défendent l'environnement. 
+
+Ce projet vise à contribuer à l'autonomisation des personnes qui défendent l'environnement et leurs communautés afin qu'elles participent à la fois activement et efficacement à la gouvernance des terres, du climat et des ressources naturelles dans le contexte des changements climatiques. Ce projet permettra d'évaluer les menaces auxquelles sont confrontées les personnes qui défendent l'environnement au Liberia et renforcera leurs capacités à lutter contre les attaques et le harcèlement. Il permettra également de générer et de promouvoir les connaissances locales afin de faire progresser la préservation de la biodiversité ainsi que les pratiques de subsistance durables au sein des communautés, et de renforcer l'adaptation et la résilience face aux changements climatiques. Il s'efforcera en outre de doter les communautés autochtones de moyens de défense et d'aide juridique afin qu'elles soient en mesure de faire valoir leurs droits et, en fin de compte, contribuer ainsi à l'élaboration et à la mise en œuvre de politiques nationales associées à la terre, à l'environnement et à la durabilité face aux changements climatiques.
+</narrative>
+        </description>
+        <participating-org role="2" type="72">
+            <narrative xml:lang="en">GREEN ADVOCATES INTERNATIONAL</narrative>
+        </participating-org>
+        <participating-org role="3" type="15" ref="XM-DAC-301-2">
+            <narrative xml:lang="en">International Development Research Centre</narrative>
+            <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+        </participating-org>
+        <participating-org role="4" type="72">
+            <narrative xml:lang="en">GREEN ADVOCATES INTERNATIONAL</narrative>
+        </participating-org>
+        <participating-org role="1" type="10" ref="XM-DAC-301-2">
+            <narrative xml:lang="en">Canada. Parliament</narrative>
+            <narrative xml:lang="fr">Canada. Parlement</narrative>
+            <narrative xml:lang="es">Canadá. Parlamento</narrative>
+        </participating-org>
+        <activity-status code="4" />
+        <activity-date iso-date="2024-04-01" type="2" />
+        <activity-date iso-date="2027-04-01" type="3" />
+        <activity-date iso-date="2026-07-13" type="4" />
+        <contact-info type="1">
+            <organisation>
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </organisation>
+            <telephone>(+1) 613-236-6163</telephone>
+            <email>info@idrc.ca</email>
+            <website>http://www.idrc.ca</website>
+            <mailing-address>
+                <narrative xml:lang="en">PO Box 8500, Ottawa ON Canada, K1G 3H9</narrative>
+                <narrative xml:lang="fr">CP 8500, Ottawa ON Canada, K1G 3H9</narrative>
+            </mailing-address>
+        </contact-info>
+        <activity-scope code="4" />
+        <recipient-country code="LR" percentage="100" />
+        <sector vocabulary="1" code="41010" percentage="100" />
+        <policy-marker vocabulary="1" code="1" significance="0" />
+        <policy-marker vocabulary="1" code="2" significance="2" />
+        <policy-marker vocabulary="1" code="3" significance="0" />
+        <policy-marker vocabulary="1" code="4" significance="0" />
+        <policy-marker vocabulary="1" code="5" significance="0" />
+        <policy-marker vocabulary="1" code="6" significance="0" />
+        <policy-marker vocabulary="1" code="7" significance="0" />
+        <policy-marker vocabulary="1" code="8" significance="0" />
+        <policy-marker vocabulary="1" code="9" significance="0" />
+        <collaboration-type code="1" />
+        <default-flow-type code="10" />
+        <default-finance-type code="110" />
+        <default-aid-type code="C01" />
+        <default-tied-status code="5" />
+        <budget status="2" type="2">
+            <period-start iso-date="2025-04-01" />
+            <period-end iso-date="2026-03-31" />
+            <value currency="CAD" value-date="2026-03-31">0.00</value>
+        </budget>
+        <budget status="2" type="1">
+            <period-start iso-date="2023-04-01" />
+            <period-end iso-date="2024-03-31" />
+            <value currency="CAD" value-date="2024-03-31">609700.00</value>
+        </budget>
+        <budget status="2" type="2">
+            <period-start iso-date="2026-04-01" />
+            <period-end iso-date="2027-03-31" />
+            <value currency="CAD" value-date="2027-03-31">0.00</value>
+        </budget>
+        <budget status="2" type="2">
+            <period-start iso-date="2024-04-01" />
+            <period-end iso-date="2025-03-31" />
+            <value currency="CAD" value-date="2025-03-31">0.00</value>
+        </budget>
+        <planned-disbursement type="1">
+            <period-start iso-date="2025-04-01" />
+            <period-end iso-date="2026-03-31" />
+            <value currency="CAD" value-date="2025-04-01">180229.00</value>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="72">
+                <narrative xml:lang="en">GREEN ADVOCATES INTERNATIONAL</narrative>
+            </receiver-org>
+        </planned-disbursement>
+        <planned-disbursement type="1">
+            <period-start iso-date="2024-04-01" />
+            <period-end iso-date="2025-03-31" />
+            <value currency="CAD" value-date="2024-04-01">149000.00</value>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="72">
+                <narrative xml:lang="en">GREEN ADVOCATES INTERNATIONAL</narrative>
+            </receiver-org>
+        </planned-disbursement>
+        <planned-disbursement type="1">
+            <period-start iso-date="2027-04-01" />
+            <period-end iso-date="2028-03-31" />
+            <value currency="CAD" value-date="2027-04-01">184257.00</value>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="72">
+                <narrative xml:lang="en">GREEN ADVOCATES INTERNATIONAL</narrative>
+            </receiver-org>
+        </planned-disbursement>
+        <transaction>
+            <transaction-type code="3" />
+            <transaction-date iso-date="2025-09-30" />
+            <value currency="CAD" value-date="2025-09-30">146924.00</value>
+            <description>
+                <narrative xml:lang="en">Disbursement</narrative>
+                <narrative xml:lang="fr">Décaissement</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="72">
+                <narrative xml:lang="en">GREEN ADVOCATES INTERNATIONAL</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="3" />
+            <transaction-date iso-date="2024-06-30" />
+            <value currency="CAD" value-date="2024-06-30">149000.00</value>
+            <description>
+                <narrative xml:lang="en">Disbursement</narrative>
+                <narrative xml:lang="fr">Décaissement</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="72">
+                <narrative xml:lang="en">GREEN ADVOCATES INTERNATIONAL</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="3" />
+            <transaction-date iso-date="2025-12-31" />
+            <value currency="CAD" value-date="2025-12-31">33305.00</value>
+            <description>
+                <narrative xml:lang="en">Disbursement</narrative>
+                <narrative xml:lang="fr">Décaissement</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="72">
+                <narrative xml:lang="en">GREEN ADVOCATES INTERNATIONAL</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="2" />
+            <transaction-date iso-date="2025-09-30" />
+            <value currency="CAD" value-date="2025-09-30">146924.00</value>
+            <description>
+                <narrative xml:lang="en">Outgoing Commitment</narrative>
+                <narrative xml:lang="fr">Engagement sortant</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="72">
+                <narrative xml:lang="en">GREEN ADVOCATES INTERNATIONAL</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="2" />
+            <transaction-date iso-date="2024-06-30" />
+            <value currency="CAD" value-date="2024-06-30">149000.00</value>
+            <description>
+                <narrative xml:lang="en">Outgoing Commitment</narrative>
+                <narrative xml:lang="fr">Engagement sortant</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="72">
+                <narrative xml:lang="en">GREEN ADVOCATES INTERNATIONAL</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="2" />
+            <transaction-date iso-date="2025-12-31" />
+            <value currency="CAD" value-date="2025-12-31">33305.00</value>
+            <description>
+                <narrative xml:lang="en">Outgoing Commitment</narrative>
+                <narrative xml:lang="fr">Engagement sortant</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="72">
+                <narrative xml:lang="en">GREEN ADVOCATES INTERNATIONAL</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="11" />
+            <transaction-date iso-date="2024-03-31" />
+            <value currency="CAD" value-date="2024-03-31">609700.00</value>
+            <description>
+                <narrative xml:lang="en">Incoming Commitment</narrative>
+                <narrative xml:lang="fr">Engagement entrant</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">Canada. Parliament</narrative>
+                <narrative xml:lang="fr">Canada. Parlement</narrative>
+                <narrative xml:lang="es">Canadá. Parlamento</narrative>
+            </provider-org>
+            <receiver-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <conditions attached="1">
+            <condition type="2">
+                <narrative xml:lang="en">Grant is conditional on completion of specified terms of reference, receipt of specified deliverables</narrative>
+                <narrative xml:lang="fr">La bourse est octroyée à condition de respecter le mandat établi et de livrer les résultats attendus</narrative>
+            </condition>
+            <condition type="3">
+                <narrative xml:lang="en">Grant is conditional on periodic submission of a detailed accounting of expenditure of funds received from IDRC accompanied by estimation of budget for the next reporting period</narrative>
+                <narrative xml:lang="fr">La bourse est octroyée à condition de périodiquement présenter une justification détaillée de l'utilisation des fonds versés par le CRDI ainsi qu'une estimation budgétaire de la période de rapport suivante</narrative>
+            </condition>
+        </conditions>
+    </iati-activity>
+
+    

@@ -1,0 +1,196 @@
+<iati-activity last-updated-datetime="2026-09-01T15:01:40Z" xml:lang="en">
+        <iati-identifier>XM-DAC-301-2-110802-001</iati-identifier>
+        <reporting-org type="15" ref="XM-DAC-301-2">
+            <narrative xml:lang="en">International Development Research Centre</narrative>
+            <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            <narrative xml:lang="es">Centro Internacional de Investigaciones para el Desarrollo</narrative>
+        </reporting-org>
+        <title>
+            <narrative xml:lang="en">Promoting democracy rooted in African realities, initiatives and knowledge and on the principles of equality and human rights</narrative>
+            <narrative xml:lang="fr">Promouvoir une démocratie ancrée dans les réalités, initiatives et savoirs africains, l’égalité et les droits de la personne</narrative>
+        </title>
+        <description type="1">
+            <narrative xml:lang="en">In an African context marked by democratic crises, structural inequalities and growing distrust of imported institutional models, this project endeavours to address a critical issue: the lack of democratic concepts and practices genuinely rooted in local realities. It proposes a renewal of democratic thinking and practices that is based on endogenous knowledge, community dynamics and citizen-led innovation, one that links research, action and advocacy.
+
+To meet the challenge, this project will document and promote local democratic innovations by funding multidisciplinary research, conducting stakeholder mapping and sharing results on digital platforms (podcasts, debates, publications). It will also stimulate collaborative action research by involving communities as co-researchers, training them in field methods and co-constructing knowledge for inclusive governance. The project will analyze and transform gender relations by supporting feminist research, mapping power dynamics and reinforcing the transformation of women's social power into political power. The project will develop contextualized indicators and will protect defenders of democracy by creating suitable analysis tools.
+
+The project's community-based approach sets it apart. It will integrate the expertise of researchers with that of citizens, leveraging a range of methodologies to share knowledge, including online courses, themed residencies, training programs, participatory theatre, local meetings and radio broadcasts in local languages. It will also systematically articulate issues of democracy and social and ecological justice. Drawing on sub-regional laboratories and strong partnerships, the project aims to transform the communities' social power into effective political power, thus contributing to a renewed, inclusive and resilient African democracy.</narrative>
+            <narrative xml:lang="fr">Dans un contexte africain marqué par des crises démocratiques, des inégalités structurelles et une défiance croissante envers les modèles institutionnels importés, ce projet vise à combler un vide critique : la limite de conceptualisations et de pratiques démocratiques véritablement enracinées dans les réalités locales. Il propose un renouvellement des réflexions et pratiques démocratiques à partir des savoirs endogènes, des dynamiques communautaires et des innovations citoyennes, en articulant recherche, action et plaidoyer.
+
+Pour répondre à ce défi, ce projet documentera et valorisera les innovations démocratiques locales à travers le financement de recherches pluridisciplinaires, la cartographie des acteurs et la diffusion des résultats via des plateformes numériques (podcasts, débats, publications). Ensuite, il stimulera la recherche-action participative en impliquant les communautés comme co-chercheurs, en les formant aux méthodes de terrain et en coconstruisant des savoirs pour une gouvernance inclusive. Le projet analysera et transformera les rapports de genre en soutenant des enquêtes féministes, en cartographiant les dynamiques de pouvoir et en renforçant la conversion de la puissance sociale des femmes en pouvoir politique. Enfin, le projet développera des indicateurs contextualisés et protègera les défenseurs de la démocratie en créant des outils d’analyse adaptés.
+
+Ce projet se distingue par une approche qui part des communautés elles-mêmes. Il mélangera les savoirs des chercheurs et ceux des citoyens, en utilisant des outils variés pour partager les connaissances : cours en ligne, résidences thématiques, formations, théâtre participatif, rencontres locales, émissions de radio en langues locales. Il articulera aussi systématiquement les questions de démocratie, et de justices sociale et écologique. En s’appuyant sur des laboratoires sous-régionaux et des partenariats solides, il vise à transformer la puissance sociale des communautés en pouvoir politique effectif, contribuant ainsi à une démocratie africaine renouvelée, inclusive et résiliente.</narrative>
+        </description>
+        <participating-org role="2" type="21">
+            <narrative xml:lang="en">Fondation de l'Innovation pour la Democratie</narrative>
+        </participating-org>
+        <participating-org role="3" type="15" ref="XM-DAC-301-2">
+            <narrative xml:lang="en">International Development Research Centre</narrative>
+            <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+        </participating-org>
+        <participating-org role="4" type="21">
+            <narrative xml:lang="en">Fondation de l'Innovation pour la Democratie</narrative>
+        </participating-org>
+        <participating-org role="1" type="10" ref="XM-DAC-301-2">
+            <narrative xml:lang="en">Canada. Parliament</narrative>
+            <narrative xml:lang="fr">Canada. Parlement</narrative>
+            <narrative xml:lang="es">Canadá. Parlamento</narrative>
+        </participating-org>
+        <activity-status code="2" />
+        <activity-date iso-date="2025-09-01" type="2" />
+        <activity-date iso-date="2028-09-01" type="3" />
+        <contact-info type="1">
+            <organisation>
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </organisation>
+            <telephone>(+1) 613-236-6163</telephone>
+            <email>info@idrc.ca</email>
+            <website>http://www.idrc.ca</website>
+            <mailing-address>
+                <narrative xml:lang="en">PO Box 8500, Ottawa ON Canada, K1G 3H9</narrative>
+                <narrative xml:lang="fr">CP 8500, Ottawa ON Canada, K1G 3H9</narrative>
+            </mailing-address>
+        </contact-info>
+        <activity-scope code="2" />
+        <recipient-region code="289" percentage="90" vocabulary="1" />
+        <recipient-region code="189" percentage="10" vocabulary="1" />
+        <sector vocabulary="1" code="15150" percentage="100" />
+        <policy-marker vocabulary="1" code="1" significance="1" />
+        <policy-marker vocabulary="1" code="2" significance="0" />
+        <policy-marker vocabulary="1" code="3" significance="2" />
+        <policy-marker vocabulary="1" code="4" significance="0" />
+        <policy-marker vocabulary="1" code="5" significance="0" />
+        <policy-marker vocabulary="1" code="6" significance="0" />
+        <policy-marker vocabulary="1" code="7" significance="0" />
+        <policy-marker vocabulary="1" code="8" significance="0" />
+        <policy-marker vocabulary="1" code="9" significance="0" />
+        <collaboration-type code="1" />
+        <default-flow-type code="10" />
+        <default-finance-type code="110" />
+        <default-aid-type code="C01" />
+        <default-tied-status code="5" />
+        <budget status="2" type="2">
+            <period-start iso-date="2026-04-01" />
+            <period-end iso-date="2027-03-31" />
+            <value currency="CAD" value-date="2027-03-31">0.00</value>
+        </budget>
+        <budget status="2" type="1">
+            <period-start iso-date="2025-04-01" />
+            <period-end iso-date="2026-03-31" />
+            <value currency="CAD" value-date="2026-03-31">1599100.00</value>
+        </budget>
+        <planned-disbursement type="1">
+            <period-start iso-date="2027-04-01" />
+            <period-end iso-date="2028-03-31" />
+            <value currency="CAD" value-date="2027-04-01">389845.00</value>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="21">
+                <narrative xml:lang="en">Fondation de l'Innovation pour la Democratie</narrative>
+            </receiver-org>
+        </planned-disbursement>
+        <planned-disbursement type="1">
+            <period-start iso-date="2025-04-01" />
+            <period-end iso-date="2026-03-31" />
+            <value currency="CAD" value-date="2025-04-01">146100.00</value>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="21">
+                <narrative xml:lang="en">Fondation de l'Innovation pour la Democratie</narrative>
+            </receiver-org>
+        </planned-disbursement>
+        <planned-disbursement type="1">
+            <period-start iso-date="2028-04-01" />
+            <period-end iso-date="2029-03-31" />
+            <value currency="CAD" value-date="2028-04-01">316633.00</value>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="21">
+                <narrative xml:lang="en">Fondation de l'Innovation pour la Democratie</narrative>
+            </receiver-org>
+        </planned-disbursement>
+        <planned-disbursement type="1">
+            <period-start iso-date="2026-04-01" />
+            <period-end iso-date="2027-03-31" />
+            <value currency="CAD" value-date="2026-04-01">746522.00</value>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="21">
+                <narrative xml:lang="en">Fondation de l'Innovation pour la Democratie</narrative>
+            </receiver-org>
+        </planned-disbursement>
+        <transaction>
+            <transaction-type code="3" />
+            <transaction-date iso-date="2025-09-30" />
+            <value currency="CAD" value-date="2025-09-30">146100.00</value>
+            <description>
+                <narrative xml:lang="en">Disbursement</narrative>
+                <narrative xml:lang="fr">Décaissement</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="21">
+                <narrative xml:lang="en">Fondation de l'Innovation pour la Democratie</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="2" />
+            <transaction-date iso-date="2025-09-30" />
+            <value currency="CAD" value-date="2025-09-30">146100.00</value>
+            <description>
+                <narrative xml:lang="en">Outgoing Commitment</narrative>
+                <narrative xml:lang="fr">Engagement sortant</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="21">
+                <narrative xml:lang="en">Fondation de l'Innovation pour la Democratie</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="11" />
+            <transaction-date iso-date="2025-09-30" />
+            <value currency="CAD" value-date="2025-09-30">1599100.00</value>
+            <description>
+                <narrative xml:lang="en">Incoming Commitment</narrative>
+                <narrative xml:lang="fr">Engagement entrant</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">Canada. Parliament</narrative>
+                <narrative xml:lang="fr">Canada. Parlement</narrative>
+                <narrative xml:lang="es">Canadá. Parlamento</narrative>
+            </provider-org>
+            <receiver-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <conditions attached="1">
+            <condition type="2">
+                <narrative xml:lang="en">Grant is conditional on completion of specified terms of reference, receipt of specified deliverables</narrative>
+                <narrative xml:lang="fr">La bourse est octroyée à condition de respecter le mandat établi et de livrer les résultats attendus</narrative>
+            </condition>
+            <condition type="3">
+                <narrative xml:lang="en">Grant is conditional on periodic submission of a detailed accounting of expenditure of funds received from IDRC accompanied by estimation of budget for the next reporting period</narrative>
+                <narrative xml:lang="fr">La bourse est octroyée à condition de périodiquement présenter une justification détaillée de l'utilisation des fonds versés par le CRDI ainsi qu'une estimation budgétaire de la période de rapport suivante</narrative>
+            </condition>
+        </conditions>
+    </iati-activity>
+
+    

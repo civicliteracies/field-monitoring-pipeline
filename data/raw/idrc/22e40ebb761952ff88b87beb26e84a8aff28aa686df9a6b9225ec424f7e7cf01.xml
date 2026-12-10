@@ -1,0 +1,204 @@
+<iati-activity last-updated-datetime="2026-09-01T15:01:40Z" xml:lang="en">
+        <iati-identifier>XM-DAC-301-2-110798-001</iati-identifier>
+        <reporting-org type="15" ref="XM-DAC-301-2">
+            <narrative xml:lang="en">International Development Research Centre</narrative>
+            <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            <narrative xml:lang="es">Centro Internacional de Investigaciones para el Desarrollo</narrative>
+        </reporting-org>
+        <title>
+            <narrative xml:lang="en">Reclaiming civic space in the MENA region: A regional platform for knowledge, foresight and civil society alliances</narrative>
+            <narrative xml:lang="fr">Reconquérir l’espace civique dans la région Moyen-Orient et Afrique du Nord</narrative>
+        </title>
+        <description type="1">
+            <narrative xml:lang="en">In several countries in the Middle East and North Africa (MENA), civic space is shrinking under legal repression, surveillance and financial constraints. Authoritarian rule and weak institutions create hostile conditions for civil society organizations (CSOs). Despite pressures, civic actors, including a new generation of youth-led groups, are digitally connected. They organize and imagine alternatives and a new social and political future for the region, underscoring the need for safer, enabling conditions for collaboration and voice.
+
+This project aims to protect, enable and expand civic space via a regionally anchored platform for knowledge production, civic experimentation and long-term agenda-setting. 
+The platform has two mutually reinforcing tracks. The first track supports analysis of political/governance trends and co-creates future agendas through scenario planning, horizon scanning and cross-border dialogue. The second track builds CSO sustainability, tests advocacy/protection strategies and develops cross-movement alliances. The project spans six case studies across Lebanon, Syria, Jordan, Morocco, Tunisia and Algeria.
+
+This research seeks to go beyond diagnosing the problems and assessing strategies. By equipping civic actors with knowledge, tools and strategic foresight, the initiative moves beyond reactive defense toward proactive reimagining of civic space so civic actors help shape, not merely survive, their political landscapes</narrative>
+            <narrative xml:lang="fr">Dans plusieurs pays du Moyen-Orient et de l’Afrique du Nord (MOAN), l’espace civique se réduit sous l’effet de la répression juridique, de la surveillance et des contraintes financières. Les régimes autoritaires et les institutions faibles créent des conditions hostiles pour les organisations de la société civile (OSC). Malgré les pressions, les acteurs et actrices civiques, y compris une nouvelle génération de groupes dirigés par des jeunes, sont connectés numériquement. Ils et elles organisent et imaginent d’autres possibilités ainsi qu’un nouvel avenir social et politique pour la région, soulignant la nécessité de conditions plus sûres et propices à la collaboration et à l’expression.
+
+Ce projet vise à protéger, à favoriser et à élargir l’espace civique grâce à une plateforme régionale consacrée à la production de connaissances, à l’expérimentation civique et à la planification stratégique à long terme. 
+
+La plateforme s’articule autour de deux volets qui se renforcent mutuellement. Le premier volet soutient l’analyse des tendances politiques et de gouvernance et co-établit des programmes futurs grâce à la planification de scénarios, à la veille stratégique et au dialogue transfrontalier. Le deuxième volet renforce la durabilité des OSC, teste des stratégies de plaidoyer et de protection, et met en place des alliances inter-mouvements. Le projet porte sur six études de cas au Liban, en Syrie, en Jordanie, au Maroc, en Tunisie et en Algérie.
+
+Ces recherches visent à aller au-delà du simple diagnostic des problèmes et de l’évaluation des stratégies. En dotant les acteurs et actrices civiques de connaissances, d’outils et de capacités de prospective stratégique, l’initiative va au-delà de la défense réactive et permet une réinvention proactive de l’espace civique, de sorte que les acteurs et actrices civiques puissent contribuer à façonner leur paysage politique, plutôt que de se contenter d’y survivre.</narrative>
+        </description>
+        <participating-org role="2" type="72">
+            <narrative xml:lang="en">Policy Initiative</narrative>
+        </participating-org>
+        <participating-org role="3" type="15" ref="XM-DAC-301-2">
+            <narrative xml:lang="en">International Development Research Centre</narrative>
+            <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+        </participating-org>
+        <participating-org role="4" type="72">
+            <narrative xml:lang="en">Policy Initiative</narrative>
+        </participating-org>
+        <participating-org role="1" type="10" ref="XM-DAC-301-2">
+            <narrative xml:lang="en">Canada. Parliament</narrative>
+            <narrative xml:lang="fr">Canada. Parlement</narrative>
+            <narrative xml:lang="es">Canadá. Parlamento</narrative>
+        </participating-org>
+        <activity-status code="2" />
+        <activity-date iso-date="2025-12-01" type="2" />
+        <activity-date iso-date="2028-12-01" type="3" />
+        <contact-info type="1">
+            <organisation>
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </organisation>
+            <telephone>(+1) 613-236-6163</telephone>
+            <email>info@idrc.ca</email>
+            <website>http://www.idrc.ca</website>
+            <mailing-address>
+                <narrative xml:lang="en">PO Box 8500, Ottawa ON Canada, K1G 3H9</narrative>
+                <narrative xml:lang="fr">CP 8500, Ottawa ON Canada, K1G 3H9</narrative>
+            </mailing-address>
+        </contact-info>
+        <activity-scope code="3" />
+        <recipient-country code="TN" percentage="20" />
+        <recipient-country code="LB" percentage="20" />
+        <recipient-country code="SY" percentage="20" />
+        <recipient-country code="DZ" percentage="10" />
+        <recipient-country code="MA" percentage="20" />
+        <recipient-country code="JO" percentage="10" />
+        <sector vocabulary="1" code="15150" percentage="100" />
+        <policy-marker vocabulary="1" code="1" significance="1" />
+        <policy-marker vocabulary="1" code="2" significance="0" />
+        <policy-marker vocabulary="1" code="3" significance="2" />
+        <policy-marker vocabulary="1" code="4" significance="0" />
+        <policy-marker vocabulary="1" code="5" significance="0" />
+        <policy-marker vocabulary="1" code="6" significance="0" />
+        <policy-marker vocabulary="1" code="7" significance="0" />
+        <policy-marker vocabulary="1" code="8" significance="0" />
+        <policy-marker vocabulary="1" code="9" significance="0" />
+        <collaboration-type code="1" />
+        <default-flow-type code="10" />
+        <default-finance-type code="110" />
+        <default-aid-type code="C01" />
+        <default-tied-status code="5" />
+        <budget status="2" type="2">
+            <period-start iso-date="2026-04-01" />
+            <period-end iso-date="2027-03-31" />
+            <value currency="CAD" value-date="2027-03-31">0.00</value>
+        </budget>
+        <budget status="2" type="1">
+            <period-start iso-date="2025-04-01" />
+            <period-end iso-date="2026-03-31" />
+            <value currency="CAD" value-date="2026-03-31">800000.00</value>
+        </budget>
+        <planned-disbursement type="1">
+            <period-start iso-date="2025-04-01" />
+            <period-end iso-date="2026-03-31" />
+            <value currency="CAD" value-date="2025-04-01">58400.00</value>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="72">
+                <narrative xml:lang="en">Policy Initiative</narrative>
+            </receiver-org>
+        </planned-disbursement>
+        <planned-disbursement type="1">
+            <period-start iso-date="2028-04-01" />
+            <period-end iso-date="2029-03-31" />
+            <value currency="CAD" value-date="2028-04-01">102900.00</value>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="72">
+                <narrative xml:lang="en">Policy Initiative</narrative>
+            </receiver-org>
+        </planned-disbursement>
+        <planned-disbursement type="1">
+            <period-start iso-date="2026-04-01" />
+            <period-end iso-date="2027-03-31" />
+            <value currency="CAD" value-date="2026-04-01">358100.00</value>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="72">
+                <narrative xml:lang="en">Policy Initiative</narrative>
+            </receiver-org>
+        </planned-disbursement>
+        <planned-disbursement type="1">
+            <period-start iso-date="2027-04-01" />
+            <period-end iso-date="2028-03-31" />
+            <value currency="CAD" value-date="2027-04-01">280600.00</value>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="72">
+                <narrative xml:lang="en">Policy Initiative</narrative>
+            </receiver-org>
+        </planned-disbursement>
+        <transaction>
+            <transaction-type code="3" />
+            <transaction-date iso-date="2025-12-31" />
+            <value currency="CAD" value-date="2025-12-31">58400.00</value>
+            <description>
+                <narrative xml:lang="en">Disbursement</narrative>
+                <narrative xml:lang="fr">Décaissement</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="72">
+                <narrative xml:lang="en">Policy Initiative</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="2" />
+            <transaction-date iso-date="2025-12-31" />
+            <value currency="CAD" value-date="2025-12-31">58400.00</value>
+            <description>
+                <narrative xml:lang="en">Outgoing Commitment</narrative>
+                <narrative xml:lang="fr">Engagement sortant</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="72">
+                <narrative xml:lang="en">Policy Initiative</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="11" />
+            <transaction-date iso-date="2025-12-31" />
+            <value currency="CAD" value-date="2025-12-31">800000.00</value>
+            <description>
+                <narrative xml:lang="en">Incoming Commitment</narrative>
+                <narrative xml:lang="fr">Engagement entrant</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">Canada. Parliament</narrative>
+                <narrative xml:lang="fr">Canada. Parlement</narrative>
+                <narrative xml:lang="es">Canadá. Parlamento</narrative>
+            </provider-org>
+            <receiver-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <related-activity ref="XM-DAC-301-2-110798-002" type="3" />
+        <conditions attached="1">
+            <condition type="2">
+                <narrative xml:lang="en">Grant is conditional on completion of specified terms of reference, receipt of specified deliverables</narrative>
+                <narrative xml:lang="fr">La bourse est octroyée à condition de respecter le mandat établi et de livrer les résultats attendus</narrative>
+            </condition>
+            <condition type="3">
+                <narrative xml:lang="en">Grant is conditional on periodic submission of a detailed accounting of expenditure of funds received from IDRC accompanied by estimation of budget for the next reporting period</narrative>
+                <narrative xml:lang="fr">La bourse est octroyée à condition de périodiquement présenter une justification détaillée de l'utilisation des fonds versés par le CRDI ainsi qu'une estimation budgétaire de la période de rapport suivante</narrative>
+            </condition>
+        </conditions>
+    </iati-activity>
+
+    

@@ -1,0 +1,133 @@
+<iati-activity last-updated-datetime="2026-09-01T15:01:40Z" xml:lang="en">
+        <iati-identifier>XM-DAC-301-2-110548-002</iati-identifier>
+        <reporting-org type="15" ref="XM-DAC-301-2">
+            <narrative xml:lang="en">International Development Research Centre</narrative>
+            <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            <narrative xml:lang="es">Centro Internacional de Investigaciones para el Desarrollo</narrative>
+        </reporting-org>
+        <title>
+            <narrative xml:lang="en">HealthAI: Building regulatory mechanisms for responsible artificial intelligence for health in Africa</narrative>
+            <narrative xml:lang="fr">HealthAI : mise en place de mécanismes réglementaires pour une intelligence artificielle responsable dans le domaine de la santé en Afrique</narrative>
+        </title>
+        <description type="1">
+            <narrative xml:lang="en">Strong, responsive regulatory mechanisms are required to establish trust in the safety of artificial intelligence (AI) systems’ safety and effectiveness in health care. However, low- and middle-income countries often do not have the regulatory capacity to match the pace of technological innovation. HealthAI proposes a bottom-up approach of creating a responsible AI regulatory framework. The project aims at establishing and strengthening, in close collaboration with local grantees, country-led validation and regulatory approval processes for AI in health in two selected African countries. 
+
+The project will strengthen local regulatory capacity for AI in health of the relevant authorities through training, knowledge sharing and technical support; co-create and refine practical methodologies and tools; and build collaborative regulatory ecosystems of local and international stakeholders, including policymakers, regulators and AI researchers and developers. 
+
+This project is funded through the Artificial Intelligence for Development: Responsible AI, Empowering People (AI4D-FCDO) program, a five-year partnership between IDRC and the United Kingdom’s Foreign, Commonwealth and Development Office to support policy, innovations and expanded leadership to spur safe and responsible AI development in Africa. The vision of the program is to support an inclusive, responsible AI ecosystem that improves the quality of life for all in Africa and beyond.</narrative>
+            <narrative xml:lang="fr">Des mécanismes réglementaires solides et réactifs sont nécessaires pour établir la confiance dans la sécurité et l’efficacité des systèmes d’intelligence artificielle (IA) dans les soins de santé. Toutefois, les pays à revenu faible et intermédiaire n’ont souvent pas la capacité réglementaire nécessaire pour suivre le rythme de l’innovation technologique. HealthAI propose une approche ascendante pour créer un cadre réglementaire responsable en matière d’IA. Le projet vise à établir et à renforcer, en étroite collaboration avec les bénéficiaires locaux, les processus de validation et d’approbation réglementaire de l’IA dans le domaine de la santé dans deux pays africains sélectionnés. 
+
+Le projet renforcera les capacités réglementaires locales des autorités compétentes en matière d’IA dans le domaine de la santé grâce à la formation, à la diffusion des connaissances et à l’assistance technique, à la cocréation et à l’affinement de méthodologies et d’outils pratiques, et à la mise en place d’écosystèmes réglementaires collaboratifs composés de parties prenantes locales et internationales, notamment de responsables politiques, d’organismes réglementaires, de chercheuses et de chercheurs et de développeurs dans le domaine de l’IA. 
+
+Ce projet est financé par l’initiative « Intelligence artificielle pour le développement : IA responsable, autonomisation des personnes » (IAPD-FCDO), un partenariat de cinq ans entre le CRDI et le Foreign, Commonwealth and Development Office du Royaume-Uni visant à soutenir les politiques, les innovations et un leadership élargi afin de stimuler le développement sûr et responsable de l’IA en Afrique. La vision de ce nouveau programme est de soutenir un écosystème d’IA inclusif et responsable qui améliore la qualité de vie de toutes et de tous en Afrique et ailleurs.</narrative>
+        </description>
+        <participating-org role="2" type="15" ref="XM-DAC-301-2">
+            <narrative xml:lang="en">International Development Research Centre</narrative>
+            <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            <narrative xml:lang="es">Centro Internacional de Investigaciones para el Desarrollo</narrative>
+        </participating-org>
+        <participating-org role="3" type="15" ref="XM-DAC-301-2">
+            <narrative xml:lang="en">International Development Research Centre</narrative>
+            <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+        </participating-org>
+        <participating-org role="4" type="24">
+            <narrative xml:lang="en">Recipient(s) to be Determined -- Holding Tank</narrative>
+            <narrative xml:lang="fr">Bénéficiaire(s) non spécifié(s) -- Réservoir</narrative>
+        </participating-org>
+        <participating-org role="1" type="10" ref="XM-DAC-301-2">
+            <narrative xml:lang="en">Canada. Parliament</narrative>
+            <narrative xml:lang="fr">Canada. Parlement</narrative>
+            <narrative xml:lang="es">Canadá. Parlamento</narrative>
+        </participating-org>
+        <participating-org role="1" type="10" ref="GB-GOV-1" activity-id="GB-GOV-1-400191">
+            <narrative xml:lang="en">Great Britain. Foreign, Commonwealth &amp; Development Office</narrative>
+        </participating-org>
+        <activity-status code="2" />
+        <activity-date iso-date="2024-08-01" type="2" />
+        <activity-date iso-date="2026-08-01" type="3" />
+        <contact-info type="1">
+            <organisation>
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </organisation>
+            <telephone>(+1) 613-236-6163</telephone>
+            <email>info@idrc.ca</email>
+            <website>http://www.idrc.ca</website>
+            <mailing-address>
+                <narrative xml:lang="en">PO Box 8500, Ottawa ON Canada, K1G 3H9</narrative>
+                <narrative xml:lang="fr">CP 8500, Ottawa ON Canada, K1G 3H9</narrative>
+            </mailing-address>
+        </contact-info>
+        <activity-scope code="2" />
+        <recipient-region code="289" percentage="100" vocabulary="1" />
+        <sector vocabulary="1" code="12110" percentage="100" />
+        <policy-marker vocabulary="1" code="1" significance="0" />
+        <policy-marker vocabulary="1" code="2" significance="0" />
+        <policy-marker vocabulary="1" code="3" significance="0" />
+        <policy-marker vocabulary="1" code="4" significance="0" />
+        <policy-marker vocabulary="1" code="5" significance="0" />
+        <policy-marker vocabulary="1" code="6" significance="0" />
+        <policy-marker vocabulary="1" code="7" significance="0" />
+        <policy-marker vocabulary="1" code="8" significance="0" />
+        <policy-marker vocabulary="1" code="9" significance="0" />
+        <collaboration-type code="1" />
+        <default-flow-type code="10" />
+        <default-finance-type code="110" />
+        <default-aid-type code="C01" />
+        <default-tied-status code="5" />
+        <budget status="2" type="2">
+            <period-start iso-date="2025-04-01" />
+            <period-end iso-date="2026-03-31" />
+            <value currency="CAD" value-date="2026-03-31">0.00</value>
+        </budget>
+        <budget status="2" type="2">
+            <period-start iso-date="2026-04-01" />
+            <period-end iso-date="2027-03-31" />
+            <value currency="CAD" value-date="2027-03-31">-163400.00</value>
+        </budget>
+        <budget status="2" type="1">
+            <period-start iso-date="2024-04-01" />
+            <period-end iso-date="2025-03-31" />
+            <value currency="CAD" value-date="2025-03-31">163400.00</value>
+        </budget>
+        <transaction>
+            <transaction-type code="11" />
+            <transaction-date iso-date="2024-09-30" />
+            <value currency="CAD" value-date="2024-09-30">136166.69</value>
+            <description>
+                <narrative xml:lang="en">Incoming Commitment</narrative>
+                <narrative xml:lang="fr">Engagement entrant</narrative>
+            </description>
+            <provider-org type="10" provider-activity-id="GB-GOV-1-400191" ref="GB-GOV-1">
+                <narrative xml:lang="en">Great Britain. Foreign, Commonwealth &amp; Development Office</narrative>
+            </provider-org>
+            <receiver-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="11" />
+            <transaction-date iso-date="2024-09-30" />
+            <value currency="CAD" value-date="2024-09-30">27233.31</value>
+            <description>
+                <narrative xml:lang="en">Incoming Commitment</narrative>
+                <narrative xml:lang="fr">Engagement entrant</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">Canada. Parliament</narrative>
+                <narrative xml:lang="fr">Canada. Parlement</narrative>
+                <narrative xml:lang="es">Canadá. Parlamento</narrative>
+            </provider-org>
+            <receiver-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <related-activity ref="XM-DAC-301-2-110548-001" type="3" />
+        <conditions attached="0" />
+    </iati-activity>
+
+    

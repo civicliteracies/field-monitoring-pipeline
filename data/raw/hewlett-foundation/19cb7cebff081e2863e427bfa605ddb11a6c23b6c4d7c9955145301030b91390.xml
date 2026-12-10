@@ -1,0 +1,96 @@
+<iati-activity last-updated-datetime="2026-10-12T21:55:09Z" xml:lang="en" default-currency="USD">
+    <iati-identifier>US-EIN-941655673-2024-04061-GRA</iati-identifier>
+    <reporting-org ref="US-EIN-941655673" type="60">
+      <narrative>The William and Flora Hewlett Foundation</narrative>
+    </reporting-org>
+    <title>
+      <narrative>for general operating support</narrative>
+    </title>
+    <description>
+      <narrative>Sunbird AI is a Ugandan organization that develops open-source artificial intelligence-based solutions and research to advance sustainable development across Africa. Efforts include AI-driven African language technologies; developing and deploying practical AI tools for cities in local policymaking; AI data governance research; and numerous complementary partnerships and collaborations. Through its work, Sunbird AI contributes to the growth and strengthening of the AI ecosystem in Africa and beyond, and shows how AI and data technology can improve planning, policy, and decision making, as well as strengthen the feedback loop between citizens and policymakers. This grant renews our general operating support to Sunbird AI. (Strategy: Evidence-Informed Policymaking)</narrative>
+    </description>
+    <participating-org role="1" type="60" ref="US-EIN-941655673">
+      <narrative>The William and Flora Hewlett Foundation</narrative>
+    </participating-org>
+    <participating-org role="4" ref="null">
+      <narrative>Sunbird AI</narrative>
+    </participating-org>
+    <other-identifier ref="2024-04061-GRA" type="A1" />
+    <activity-status code="2" />
+    <activity-date type="1" iso-date="2024-10-01" />
+    <activity-date type="3" iso-date="2027-10-01" />
+    <contact-info>
+      <organisation>
+        <narrative>Sunbird AI</narrative>
+      </organisation>
+      <telephone>None</telephone>
+      <website>http://sunbird.ai</website>
+      <mailing-address>
+        <narrative>None</narrative>
+      </mailing-address>
+    </contact-info>
+    <recipient-country code="UG" percentage="50.0" />
+    <recipient-region code="298" percentage="50.0">
+      <narrative>International &gt; Africa &gt; Eastern Africa</narrative>
+    </recipient-region>
+    <recipient-region code="298" percentage="50.0">
+      <narrative>International &gt; Africa &gt; Eastern Africa &gt; Uganda</narrative>
+    </recipient-region>
+    <sector vocabulary="99" percentage="100.0" code="998">
+      <narrative>Gender Equity &amp; Governance</narrative>
+    </sector>
+    <collaboration-type code="3" />
+    <default-flow-type code="30" />
+    <default-finance-type code="110" />
+    <default-aid-type code="B01" />
+    <default-tied-status code="5" />
+    <transaction>
+      <transaction-type code="2" />
+      <transaction-date iso-date="2024-08-13" />
+      <value value-date="2024-08-13">750000</value>
+      <provider-org ref="US-EIN-941655673">
+        <narrative>The William and Flora Hewlett Foundation</narrative>
+      </provider-org>
+      <receiver-org ref="null">
+        <narrative>Sunbird AI</narrative>
+      </receiver-org>
+      <disbursement-channel code="2" />
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2024-09-09" />
+      <value value-date="2024-09-09">250000</value>
+      <provider-org ref="US-EIN-941655673">
+        <narrative>The William and Flora Hewlett Foundation</narrative>
+      </provider-org>
+      <receiver-org ref="null">
+        <narrative>Sunbird AI</narrative>
+      </receiver-org>
+      <disbursement-channel code="2" />
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2025-10-06" />
+      <value value-date="2025-10-06">250000</value>
+      <provider-org ref="US-EIN-941655673">
+        <narrative>The William and Flora Hewlett Foundation</narrative>
+      </provider-org>
+      <receiver-org ref="null">
+        <narrative>Sunbird AI</narrative>
+      </receiver-org>
+      <disbursement-channel code="2" />
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2026-10-06" />
+      <value value-date="2026-10-06">250000</value>
+      <provider-org ref="US-EIN-941655673">
+        <narrative>The William and Flora Hewlett Foundation</narrative>
+      </provider-org>
+      <receiver-org ref="null">
+        <narrative>Sunbird AI</narrative>
+      </receiver-org>
+      <disbursement-channel code="2" />
+    </transaction>
+  </iati-activity>
+  

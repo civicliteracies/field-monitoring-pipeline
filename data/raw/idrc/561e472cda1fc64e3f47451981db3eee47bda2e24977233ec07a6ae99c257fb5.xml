@@ -1,0 +1,184 @@
+<iati-activity last-updated-datetime="2026-09-01T15:01:40Z" xml:lang="en">
+        <iati-identifier>XM-DAC-301-2-110471-002</iati-identifier>
+        <reporting-org type="15" ref="XM-DAC-301-2">
+            <narrative xml:lang="en">International Development Research Centre</narrative>
+            <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            <narrative xml:lang="es">Centro Internacional de Investigaciones para el Desarrollo</narrative>
+        </reporting-org>
+        <title>
+            <narrative xml:lang="en">Center of interdisciplinary excellence in artificial intelligence for development (CITADEL 2.0)</narrative>
+            <narrative xml:lang="fr">Centre d'excellence interdisciplinaire en Intelligence Artificielle pour le développement (CITADEL 2.0)</narrative>
+        </title>
+        <description type="1">
+            <narrative xml:lang="en">Artificial intelligence (AI), when combined with other technologies, could play an essential role in helping countries in sub-Saharan Africa to achieve their development goals. However, critical gaps inhibit the integration and adoption of AI technologies in a responsible manner. Challenges include a skills gap driven partly by weaknesses in undergraduate and postgraduate programs at technical universities seeking to support the necessary skills to drive innovation and ensure uptake. 
+
+This project seeks to foster innovation and understanding of responsible AI in practice as a catalyst for ethical, sustainable development through the development and research of AI innovations in critical development areas such as health, languages and agriculture. It also aims to democratize AI education not only to develop skilled professionals but also to lay the foundation for an AI-empowered workforce capable of driving local innovation and contributing to the global AI ecosystem. It will also contribute to an enabling environment for AI development that is aligned with ethical standards and local needs through policy and practice influence. This includes actively engaging with decision-makers in government and other relevant bodies, including promoting AI champions within governmental and parliamentary structures and establishing a presence in international policy forums.
+
+This project is a part of the Artificial Intelligence for Development (AI4D) program, a five-year partnership between IDRC and the United Kingdom’s Foreign, Commonwealth and Development Office. Its aim is to support policy, innovations and expanded leadership to spur safe and responsible AI development and use in Africa. The vision of the partnership is to support an inclusive, responsible AI ecosystem that improves quality of life for all in Africa and beyond.</narrative>
+            <narrative xml:lang="fr">L'intelligence artificielle (IA), associée à d'autres technologies, pourrait jouer un rôle essentiel pour aider les pays d'Afrique subsaharienne à atteindre leurs objectifs de développement. Toutefois, des lacunes importantes empêchent l'intégration et l'adoption des technologies de l'IA de manière responsable. Parmi les défis à relever, citons un déficit de compétences dû en partie à des faiblesses dans les programmes de premier et de deuxième cycle des universités techniques qui cherchent à soutenir les compétences nécessaires pour stimuler l'innovation et en assurer l'adoption. 
+
+Ce projet cherche à favoriser l'innovation et la compréhension de l'IA responsable dans la pratique en tant que catalyseur du développement éthique et durable grâce au développement et à la recherche d'innovations en IA dans des domaines de développement essentiels (comme la santé, les langues et l'agriculture). Il vise également à démocratiser l'éducation à l'IA non seulement pour développer des professionnels qualifiés, mais aussi pour jeter les bases d'une main-d'œuvre habilitée par l'IA capable de stimuler l'innovation locale et de contribuer à l'écosystème mondial de l'IA. Il contribuera également à un environnement propice au développement de l'IA qui est harmonisé avec les normes éthiques et les besoins locaux grâce à l'influence des politiques et des pratiques. Cela comprend la mobilisation active avec les décisionnaires du gouvernement et d'autres organismes pertinents, y compris la promotion des championnes et des champions de l'IA au sein des structures gouvernementales et parlementaires et l'établissement d'une présence dans les forums politiques internationaux.
+
+Ce projet fait partie du programme Intelligence artificielle pour le développement, un partenariat de cinq ans entre le CRDI et le Foreign, Commonwealth and Development Office du Royaume-Uni. Son objectif est de soutenir les politiques, les innovations et un leadership accru afin de stimuler un développement sûr et responsable de l'IA et une utilisation en Afrique. Le nouveau partenariat vise à soutenir un écosystème d'IA inclusif et responsable qui améliore la qualité de vie pour tout le monde en Afrique et ailleurs.</narrative>
+        </description>
+        <participating-org role="2" type="80">
+            <narrative xml:lang="fr">Université Joseph KI-ZERBO</narrative>
+        </participating-org>
+        <participating-org role="3" type="15" ref="XM-DAC-301-2">
+            <narrative xml:lang="en">International Development Research Centre</narrative>
+            <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+        </participating-org>
+        <participating-org role="4" type="80">
+            <narrative xml:lang="fr">Université Joseph KI-ZERBO</narrative>
+        </participating-org>
+        <participating-org role="1" type="10" ref="XM-DAC-301-2">
+            <narrative xml:lang="en">Canada. Parliament</narrative>
+            <narrative xml:lang="fr">Canada. Parlement</narrative>
+            <narrative xml:lang="es">Canadá. Parlamento</narrative>
+        </participating-org>
+        <activity-status code="2" />
+        <activity-date iso-date="2025-06-01" type="2" />
+        <activity-date iso-date="2027-12-01" type="3" />
+        <contact-info type="1">
+            <organisation>
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </organisation>
+            <telephone>(+1) 613-236-6163</telephone>
+            <email>info@idrc.ca</email>
+            <website>http://www.idrc.ca</website>
+            <mailing-address>
+                <narrative xml:lang="en">PO Box 8500, Ottawa ON Canada, K1G 3H9</narrative>
+                <narrative xml:lang="fr">CP 8500, Ottawa ON Canada, K1G 3H9</narrative>
+            </mailing-address>
+        </contact-info>
+        <activity-scope code="4" />
+        <recipient-country code="BF" percentage="100" />
+        <sector vocabulary="1" code="43082" percentage="100" />
+        <policy-marker vocabulary="1" code="1" significance="1" />
+        <policy-marker vocabulary="1" code="2" significance="0" />
+        <policy-marker vocabulary="1" code="3" significance="0" />
+        <policy-marker vocabulary="1" code="4" significance="0" />
+        <policy-marker vocabulary="1" code="5" significance="0" />
+        <policy-marker vocabulary="1" code="6" significance="0" />
+        <policy-marker vocabulary="1" code="7" significance="0" />
+        <policy-marker vocabulary="1" code="8" significance="0" />
+        <policy-marker vocabulary="1" code="9" significance="0" />
+        <collaboration-type code="1" />
+        <default-flow-type code="10" />
+        <default-finance-type code="110" />
+        <default-aid-type code="C01" />
+        <default-tied-status code="5" />
+        <budget status="2" type="2">
+            <period-start iso-date="2026-04-01" />
+            <period-end iso-date="2027-03-31" />
+            <value currency="CAD" value-date="2027-03-31">0.00</value>
+        </budget>
+        <budget status="2" type="1">
+            <period-start iso-date="2025-04-01" />
+            <period-end iso-date="2026-03-31" />
+            <value currency="CAD" value-date="2026-03-31">987500.00</value>
+        </budget>
+        <planned-disbursement type="1">
+            <period-start iso-date="2026-04-01" />
+            <period-end iso-date="2027-03-31" />
+            <value currency="CAD" value-date="2026-04-01">289000.00</value>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="80">
+                <narrative xml:lang="fr">Université Joseph KI-ZERBO</narrative>
+            </receiver-org>
+        </planned-disbursement>
+        <planned-disbursement type="1">
+            <period-start iso-date="2027-04-01" />
+            <period-end iso-date="2028-03-31" />
+            <value currency="CAD" value-date="2027-04-01">205500.00</value>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="80">
+                <narrative xml:lang="fr">Université Joseph KI-ZERBO</narrative>
+            </receiver-org>
+        </planned-disbursement>
+        <planned-disbursement type="1">
+            <period-start iso-date="2025-04-01" />
+            <period-end iso-date="2026-03-31" />
+            <value currency="CAD" value-date="2025-04-01">316500.00</value>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="80">
+                <narrative xml:lang="fr">Université Joseph KI-ZERBO</narrative>
+            </receiver-org>
+        </planned-disbursement>
+        <transaction>
+            <transaction-type code="3" />
+            <transaction-date iso-date="2025-12-31" />
+            <value currency="CAD" value-date="2025-12-31">316500.00</value>
+            <description>
+                <narrative xml:lang="en">Disbursement</narrative>
+                <narrative xml:lang="fr">Décaissement</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="80">
+                <narrative xml:lang="fr">Université Joseph KI-ZERBO</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="2" />
+            <transaction-date iso-date="2025-12-31" />
+            <value currency="CAD" value-date="2025-12-31">316500.00</value>
+            <description>
+                <narrative xml:lang="en">Outgoing Commitment</narrative>
+                <narrative xml:lang="fr">Engagement sortant</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="80">
+                <narrative xml:lang="fr">Université Joseph KI-ZERBO</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="11" />
+            <transaction-date iso-date="2025-09-30" />
+            <value currency="CAD" value-date="2025-09-30">987500.00</value>
+            <description>
+                <narrative xml:lang="en">Incoming Commitment</narrative>
+                <narrative xml:lang="fr">Engagement entrant</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">Canada. Parliament</narrative>
+                <narrative xml:lang="fr">Canada. Parlement</narrative>
+                <narrative xml:lang="es">Canadá. Parlamento</narrative>
+            </provider-org>
+            <receiver-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <related-activity ref="XM-DAC-301-2-110471-001" type="3" />
+        <conditions attached="1">
+            <condition type="2">
+                <narrative xml:lang="en">Grant is conditional on completion of specified terms of reference, receipt of specified deliverables</narrative>
+                <narrative xml:lang="fr">La bourse est octroyée à condition de respecter le mandat établi et de livrer les résultats attendus</narrative>
+            </condition>
+            <condition type="3">
+                <narrative xml:lang="en">Grant is conditional on periodic submission of a detailed accounting of expenditure of funds received from IDRC accompanied by estimation of budget for the next reporting period</narrative>
+                <narrative xml:lang="fr">La bourse est octroyée à condition de périodiquement présenter une justification détaillée de l'utilisation des fonds versés par le CRDI ainsi qu'une estimation budgétaire de la période de rapport suivante</narrative>
+            </condition>
+        </conditions>
+    </iati-activity>
+
+    

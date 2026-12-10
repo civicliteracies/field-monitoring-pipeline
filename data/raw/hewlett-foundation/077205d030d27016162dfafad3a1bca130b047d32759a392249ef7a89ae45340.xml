@@ -1,0 +1,81 @@
+<iati-activity last-updated-datetime="2026-11-23T11:34:41Z" xml:lang="en" default-currency="USD">
+    <iati-identifier>US-EIN-941655673-2024-04156-GRA</iati-identifier>
+    <reporting-org ref="US-EIN-941655673" type="60">
+      <narrative>The William and Flora Hewlett Foundation</narrative>
+    </reporting-org>
+    <title>
+      <narrative>for a digital media project to increase civic engagement in Kenya</narrative>
+    </title>
+    <description>
+      <narrative>Debunk Media is a Kenyan nonpartisan media platform that uses interactive storytelling to engage readers on issues of public interest. Developed within a context of voter apathy, heightened polarization, and democratic disillusionment, Debunk Media considers the last line of defense for democracy and good governance to be around democratizing the interrogation of news content as a public good. In this vein, Debunk Media will launch its flagship free-to-read weekly digital newspaper, Debunk Weekend, which will support Kenya's alternative journalism field, and intends to focus on addressing the questions around the growing erosion of democracy and sound governance. Through their coverage of “people, politics, and pop culture,” Debunk Media will provide respectful spaces where readers discuss and interrogate issues of public interest and engage directly with public officials. (Strategy: Inclusive Governance)</narrative>
+    </description>
+    <participating-org role="1" type="60" ref="US-EIN-941655673">
+      <narrative>The William and Flora Hewlett Foundation</narrative>
+    </participating-org>
+    <participating-org role="4" ref="null">
+      <narrative>Debunk Media Limited</narrative>
+    </participating-org>
+    <other-identifier ref="2024-04156-GRA" type="A1" />
+    <activity-status code="2" />
+    <activity-date type="1" iso-date="2024-12-01" />
+    <activity-date type="3" iso-date="2026-12-01" />
+    <contact-info>
+      <organisation>
+        <narrative>Debunk Media Limited</narrative>
+      </organisation>
+      <telephone>None</telephone>
+      <website>https://debunk.media/</website>
+      <mailing-address>
+        <narrative>None</narrative>
+      </mailing-address>
+    </contact-info>
+    <recipient-country code="KE" percentage="100.0" />
+    <recipient-region code="298" percentage="100.0">
+      <narrative>International &gt; Africa &gt; Eastern Africa &gt; Kenya</narrative>
+    </recipient-region>
+    <sector vocabulary="99" percentage="100.0" code="998">
+      <narrative>Gender Equity &amp; Governance</narrative>
+    </sector>
+    <collaboration-type code="3" />
+    <default-flow-type code="30" />
+    <default-finance-type code="110" />
+    <default-aid-type code="C01" />
+    <default-tied-status code="5" />
+    <transaction>
+      <transaction-type code="2" />
+      <transaction-date iso-date="2024-12-04" />
+      <value value-date="2024-12-04">300000</value>
+      <provider-org ref="US-EIN-941655673">
+        <narrative>The William and Flora Hewlett Foundation</narrative>
+      </provider-org>
+      <receiver-org ref="null">
+        <narrative>Debunk Media Limited</narrative>
+      </receiver-org>
+      <disbursement-channel code="2" />
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2024-12-16" />
+      <value value-date="2024-12-16">150000</value>
+      <provider-org ref="US-EIN-941655673">
+        <narrative>The William and Flora Hewlett Foundation</narrative>
+      </provider-org>
+      <receiver-org ref="null">
+        <narrative>Debunk Media Limited</narrative>
+      </receiver-org>
+      <disbursement-channel code="2" />
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2025-12-08" />
+      <value value-date="2025-12-08">150000</value>
+      <provider-org ref="US-EIN-941655673">
+        <narrative>The William and Flora Hewlett Foundation</narrative>
+      </provider-org>
+      <receiver-org ref="null">
+        <narrative>Debunk Media Limited</narrative>
+      </receiver-org>
+      <disbursement-channel code="2" />
+    </transaction>
+  </iati-activity>
+  

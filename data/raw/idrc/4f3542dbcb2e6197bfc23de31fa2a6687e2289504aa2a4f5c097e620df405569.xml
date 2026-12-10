@@ -1,0 +1,180 @@
+<iati-activity last-updated-datetime="2026-09-01T15:01:40Z" xml:lang="en">
+        <iati-identifier>XM-DAC-301-2-110904-002</iati-identifier>
+        <reporting-org type="15" ref="XM-DAC-301-2">
+            <narrative xml:lang="en">International Development Research Centre</narrative>
+            <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            <narrative xml:lang="es">Centro Internacional de Investigaciones para el Desarrollo</narrative>
+        </reporting-org>
+        <title>
+            <narrative xml:lang="en">Surge support for Democratic and Inclusive Governance partners to position research for use and move research into action</narrative>
+            <narrative xml:lang="fr">Soutien accru aux partenaires Gouvernance démocratique et inclusive pour une recherche utile et appliquée</narrative>
+        </title>
+        <description type="1">
+            <narrative xml:lang="en">The core objective of IDRC’s Strategy 2030 on knowledge sharing recognizes that there is more the Centre could do to share knowledge and encourage uptake by specific, segmented audiences and stakeholders. An internal study to identify opportunities for IDRC to give greater priority to the processes of moving research into action through its research programming examined how the Centre could support its grantees (prospective, current and/or past) to support knowledge-translation efforts that fall outside of research project timelines and budgets. 
+
+There is a growing body of evidence on the value and importance of research that is co-produced with users (for example, policymakers or community groups), yet the time and resources required for genuine, collaborative research agenda setting and proposal co-design constitute a known barrier, particularly for smaller organizations. In addition, 
+opportunities for research to influence policies, practices, behaviours and/or innovations can be unpredictable and can happen within or outside project timelines. When these opportunities are raised, IDRC staff and grantees are required to go through the administratively cumbersome and time-consuming process of requesting project extensions or supplements, or in some cases developing entirely new proposals for funding.
+
+In response, the Centre has made research planning funds available for proposal co-design between researchers and knowledge users as well as flexible/responsive funds for past and/or present grantees to quickly act on unforeseen opportunities. This research support project will complement the knowledge-translation efforts of grantees that are already embedded in research projects funded by IDRC’s Democratic and Inclusive Governance program. It will serve as an added layer of support, equipping past, present and future partners with the resources required to position research for use and move research-generated evidence into action.</narrative>
+            <narrative xml:lang="fr">L’objectif principal de la Stratégie 2030 du CRDI sur le partage des connaissances mise sur davantage d’efforts de la part du Centre pour partager les connaissances et encourager l’adoption par des parties prenantes et des publics particuliers et segmentés. Une étude interne visant à déterminer les possibilités pour le CRDI d’accorder une plus grande priorité aux processus de mise en œuvre de la recherche dans le cadre de ses programmes de recherche a examiné comment le Centre pourrait aider ses bénéficiaires (possibles, d’aujourd’hui ou d’avant) à soutenir les efforts d’application des connaissances qui ne respectent pas les échéanciers et les budgets des projets de recherche. 
+
+Il existe de plus en plus de données probantes sur la valeur et l’importance de la recherche qui est coproduite avec des utilisatrices et utilisateurs (par ex., décisionnaires ou groupes communautaires). Toutefois, le temps et les ressources nécessaires à l’établissement d’un programme de recherche véritablement collaboratif et à la conception mixte des propositions constituent un obstacle connu, en particulier pour les petites organisations. De plus, les possibilités que des recherches influent sur des politiques, des pratiques, des comportements ou des innovations peuvent être imprévisibles, et de telles occasions peuvent se présenter pendant un projet ou en dehors du calendrier de projet. Lorsque ces possibilités sont présentées, le personnel du CRDI et les bénéficiaires de subventions doivent passer par le processus administratif fastidieux et long de demande de prolongation ou de supplément de projet ou, dans certains cas, élaborer de nouvelles propositions de financement.
+
+En réponse, le Centre met à la disposition des chercheuses et chercheurs ainsi que des utilisatrices et utilisateurs des connaissances des fonds de planification de la recherche pour la conception mixte des propositions, ainsi que des fonds souples et adaptés aux bénéficiaires de subventions passés ou actuels afin de leur permettre de saisir rapidement les occasions imprévues. Ce projet de soutien à la recherche complétera les efforts d’application des connaissances des bénéficiaires de subventions qui sont déjà intégrés à des projets de recherche financés par le programme Gouvernance démocratique et inclusive du CRDI. Il servira de soutien supplémentaire, fournissant aux partenaires passés, présents et futurs les ressources nécessaires pour positionner la recherche et mettre en pratique les données probantes générées par la recherche.</narrative>
+        </description>
+        <participating-org role="2" type="15" ref="XM-DAC-301-2">
+            <narrative xml:lang="en">International Development Research Centre</narrative>
+            <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            <narrative xml:lang="es">Centro Internacional de Investigaciones para el Desarrollo</narrative>
+        </participating-org>
+        <participating-org role="3" type="15" ref="XM-DAC-301-2">
+            <narrative xml:lang="en">International Development Research Centre</narrative>
+            <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+        </participating-org>
+        <participating-org role="4" type="15" ref="XM-DAC-301-2">
+            <narrative xml:lang="en">International Development Research Centre</narrative>
+            <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            <narrative xml:lang="es">Centro Internacional de Investigaciones para el Desarrollo</narrative>
+        </participating-org>
+        <participating-org role="1" type="10" ref="XM-DAC-301-2">
+            <narrative xml:lang="en">Canada. Parliament</narrative>
+            <narrative xml:lang="fr">Canada. Parlement</narrative>
+            <narrative xml:lang="es">Canadá. Parlamento</narrative>
+        </participating-org>
+        <activity-status code="2" />
+        <activity-date iso-date="2025-08-01" type="2" />
+        <activity-date iso-date="2030-08-01" type="3" />
+        <contact-info type="1">
+            <organisation>
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </organisation>
+            <telephone>(+1) 613-236-6163</telephone>
+            <email>info@idrc.ca</email>
+            <website>http://www.idrc.ca</website>
+            <mailing-address>
+                <narrative xml:lang="en">PO Box 8500, Ottawa ON Canada, K1G 3H9</narrative>
+                <narrative xml:lang="fr">CP 8500, Ottawa ON Canada, K1G 3H9</narrative>
+            </mailing-address>
+        </contact-info>
+        <activity-scope code="1" />
+        <recipient-region code="998" percentage="100" vocabulary="1" />
+        <sector vocabulary="1" code="43082" percentage="100" />
+        <policy-marker vocabulary="1" code="1" significance="0" />
+        <policy-marker vocabulary="1" code="2" significance="0" />
+        <policy-marker vocabulary="1" code="3" significance="0" />
+        <policy-marker vocabulary="1" code="4" significance="0" />
+        <policy-marker vocabulary="1" code="5" significance="0" />
+        <policy-marker vocabulary="1" code="6" significance="0" />
+        <policy-marker vocabulary="1" code="7" significance="0" />
+        <policy-marker vocabulary="1" code="8" significance="0" />
+        <policy-marker vocabulary="1" code="9" significance="0" />
+        <collaboration-type code="1" />
+        <default-flow-type code="10" />
+        <default-finance-type code="110" />
+        <default-aid-type code="D02" />
+        <default-tied-status code="5" />
+        <budget status="2" type="1">
+            <period-start iso-date="2025-04-01" />
+            <period-end iso-date="2026-03-31" />
+            <value currency="CAD" value-date="2026-03-31">85001.00</value>
+        </budget>
+        <budget status="2" type="2">
+            <period-start iso-date="2026-04-01" />
+            <period-end iso-date="2027-03-31" />
+            <value currency="CAD" value-date="2027-03-31">0.00</value>
+        </budget>
+        <transaction>
+            <transaction-type code="4" />
+            <transaction-date iso-date="2026-03-31" />
+            <value currency="CAD" value-date="2026-03-31">56065.84</value>
+            <description>
+                <narrative xml:lang="en">Travel Grants</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="90">
+                <narrative xml:lang="en">Various Suppliers</narrative>
+                <narrative xml:lang="fr">Divers fournisseurs</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="4" />
+            <transaction-date iso-date="2026-06-30" />
+            <value currency="CAD" value-date="2026-06-30">4790.35</value>
+            <description>
+                <narrative xml:lang="en">Travel Grants</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="90">
+                <narrative xml:lang="en">Various Suppliers</narrative>
+                <narrative xml:lang="fr">Divers fournisseurs</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="4" />
+            <transaction-date iso-date="2026-06-30" />
+            <value currency="CAD" value-date="2026-06-30">11427.00</value>
+            <description>
+                <narrative xml:lang="en">Communication and Advertising</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="90">
+                <narrative xml:lang="en">Various Suppliers</narrative>
+                <narrative xml:lang="fr">Divers fournisseurs</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="11" />
+            <transaction-date iso-date="2025-09-30" />
+            <value currency="CAD" value-date="2025-09-30">1.00</value>
+            <description>
+                <narrative xml:lang="en">Incoming Commitment</narrative>
+                <narrative xml:lang="fr">Engagement entrant</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">Canada. Parliament</narrative>
+                <narrative xml:lang="fr">Canada. Parlement</narrative>
+                <narrative xml:lang="es">Canadá. Parlamento</narrative>
+            </provider-org>
+            <receiver-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="11" />
+            <transaction-date iso-date="2026-03-31" />
+            <value currency="CAD" value-date="2026-03-31">85000.00</value>
+            <description>
+                <narrative xml:lang="en">Incoming Commitment</narrative>
+                <narrative xml:lang="fr">Engagement entrant</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">Canada. Parliament</narrative>
+                <narrative xml:lang="fr">Canada. Parlement</narrative>
+                <narrative xml:lang="es">Canadá. Parlamento</narrative>
+            </provider-org>
+            <receiver-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <related-activity ref="XM-DAC-301-2-110904-001" type="3" />
+        <conditions attached="0" />
+    </iati-activity>
+
+    

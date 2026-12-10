@@ -1,0 +1,68 @@
+<iati-activity last-updated-datetime="2026-03-17T12:31:08Z" xml:lang="en" default-currency="USD">
+    <iati-identifier>US-EIN-941655673-2026-06983-GRA</iati-identifier>
+    <reporting-org ref="US-EIN-941655673" type="60">
+      <narrative>The William and Flora Hewlett Foundation</narrative>
+    </reporting-org>
+    <title>
+      <narrative>for an organizational repositioning and rebranding effort</narrative>
+    </title>
+    <description>
+      <narrative>WeRobotics connects local experts in drone, data and AI technologies to co-create proven and replicable models to successfully localize and shift power at a grassroots level for evidence-informed policymaking. This organizational effectiveness grant supports WeRobotics' ongoing rebranding and repositioning effort.</narrative>
+    </description>
+    <participating-org role="1" type="60" ref="US-EIN-941655673">
+      <narrative>The William and Flora Hewlett Foundation</narrative>
+    </participating-org>
+    <participating-org role="4" ref="US-EIN-811302417">
+      <narrative>WeRobotics</narrative>
+    </participating-org>
+    <other-identifier ref="2026-06983-GRA" type="A1" />
+    <activity-status code="2" />
+    <activity-date type="1" iso-date="2026-03-01" />
+    <activity-date type="3" iso-date="2027-03-01" />
+    <contact-info>
+      <organisation>
+        <narrative>WeRobotics</narrative>
+      </organisation>
+      <telephone>None</telephone>
+      <website>www.WeRobotics.org</website>
+      <mailing-address>
+        <narrative>None</narrative>
+      </mailing-address>
+    </contact-info>
+    <recipient-region code="998" percentage="100.0">
+      <narrative>International</narrative>
+    </recipient-region>
+    <sector vocabulary="99" percentage="100.0" code="998">
+      <narrative>OE</narrative>
+    </sector>
+    <collaboration-type code="3" />
+    <default-flow-type code="30" />
+    <default-finance-type code="110" />
+    <default-aid-type code="C01" />
+    <default-tied-status code="5" />
+    <transaction>
+      <transaction-type code="2" />
+      <transaction-date iso-date="2026-01-16" />
+      <value value-date="2026-01-16">25000</value>
+      <provider-org ref="US-EIN-941655673">
+        <narrative>The William and Flora Hewlett Foundation</narrative>
+      </provider-org>
+      <receiver-org ref="US-EIN-811302417">
+        <narrative>WeRobotics</narrative>
+      </receiver-org>
+      <disbursement-channel code="2" />
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2026-01-26" />
+      <value value-date="2026-01-26">25000</value>
+      <provider-org ref="US-EIN-941655673">
+        <narrative>The William and Flora Hewlett Foundation</narrative>
+      </provider-org>
+      <receiver-org ref="US-EIN-811302417">
+        <narrative>WeRobotics</narrative>
+      </receiver-org>
+      <disbursement-channel code="2" />
+    </transaction>
+  </iati-activity>
+  

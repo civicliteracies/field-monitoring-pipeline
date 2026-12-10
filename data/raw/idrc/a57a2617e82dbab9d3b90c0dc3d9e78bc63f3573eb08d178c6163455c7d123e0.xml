@@ -1,0 +1,252 @@
+<iati-activity last-updated-datetime="2026-09-01T15:01:40Z" xml:lang="en">
+        <iati-identifier>XM-DAC-301-2-110255-002</iati-identifier>
+        <reporting-org type="15" ref="XM-DAC-301-2">
+            <narrative xml:lang="en">International Development Research Centre</narrative>
+            <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            <narrative xml:lang="es">Centro Internacional de Investigaciones para el Desarrollo</narrative>
+        </reporting-org>
+        <title>
+            <narrative xml:lang="en">Understanding society-centred resilience to climate change, conflict and displacement: Focus on East Africa</narrative>
+            <narrative xml:lang="fr">Comprendre la résilience centrée sur la société face aux changements climatiques, aux conflits et aux déplacements en Afrique de l’Est</narrative>
+        </title>
+        <description type="1">
+            <narrative xml:lang="en">The Eastern and Horn of Africa region hosts over 19 million forcibly displaced people (4.5 million refugees and 14.5 million internally displaced persons). Displacement in the region is exacerbated by ongoing developmental challenges, such as a growing youthful population, which is accompanied by increased demands for natural resources and socio-economic goods and services. In addition, the region has been experiencing the impact of climate-change-induced displacement, due to prolonged droughts, cyclones, floods and landslides, which have impacted the food security situation in many countries. 
+
+Climate change is further accentuating other forms of displacement caused by conflict, political instability and violence. Displaced populations face additional vulnerabilities such as loss of livelihoods, amplified exposure to physical violence (including gender-based violence), discrimination, ethnic profiling, political targeting and human rights abuses. However, most of the responses to the impact of climate change and forced displacement remain fragmented. 
+
+This project will examine the impact of climate-change-induced displacement in East Africa, with a focus on vulnerable populations in drought-affected and flood-affected areas. The aims are to influence rights-centred responses by communities, governments and regional economic communities/regional mechanisms and to encourage the use of research evidence in mediating climate-induced displacement.  
+
+Research results will also be used to advocate for anticipatory planning towards evacuation and relocation of those displaced by impacts of extreme weather. The policy engagement will be undertaken at local, sub-national, national and regional levels. Production of publications and other knowledge products will inform training, advocacy and outreach programs that seek to engage with local, national and regional policymakers, as well as community leaders and civil society organizations.</narrative>
+            <narrative xml:lang="fr">La région de l’Afrique de l’Est et de la Corne de l’Afrique compte plus de 19 millions de personnes déplacées de force (4,5 millions de personnes réfugiées et 14,5 millions de personnes déplacées à l’intérieur de leur propre pays). Les déplacements dans la région sont exacerbés par les défis de développement en cours, tels que l’augmentation de la population jeune, qui s’accompagne d’une demande accrue de ressources naturelles et de biens et services socio-économiques. En outre, la région a subi les répercussions des déplacements induits par les changements climatiques, en raison de sécheresses prolongées, de cyclones, d’inondations et de glissements de terrain, qui ont eu une incidence sur la sécurité alimentaire dans de nombreux pays. 
+
+Les changements climatiques accentuent encore d’autres formes de déplacement causées par les conflits, l’instabilité politique et la violence. Les populations déplacées sont confrontées à des vulnérabilités supplémentaires telles que la perte des moyens de subsistance, l’exposition accrue à la violence physique (y compris la violence sexiste), la discrimination, le profilage ethnique, le ciblage politique et les violations des droits de la personne. Cependant, la plupart des interventions face aux répercussions des changements climatiques et des déplacements forcés restent fragmentées. 
+
+Ce projet examinera l’incidence des déplacements induits par les changements climatiques en Afrique de l’Est, en mettant l’accent sur les populations vulnérables dans les zones touchées par la sécheresse et les inondations. Les objectifs sont d’influencer les interventions axées sur les droits par les collectivités, les gouvernements et les communautés économiques régionales/mécanismes régionaux et d’encourager l’utilisation des résultats de la recherche dans la médiation des déplacements induits par le climat. 
+
+Les résultats de la recherche seront également utilisés pour plaider en faveur d’une planification anticipée de l’évacuation et de la réinstallation des personnes déplacées par les effets des phénomènes météorologiques extrêmes. L’interaction avec la sphère des politiques sera entreprise aux niveaux local, infranational, national et régional. La production de publications et d’autres produits de connaissance alimentera les programmes de formation, de plaidoyer et de sensibilisation qui cherchent à mobiliser les responsables des politiques à l’échelle locale, nationale et régionale, ainsi que les leaders communautaires et les organisations de la société civile.</narrative>
+        </description>
+        <participating-org role="2" type="80">
+            <narrative xml:lang="en">University of Dar es Salaam</narrative>
+        </participating-org>
+        <participating-org role="3" type="15" ref="XM-DAC-301-2">
+            <narrative xml:lang="en">International Development Research Centre</narrative>
+            <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+        </participating-org>
+        <participating-org role="4" type="80">
+            <narrative xml:lang="en">University of Dar es Salaam</narrative>
+        </participating-org>
+        <participating-org role="1" type="10" ref="XM-DAC-301-2">
+            <narrative xml:lang="en">Canada. Parliament</narrative>
+            <narrative xml:lang="fr">Canada. Parlement</narrative>
+            <narrative xml:lang="es">Canadá. Parlamento</narrative>
+        </participating-org>
+        <activity-status code="4" />
+        <activity-date iso-date="2024-10-01" type="2" />
+        <activity-date iso-date="2027-10-01" type="3" />
+        <activity-date iso-date="2026-06-25" type="4" />
+        <contact-info type="1">
+            <organisation>
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </organisation>
+            <telephone>(+1) 613-236-6163</telephone>
+            <email>info@idrc.ca</email>
+            <website>http://www.idrc.ca</website>
+            <mailing-address>
+                <narrative xml:lang="en">PO Box 8500, Ottawa ON Canada, K1G 3H9</narrative>
+                <narrative xml:lang="fr">CP 8500, Ottawa ON Canada, K1G 3H9</narrative>
+            </mailing-address>
+        </contact-info>
+        <activity-scope code="3" />
+        <recipient-country code="ET" percentage="35" />
+        <recipient-country code="KE" percentage="30" />
+        <recipient-country code="TZ" percentage="35" />
+        <sector vocabulary="1" code="15190" percentage="100" />
+        <policy-marker vocabulary="1" code="1" significance="1" />
+        <policy-marker vocabulary="1" code="2" significance="1" />
+        <policy-marker vocabulary="1" code="3" significance="1" />
+        <policy-marker vocabulary="1" code="4" significance="0" />
+        <policy-marker vocabulary="1" code="5" significance="0" />
+        <policy-marker vocabulary="1" code="6" significance="1" />
+        <policy-marker vocabulary="1" code="7" significance="1" />
+        <policy-marker vocabulary="1" code="8" significance="1" />
+        <policy-marker vocabulary="1" code="9" significance="0" />
+        <collaboration-type code="1" />
+        <default-flow-type code="10" />
+        <default-finance-type code="110" />
+        <default-aid-type code="C01" />
+        <default-tied-status code="5" />
+        <budget status="2" type="2">
+            <period-start iso-date="2026-04-01" />
+            <period-end iso-date="2027-03-31" />
+            <value currency="CAD" value-date="2027-03-31">0.00</value>
+        </budget>
+        <budget status="2" type="2">
+            <period-start iso-date="2025-04-01" />
+            <period-end iso-date="2026-03-31" />
+            <value currency="CAD" value-date="2026-03-31">0.00</value>
+        </budget>
+        <budget status="2" type="1">
+            <period-start iso-date="2024-04-01" />
+            <period-end iso-date="2025-03-31" />
+            <value currency="CAD" value-date="2025-03-31">350000.00</value>
+        </budget>
+        <planned-disbursement type="1">
+            <period-start iso-date="2024-04-01" />
+            <period-end iso-date="2025-03-31" />
+            <value currency="CAD" value-date="2024-04-01">36700.00</value>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="80">
+                <narrative xml:lang="en">University of Dar es Salaam</narrative>
+            </receiver-org>
+        </planned-disbursement>
+        <planned-disbursement type="1">
+            <period-start iso-date="2025-04-01" />
+            <period-end iso-date="2026-03-31" />
+            <value currency="CAD" value-date="2025-04-01">121478.00</value>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="80">
+                <narrative xml:lang="en">University of Dar es Salaam</narrative>
+            </receiver-org>
+        </planned-disbursement>
+        <transaction>
+            <transaction-type code="3" />
+            <transaction-date iso-date="2024-09-30" />
+            <value currency="CAD" value-date="2024-09-30">36700.00</value>
+            <description>
+                <narrative xml:lang="en">Disbursement</narrative>
+                <narrative xml:lang="fr">Décaissement</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="80">
+                <narrative xml:lang="en">University of Dar es Salaam</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="3" />
+            <transaction-date iso-date="2025-06-30" />
+            <value currency="CAD" value-date="2025-06-30">63286.00</value>
+            <description>
+                <narrative xml:lang="en">Disbursement</narrative>
+                <narrative xml:lang="fr">Décaissement</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="80">
+                <narrative xml:lang="en">University of Dar es Salaam</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="3" />
+            <transaction-date iso-date="2025-12-31" />
+            <value currency="CAD" value-date="2025-12-31">58192.00</value>
+            <description>
+                <narrative xml:lang="en">Disbursement</narrative>
+                <narrative xml:lang="fr">Décaissement</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="80">
+                <narrative xml:lang="en">University of Dar es Salaam</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="2" />
+            <transaction-date iso-date="2024-09-30" />
+            <value currency="CAD" value-date="2024-09-30">36700.00</value>
+            <description>
+                <narrative xml:lang="en">Outgoing Commitment</narrative>
+                <narrative xml:lang="fr">Engagement sortant</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="80">
+                <narrative xml:lang="en">University of Dar es Salaam</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="2" />
+            <transaction-date iso-date="2025-06-30" />
+            <value currency="CAD" value-date="2025-06-30">63286.00</value>
+            <description>
+                <narrative xml:lang="en">Outgoing Commitment</narrative>
+                <narrative xml:lang="fr">Engagement sortant</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="80">
+                <narrative xml:lang="en">University of Dar es Salaam</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="2" />
+            <transaction-date iso-date="2025-12-31" />
+            <value currency="CAD" value-date="2025-12-31">58192.00</value>
+            <description>
+                <narrative xml:lang="en">Outgoing Commitment</narrative>
+                <narrative xml:lang="fr">Engagement sortant</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="80">
+                <narrative xml:lang="en">University of Dar es Salaam</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="11" />
+            <transaction-date iso-date="2024-09-30" />
+            <value currency="CAD" value-date="2024-09-30">350000.00</value>
+            <description>
+                <narrative xml:lang="en">Incoming Commitment</narrative>
+                <narrative xml:lang="fr">Engagement entrant</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">Canada. Parliament</narrative>
+                <narrative xml:lang="fr">Canada. Parlement</narrative>
+                <narrative xml:lang="es">Canadá. Parlamento</narrative>
+            </provider-org>
+            <receiver-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <related-activity ref="XM-DAC-301-2-110255-001" type="3" />
+        <conditions attached="1">
+            <condition type="2">
+                <narrative xml:lang="en">Grant is conditional on completion of specified terms of reference, receipt of specified deliverables</narrative>
+                <narrative xml:lang="fr">La bourse est octroyée à condition de respecter le mandat établi et de livrer les résultats attendus</narrative>
+            </condition>
+            <condition type="3">
+                <narrative xml:lang="en">Grant is conditional on periodic submission of a detailed accounting of expenditure of funds received from IDRC accompanied by estimation of budget for the next reporting period</narrative>
+                <narrative xml:lang="fr">La bourse est octroyée à condition de périodiquement présenter une justification détaillée de l'utilisation des fonds versés par le CRDI ainsi qu'une estimation budgétaire de la période de rapport suivante</narrative>
+            </condition>
+        </conditions>
+    </iati-activity>
+
+    

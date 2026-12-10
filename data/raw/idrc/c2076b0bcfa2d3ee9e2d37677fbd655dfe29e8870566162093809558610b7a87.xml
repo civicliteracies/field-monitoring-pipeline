@@ -1,0 +1,334 @@
+<iati-activity last-updated-datetime="2026-09-01T15:01:40Z" xml:lang="en">
+        <iati-identifier>XM-DAC-301-2-110456-001</iati-identifier>
+        <reporting-org type="15" ref="XM-DAC-301-2">
+            <narrative xml:lang="en">International Development Research Centre</narrative>
+            <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            <narrative xml:lang="es">Centro Internacional de Investigaciones para el Desarrollo</narrative>
+        </reporting-org>
+        <title>
+            <narrative xml:lang="en">Strategically positioning and facilitating uptake of knowledge across education and science programming</narrative>
+            <narrative xml:lang="fr">Positionner stratégiquement et faciliter l'adoption des connaissances dans l'ensemble des programmes de la division Éducation et sciences</narrative>
+        </title>
+        <description type="1">
+            <narrative xml:lang="en">IDRC is dedicated to advancing research and capacity building to ensure that vulnerable children and youth have access to quality education. Additionally, it champions women's leadership in science systems to generate knowledge and innovations that enhance lives. These efforts are centred around three key pillars: improving education access and quality, fostering inclusion in science and innovation systems and harnessing responsible artificial intelligence (AI) for development.
+
+IDRC has developed a dynamic and adaptive knowledge translation and strategic positioning plan to disseminate programmatic information, results and insights, particularly on gender equality, equity and inclusion. This plan also aims to build strategic relationships that facilitate ongoing idea exchange and enhance IDRC's visibility in an accessible manner. 
+
+This project supports this positioning plan by focusing on: showcasing IDRC’s thought leadership in digital technologies, teacher professional development, lifelong learning and gender equality in education; disseminating synthesized findings around gender equity and inclusivity and science to researchers, educators and decision-makers in low- and middle-income countries and the international research-for-development community; seizing opportunities to situate IDRC’s FutureWORKS programming among intersecting discussions in the development space; facilitating networking, partnership-building and sustained funding among science granting councils, funders, governments and other science, technology and innovation actors; and strategically positioning education and science AI initiatives in various regions and among global stakeholders.</narrative>
+            <narrative xml:lang="fr">Le CRDI se consacre à l'avancement de la recherche et au renforcement des capacités afin de veiller à ce que les enfants et les jeunes vulnérables aient accès à une éducation de qualité. De plus, il défend le leadership des femmes dans les systèmes scientifiques, et ce, afin de générer des connaissances et des innovations qui améliorent la vie. La division Éducation et sciences se concentre sur trois piliers clés du programme : l'amélioration de l'accès à l'éducation et de sa qualité, le renforcement de l'inclusion dans les systèmes de science et d'innovation, et l'exploitation de l'intelligence artificielle (IA) responsable en faveur du développement.
+
+Le CRDI a élaboré un plan dynamique et adaptatif d'application des connaissances et de positionnement stratégique afin de diffuser l'information, les résultats et les idées sur les programmes, en particulier sur l'égalité des genres, l'équité et l'inclusion. Ce plan vise aussi à établir des relations stratégiques qui facilitent l'échange continu d'idées et améliorent la visibilité du CRDI de manière accessible. 
+
+Ce projet appuie ce plan de positionnement en mettant notamment l'accent sur les éléments suivants : 1) la mise en valeur du leadership éclairé du CRDI en matière de technologies numériques, de perfectionnement professionnel des personnels enseignants (PPPE), d'apprentissage continu et d'égalité des genres en éducation; 2) diffuser les résultats synthétisés portant sur l'égalité des genres, l'équité et l'inclusion et la science aux chercheures et chercheurs, aux personnels de l'éducation et aux décisionnaires des pays à faible revenu et à revenu intermédiaire et à la communauté internationale de la recherche pour le développement; 3) saisir les occasions de situer les programmes de l'initiative FutureWORKS du CRDI parmi les discussions croisées dans le domaine du développement; 4) faciliter le réseautage, l'établissement de partenariats et le financement soutenu entre les conseils subventionnaires de la recherche scientifique, les organismes subventionnaires de la recherche et les bailleurs de fonds, les gouvernements et d'autres parties prenantes de la science, de la technologie et de l'innovation; et positionner stratégiquement les initiatives de la division Éducation et sciences en IA dans diverses régions et parmi les parties prenantes mondiales.</narrative>
+        </description>
+        <participating-org role="3" type="15" ref="XM-DAC-301-2">
+            <narrative xml:lang="en">International Development Research Centre</narrative>
+            <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+        </participating-org>
+        <participating-org role="4" type="15" ref="XM-DAC-301-2">
+            <narrative xml:lang="en">International Development Research Centre</narrative>
+            <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            <narrative xml:lang="es">Centro Internacional de Investigaciones para el Desarrollo</narrative>
+        </participating-org>
+        <participating-org role="1" type="10" ref="XM-DAC-301-2">
+            <narrative xml:lang="en">Canada. Parliament</narrative>
+            <narrative xml:lang="fr">Canada. Parlement</narrative>
+            <narrative xml:lang="es">Canadá. Parlamento</narrative>
+        </participating-org>
+        <participating-org role="2" type="15" ref="XM-DAC-301-2">
+            <narrative xml:lang="en">International Development Research Centre</narrative>
+            <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            <narrative xml:lang="es">Centro Internacional de Investigaciones para el Desarrollo</narrative>
+        </participating-org>
+        <activity-status code="2" />
+        <activity-date iso-date="2025-02-26" type="2" />
+        <activity-date iso-date="2027-02-26" type="3" />
+        <contact-info type="1">
+            <organisation>
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </organisation>
+            <telephone>(+1) 613-236-6163</telephone>
+            <email>info@idrc.ca</email>
+            <website>http://www.idrc.ca</website>
+            <mailing-address>
+                <narrative xml:lang="en">PO Box 8500, Ottawa ON Canada, K1G 3H9</narrative>
+                <narrative xml:lang="fr">CP 8500, Ottawa ON Canada, K1G 3H9</narrative>
+            </mailing-address>
+        </contact-info>
+        <activity-scope code="1" />
+        <recipient-region code="998" percentage="100" vocabulary="1" />
+        <sector vocabulary="1" code="43082" percentage="100" />
+        <policy-marker vocabulary="1" code="1" significance="1" />
+        <policy-marker vocabulary="1" code="2" significance="0" />
+        <policy-marker vocabulary="1" code="3" significance="0" />
+        <policy-marker vocabulary="1" code="4" significance="0" />
+        <policy-marker vocabulary="1" code="5" significance="0" />
+        <policy-marker vocabulary="1" code="6" significance="0" />
+        <policy-marker vocabulary="1" code="7" significance="0" />
+        <policy-marker vocabulary="1" code="8" significance="0" />
+        <policy-marker vocabulary="1" code="9" significance="0" />
+        <collaboration-type code="1" />
+        <default-flow-type code="10" />
+        <default-finance-type code="110" />
+        <default-aid-type code="D02" />
+        <default-tied-status code="5" />
+        <budget status="2" type="1">
+            <period-start iso-date="2024-04-01" />
+            <period-end iso-date="2025-03-31" />
+            <value currency="CAD" value-date="2025-03-31">536699.00</value>
+        </budget>
+        <budget status="2" type="2">
+            <period-start iso-date="2026-04-01" />
+            <period-end iso-date="2027-03-31" />
+            <value currency="CAD" value-date="2027-03-31">0.00</value>
+        </budget>
+        <budget status="2" type="2">
+            <period-start iso-date="2025-04-01" />
+            <period-end iso-date="2026-03-31" />
+            <value currency="CAD" value-date="2026-03-31">0.00</value>
+        </budget>
+        <transaction>
+            <transaction-type code="4" />
+            <transaction-date iso-date="2026-03-31" />
+            <value currency="CAD" value-date="2026-03-31">43801.64</value>
+            <description>
+                <narrative xml:lang="en">Fees, and Other Non-Travel Expenses</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="90">
+                <narrative xml:lang="en">Various Suppliers</narrative>
+                <narrative xml:lang="fr">Divers fournisseurs</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="4" />
+            <transaction-date iso-date="2026-06-30" />
+            <value currency="CAD" value-date="2026-06-30">1515.00</value>
+            <description>
+                <narrative xml:lang="en">Distribution and Handling</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="90">
+                <narrative xml:lang="en">Various Suppliers</narrative>
+                <narrative xml:lang="fr">Divers fournisseurs</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="4" />
+            <transaction-date iso-date="2025-09-30" />
+            <value currency="CAD" value-date="2025-09-30">135000.00</value>
+            <description>
+                <narrative xml:lang="en">Communication and Advertising</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="90">
+                <narrative xml:lang="en">Various Suppliers</narrative>
+                <narrative xml:lang="fr">Divers fournisseurs</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="4" />
+            <transaction-date iso-date="2026-03-31" />
+            <value currency="CAD" value-date="2026-03-31">6108.16</value>
+            <description>
+                <narrative xml:lang="en">Travel Grants</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="90">
+                <narrative xml:lang="en">Various Suppliers</narrative>
+                <narrative xml:lang="fr">Divers fournisseurs</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="4" />
+            <transaction-date iso-date="2025-12-31" />
+            <value currency="CAD" value-date="2025-12-31">18513.36</value>
+            <description>
+                <narrative xml:lang="en">Fees, and Other Non-Travel Expenses</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="90">
+                <narrative xml:lang="en">Various Suppliers</narrative>
+                <narrative xml:lang="fr">Divers fournisseurs</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="4" />
+            <transaction-date iso-date="2025-12-31" />
+            <value currency="CAD" value-date="2025-12-31">2540.47</value>
+            <description>
+                <narrative xml:lang="en">Translation</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="90">
+                <narrative xml:lang="en">Various Suppliers</narrative>
+                <narrative xml:lang="fr">Divers fournisseurs</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="4" />
+            <transaction-date iso-date="2025-12-31" />
+            <value currency="CAD" value-date="2025-12-31">3118.20</value>
+            <description>
+                <narrative xml:lang="en">Travel Expenses - Non-Staff</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="90">
+                <narrative xml:lang="en">Various Suppliers</narrative>
+                <narrative xml:lang="fr">Divers fournisseurs</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="4" />
+            <transaction-date iso-date="2026-06-30" />
+            <value currency="CAD" value-date="2026-06-30">32965.21</value>
+            <description>
+                <narrative xml:lang="en">Travel Grants</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="90">
+                <narrative xml:lang="en">Various Suppliers</narrative>
+                <narrative xml:lang="fr">Divers fournisseurs</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="4" />
+            <transaction-date iso-date="2026-06-30" />
+            <value currency="CAD" value-date="2026-06-30">15018.34</value>
+            <description>
+                <narrative xml:lang="en">Fees, and Other Non-Travel Expenses</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="90">
+                <narrative xml:lang="en">Various Suppliers</narrative>
+                <narrative xml:lang="fr">Divers fournisseurs</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="4" />
+            <transaction-date iso-date="2025-06-30" />
+            <value currency="CAD" value-date="2025-06-30">60000.00</value>
+            <description>
+                <narrative xml:lang="en">Communication and Advertising</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="90">
+                <narrative xml:lang="en">Various Suppliers</narrative>
+                <narrative xml:lang="fr">Divers fournisseurs</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="4" />
+            <transaction-date iso-date="2025-09-30" />
+            <value currency="CAD" value-date="2025-09-30">132648.41</value>
+            <description>
+                <narrative xml:lang="en">Fees, and Other Non-Travel Expenses</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="90">
+                <narrative xml:lang="en">Various Suppliers</narrative>
+                <narrative xml:lang="fr">Divers fournisseurs</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="4" />
+            <transaction-date iso-date="2025-12-31" />
+            <value currency="CAD" value-date="2025-12-31">10176.59</value>
+            <description>
+                <narrative xml:lang="en">Travel Grants</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="90">
+                <narrative xml:lang="en">Various Suppliers</narrative>
+                <narrative xml:lang="fr">Divers fournisseurs</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="4" />
+            <transaction-date iso-date="2025-12-31" />
+            <value currency="CAD" value-date="2025-12-31">21972.72</value>
+            <description>
+                <narrative xml:lang="en">Publication and APCs </narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="90">
+                <narrative xml:lang="en">Various Suppliers</narrative>
+                <narrative xml:lang="fr">Divers fournisseurs</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="11" />
+            <transaction-date iso-date="2025-03-31" />
+            <value currency="CAD" value-date="2025-03-31">536699.00</value>
+            <description>
+                <narrative xml:lang="en">Incoming Commitment</narrative>
+                <narrative xml:lang="fr">Engagement entrant</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">Canada. Parliament</narrative>
+                <narrative xml:lang="fr">Canada. Parlement</narrative>
+                <narrative xml:lang="es">Canadá. Parlamento</narrative>
+            </provider-org>
+            <receiver-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <conditions attached="0" />
+    </iati-activity>
+
+    

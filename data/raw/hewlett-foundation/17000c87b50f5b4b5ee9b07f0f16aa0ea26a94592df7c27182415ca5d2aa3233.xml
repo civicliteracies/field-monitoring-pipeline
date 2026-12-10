@@ -1,0 +1,69 @@
+<iati-activity last-updated-datetime="2026-05-02T12:31:28Z" xml:lang="en" default-currency="USD">
+    <iati-identifier>US-EIN-941655673-2025-05521-GRA</iati-identifier>
+    <reporting-org ref="US-EIN-941655673" type="60">
+      <narrative>The William and Flora Hewlett Foundation</narrative>
+    </reporting-org>
+    <title>
+      <narrative>for organizational capacity building</narrative>
+    </title>
+    <description>
+      <narrative>The Inter African Network for Women, Media, Gender and Development (FAMEDEV) is a regional women’s organization focused on media and communication based in Dakar, Senegal, covering the west and central African regions. FAMEDEV aims at building a democratic communication space that facilitates the promotion of human rights, democratic governance, and the strengthening of gender and social justice in Africa. It works to promote the rights of African women by using the media, networking, training, capacity building, access to resources and — on an equal basis with men — defining and shaping the policies, structures, and decisions that affect their lives and society as a whole. With this organizational capacity building grant FAMEDEV will improve, expand and sustain the overall performance of the organization. (Strategy: Inclusive Governance)</narrative>
+    </description>
+    <participating-org role="1" type="60" ref="US-EIN-941655673">
+      <narrative>The William and Flora Hewlett Foundation</narrative>
+    </participating-org>
+    <participating-org role="4" ref="null">
+      <narrative>Le Réseau Inter Africain Des Femmes, Médias, Genre et Développement</narrative>
+    </participating-org>
+    <other-identifier ref="2025-05521-GRA" type="A1" />
+    <activity-status code="2" />
+    <activity-date type="1" iso-date="2025-05-01" />
+    <activity-date type="3" iso-date="2027-05-01" />
+    <contact-info>
+      <organisation>
+        <narrative>Le Réseau Inter Africain Des Femmes, Médias, Genre et Développement</narrative>
+      </organisation>
+      <telephone>None</telephone>
+      <website>www.famedev.org</website>
+      <mailing-address>
+        <narrative>None</narrative>
+      </mailing-address>
+    </contact-info>
+    <recipient-country code="SN" percentage="100.0" />
+    <recipient-region code="298" percentage="100.0">
+      <narrative>International &gt; Africa &gt; Western Africa &gt; Senegal</narrative>
+    </recipient-region>
+    <sector vocabulary="99" percentage="100.0" code="998">
+      <narrative>Gender Equity &amp; Governance</narrative>
+    </sector>
+    <collaboration-type code="3" />
+    <default-flow-type code="30" />
+    <default-finance-type code="110" />
+    <default-aid-type code="C01" />
+    <default-tied-status code="5" />
+    <transaction>
+      <transaction-type code="2" />
+      <transaction-date iso-date="2025-06-06" />
+      <value value-date="2025-06-06">90000</value>
+      <provider-org ref="US-EIN-941655673">
+        <narrative>The William and Flora Hewlett Foundation</narrative>
+      </provider-org>
+      <receiver-org ref="null">
+        <narrative>Le Réseau Inter Africain Des Femmes, Médias, Genre et Développement</narrative>
+      </receiver-org>
+      <disbursement-channel code="2" />
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2025-06-16" />
+      <value value-date="2025-06-16">90000</value>
+      <provider-org ref="US-EIN-941655673">
+        <narrative>The William and Flora Hewlett Foundation</narrative>
+      </provider-org>
+      <receiver-org ref="null">
+        <narrative>Le Réseau Inter Africain Des Femmes, Médias, Genre et Développement</narrative>
+      </receiver-org>
+      <disbursement-channel code="2" />
+    </transaction>
+  </iati-activity>
+  

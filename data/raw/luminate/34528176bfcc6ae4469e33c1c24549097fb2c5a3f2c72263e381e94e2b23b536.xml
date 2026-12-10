@@ -1,0 +1,67 @@
+<iati-activity default-currency="USD" xml:lang="en">
+    <iati-identifier>US-EIN-82-3941326-1777</iati-identifier>
+    <reporting-org ref="US-EIN-82-3941326" type="60">
+      <narrative>Luminate Foundation</narrative>
+    </reporting-org>
+    <title>
+      <narrative>EWMI 2022 FoE in Malaysia Renewal Grant</narrative>
+    </title>
+    <description>
+      <narrative>East-West Management Institute (EWMI)?s mentoring and capacity-building programme supports a cluster of organisations working to advance freedom of expression in Malaysia. The programme aims to strengthen the capacity of each organisation and develop their collective ability to coordinate and collaborate more effectively.</narrative>
+    </description>
+    <participating-org ref="US-EIN-82-3941326" role="1" type="60">
+      <narrative>Luminate Foundation</narrative>
+    </participating-org>
+    <participating-org ref="13-3586432" role="4">
+      <narrative>East-West Management Institute, Inc.</narrative>
+    </participating-org>
+    <activity-status code="2" />
+    <activity-date iso-date="2022-11-11" type="2" />
+    <activity-date iso-date="2025-09-30" type="3" />
+    <contact-info type="1">
+      <organisation>
+        <narrative>Luminate Foundation</narrative>
+      </organisation>
+      <person-name>
+        <narrative>Luminate Funding Operations</narrative>
+      </person-name>
+      <email>iati@luminategroup.com</email>
+      <website>https://luminategroup.com/</website>
+      <mailing-address>
+        <narrative>1200 17th ST NW, STE 501, Washington, DC, United States</narrative>
+      </mailing-address>
+    </contact-info>
+    <activity-scope code="2" />
+    <recipient-region code="679" percentage="100" />
+    <sector code="151" vocabulary="2" />
+    <collaboration-type code="1" />
+    <default-flow-type code="10" />
+    <default-finance-type code="110" />
+    <default-aid-type code="B03" />
+    <default-tied-status code="5" />
+    <transaction>
+      <transaction-type code="2" />
+      <transaction-date iso-date="2022-11-11" />
+      <value value-date="2022-11-11">1953193</value>
+      <provider-org ref="US-EIN-82-3941326">
+        <narrative>Luminate Foundation</narrative>
+      </provider-org>
+      <receiver-org ref="13-3586432">
+        <narrative>East-West Management Institute, Inc.</narrative>
+      </receiver-org>
+      <disbursement-channel code="2" />
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2022-11-24" />
+      <value value-date="2022-11-24">576053</value>
+      <provider-org ref="US-EIN-82-3941326">
+        <narrative>Luminate Foundation</narrative>
+      </provider-org>
+      <receiver-org>
+        <narrative>East West Management Institute</narrative>
+      </receiver-org>
+      <disbursement-channel code="2" />
+    </transaction>
+  </iati-activity>
+  

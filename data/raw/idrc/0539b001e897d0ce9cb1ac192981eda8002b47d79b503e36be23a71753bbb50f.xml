@@ -1,0 +1,129 @@
+<iati-activity last-updated-datetime="2026-09-01T15:01:40Z" xml:lang="en">
+        <iati-identifier>XM-DAC-301-2-110947-001</iati-identifier>
+        <reporting-org type="15" ref="XM-DAC-301-2">
+            <narrative xml:lang="en">International Development Research Centre</narrative>
+            <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            <narrative xml:lang="es">Centro Internacional de Investigaciones para el Desarrollo</narrative>
+        </reporting-org>
+        <title>
+            <narrative xml:lang="en">Knowledge management for FLARE</narrative>
+            <narrative xml:lang="fr">Gestion des connaissances pour l’initiative FLARE</narrative>
+        </title>
+        <description type="1">
+            <narrative xml:lang="en">This project will enhance the visibility and impact of research supported by the initiative known as Post-fire forest and landscape restoration: Strengthening community-led nature-based solution for food system transformation in Asia and Latin America (FLARE). FLARE is a four-year, CAD5.3-million initiative that is co-funded by Global Affairs Canada and IDRC. The partnership agreement highlights the need to devote resources to knowledge management, communications, monitoring, evaluation and learning.  
+ 
+FLARE drives research-action towards inclusive and gender-responsive integrated fire management and restoration to support food system transformation in selected model forests across Asia and Latin America. It is currently funding two research projects valued at CAD2.4 million each, in Thailand, Indonesia, the Philippines, Guatemala, Honduras, Costa Rica, Ecuador, Peru, Bolivia and Brazil. 
+
+This knowledge-management project will facilitate knowledge sharing across the FLARE initiative — among projects through peer learning and collaboration, between projects and funders through monitoring and evaluation, and with external audiences through targeted communications and promotional materials. 
+
+The knowledge-translation component focuses on communications, promotion and network-wide knowledge sharing, including storytelling outputs, portfolio insights and newsletters, visual templates and audio-visual materials, as well as promotional content that strengthens FLARE’s visibility in regional and international fora. The monitoring and evaluation component provides a coherent monitoring framework across both regions to align donor reporting, covering consulting fees for design and implementation, external evaluation and mixed-method data collection, and the development and maintenance of an open-access data-monitoring dashboard to enable continuous learning, transparency and evidence-based decision-making.</narrative>
+            <narrative xml:lang="fr">Ce projet améliorera la visibilité et l’impact de la recherche soutenue par l’initiative appelée Restauration des forêts et des paysages après les feux de forêt : Renforcement des solutions communautaires fondées sur la nature pour la transformation du système alimentaire en Asie et en Amérique latine (FLARE). FLARE est une initiative quadriennale de 5,3 millions CAD, cofinancée par Affaires mondiales Canada et le CRDI. L’accord de partenariat souligne la nécessité de consacrer des ressources à la gestion des connaissances, à la communication, à la surveillance, à l’évaluation et à l’apprentissage.   
+
+FLARE oriente la recherche vers une approche inclusive et sexospécifique de gestion et de restauration intégrées des incendies, afin de soutenir la transformation du système alimentaire dans certaines forêts modèles en Asie et en Amérique latine. Elle finance actuellement deux projets de recherche d’une valeur de 2,4 millions CAD chacun, en Thaïlande, en Indonésie, aux Philippines, au Guatemala, au Honduras, au Costa Rica, en Équateur, au Pérou, en Bolivie et au Brésil. 
+
+Ce projet de gestion des connaissances facilitera le partage des connaissances dans l’ensemble de l’initiative FLARE – parmi les projets grâce à l’apprentissage par les pairs et à la collaboration, entre les projets et les bailleurs de fonds grâce au suivi et à l’évaluation, et avec des publics externes au moyen de communications ciblées et de matériel promotionnel. 
+
+Le volet sur l’application des connaissances est axé sur les communications, la promotion et le partage des connaissances à l’échelle du réseau, y compris les résultats de narration, les renseignements sur le portefeuille et les bulletins d’information, les modèles visuels et le matériel audiovisuel, ainsi que du contenu promotionnel qui renforce la visibilité de FLARE dans les forums régionaux et internationaux. La composante de suivi et d’évaluation fournit un cadre de suivi cohérent dans les deux régions afin d’harmoniser les rapports des bailleurs de fonds, couvrant les honoraires de consultation pour la conception et la mise en œuvre, l’évaluation externe et la collecte de données à méthodes mixtes, ainsi que l’élaboration et le maintien d’un accès ouvert à un tableau de bord de surveillance des données pour permettre l’apprentissage continu, la transparence et la prise de décisions fondées sur des données probantes.</narrative>
+        </description>
+        <participating-org role="2" type="15" ref="XM-DAC-301-2">
+            <narrative xml:lang="en">International Development Research Centre</narrative>
+            <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            <narrative xml:lang="es">Centro Internacional de Investigaciones para el Desarrollo</narrative>
+        </participating-org>
+        <participating-org role="3" type="15" ref="XM-DAC-301-2">
+            <narrative xml:lang="en">International Development Research Centre</narrative>
+            <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+        </participating-org>
+        <participating-org role="4" type="15" ref="XM-DAC-301-2">
+            <narrative xml:lang="en">International Development Research Centre</narrative>
+            <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            <narrative xml:lang="es">Centro Internacional de Investigaciones para el Desarrollo</narrative>
+        </participating-org>
+        <participating-org role="1" type="15" ref="XM-DAC-301-2">
+            <narrative xml:lang="en">International Development Research Centre</narrative>
+            <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            <narrative xml:lang="es">Centro Internacional de Investigaciones para el Desarrollo</narrative>
+        </participating-org>
+        <activity-status code="2" />
+        <activity-date iso-date="2025-12-01" type="2" />
+        <activity-date iso-date="2030-01-01" type="3" />
+        <contact-info type="1">
+            <organisation>
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </organisation>
+            <telephone>(+1) 613-236-6163</telephone>
+            <email>info@idrc.ca</email>
+            <website>http://www.idrc.ca</website>
+            <mailing-address>
+                <narrative xml:lang="en">PO Box 8500, Ottawa ON Canada, K1G 3H9</narrative>
+                <narrative xml:lang="fr">CP 8500, Ottawa ON Canada, K1G 3H9</narrative>
+            </mailing-address>
+        </contact-info>
+        <activity-scope code="1" />
+        <recipient-region code="998" percentage="100" vocabulary="1" />
+        <sector vocabulary="1" code="31210" percentage="100" />
+        <policy-marker vocabulary="1" code="1" significance="1" />
+        <policy-marker vocabulary="1" code="2" significance="1" />
+        <policy-marker vocabulary="1" code="3" significance="0" />
+        <policy-marker vocabulary="1" code="4" significance="0" />
+        <policy-marker vocabulary="1" code="5" significance="1" />
+        <policy-marker vocabulary="1" code="6" significance="1" />
+        <policy-marker vocabulary="1" code="7" significance="2" />
+        <policy-marker vocabulary="1" code="8" significance="0" />
+        <policy-marker vocabulary="1" code="9" significance="0" />
+        <collaboration-type code="1" />
+        <default-flow-type code="10" />
+        <default-finance-type code="110" />
+        <default-aid-type code="D02" />
+        <default-tied-status code="5" />
+        <budget status="2" type="1">
+            <period-start iso-date="2025-04-01" />
+            <period-end iso-date="2026-03-31" />
+            <value currency="CAD" value-date="2026-03-31">409645.00</value>
+        </budget>
+        <budget status="2" type="2">
+            <period-start iso-date="2026-04-01" />
+            <period-end iso-date="2027-03-31" />
+            <value currency="CAD" value-date="2027-03-31">0.00</value>
+        </budget>
+        <transaction>
+            <transaction-type code="4" />
+            <transaction-date iso-date="2026-06-30" />
+            <value currency="CAD" value-date="2026-06-30">15591.00</value>
+            <description>
+                <narrative xml:lang="en">Fees, and Other Non-Travel Expenses</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="90">
+                <narrative xml:lang="en">Various Suppliers</narrative>
+                <narrative xml:lang="fr">Divers fournisseurs</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="11" />
+            <transaction-date iso-date="2025-12-31" />
+            <value currency="CAD" value-date="2025-12-31">409645.00</value>
+            <description>
+                <narrative xml:lang="en">Incoming Commitment</narrative>
+                <narrative xml:lang="fr">Engagement entrant</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+                <narrative xml:lang="es">Centro Internacional de Investigaciones para el Desarrollo</narrative>
+            </provider-org>
+            <receiver-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <conditions attached="0" />
+    </iati-activity>
+
+    

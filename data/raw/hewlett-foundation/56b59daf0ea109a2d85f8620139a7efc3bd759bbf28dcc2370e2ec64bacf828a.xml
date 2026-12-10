@@ -1,0 +1,80 @@
+<iati-activity last-updated-datetime="2026-11-20T15:30:03Z" xml:lang="en" default-currency="USD">
+    <iati-identifier>US-EIN-941655673-2024-04584-GRA</iati-identifier>
+    <reporting-org ref="US-EIN-941655673" type="60">
+      <narrative>The William and Flora Hewlett Foundation</narrative>
+    </reporting-org>
+    <title>
+      <narrative>for support of Liberation Alliance Africa</narrative>
+    </title>
+    <description>
+      <narrative>Education as a Vaccine (EVA) is a nonprofit organization founded in 2000, registered in Nigeria and in the United States to improve the health and development of children, adolescents, and young people. EVA envisions a Nigeria where children and young people reach their full potential, and work to build and implement an innovative and sustainable mechanism for improved quality of life for vulnerable children and young people. EVA also serves as a fiscal sponsor for emerging organizations whose activities further its charitable mission. EVA will serve as the fiscal sponsor for Liberation Alliance Africa which started its operations in January 2023. Liberation Alliance Africa is a collective of younger African feminists on the continent and in the diaspora working to disrupt the legacies of historical colonial inequalities and domination and its resulting harm using African feminist scholarship. (Strategy: Inclusive Governance)</narrative>
+    </description>
+    <participating-org role="1" type="60" ref="US-EIN-941655673">
+      <narrative>The William and Flora Hewlett Foundation</narrative>
+    </participating-org>
+    <participating-org role="4" ref="null">
+      <narrative>Education as a Vaccine – Nigeria</narrative>
+    </participating-org>
+    <other-identifier ref="2024-04584-GRA" type="A1" />
+    <activity-status code="2" />
+    <activity-date type="1" iso-date="2024-12-01" />
+    <activity-date type="3" iso-date="2027-12-01" />
+    <contact-info>
+      <organisation>
+        <narrative>Education as a Vaccine – Nigeria</narrative>
+      </organisation>
+      <telephone>None</telephone>
+      <website>www.evanigeria.org</website>
+      <mailing-address>
+        <narrative>None</narrative>
+      </mailing-address>
+    </contact-info>
+    <recipient-region code="298" percentage="100.0">
+      <narrative>International &gt; Africa</narrative>
+    </recipient-region>
+    <sector vocabulary="99" percentage="100.0" code="998">
+      <narrative>Gender Equity &amp; Governance</narrative>
+    </sector>
+    <collaboration-type code="3" />
+    <default-flow-type code="30" />
+    <default-finance-type code="110" />
+    <default-aid-type code="B03" />
+    <default-tied-status code="5" />
+    <transaction>
+      <transaction-type code="2" />
+      <transaction-date iso-date="2024-11-28" />
+      <value value-date="2024-11-28">475000</value>
+      <provider-org ref="US-EIN-941655673">
+        <narrative>The William and Flora Hewlett Foundation</narrative>
+      </provider-org>
+      <receiver-org ref="null">
+        <narrative>Education as a Vaccine – Nigeria</narrative>
+      </receiver-org>
+      <disbursement-channel code="2" />
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2024-12-09" />
+      <value value-date="2024-12-09">158334</value>
+      <provider-org ref="US-EIN-941655673">
+        <narrative>The William and Flora Hewlett Foundation</narrative>
+      </provider-org>
+      <receiver-org ref="null">
+        <narrative>Education as a Vaccine – Nigeria</narrative>
+      </receiver-org>
+      <disbursement-channel code="2" />
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2025-11-10" />
+      <value value-date="2025-11-10">158333</value>
+      <provider-org ref="US-EIN-941655673">
+        <narrative>The William and Flora Hewlett Foundation</narrative>
+      </provider-org>
+      <receiver-org ref="null">
+        <narrative>Education as a Vaccine – Nigeria</narrative>
+      </receiver-org>
+      <disbursement-channel code="2" />
+    </transaction>
+  </iati-activity>
+  

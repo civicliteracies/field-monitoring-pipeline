@@ -1,0 +1,69 @@
+<iati-activity last-updated-datetime="2026-06-30T10:00:25Z" xml:lang="en" default-currency="USD">
+    <iati-identifier>US-EIN-941655673-2024-04011-GRA</iati-identifier>
+    <reporting-org ref="US-EIN-941655673" type="60">
+      <narrative>The William and Flora Hewlett Foundation</narrative>
+    </reporting-org>
+    <title>
+      <narrative>for the Next Einstein Forum Africa SDGs Week</narrative>
+    </title>
+    <description>
+      <narrative>The African Institute for Mathematical Sciences (AIMS) is Africa’s first and largest network of centers of excellence for innovative postgraduate training in mathematical sciences. The Next Einstein Forum (NEF) is one AIMS’ strategic public engagement initiatives that connects science, society, and policy in Africa to the rest of the world for human development. This grant will support the NEF Africa Sustainable Development Goals (SDGs) Week, which aims to spotlight and celebrate youth-led initiatives and innovations that contribute to advancing the SDGs across Africa. By showcasing youth participation and leadership, this event also aspires to inspire, empower, and amplify the voices of young trailblazers who are driving positive change in their communities and beyond. The event will mobilize the NEF Ambassadors from 15 African countries across all regions (North, South, East, West and Central Africa); the outcomes, lessons learned, and recommendations from the week will be shared at a NEF Ambassador’s session at the UN World Data Forum 2024 in Medellin, Colombia. Given the focus on youth and citizen-led initiatives in data, this grant is a collaboration between Hewlett's Evidence-Informed Policymaking and Inclusive Governance teams.</narrative>
+    </description>
+    <participating-org role="1" type="60" ref="US-EIN-941655673">
+      <narrative>The William and Flora Hewlett Foundation</narrative>
+    </participating-org>
+    <participating-org role="4" ref="null">
+      <narrative>African Institute for Mathematical Sciences</narrative>
+    </participating-org>
+    <other-identifier ref="2024-04011-GRA" type="A1" />
+    <activity-status code="2" />
+    <activity-date type="1" iso-date="2024-06-20" />
+    <activity-date type="3" iso-date="2026-11-30" />
+    <contact-info>
+      <organisation>
+        <narrative>African Institute for Mathematical Sciences</narrative>
+      </organisation>
+      <telephone>None</telephone>
+      <website>http://www.aims.ac.za</website>
+      <mailing-address>
+        <narrative>None</narrative>
+      </mailing-address>
+    </contact-info>
+    <recipient-country code="RW" percentage="100.0" />
+    <recipient-region code="298" percentage="100.0">
+      <narrative>International &gt; Africa &gt; Eastern Africa &gt; Rwanda</narrative>
+    </recipient-region>
+    <sector vocabulary="99" percentage="100.0" code="998">
+      <narrative>Gender Equity &amp; Governance</narrative>
+    </sector>
+    <collaboration-type code="3" />
+    <default-flow-type code="30" />
+    <default-finance-type code="110" />
+    <default-aid-type code="B03" />
+    <default-tied-status code="5" />
+    <transaction>
+      <transaction-type code="2" />
+      <transaction-date iso-date="2024-06-18" />
+      <value value-date="2024-06-18">300000</value>
+      <provider-org ref="US-EIN-941655673">
+        <narrative>The William and Flora Hewlett Foundation</narrative>
+      </provider-org>
+      <receiver-org ref="null">
+        <narrative>African Institute for Mathematical Sciences</narrative>
+      </receiver-org>
+      <disbursement-channel code="2" />
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2024-06-26" />
+      <value value-date="2024-06-26">300000</value>
+      <provider-org ref="US-EIN-941655673">
+        <narrative>The William and Flora Hewlett Foundation</narrative>
+      </provider-org>
+      <receiver-org ref="null">
+        <narrative>African Institute for Mathematical Sciences</narrative>
+      </receiver-org>
+      <disbursement-channel code="2" />
+    </transaction>
+  </iati-activity>
+  

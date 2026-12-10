@@ -1,0 +1,172 @@
+<iati-activity last-updated-datetime="2026-09-01T15:01:40Z" xml:lang="en">
+        <iati-identifier>XM-DAC-301-2-110850-001</iati-identifier>
+        <reporting-org type="15" ref="XM-DAC-301-2">
+            <narrative xml:lang="en">International Development Research Centre</narrative>
+            <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            <narrative xml:lang="es">Centro Internacional de Investigaciones para el Desarrollo</narrative>
+        </reporting-org>
+        <title>
+            <narrative xml:lang="en">Asia AI4D Observatory: A policy and innovation network on responsible artificial intelligence</narrative>
+            <narrative xml:lang="fr">Asia AI4D Observatory : Un réseau de politiques et d’innovation sur l’intelligence artificielle responsable</narrative>
+        </title>
+        <description type="1">
+            <narrative xml:lang="en">Asia has become a focal point in the global artificial intelligence (AI) revolution, now accounting for over half of all AI users and significantly expanding its role in innovation. UNDP estimates that AI could boost annual GDP growth in the region by about 2 percentage points and enhance productivity in various sectors by up to five percent. For economies of the Association of Southeast Asian Nations alone, this might translate into nearly USD1 trillion (CAD1.38 trillion) in additional GDP over the next decade. However, concerns are rising regarding AI’s potential to cause job losses, restrict human rights and further marginalize women and young people throughout the region.
+
+This project aims to strengthen responsible AI governance in Asia to maximize AI’s benefits and minimize its risks. It will map AI innovations, analyze enabling factors and share case studies addressing development challenges in sectors like health, education, agriculture and climate resilience. It will also produce policy-focused research and practical tools to help governments and regional organizations develop inclusive, evidence-based AI policies. 
+
+Anticipated results are stronger responsible AI governance in low-income Asian nations, better policymaking driven by evidence and guidance for making AI systems more responsible. Collectively, these efforts aim to ensure that AI development and deployment throughout Asia becomes fairer, more attentive to local needs, centred on people and aligned with human rights.
+
+This project is part of the Artificial Intelligence for Development (AI4D) program, a five-year partnership between IDRC and the United Kingdom’s Foreign, Commonwealth and Development Office. AI4D seeks to support policy, innovations and expanded leadership to spur safe and responsible AI development and use in Africa and Asia.</narrative>
+            <narrative xml:lang="fr">L’Asie est devenue un point central de la révolution mondiale de l’intelligence artificielle (IA), représentant désormais plus de la moitié de l’ensemble des utilisatrices et utilisateurs d’IA et élargissant considérablement son rôle dans l’innovation. Le PNUD estime que l’IA pourrait stimuler la croissance annuelle du PIB dans la région d’environ deux points de pourcentage et augmenter la productivité dans divers secteurs jusqu’à cinq pour cent. Pour les économies de l’Association des Nations de l’Asie du Sud-Est seulement, cela pourrait se traduire par près de 1 billion USD (1,38 billion CAD) de PIB supplémentaire au cours de la prochaine décennie. Cependant, les inquiétudes augmentent quant au risque que l’IA puisse causer des pertes d’emplois, restreindre les droits humains et marginaliser davantage les femmes et les jeunes dans toute la région.
+
+Ce projet vise à renforcer la gouvernance responsable de l’IA en Asie afin de maximiser les bénéfices de l’IA et d’en réduire au minimum les risques. Il cartographiera les innovations en IA, analysera les éléments favorables et partagera des études de cas portant sur les défis du développement dans des secteurs comme la santé, l’éducation, l’agriculture et la résilience climatique. Il produira également des recherches axées sur les politiques et des outils pratiques pour aider les gouvernements et les organisations régionales à élaborer des politiques inclusives et fondées sur des données probantes en matière d’IA. 
+
+Les résultats attendus concernent une gouvernance de l’IA plus forte et responsable dans les pays asiatiques à faible revenu, une meilleure élaboration des politiques axée sur des données probantes et des orientations pour rendre les systèmes d’IA plus responsables. Collectivement, ces efforts visent à un développement et un déploiement de l’IA en Asie plus justes, plus attentifs aux besoins locaux, centrés sur les personnes et conformes aux droits humains.
+
+Ce projet fait partie du programme Intelligence artificielle pour le développement (IAPD), un partenariat de cinq ans entre le CRDI et le Foreign, Commonwealth and Development Office du Royaume-Uni. IAPD cherche à soutenir les politiques, les innovations et un leadership accru afin de stimuler un développement et une utilisation de l’IA sûrs et responsables en Afrique et en Asie.</narrative>
+        </description>
+        <participating-org role="2" type="21">
+            <narrative xml:lang="en">East-West Management Institute, Inc.</narrative>
+        </participating-org>
+        <participating-org role="3" type="15" ref="XM-DAC-301-2">
+            <narrative xml:lang="en">International Development Research Centre</narrative>
+            <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+        </participating-org>
+        <participating-org role="4" type="23">
+            <narrative xml:lang="en">LirneAsia</narrative>
+        </participating-org>
+        <participating-org role="1" type="10" ref="GB-GOV-1" activity-id="GB-GOV-1-400191">
+            <narrative xml:lang="en">Great Britain. Foreign, Commonwealth &amp; Development Office</narrative>
+        </participating-org>
+        <activity-status code="2" />
+        <activity-date iso-date="2026-02-01" type="2" />
+        <activity-date iso-date="2029-02-01" type="3" />
+        <contact-info type="1">
+            <organisation>
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </organisation>
+            <telephone>(+1) 613-236-6163</telephone>
+            <email>info@idrc.ca</email>
+            <website>http://www.idrc.ca</website>
+            <mailing-address>
+                <narrative xml:lang="en">PO Box 8500, Ottawa ON Canada, K1G 3H9</narrative>
+                <narrative xml:lang="fr">CP 8500, Ottawa ON Canada, K1G 3H9</narrative>
+            </mailing-address>
+        </contact-info>
+        <activity-scope code="2" />
+        <recipient-region code="789" percentage="50" vocabulary="1" />
+        <recipient-region code="679" percentage="50" vocabulary="1" />
+        <sector vocabulary="1" code="43082" percentage="100" />
+        <policy-marker vocabulary="1" code="1" significance="1" />
+        <policy-marker vocabulary="1" code="2" significance="0" />
+        <policy-marker vocabulary="1" code="3" significance="2" />
+        <policy-marker vocabulary="1" code="4" significance="0" />
+        <policy-marker vocabulary="1" code="5" significance="0" />
+        <policy-marker vocabulary="1" code="6" significance="0" />
+        <policy-marker vocabulary="1" code="7" significance="0" />
+        <policy-marker vocabulary="1" code="8" significance="0" />
+        <policy-marker vocabulary="1" code="9" significance="0" />
+        <collaboration-type code="1" />
+        <default-flow-type code="10" />
+        <default-finance-type code="110" />
+        <default-aid-type code="C01" />
+        <default-tied-status code="5" />
+        <budget status="2" type="1">
+            <period-start iso-date="2025-04-01" />
+            <period-end iso-date="2026-03-31" />
+            <value currency="CAD" value-date="2026-03-31">2998300.00</value>
+        </budget>
+        <budget status="2" type="2">
+            <period-start iso-date="2026-04-01" />
+            <period-end iso-date="2027-03-31" />
+            <value currency="CAD" value-date="2027-03-31">0.00</value>
+        </budget>
+        <planned-disbursement type="1">
+            <period-start iso-date="2029-04-01" />
+            <period-end iso-date="2030-03-31" />
+            <value currency="CAD" value-date="2029-04-01">149915.00</value>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="23">
+                <narrative xml:lang="en">LirneAsia</narrative>
+            </receiver-org>
+        </planned-disbursement>
+        <planned-disbursement type="1">
+            <period-start iso-date="2025-04-01" />
+            <period-end iso-date="2026-03-31" />
+            <value currency="CAD" value-date="2025-04-01">2848385.00</value>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="23">
+                <narrative xml:lang="en">LirneAsia</narrative>
+            </receiver-org>
+        </planned-disbursement>
+        <transaction>
+            <transaction-type code="3" />
+            <transaction-date iso-date="2026-03-31" />
+            <value currency="CAD" value-date="2026-03-31">2848385.00</value>
+            <description>
+                <narrative xml:lang="en">Disbursement</narrative>
+                <narrative xml:lang="fr">Décaissement</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="23">
+                <narrative xml:lang="en">LirneAsia</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="2" />
+            <transaction-date iso-date="2026-03-31" />
+            <value currency="CAD" value-date="2026-03-31">2848385.00</value>
+            <description>
+                <narrative xml:lang="en">Outgoing Commitment</narrative>
+                <narrative xml:lang="fr">Engagement sortant</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="23">
+                <narrative xml:lang="en">LirneAsia</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="11" />
+            <transaction-date iso-date="2026-03-31" />
+            <value currency="CAD" value-date="2026-03-31">2998300.00</value>
+            <description>
+                <narrative xml:lang="en">Incoming Commitment</narrative>
+                <narrative xml:lang="fr">Engagement entrant</narrative>
+            </description>
+            <provider-org type="10" provider-activity-id="GB-GOV-1-400191" ref="GB-GOV-1">
+                <narrative xml:lang="en">Great Britain. Foreign, Commonwealth &amp; Development Office</narrative>
+            </provider-org>
+            <receiver-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <conditions attached="1">
+            <condition type="2">
+                <narrative xml:lang="en">Grant is conditional on completion of specified terms of reference, receipt of specified deliverables</narrative>
+                <narrative xml:lang="fr">La bourse est octroyée à condition de respecter le mandat établi et de livrer les résultats attendus</narrative>
+            </condition>
+            <condition type="3">
+                <narrative xml:lang="en">Grant is conditional on periodic submission of a detailed accounting of expenditure of funds received from IDRC accompanied by estimation of budget for the next reporting period</narrative>
+                <narrative xml:lang="fr">La bourse est octroyée à condition de périodiquement présenter une justification détaillée de l'utilisation des fonds versés par le CRDI ainsi qu'une estimation budgétaire de la période de rapport suivante</narrative>
+            </condition>
+        </conditions>
+    </iati-activity>
+
+    

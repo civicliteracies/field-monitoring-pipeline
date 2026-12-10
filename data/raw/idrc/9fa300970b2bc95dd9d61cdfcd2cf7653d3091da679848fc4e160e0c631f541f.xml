@@ -1,0 +1,230 @@
+<iati-activity last-updated-datetime="2026-09-01T15:01:40Z" xml:lang="en">
+        <iati-identifier>XM-DAC-301-2-110558-001</iati-identifier>
+        <reporting-org type="15" ref="XM-DAC-301-2">
+            <narrative xml:lang="en">International Development Research Centre</narrative>
+            <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            <narrative xml:lang="es">Centro Internacional de Investigaciones para el Desarrollo</narrative>
+        </reporting-org>
+        <title>
+            <narrative xml:lang="en">Responsible deployment at scale for health innovations using artificial intelligence</narrative>
+            <narrative xml:lang="fr">Déploiement responsable à grande échelle pour les innovations en santé utilisant l’intelligence artificielle</narrative>
+        </title>
+        <description type="1">
+            <narrative xml:lang="en">Systems driven by artificial intelligence (AI) are beginning to meet different needs in clinical and public health across low- and middle-income countries. However, from primary health care through to tertiary care, AI-enabled applications often lack attention to, and analysis of, how the solutions are influencing health systems strengthening, reducing health inequities, ensuring responsible AI principles are upheld, and planning for scale and sustainability. In the absence of these considerations, scaled solutions using AI in health systems risks deepening existing inequalities, reinforcing social and gender biases, undermining ethics and personal freedoms, and further fragmenting and weakening health systems.
+
+This project aims to fill the evidence gap for responsibly deploying AI solutions in health systems by generating and testing a Global South-developed scaling framework and by documenting different scaling trajectories in a collection of case studies across Africa, Asia, Latin America and the Caribbean, and the Middle East and North Africa. Seed grants will be awarded on a competitive basis across more than 50 ongoing initiatives working to address health challenges in two areas: sexual, reproductive and maternal health, and responding to climate-sensitive epidemics. 
+
+Through the development of case studies, cross-case syntheses, policy briefs, training materials, technical papers and peer-reviewed articles, the project will strengthen the evidence base on how to plan, implement and evaluate scaling trajectories and outcomes for using AI solutions to strengthen health systems. It will also strengthen capacities of researchers and implementers to approach scale in an intentional, localized and rigorous way.
+This project is funded through the Artificial Intelligence for Development: Responsible AI, Empowering People initiative, a five-year partnership with IDRC and the United Kingdom’s Foreign, Commonwealth and Development Office. The initiative aims to support policy, innovations and expanded leadership to spur safe and responsible AI development in Africa and beyond.</narrative>
+            <narrative xml:lang="fr">Les systèmes propulsés par l’intelligence artificielle (IA) commencent à répondre à différents besoins en santé clinique et publique dans les pays à faible et à moyen revenu. Cependant, des soins de santé primaires aux soins tertiaires, les applications compatibles avec l’IA manquent souvent d’attention et d’analyse de la manière dont les solutions influent sur les systèmes de santé, réduisent les inégalités en santé, veillent au respect des principes responsables de l’IA et planifient leur mise à l’échelle et leur durabilité. En l’absence de ces considérations, les solutions à grande échelle utilisant l’IA dans les systèmes de santé risquent d’approfondir les inégalités existantes, de renforcer les biais sociaux et de genre, de miner l’éthique et les libertés individuelles, ainsi que de fragmenter et d’affaiblir davantage les systèmes de santé.
+
+Ce projet vise à combler le manque de données probantes pour un déploiement responsable de solutions d’IA dans les systèmes de santé en générant et en testant un cadre de mise à l’échelle développé par les pays du Sud et en documentant différentes trajectoires de mise à l’échelle dans une collection d’études de cas en Afrique, en Asie, en Amérique latine et dans les Caraïbes, ainsi qu’au Moyen-Orient et en Afrique du Nord. Les subventions initiales seront attribuées sur une base compétitive dans plus de 50 initiatives en cours visant à relever les défis de santé dans deux domaines : la santé sexuelle, reproductive et maternelle, ainsi que la réponse aux épidémies sensibles au climat. 
+
+Grâce au développement d’études de cas, de synthèses intercas, de notes de synthèse de politiques, de supports de formation, d’articles techniques et d’articles évalués par des homologues, le projet renforcera la base de données sur la façon de planifier, de mettre en œuvre et d’évaluer les trajectoires et les résultats de mise à l’échelle pour l’utilisation de solutions d’IA afin de renforcer les systèmes de santé. Le projet renforcera également les capacités du monde de la recherche et des personnes qui assurent la mise en œuvre à aborder la mise à l’échelle de manière intentionnelle, localisée et rigoureuse.
+
+Ce projet est financé par l’Intelligence artificielle pour le développement : IA responsable, autonomisation des personnes, un partenariat de cinq ans avec le CRDI et le Foreign, Commonwealth and Development Office du Royaume-Uni. L’initiative consiste à soutenir les politiques, les innovations et un leadership accru afin de stimuler une IA sûre et responsable en Afrique.</narrative>
+        </description>
+        <participating-org role="2" type="80">
+            <narrative xml:lang="en">Makerere University</narrative>
+        </participating-org>
+        <participating-org role="3" type="15" ref="XM-DAC-301-2">
+            <narrative xml:lang="en">International Development Research Centre</narrative>
+            <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+        </participating-org>
+        <participating-org role="4" type="80">
+            <narrative xml:lang="en">Makerere University</narrative>
+        </participating-org>
+        <participating-org role="1" type="10" ref="XM-DAC-301-2">
+            <narrative xml:lang="en">Canada. Parliament</narrative>
+            <narrative xml:lang="fr">Canada. Parlement</narrative>
+            <narrative xml:lang="es">Canadá. Parlamento</narrative>
+        </participating-org>
+        <participating-org role="1" type="10" ref="GB-GOV-1" activity-id="GB-GOV-1-400191">
+            <narrative xml:lang="en">Great Britain. Foreign, Commonwealth &amp; Development Office</narrative>
+        </participating-org>
+        <activity-status code="2" />
+        <activity-date iso-date="2026-03-16" type="2" />
+        <activity-date iso-date="2029-03-16" type="3" />
+        <contact-info type="1">
+            <organisation>
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </organisation>
+            <telephone>(+1) 613-236-6163</telephone>
+            <email>info@idrc.ca</email>
+            <website>http://www.idrc.ca</website>
+            <mailing-address>
+                <narrative xml:lang="en">PO Box 8500, Ottawa ON Canada, K1G 3H9</narrative>
+                <narrative xml:lang="fr">CP 8500, Ottawa ON Canada, K1G 3H9</narrative>
+            </mailing-address>
+        </contact-info>
+        <activity-scope code="1" />
+        <recipient-region code="998" percentage="100" vocabulary="1" />
+        <sector vocabulary="1" code="12110" percentage="100" />
+        <policy-marker vocabulary="1" code="1" significance="1" />
+        <policy-marker vocabulary="1" code="2" significance="0" />
+        <policy-marker vocabulary="1" code="3" significance="0" />
+        <policy-marker vocabulary="1" code="4" significance="0" />
+        <policy-marker vocabulary="1" code="5" significance="0" />
+        <policy-marker vocabulary="1" code="6" significance="1" />
+        <policy-marker vocabulary="1" code="7" significance="1" />
+        <policy-marker vocabulary="1" code="8" significance="0" />
+        <policy-marker vocabulary="1" code="9" significance="2" />
+        <collaboration-type code="1" />
+        <default-flow-type code="10" />
+        <default-finance-type code="110" />
+        <default-aid-type code="C01" />
+        <default-tied-status code="5" />
+        <budget status="2" type="1">
+            <period-start iso-date="2026-04-01" />
+            <period-end iso-date="2027-03-31" />
+            <value currency="CAD" value-date="2027-03-31">506200.00</value>
+        </budget>
+        <budget status="2" type="2">
+            <period-start iso-date="2025-04-01" />
+            <period-end iso-date="2026-03-31" />
+            <value currency="CAD" value-date="2026-03-31">0.00</value>
+        </budget>
+        <planned-disbursement type="1">
+            <period-start iso-date="2027-04-01" />
+            <period-end iso-date="2028-03-31" />
+            <value currency="CAD" value-date="2027-04-01">120760.00</value>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="80">
+                <narrative xml:lang="en">Makerere University</narrative>
+            </receiver-org>
+        </planned-disbursement>
+        <planned-disbursement type="1">
+            <period-start iso-date="2028-04-01" />
+            <period-end iso-date="2029-03-31" />
+            <value currency="CAD" value-date="2028-04-01">20820.00</value>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="80">
+                <narrative xml:lang="en">Makerere University</narrative>
+            </receiver-org>
+        </planned-disbursement>
+        <planned-disbursement type="1">
+            <period-start iso-date="2025-04-01" />
+            <period-end iso-date="2026-03-31" />
+            <value currency="CAD" value-date="2025-04-01">183000.00</value>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="80">
+                <narrative xml:lang="en">Makerere University</narrative>
+            </receiver-org>
+        </planned-disbursement>
+        <planned-disbursement type="1">
+            <period-start iso-date="2026-04-01" />
+            <period-end iso-date="2027-03-31" />
+            <value currency="CAD" value-date="2026-04-01">131000.00</value>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="80">
+                <narrative xml:lang="en">Makerere University</narrative>
+            </receiver-org>
+        </planned-disbursement>
+        <planned-disbursement type="1">
+            <period-start iso-date="2029-04-01" />
+            <period-end iso-date="2030-03-31" />
+            <value currency="CAD" value-date="2029-04-01">50620.00</value>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="80">
+                <narrative xml:lang="en">Makerere University</narrative>
+            </receiver-org>
+        </planned-disbursement>
+        <transaction>
+            <transaction-type code="3" />
+            <transaction-date iso-date="2026-06-30" />
+            <value currency="CAD" value-date="2026-06-30">183000.00</value>
+            <description>
+                <narrative xml:lang="en">Disbursement</narrative>
+                <narrative xml:lang="fr">Décaissement</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="80">
+                <narrative xml:lang="en">Makerere University</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="2" />
+            <transaction-date iso-date="2026-06-30" />
+            <value currency="CAD" value-date="2026-06-30">183000.00</value>
+            <description>
+                <narrative xml:lang="en">Outgoing Commitment</narrative>
+                <narrative xml:lang="fr">Engagement sortant</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="80">
+                <narrative xml:lang="en">Makerere University</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="11" />
+            <transaction-date iso-date="2026-06-30" />
+            <value currency="CAD" value-date="2026-06-30">421833.37</value>
+            <description>
+                <narrative xml:lang="en">Incoming Commitment</narrative>
+                <narrative xml:lang="fr">Engagement entrant</narrative>
+            </description>
+            <provider-org type="10" provider-activity-id="GB-GOV-1-400191" ref="GB-GOV-1">
+                <narrative xml:lang="en">Great Britain. Foreign, Commonwealth &amp; Development Office</narrative>
+            </provider-org>
+            <receiver-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="11" />
+            <transaction-date iso-date="2026-06-30" />
+            <value currency="CAD" value-date="2026-06-30">84366.63</value>
+            <description>
+                <narrative xml:lang="en">Incoming Commitment</narrative>
+                <narrative xml:lang="fr">Engagement entrant</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">Canada. Parliament</narrative>
+                <narrative xml:lang="fr">Canada. Parlement</narrative>
+                <narrative xml:lang="es">Canadá. Parlamento</narrative>
+            </provider-org>
+            <receiver-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <conditions attached="1">
+            <condition type="2">
+                <narrative xml:lang="en">Grant is conditional on completion of specified terms of reference, receipt of specified deliverables</narrative>
+                <narrative xml:lang="fr">La bourse est octroyée à condition de respecter le mandat établi et de livrer les résultats attendus</narrative>
+            </condition>
+            <condition type="3">
+                <narrative xml:lang="en">Grant is conditional on periodic submission of a detailed accounting of expenditure of funds received from IDRC accompanied by estimation of budget for the next reporting period</narrative>
+                <narrative xml:lang="fr">La bourse est octroyée à condition de périodiquement présenter une justification détaillée de l'utilisation des fonds versés par le CRDI ainsi qu'une estimation budgétaire de la période de rapport suivante</narrative>
+            </condition>
+        </conditions>
+    </iati-activity>
+
+    

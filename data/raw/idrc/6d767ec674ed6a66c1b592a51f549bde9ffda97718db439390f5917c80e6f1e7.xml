@@ -1,0 +1,115 @@
+<iati-activity last-updated-datetime="2026-09-01T15:01:40Z" xml:lang="en">
+        <iati-identifier>XM-DAC-301-2-110467-001</iati-identifier>
+        <reporting-org type="15" ref="XM-DAC-301-2">
+            <narrative xml:lang="en">International Development Research Centre</narrative>
+            <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            <narrative xml:lang="es">Centro Internacional de Investigaciones para el Desarrollo</narrative>
+        </reporting-org>
+        <title>
+            <narrative xml:lang="en">Untangling gender in code and law</narrative>
+            <narrative xml:lang="fr">Démêler le genre dans le code et le droit</narrative>
+        </title>
+        <description type="1">
+            <narrative xml:lang="en">There is now a much greater awareness across Latin America about gender-based violence, and many countries in the region have piloted efforts to combat the problem. However, in parallel, there has also been an increasing political polarization and a marked backlash against human rights and efforts to support gender equality. This has only intensified with the rise of social media. While social media platforms have created dynamic opportunities for political engagement, activism and advocacy, they are also becoming toxic spaces for female public figures, politicians, LGBTQI+ and marginalized populations. Curbing the negative impacts and reinforcing positive political spaces nationally and globally requires evidence, local research capacity, and civic and political leadership. 
+
+This project aims to tackle the escalating challenges in Latin America of gender-based violence that rely on digital technologies to cause harm, also known as online gender-based violence (OGBV). These behaviours broaden the scope of violence and aggravate already well-known forms of abuse. Even while gendered political violence and disinformation have quickly expanded globally, the nature and impact of OGBV, as a source of gender inequality, remains understudied. 
+
+This project will improve our understanding of OGBV in Latin America by building the evidence base and making the issues visible across the region. It will monitor and investigate the current social media, legal and policy landscapes regionally and develop a legal and policy framework to support governments, the private sector and civil society organizations to counter OGBV in a more strategic, targeted and intersectional way. This work will shape public awareness in the region, guide Latin American policies on OGBV and influence international regulatory and policy discussions.</narrative>
+            <narrative xml:lang="fr">L'Amérique latine est aujourd'hui beaucoup plus sensibilisée à la violence fondée sur le genre, et de nombreux pays de la région ont mis en place des actions pilotes pour lutter contre ce problème. Toutefois, parallèlement, on a assisté à une polarisation politique croissante et à un retour en arrière marqué contre les droits de la personne et les efforts déployés pour soutenir l'égalité entre les genres. Ce phénomène s'est intensifié avec l'essor des médias sociaux. Si les plateformes de médias sociaux ont créé des occasions dynamiques pour l'engagement politique, l'activisme et la défense des intérêts, elles deviennent également des espaces toxiques pour les personnalités publiques féminines, les politiciens, les communautés LGBTQI+ et les populations marginalisées. Pour limiter les effets négatifs et renforcer les espaces politiques positifs à l'échelle nationale et mondiale, il faut disposer de données probantes, de capacités de recherche locales et d'un leadership public et politique. 
+
+Ce projet vise à s'attaquer aux défis croissants en Amérique latine de la violence fondée sur le genre qui s'appuie sur les technologies numériques pour causer des dommages, également connue sous le nom de cyberviolence sexiste. Ces comportements élargissent la portée de la violence et aggravent des formes de mauvais traitements déjà bien connues. Même si la violence politique sexiste et la désinformation ont rapidement pris de l'ampleur au niveau mondial, la nature et l'incidence de la cyberviolence sexiste, en tant que source d'inégalité entre les genres, restent peu étudiées. 
+
+Ce projet permettra d'améliorer notre compréhension de la cyberviolence sexiste en Amérique latine en établissant une base de données et en rendant les problèmes visibles dans toute la région. Il surveillera et étudiera les médias sociaux actuels, les paysages juridiques et politiques au niveau régional et élaborera un cadre juridique et politique pour aider les gouvernements, le secteur privé et les organisations de la société civile à lutter contre cyberviolence sexiste d'une manière plus stratégique, ciblée et intersectionnelle. Ce travail permettra de sensibiliser le public dans la région, d'orienter les politiques latino-américaines en matière de cyberviolence sexiste et d'influencer les discussions internationales sur la réglementation et les politiques.
+</narrative>
+        </description>
+        <participating-org role="3" type="15" ref="XM-DAC-301-2">
+            <narrative xml:lang="en">International Development Research Centre</narrative>
+            <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+        </participating-org>
+        <participating-org role="1" type="10" ref="XM-DAC-301-2">
+            <narrative xml:lang="en">Canada. Parliament</narrative>
+            <narrative xml:lang="fr">Canada. Parlement</narrative>
+            <narrative xml:lang="es">Canadá. Parlamento</narrative>
+        </participating-org>
+        <activity-status code="2" />
+        <activity-date iso-date="2024-06-01" type="2" />
+        <activity-date iso-date="2027-06-01" type="3" />
+        <contact-info type="1">
+            <organisation>
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </organisation>
+            <telephone>(+1) 613-236-6163</telephone>
+            <email>info@idrc.ca</email>
+            <website>http://www.idrc.ca</website>
+            <mailing-address>
+                <narrative xml:lang="en">PO Box 8500, Ottawa ON Canada, K1G 3H9</narrative>
+                <narrative xml:lang="fr">CP 8500, Ottawa ON Canada, K1G 3H9</narrative>
+            </mailing-address>
+        </contact-info>
+        <activity-scope code="3" />
+        <recipient-country code="BO" percentage="25" />
+        <recipient-country code="BR" percentage="50" />
+        <recipient-country code="CO" percentage="25" />
+        <sector vocabulary="1" code="15180" percentage="100" />
+        <policy-marker vocabulary="1" code="1" significance="2" />
+        <policy-marker vocabulary="1" code="2" significance="0" />
+        <policy-marker vocabulary="1" code="3" significance="2" />
+        <policy-marker vocabulary="1" code="4" significance="0" />
+        <policy-marker vocabulary="1" code="5" significance="0" />
+        <policy-marker vocabulary="1" code="6" significance="0" />
+        <policy-marker vocabulary="1" code="7" significance="0" />
+        <policy-marker vocabulary="1" code="8" significance="0" />
+        <policy-marker vocabulary="1" code="9" significance="0" />
+        <collaboration-type code="1" />
+        <default-flow-type code="10" />
+        <default-finance-type code="110" />
+        <default-aid-type code="C01" />
+        <default-tied-status code="5" />
+        <budget status="2" type="2">
+            <period-start iso-date="2026-04-01" />
+            <period-end iso-date="2027-03-31" />
+            <value currency="CAD" value-date="2027-03-31">0.00</value>
+        </budget>
+        <budget status="2" type="1">
+            <period-start iso-date="2024-04-01" />
+            <period-end iso-date="2025-03-31" />
+            <value currency="CAD" value-date="2025-03-31">800000.00</value>
+        </budget>
+        <budget status="2" type="2">
+            <period-start iso-date="2025-04-01" />
+            <period-end iso-date="2026-03-31" />
+            <value currency="CAD" value-date="2026-03-31">0.00</value>
+        </budget>
+        <transaction>
+            <transaction-type code="11" />
+            <transaction-date iso-date="2024-06-30" />
+            <value currency="CAD" value-date="2024-06-30">800000.00</value>
+            <description>
+                <narrative xml:lang="en">Incoming Commitment</narrative>
+                <narrative xml:lang="fr">Engagement entrant</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">Canada. Parliament</narrative>
+                <narrative xml:lang="fr">Canada. Parlement</narrative>
+                <narrative xml:lang="es">Canadá. Parlamento</narrative>
+            </provider-org>
+            <receiver-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <conditions attached="1">
+            <condition type="2">
+                <narrative xml:lang="en">Grant is conditional on completion of specified terms of reference, receipt of specified deliverables</narrative>
+                <narrative xml:lang="fr">La bourse est octroyée à condition de respecter le mandat établi et de livrer les résultats attendus</narrative>
+            </condition>
+            <condition type="3">
+                <narrative xml:lang="en">Grant is conditional on periodic submission of a detailed accounting of expenditure of funds received from IDRC accompanied by estimation of budget for the next reporting period</narrative>
+                <narrative xml:lang="fr">La bourse est octroyée à condition de périodiquement présenter une justification détaillée de l'utilisation des fonds versés par le CRDI ainsi qu'une estimation budgétaire de la période de rapport suivante</narrative>
+            </condition>
+        </conditions>
+    </iati-activity>
+
+    

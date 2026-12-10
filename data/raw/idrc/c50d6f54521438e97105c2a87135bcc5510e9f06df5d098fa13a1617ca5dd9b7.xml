@@ -1,0 +1,209 @@
+<iati-activity last-updated-datetime="2026-09-01T15:01:40Z" xml:lang="en">
+        <iati-identifier>XM-DAC-301-2-110945-001</iati-identifier>
+        <reporting-org type="15" ref="XM-DAC-301-2">
+            <narrative xml:lang="en">International Development Research Centre</narrative>
+            <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            <narrative xml:lang="es">Centro Internacional de Investigaciones para el Desarrollo</narrative>
+        </reporting-org>
+        <title>
+            <narrative xml:lang="en">Reimagining ethics, learning and transdisciplinary evaluation</narrative>
+            <narrative xml:lang="fr">Réinvention de l’éthique, de l’apprentissage et de l’évaluation transdisciplinaire</narrative>
+        </title>
+        <description type="1">
+            <narrative xml:lang="en">Transdisciplinary and engaged research has emerged to address urgent sustainability challenges such as biodiversity loss, climate change, food and water insecurity and inequitable development. However, the processes and metrics through which universities and funders determine the ethical soundness and impact of transdisciplinary and engaged research often hinder collaborative practices between researchers and diverse communities by imposing rigid ethical and evaluative standards. 
+
+This project seeks to transform institutional approaches to research ethics and evaluation in transdisciplinary, community-engaged sustainability research. Grounded in partnerships across Canada, Mexico and South Africa, Reimagining ethics, learning and transdisciplinary evaluation (RELATE) conceptualizes ethics and evaluation as interconnected processes shaping the entire research life cycle, from agenda-setting and co-design to knowledge co-production, dissemination and evaluation. 
+
+It aims to catalyze institutional change by identifying barriers, showcasing culturally relevant alternatives and co-developing approaches that foster plurality, reciprocity, accountability and inclusivity. The project will produce accessible, multilingual outputs, including an open repository of case studies, visual stories, practical guides, learning materials, policy briefs and peer-reviewed publications. Expected outcomes include enhanced capacity for ethical co-design and participatory evaluation, improved institutional literacy in relational ethics and greater representation of Indigenous and local voices in research governance. By integrating ethics and evaluation throughout the research process, RELATE will promote equitable, impactful partnerships that advance global sustainability goals.</narrative>
+            <narrative xml:lang="fr">Des recherches transdisciplinaires et engagées ont émergé pour relever des défis urgents en matière de durabilité tels que la perte de biodiversité, les changements climatiques, l’insécurité alimentaire et hydrique, ainsi que le développement inégal. Cependant, les processus et indicateurs par lesquels les universités ainsi que les bailleurs de fonds déterminent la solidité éthique et l’impact de la recherche transdisciplinaire et engagée freinent souvent les pratiques collaboratives entre le monde de la recherche et les communautés diverses en imposant des normes éthiques et évaluatives rigides. 
+
+Ce projet vise à transformer les approches institutionnelles de l’éthique et de l’évaluation de la recherche dans la recherche transdisciplinaire et engagée sur la durabilité communautaire. Fondé sur des partenariats dans le Canada, le Mexique et l’Afrique du Sud, Réinvention de l’éthique, de l’apprentissage et de l’évaluation transdisciplinaire (RELATE) conceptualise l’éthique et l’évaluation comme des processus interconnectés qui façonnent tout le cycle de vie de la recherche, de la définition du programme et de la coconception à la coproduction, à la diffusion et à l’évaluation des connaissances. 
+
+Il vise à catalyser le changement institutionnel en recensant les obstacles, en mettant en valeur des possibilités culturellement pertinentes et en codéveloppant des approches qui favorisent la pluralité, la réciprocité, la responsabilité et l’inclusivité. Le projet produira des résultats accessibles et multilingues, incluant un dépôt ouvert d’études de cas, d’histoires visuelles, de guides pratiques, de supports pédagogiques, de notes de synthèse de politiques et de publications évaluées par des homologues. Les résultats attendus incluent une capacité accrue à la coconception éthique et à l’évaluation participative, une meilleure littératie institutionnelle en éthique relationnelle et une plus grande représentation des voix autochtones et locales dans la gouvernance de la recherche. En intégrant l’éthique et l’évaluation tout au long du processus de recherche, RELATE favorisera des partenariats équitables et efficaces qui font progresser les objectifs mondiaux de durabilité.</narrative>
+        </description>
+        <participating-org role="2" type="80">
+            <narrative xml:lang="en">University of Saskatchewan</narrative>
+        </participating-org>
+        <participating-org role="3" type="15" ref="XM-DAC-301-2">
+            <narrative xml:lang="en">International Development Research Centre</narrative>
+            <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+        </participating-org>
+        <participating-org role="4" type="80">
+            <narrative xml:lang="en">University of Saskatchewan</narrative>
+        </participating-org>
+        <participating-org role="1" type="10" ref="XM-DAC-301-2">
+            <narrative xml:lang="en">Canada. Parliament</narrative>
+            <narrative xml:lang="fr">Canada. Parlement</narrative>
+            <narrative xml:lang="es">Canadá. Parlamento</narrative>
+        </participating-org>
+        <activity-status code="2" />
+        <activity-date iso-date="2026-03-01" type="2" />
+        <activity-date iso-date="2029-03-01" type="3" />
+        <contact-info type="1">
+            <organisation>
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </organisation>
+            <telephone>(+1) 613-236-6163</telephone>
+            <email>info@idrc.ca</email>
+            <website>http://www.idrc.ca</website>
+            <mailing-address>
+                <narrative xml:lang="en">PO Box 8500, Ottawa ON Canada, K1G 3H9</narrative>
+                <narrative xml:lang="fr">CP 8500, Ottawa ON Canada, K1G 3H9</narrative>
+            </mailing-address>
+        </contact-info>
+        <activity-scope code="2" />
+        <recipient-country code="MX" percentage="30" />
+        <recipient-country code="ZA" percentage="30" />
+        <recipient-region code="389" percentage="40" vocabulary="1" />
+        <sector vocabulary="1" code="43082" percentage="100" />
+        <policy-marker vocabulary="1" code="1" significance="1" />
+        <policy-marker vocabulary="1" code="2" significance="1" />
+        <policy-marker vocabulary="1" code="3" significance="0" />
+        <policy-marker vocabulary="1" code="4" significance="0" />
+        <policy-marker vocabulary="1" code="5" significance="1" />
+        <policy-marker vocabulary="1" code="6" significance="0" />
+        <policy-marker vocabulary="1" code="7" significance="1" />
+        <policy-marker vocabulary="1" code="8" significance="1" />
+        <policy-marker vocabulary="1" code="9" significance="0" />
+        <collaboration-type code="1" />
+        <default-flow-type code="10" />
+        <default-finance-type code="110" />
+        <default-aid-type code="C01" />
+        <default-tied-status code="5" />
+        <budget status="2" type="1">
+            <period-start iso-date="2025-04-01" />
+            <period-end iso-date="2026-03-31" />
+            <value currency="CAD" value-date="2026-03-31">401320.00</value>
+        </budget>
+        <budget status="2" type="2">
+            <period-start iso-date="2026-04-01" />
+            <period-end iso-date="2027-03-31" />
+            <value currency="CAD" value-date="2027-03-31">0.00</value>
+        </budget>
+        <planned-disbursement type="1">
+            <period-start iso-date="2027-04-01" />
+            <period-end iso-date="2028-03-31" />
+            <value currency="CAD" value-date="2027-04-01">176105.00</value>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="80">
+                <narrative xml:lang="en">University of Saskatchewan</narrative>
+            </receiver-org>
+        </planned-disbursement>
+        <planned-disbursement type="1">
+            <period-start iso-date="2029-04-01" />
+            <period-end iso-date="2030-03-31" />
+            <value currency="CAD" value-date="2029-04-01">20066.00</value>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="80">
+                <narrative xml:lang="en">University of Saskatchewan</narrative>
+            </receiver-org>
+        </planned-disbursement>
+        <planned-disbursement type="1">
+            <period-start iso-date="2026-04-01" />
+            <period-end iso-date="2027-03-31" />
+            <value currency="CAD" value-date="2026-04-01">48025.00</value>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="80">
+                <narrative xml:lang="en">University of Saskatchewan</narrative>
+            </receiver-org>
+        </planned-disbursement>
+        <planned-disbursement type="1">
+            <period-start iso-date="2025-04-01" />
+            <period-end iso-date="2026-03-31" />
+            <value currency="CAD" value-date="2025-04-01">98090.00</value>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="80">
+                <narrative xml:lang="en">University of Saskatchewan</narrative>
+            </receiver-org>
+        </planned-disbursement>
+        <planned-disbursement type="1">
+            <period-start iso-date="2028-04-01" />
+            <period-end iso-date="2029-03-31" />
+            <value currency="CAD" value-date="2028-04-01">59034.00</value>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="80">
+                <narrative xml:lang="en">University of Saskatchewan</narrative>
+            </receiver-org>
+        </planned-disbursement>
+        <transaction>
+            <transaction-type code="3" />
+            <transaction-date iso-date="2026-03-31" />
+            <value currency="CAD" value-date="2026-03-31">98090.00</value>
+            <description>
+                <narrative xml:lang="en">Disbursement</narrative>
+                <narrative xml:lang="fr">Décaissement</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="80">
+                <narrative xml:lang="en">University of Saskatchewan</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="2" />
+            <transaction-date iso-date="2026-03-31" />
+            <value currency="CAD" value-date="2026-03-31">98090.00</value>
+            <description>
+                <narrative xml:lang="en">Outgoing Commitment</narrative>
+                <narrative xml:lang="fr">Engagement sortant</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="80">
+                <narrative xml:lang="en">University of Saskatchewan</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="11" />
+            <transaction-date iso-date="2026-03-31" />
+            <value currency="CAD" value-date="2026-03-31">401320.00</value>
+            <description>
+                <narrative xml:lang="en">Incoming Commitment</narrative>
+                <narrative xml:lang="fr">Engagement entrant</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">Canada. Parliament</narrative>
+                <narrative xml:lang="fr">Canada. Parlement</narrative>
+                <narrative xml:lang="es">Canadá. Parlamento</narrative>
+            </provider-org>
+            <receiver-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <conditions attached="1">
+            <condition type="2">
+                <narrative xml:lang="en">Grant is conditional on completion of specified terms of reference, receipt of specified deliverables</narrative>
+                <narrative xml:lang="fr">La bourse est octroyée à condition de respecter le mandat établi et de livrer les résultats attendus</narrative>
+            </condition>
+            <condition type="3">
+                <narrative xml:lang="en">Grant is conditional on periodic submission of a detailed accounting of expenditure of funds received from IDRC accompanied by estimation of budget for the next reporting period</narrative>
+                <narrative xml:lang="fr">La bourse est octroyée à condition de périodiquement présenter une justification détaillée de l'utilisation des fonds versés par le CRDI ainsi qu'une estimation budgétaire de la période de rapport suivante</narrative>
+            </condition>
+        </conditions>
+    </iati-activity>
+
+    

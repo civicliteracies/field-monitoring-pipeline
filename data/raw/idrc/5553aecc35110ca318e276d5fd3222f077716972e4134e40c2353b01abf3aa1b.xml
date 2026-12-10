@@ -1,0 +1,220 @@
+<iati-activity last-updated-datetime="2026-09-01T15:01:40Z" xml:lang="en">
+        <iati-identifier>XM-DAC-301-2-110648-001</iati-identifier>
+        <reporting-org type="15" ref="XM-DAC-301-2">
+            <narrative xml:lang="en">International Development Research Centre</narrative>
+            <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            <narrative xml:lang="es">Centro Internacional de Investigaciones para el Desarrollo</narrative>
+        </reporting-org>
+        <title>
+            <narrative xml:lang="en">Building outreach and engagement with key Canadian networks and coalitions</narrative>
+            <narrative xml:lang="fr">Renforcer la sensibilisation et la mobilisation des principaux réseaux et coalitions canadiens</narrative>
+        </title>
+        <description type="1">
+            <narrative xml:lang="en">Cooperation Canada is the umbrella platform for over 100 Canadian civil society organizations working on international development and humanitarian issues and a key interlocutor in the Canadian landscape. Promoting collaboration between research institutions and Canadian organizations, networks and coalitions in Canada on areas of mutual interest presents an opportunity to advance shared goals and maximize impact. This project seeks to bridge gaps between various actors in the Canadian international development and humanitarian civil society communities and generate strategic reflection and discussion within Cooperation Canada and the broader Canadian civil society sector.
+
+This project will sponsor Cooperation Canada's biennial conference to support learning opportunities and provide space for connection and learning on initiatives, priorities and potential areas for collaboration at the conference. It will continue to promote such opportunities over the length of the project. It will also support an update of the 2011 mapping by Cooperation Canada, which identified key working groups, coalitions and networks in Canada to identify entry points for current and future engagement with the Canadian civil society sector and the research community. 
+
+In addition, the project will identify key research gaps and areas of shared interest, informing future research agendas and collaborative initiatives. The generated insights will benefit programs, communications and policy, creating a collaborative environment that promotes mutual learning, shared goals and impactful outcomes for all stakeholders involved.</narrative>
+            <narrative xml:lang="fr">Interlocuteur clé du paysage canadien, Coopération Canada est la plateforme qui chapeaute plus de 100 organisations de la société civile canadienne travaillant sur les questions de développement international et d’aide humanitaire. La promotion de la collaboration entre les institutions de recherche et les organisations, réseaux et coalitions canadiens au Canada dans des domaines d’intérêt mutuel offre la possibilité de faire avancer des objectifs communs et de maximiser l’incidence. Ce projet vise à combler les lacunes entre les différentes parties prenantes des communautés canadiennes du développement international et de la société civile humanitaire et à susciter une réflexion et une discussion stratégiques au sein de Coopération Canada et du secteur plus large de la société civile canadienne.
+
+Ce projet parrainera la conférence bisannuelle de Coopération Canada afin de soutenir les possibilités d’apprentissage et d’offrir un espace de contact et d’apprentissage sur les initiatives, les priorités et les domaines potentiels de collaboration lors de la conférence. Il continuera à promouvoir ces possibilités pendant toute la durée du projet. Il soutiendra également une mise à jour de la cartographie réalisée en 2011 par Coopération Canada, qui a recensé les groupes de travail, les coalitions et les réseaux clés au Canada afin de déterminer les points d’entrée pour la mobilisation actuelle et future du secteur de la société civile canadienne et de la communauté de la recherche. 
+
+En outre, le projet cernera les principales lacunes en matière de recherche et les domaines d’intérêt commun, afin d’éclairer les futurs programmes de recherche et les initiatives de collaboration. Les informations ainsi obtenues profiteront aux programmes, aux communications et aux politiques, créant un environnement de collaboration qui favorise l’apprentissage mutuel, les objectifs communs et les résultats positifs pour toutes les parties prenantes concernées.</narrative>
+        </description>
+        <participating-org role="2" type="24">
+            <narrative xml:lang="en">Cooperation Canada</narrative>
+            <narrative xml:lang="fr">Coopération Canada</narrative>
+        </participating-org>
+        <participating-org role="3" type="15" ref="XM-DAC-301-2">
+            <narrative xml:lang="en">International Development Research Centre</narrative>
+            <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+        </participating-org>
+        <participating-org role="4" type="24">
+            <narrative xml:lang="en">Cooperation Canada</narrative>
+            <narrative xml:lang="fr">Coopération Canada</narrative>
+        </participating-org>
+        <participating-org role="1" type="10" ref="XM-DAC-301-2">
+            <narrative xml:lang="en">Canada. Parliament</narrative>
+            <narrative xml:lang="fr">Canada. Parlement</narrative>
+            <narrative xml:lang="es">Canadá. Parlamento</narrative>
+        </participating-org>
+        <activity-status code="4" />
+        <activity-date iso-date="2024-11-01" type="2" />
+        <activity-date iso-date="2026-01-01" type="3" />
+        <activity-date iso-date="2026-04-07" type="4" />
+        <contact-info type="1">
+            <organisation>
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </organisation>
+            <telephone>(+1) 613-236-6163</telephone>
+            <email>info@idrc.ca</email>
+            <website>http://www.idrc.ca</website>
+            <mailing-address>
+                <narrative xml:lang="en">PO Box 8500, Ottawa ON Canada, K1G 3H9</narrative>
+                <narrative xml:lang="fr">CP 8500, Ottawa ON Canada, K1G 3H9</narrative>
+            </mailing-address>
+        </contact-info>
+        <activity-scope code="1" />
+        <recipient-region code="998" percentage="100" vocabulary="1" />
+        <sector vocabulary="1" code="43082" percentage="100" />
+        <policy-marker vocabulary="1" code="1" significance="1" />
+        <policy-marker vocabulary="1" code="2" significance="0" />
+        <policy-marker vocabulary="1" code="3" significance="1" />
+        <policy-marker vocabulary="1" code="4" significance="0" />
+        <policy-marker vocabulary="1" code="5" significance="0" />
+        <policy-marker vocabulary="1" code="6" significance="0" />
+        <policy-marker vocabulary="1" code="7" significance="0" />
+        <policy-marker vocabulary="1" code="8" significance="0" />
+        <policy-marker vocabulary="1" code="9" significance="0" />
+        <collaboration-type code="1" />
+        <default-flow-type code="10" />
+        <default-finance-type code="110" />
+        <default-aid-type code="C01" />
+        <default-tied-status code="5" />
+        <budget status="2" type="1">
+            <period-start iso-date="2024-04-01" />
+            <period-end iso-date="2025-03-31" />
+            <value currency="CAD" value-date="2025-03-31">70000.00</value>
+        </budget>
+        <budget status="2" type="2">
+            <period-start iso-date="2026-04-01" />
+            <period-end iso-date="2027-03-31" />
+            <value currency="CAD" value-date="2027-03-31">0.00</value>
+        </budget>
+        <budget status="2" type="2">
+            <period-start iso-date="2025-04-01" />
+            <period-end iso-date="2026-03-31" />
+            <value currency="CAD" value-date="2026-03-31">0.00</value>
+        </budget>
+        <planned-disbursement type="1">
+            <period-start iso-date="2024-04-01" />
+            <period-end iso-date="2025-03-31" />
+            <value currency="CAD" value-date="2024-04-01">65100.00</value>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="24">
+                <narrative xml:lang="en">Cooperation Canada</narrative>
+                <narrative xml:lang="fr">Coopération Canada</narrative>
+            </receiver-org>
+        </planned-disbursement>
+        <planned-disbursement type="1">
+            <period-start iso-date="2026-04-01" />
+            <period-end iso-date="2027-03-31" />
+            <value currency="CAD" value-date="2026-04-01">3100.00</value>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="24">
+                <narrative xml:lang="en">Cooperation Canada</narrative>
+                <narrative xml:lang="fr">Coopération Canada</narrative>
+            </receiver-org>
+        </planned-disbursement>
+        <transaction>
+            <transaction-type code="3" />
+            <transaction-date iso-date="2024-09-30" />
+            <value currency="CAD" value-date="2024-09-30">65100.00</value>
+            <description>
+                <narrative xml:lang="en">Disbursement</narrative>
+                <narrative xml:lang="fr">Décaissement</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="24">
+                <narrative xml:lang="en">Cooperation Canada</narrative>
+                <narrative xml:lang="fr">Coopération Canada</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="3" />
+            <transaction-date iso-date="2026-03-31" />
+            <value currency="CAD" value-date="2026-03-31">3100.00</value>
+            <description>
+                <narrative xml:lang="en">Disbursement</narrative>
+                <narrative xml:lang="fr">Décaissement</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="24">
+                <narrative xml:lang="en">Cooperation Canada</narrative>
+                <narrative xml:lang="fr">Coopération Canada</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="2" />
+            <transaction-date iso-date="2024-09-30" />
+            <value currency="CAD" value-date="2024-09-30">65100.00</value>
+            <description>
+                <narrative xml:lang="en">Outgoing Commitment</narrative>
+                <narrative xml:lang="fr">Engagement sortant</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="24">
+                <narrative xml:lang="en">Cooperation Canada</narrative>
+                <narrative xml:lang="fr">Coopération Canada</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="2" />
+            <transaction-date iso-date="2026-03-31" />
+            <value currency="CAD" value-date="2026-03-31">4900.00</value>
+            <description>
+                <narrative xml:lang="en">Outgoing Commitment</narrative>
+                <narrative xml:lang="fr">Engagement sortant</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="24">
+                <narrative xml:lang="en">Cooperation Canada</narrative>
+                <narrative xml:lang="fr">Coopération Canada</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="11" />
+            <transaction-date iso-date="2024-09-30" />
+            <value currency="CAD" value-date="2024-09-30">70000.00</value>
+            <description>
+                <narrative xml:lang="en">Incoming Commitment</narrative>
+                <narrative xml:lang="fr">Engagement entrant</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">Canada. Parliament</narrative>
+                <narrative xml:lang="fr">Canada. Parlement</narrative>
+                <narrative xml:lang="es">Canadá. Parlamento</narrative>
+            </provider-org>
+            <receiver-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <related-activity ref="XM-DAC-301-2-110648-002" type="3" />
+        <conditions attached="1">
+            <condition type="2">
+                <narrative xml:lang="en">Grant is conditional on completion of specified terms of reference, receipt of specified deliverables</narrative>
+                <narrative xml:lang="fr">La bourse est octroyée à condition de respecter le mandat établi et de livrer les résultats attendus</narrative>
+            </condition>
+            <condition type="3">
+                <narrative xml:lang="en">Grant is conditional on periodic submission of a detailed accounting of expenditure of funds received from IDRC accompanied by estimation of budget for the next reporting period</narrative>
+                <narrative xml:lang="fr">La bourse est octroyée à condition de périodiquement présenter une justification détaillée de l'utilisation des fonds versés par le CRDI ainsi qu'une estimation budgétaire de la période de rapport suivante</narrative>
+            </condition>
+        </conditions>
+    </iati-activity>
+
+    

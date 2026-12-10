@@ -1,0 +1,234 @@
+<iati-activity last-updated-datetime="2026-09-01T15:01:40Z" xml:lang="en">
+        <iati-identifier>XM-DAC-301-2-110739-001</iati-identifier>
+        <reporting-org type="15" ref="XM-DAC-301-2">
+            <narrative xml:lang="en">International Development Research Centre</narrative>
+            <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            <narrative xml:lang="es">Centro Internacional de Investigaciones para el Desarrollo</narrative>
+        </reporting-org>
+        <title>
+            <narrative xml:lang="en">Action research to enhance effective coverage of climate change issues in Africa</narrative>
+            <narrative xml:lang="fr">Recherche-action en vue d’améliorer le traitement efficace des enjeux liés aux changements climatiques en Afrique</narrative>
+        </title>
+        <description type="1">
+            <narrative xml:lang="en">Climate change presents a significant threat to Africa, affecting critical sectors such as agriculture, water resources, public health and security. While scientific understanding of climate change has advanced, both globally and within Africa, a substantial gap remains in the effective communication of this research and its implications to key African audiences, including policymakers, civil society and local communities. Based on a continent-wide literature review on the subject, less than half of the African population understands the causes and consequences of climate change. This low level of awareness hampers policy action and prevents communities from addressing the crisis. 
+
+Media plays a critical role in bridging this knowledge gap. However, limitations in depth of coverage hinder informed decision-making and robust policy responses. Journalists face difficulties accessing and interpreting academic research, which limits their ability to effectively convey complex scientific insights to the public. This challenge results in a shortage of scientifically accurate and locally relevant stories, which are crucial for educating and engaging the public and influencing policy. Experts recommend three key actions: strengthening capacity of African media to cover climate change; enhancing journalists’ access to credible and diverse sources of information, including scientific research; and increasing funding for climate change coverage. 
+
+This project will bring journalists together in a structured way to share and deepen their practices. The journalists will be from Eastern and Southern African countries and will engage with their science editors, climate researchers, policymakers and local communities. The gender-responsive action research seeks to shed light on the different contexts for reporting on climate change and addresses some of the challenges journalists face, with the overall objective of deepening coverage of climate issues in Africa.</narrative>
+            <narrative xml:lang="fr">Les changements climatiques représentent une menace importante pour l’Afrique, touchant des secteurs essentiels tels que l’agriculture, les ressources en eau, la santé publique et la sécurité. Bien que la compréhension scientifique des changements climatiques se soit améliorée, tant à l’échelle mondiale qu’en Afrique, une lacune importante subsiste quant à la communication efficace de cette recherche et de ses implications aux principaux publics africains, y compris les responsables des politiques, la société civile et les communautés locales. D’après une revue de la littérature à l’échelle du continent sur le sujet, moins de la moitié de la population africaine comprend les causes et les conséquences des changements climatiques. Ce faible niveau de sensibilisation entrave les mesures politiques et empêche les communautés de faire face à la crise. 
+
+Les médias jouent un rôle essentiel pour combler ce manque de connaissances. Cependant, les limites de l’étendue de la couverture nuisent à la prise de décisions éclairées et aux réponses politiques solides. Les journalistes éprouvent de la difficulté à accéder à la recherche fondamentale et à l’interpréter, ce qui limite leur capacité à transmettre efficacement des connaissances scientifiques complexes au public. En raison de cette difficulté, il y a un manque de reportages scientifiquement exacts et pertinents à l’échelle locale, qui sont essentiels pour éduquer et mobiliser le public et influencer les politiques. Les personnes expertes recommandent trois mesures clés : renforcer la capacité des médias africains à couvrir les changements climatiques; améliorer l’accès des journalistes à des sources d’information crédibles et diversifiées, y compris la recherche scientifique; et augmenter le financement de la couverture des changements climatiques. 
+
+Ce projet réunira des journalistes de manière structurée pour échanger et approfondir leurs pratiques. Les journalistes viendront de pays de l’Afrique orientale et australe et discuteront avec leurs rédacteurs et rédactrices scientifiques, leurs chercheurs et chercheuses sur le climat, leurs responsables des politiques et leurs communautés locales. La recherche-action adaptée au genre vise à mettre en lumière les différents contextes de reportage sur les changements climatiques et aborde certains des défis auxquels les journalistes font face, avec l’objectif global d’approfondir la couverture des questions climatiques en Afrique.</narrative>
+        </description>
+        <participating-org role="3" type="15" ref="XM-DAC-301-2">
+            <narrative xml:lang="en">International Development Research Centre</narrative>
+            <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+        </participating-org>
+        <participating-org role="4" type="23">
+            <narrative xml:lang="en">Media for Environment, Science, Health and Agriculture Association in Kenya</narrative>
+        </participating-org>
+        <participating-org role="1" type="10" ref="XM-DAC-301-2">
+            <narrative xml:lang="en">Canada. Parliament</narrative>
+            <narrative xml:lang="fr">Canada. Parlement</narrative>
+            <narrative xml:lang="es">Canadá. Parlamento</narrative>
+        </participating-org>
+        <participating-org role="2" type="23">
+            <narrative xml:lang="en">Media for Environment, Science, Health and Agriculture Association in Kenya</narrative>
+        </participating-org>
+        <activity-status code="2" />
+        <activity-date iso-date="2025-04-01" type="2" />
+        <activity-date iso-date="2028-04-01" type="3" />
+        <contact-info type="1">
+            <organisation>
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </organisation>
+            <telephone>(+1) 613-236-6163</telephone>
+            <email>info@idrc.ca</email>
+            <website>http://www.idrc.ca</website>
+            <mailing-address>
+                <narrative xml:lang="en">PO Box 8500, Ottawa ON Canada, K1G 3H9</narrative>
+                <narrative xml:lang="fr">CP 8500, Ottawa ON Canada, K1G 3H9</narrative>
+            </mailing-address>
+        </contact-info>
+        <activity-scope code="2" />
+        <recipient-region code="289" percentage="100" vocabulary="1" />
+        <sector vocabulary="1" code="41010" percentage="100" />
+        <policy-marker vocabulary="1" code="1" significance="2" />
+        <policy-marker vocabulary="1" code="2" significance="2" />
+        <policy-marker vocabulary="1" code="3" significance="0" />
+        <policy-marker vocabulary="1" code="4" significance="0" />
+        <policy-marker vocabulary="1" code="5" significance="0" />
+        <policy-marker vocabulary="1" code="6" significance="0" />
+        <policy-marker vocabulary="1" code="7" significance="2" />
+        <policy-marker vocabulary="1" code="8" significance="0" />
+        <policy-marker vocabulary="1" code="9" significance="0" />
+        <collaboration-type code="1" />
+        <default-flow-type code="10" />
+        <default-finance-type code="110" />
+        <default-aid-type code="C01" />
+        <default-tied-status code="5" />
+        <budget status="2" type="1">
+            <period-start iso-date="2025-04-01" />
+            <period-end iso-date="2026-03-31" />
+            <value currency="CAD" value-date="2026-03-31">247600.00</value>
+        </budget>
+        <budget status="2" type="2">
+            <period-start iso-date="2026-04-01" />
+            <period-end iso-date="2027-03-31" />
+            <value currency="CAD" value-date="2027-03-31">0.00</value>
+        </budget>
+        <budget status="2" type="2">
+            <period-start iso-date="2024-04-01" />
+            <period-end iso-date="2025-03-31" />
+            <value currency="CAD" value-date="2025-03-31">0.00</value>
+        </budget>
+        <planned-disbursement type="1">
+            <period-start iso-date="2027-04-01" />
+            <period-end iso-date="2028-03-31" />
+            <value currency="CAD" value-date="2027-04-01">38168.00</value>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="23">
+                <narrative xml:lang="en">Media for Environment, Science, Health and Agriculture Association in Kenya</narrative>
+            </receiver-org>
+        </planned-disbursement>
+        <planned-disbursement type="1">
+            <period-start iso-date="2028-04-01" />
+            <period-end iso-date="2029-03-31" />
+            <value currency="CAD" value-date="2028-04-01">17332.00</value>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="23">
+                <narrative xml:lang="en">Media for Environment, Science, Health and Agriculture Association in Kenya</narrative>
+            </receiver-org>
+        </planned-disbursement>
+        <planned-disbursement type="1">
+            <period-start iso-date="2025-04-01" />
+            <period-end iso-date="2026-03-31" />
+            <value currency="CAD" value-date="2025-04-01">95836.00</value>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="23">
+                <narrative xml:lang="en">Media for Environment, Science, Health and Agriculture Association in Kenya</narrative>
+            </receiver-org>
+        </planned-disbursement>
+        <planned-disbursement type="1">
+            <period-start iso-date="2026-04-01" />
+            <period-end iso-date="2027-03-31" />
+            <value currency="CAD" value-date="2026-04-01">96264.00</value>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="23">
+                <narrative xml:lang="en">Media for Environment, Science, Health and Agriculture Association in Kenya</narrative>
+            </receiver-org>
+        </planned-disbursement>
+        <transaction>
+            <transaction-type code="2" />
+            <transaction-date iso-date="2025-06-30" />
+            <value currency="CAD" value-date="2025-06-30">24200.00</value>
+            <description>
+                <narrative xml:lang="en">Outgoing Commitment</narrative>
+                <narrative xml:lang="fr">Engagement sortant</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="23">
+                <narrative xml:lang="en">Media for Environment, Science, Health and Agriculture Association in Kenya</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="2" />
+            <transaction-date iso-date="2026-03-31" />
+            <value currency="CAD" value-date="2026-03-31">71636.00</value>
+            <description>
+                <narrative xml:lang="en">Outgoing Commitment</narrative>
+                <narrative xml:lang="fr">Engagement sortant</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="23">
+                <narrative xml:lang="en">Media for Environment, Science, Health and Agriculture Association in Kenya</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="11" />
+            <transaction-date iso-date="2025-06-30" />
+            <value currency="CAD" value-date="2025-06-30">247600.00</value>
+            <description>
+                <narrative xml:lang="en">Incoming Commitment</narrative>
+                <narrative xml:lang="fr">Engagement entrant</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">Canada. Parliament</narrative>
+                <narrative xml:lang="fr">Canada. Parlement</narrative>
+                <narrative xml:lang="es">Canadá. Parlamento</narrative>
+            </provider-org>
+            <receiver-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="3" />
+            <transaction-date iso-date="2025-06-30" />
+            <value currency="CAD" value-date="2025-06-30">24200.00</value>
+            <description>
+                <narrative xml:lang="en">Disbursement</narrative>
+                <narrative xml:lang="fr">Décaissement</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="23">
+                <narrative xml:lang="en">Media for Environment, Science, Health and Agriculture Association in Kenya</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="3" />
+            <transaction-date iso-date="2026-03-31" />
+            <value currency="CAD" value-date="2026-03-31">71636.00</value>
+            <description>
+                <narrative xml:lang="en">Disbursement</narrative>
+                <narrative xml:lang="fr">Décaissement</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="23">
+                <narrative xml:lang="en">Media for Environment, Science, Health and Agriculture Association in Kenya</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <conditions attached="1">
+            <condition type="3">
+                <narrative xml:lang="en">Grant is conditional on periodic submission of a detailed accounting of expenditure of funds received from IDRC accompanied by estimation of budget for the next reporting period</narrative>
+                <narrative xml:lang="fr">La bourse est octroyée à condition de périodiquement présenter une justification détaillée de l'utilisation des fonds versés par le CRDI ainsi qu'une estimation budgétaire de la période de rapport suivante</narrative>
+            </condition>
+            <condition type="2">
+                <narrative xml:lang="en">Grant is conditional on completion of specified terms of reference, receipt of specified deliverables</narrative>
+                <narrative xml:lang="fr">La bourse est octroyée à condition de respecter le mandat établi et de livrer les résultats attendus</narrative>
+            </condition>
+        </conditions>
+    </iati-activity>
+
+    

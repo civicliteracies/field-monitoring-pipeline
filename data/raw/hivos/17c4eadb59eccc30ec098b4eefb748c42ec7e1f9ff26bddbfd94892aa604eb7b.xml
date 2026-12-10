@@ -1,0 +1,1058 @@
+<iati-activity default-currency="EUR" last-updated-datetime="2026-04-28T10:35:00Z" xml:lang="en">
+    <iati-identifier>NL-KVK-41198677-00.0154 - Indonesia</iati-identifier>
+    <reporting-org ref="NL-KVK-41198677" type="21">
+      <narrative>Hivos</narrative>
+    </reporting-org>
+    <title>
+      <narrative>Voices for Climate Action - Indonesia</narrative>
+    </title>
+    <description type="1">
+      <narrative>Problem: Climate change, ecosystem degradation, and social inequality threaten human well-being and progress towards sustainable development. Current approaches to climate action often fail to consider the needs and perspectives of local communities, particularly marginalized groups.Solution: VCA aims to empower civil society to play a central role in shaping a just climate transition. By building collaboration and capacity among diverse civil society groups, VCA works to:Amplify local voices: Through innovative storytelling and communication strategies, the program helps marginalized communities express their concerns and solutions.Shape public discourse: VCA fosters a more supportive public environment for climate action by raising awareness and influencing public opinion.Influence policy and finance: By advocating for locally-shaped solutions, VCA aims to make climate policies and financing more inclusive and responsive to the needs of local communities.VCA operates on the principle of bottom-up change, supporting local civil society organizations (CSOs) to take the lead in co-creating solutions and influencing decision-making. This approach aims for increased local ownership and just and sustainable climate action.</narrative>
+    </description>
+    <description type="2">
+      <narrative>Here's a breakdown of each country's top achievement, highlighting how it aligns with the Hivos' Climate Justice Theory of Change:ZambiaReshaping Climate Narratives: Local partners produced research papers on climate finance and just climate action. This not only empowers local voices but also makes critical information accessible, promoting transparency and knowledge-sharing for a more informed public.Equitable Resource Distribution: The VCA database, filled with the research papers, ensures wider access to knowledge and resources on climate finance and solutions. This empowers local communities with crucial information to advocate for themselves.IndonesiaEquitable Resource Distribution: Establishing collaborations with diverse groups (media, artists, etc.) broadens the reach and impact of the climate justice message. Securing village-level policy and funding specifically targets marginalized communities, ensuring they benefit directly from climate action resources.Building Political Power: These collaborations also create a more powerful and unified voice for climate justice, increasing pressure on decision-makers.TunisiaBuilding Political Power: Collaborative advocacy campaigns successfully influenced policy frameworks and national dialogues on critical environmental issues. This demonstrates the program's ability to directly impact policy decisions.KenyaReshaping Climate Narratives: Influencing decision-making on climate change policies ensures local voices are heard and considered, shaping the narrative around climate action.Building Political Power: Mobilizing civil society participation in the Climate Summit People's March and amplifying youth and women's voices during the Africa Climate Summit/Week demonstrates the project's ability to empower key rightsholder groups and influence decision-making processes.BrazilReshaping Climate Narratives: Successfully incorporating "Climate Justice" into the narratives and practices of Amazonian civil society fundamentally changes the conversation around climate change.Building Political Power: This shift in the narrative, along with successful advocacy efforts, ultimately influenced policies at local, state, national, and even international levels.</narrative>
+    </description>
+    <description type="3">
+      <narrative>Local Empowerment and Tailored Solutions: Lessons from&#13;
+Zambia, Indonesia, and Kenya emphasize the significance of empowering local&#13;
+communities and tailoring solutions to their specific needs. This involves&#13;
+amplifying the voices of key stakeholders, including marginalized groups, and&#13;
+supporting locally-driven climate solutions. In Kenya, for example, efforts to&#13;
+amplify the voices of youth and women during climate summits and marches&#13;
+showcase the importance of grassroots engagement. In Indonesia, influencing&#13;
+policies from village to ministerial level focused on locally-shaped solutions&#13;
+and community rights.Building Strong&#13;
+Partnerships and Coalitions: Collaboration and&#13;
+coalition-building emerge as critical success factors. Establishing&#13;
+partnerships with diverse stakeholders, including media, artists, indigenous&#13;
+groups, and academics, strengthens the climate justice agenda and amplifies&#13;
+voices at the national level. The success of initiatives in Tunisia and Brazil&#13;
+demonstrates the effectiveness of collaborative advocacy campaigns and the&#13;
+broadening of outreach through connections with non-aligned movements.Evidence-Based&#13;
+Advocacy and Data Collection: Zambia's shift to data-driven&#13;
+advocacy, with research papers on carbon markets submitted for policy consideration,&#13;
+demonstrates the effectiveness of evidence in supporting policy change.&#13;
+Similarly, data from Kenya on waste management informed the Waste to Rivers&#13;
+Nairobi River Action Plan.</narrative>
+    </description>
+    <participating-org role="2" type="21" ref="NL-KVK-41198677">
+      <narrative>Hivos Foundation</narrative>
+    </participating-org>
+    <activity-status code="2" />
+    <activity-date type="2" iso-date="2021-01-01" />
+    <activity-date type="3" iso-date="2025-12-31" />
+    <sector percentage="50" code="41010" vocabulary="1">
+      <narrative />
+    </sector>
+    <sector percentage="50" code="15150" vocabulary="1">
+      <narrative />
+    </sector>
+    <collaboration-type code="1" />
+    <default-flow-type code="30" />
+    <default-finance-type code="110" />
+    <default-aid-type code="C01" />
+    <default-tied-status code="5" />
+    <related-activity ref="NL-KVK-41198677-00.0154" type="1" />
+    <result type="2" aggregation-status="true">
+      <title>
+        <narrative>laws and policies for sustainable and inclusive development that are better implemented as a result of CSO engagement</narrative>
+      </title>
+      <indicator measure="1" aggregation-status="true">
+        <title>
+          <narrative># of laws for sustainable and inclusive developmentthat are better implemented as a result of CSO engagement;</narrative>
+        </title>
+        <reference vocabulary="99" code="SCS011" indicator-uri="https://helpdesk-opendata-minbuza.nl/indicator-codelist " />
+        <baseline year="2021" value="0">
+          <comment>
+            <narrative />
+          </comment>
+        </baseline>
+        <period>
+          <period-start iso-date="2021-01-01" />
+          <period-end iso-date="2023-01-07" />
+          <target value="0">
+            <comment>
+              <narrative>Law development and adoption in Indonesia is quite a long process. Therefore, it will not be our focus except the adoption of customary community law (see SCS021 - ID)</narrative>
+            </comment>
+          </target>
+          <actual value="0">
+            <comment>
+              <narrative />
+            </comment>
+          </actual>
+        </period>
+      </indicator>
+      <indicator measure="1" aggregation-status="true">
+        <title>
+          <narrative># of governmental policies for sustainable and inclusive developmentthat are better implemented as a result of CSO engagement;</narrative>
+        </title>
+        <reference vocabulary="99" code="SCS012" indicator-uri="https://helpdesk-opendata-minbuza.nl/indicator-codelist " />
+        <baseline year="2021" value="0">
+          <comment>
+            <narrative>Current National Medium-Term Planning (RPJMN) for 2020-2024 has already incorporated the law carbon development policy. It is one of important milestone in Indonesia where the government try to put environmental/climate-related indicator in the development planning. However, the implementation needs to be monitored especially at the provincial and local level. The development of next medium-term planning will be started in 2023. It will be one of the important advocacy agenda for civil society.
+
+For the Provincial Medium-Term Planning - Low Carbon Development Policy, Due to the differences of the timing on the election and medium-term planning at national, provincial, and district/city level, often there is a gap between the national and local development agenda. Therefore, the low-carbon development policy agenda has not been incorporated at the current provincial medium-term planning policy at the programme location such as East Nusa Tenggara (NTT). However, one of main focus in NTT's development planning is food security. The implementation of this regulation, and how it could benefit the community affected the most by climate change need to be advocated by civil society. In Jakarta, one of their development agenda is improvement of environment through providing green space and settlement area arrangement. Civil society needs to advocate for just transition in this process. In addition,  Civil society will advocate the incorporation of law-carbon development policy and climate justice aspects for next provincial medium-term planning document. One of the strategies including advocacy for conducting strategic environmental assessment (KLHS) and incorporation of this document in medium-term planning. 
+
+Customary Law Community Regulation (MHA): In West Papua, currently, they have already Special Province Regulation (PERDASUS) related to customary law community regulation. Civil society is advocating and guarding the implementation of this regulation and the development of derivative governor regulation related to this. In Papua, the Civil Society advocate for the recognition and protection of indigenous peoples in the programme location districts.</narrative>
+          </comment>
+        </baseline>
+        <period>
+          <period-start iso-date="2021-01-01" />
+          <period-end iso-date="2025-12-31" />
+          <target value="3">
+            <comment>
+              <narrative>National Medium-Term Planning - Low Carbon Development Policy: Improvement and implementation: More ambitious target for low-carbon development in the next medium-term planning and could highlight the justice aspect and recognise locally shaped climate solutions. Also, higher 
+involvement of marginalised group to participate and influence the decision-making process.
+
+Provincial Medium-Term Planning - Low Carbon Development Policy: Improvement and implementation: More ambitious target for low-carbon development in the next medium-term planning and could highlight the justice aspect and recognise locally-shaped climate solutions. Also, higher involvement of marginalised group to participate and influence decision making process</narrative>
+            </comment>
+          </target>
+          <actual value="0">
+            <comment>
+              <narrative>As a result of CSO engagement, 5 governmental policies for sustainable and inclusive development, including regional development plans, climate resilience frameworks, and village regulations, have been better implemented across various regencies in Indonesia by December 2024.</narrative>
+            </comment>
+          </actual>
+        </period>
+      </indicator>
+      <indicator measure="1" aggregation-status="true">
+        <title>
+          <narrative># of governmental policies for sustainable and inclusive developmentthat are better implemented as a result of CSO engagement;</narrative>
+        </title>
+        <reference vocabulary="99" code="SCS012" indicator-uri="https://helpdesk-opendata-minbuza.nl/indicator-codelist " />
+        <baseline year="2021" value="0">
+          <comment>
+            <narrative>Current National Medium-Term Planning (RPJMN) for 2020-2024 has already incorporated the law carbon development policy. It is one of important milestone in Indonesia where the government try to put environmental/climate-related indicator in the development planning. However, the implementation needs to be monitored especially at the provincial and local level. The development of next medium-term planning will be started in 2023. It will be one of the important advocacy agenda for civil society.
+
+For the Provincial Medium-Term Planning - Low Carbon Development Policy, Due to the differences of the timing on the election and medium-term planning at national, provincial, and district/city level, often there is a gap between the national and local development agenda. Therefore, the low-carbon development policy agenda has not been incorporated at the current provincial medium-term planning policy at the programme location such as East Nusa Tenggara (NTT). However, one of main focus in NTT's development planning is food security. The implementation of this regulation, and how it could benefit the community affected the most by climate change need to be advocated by civil society. In Jakarta, one of their development agenda is improvement of environment through providing green space and settlement area arrangement. Civil society needs to advocate for just transition in this process. In addition,  Civil society will advocate the incorporation of law-carbon development policy and climate justice aspects for next provincial medium-term planning document. One of the strategies including advocacy for conducting strategic environmental assessment (KLHS) and incorporation of this document in medium-term planning. 
+
+Customary Law Community Regulation (MHA): In West Papua, currently, they have already Special Province Regulation (PERDASUS) related to customary law community regulation. Civil society is advocating and guarding the implementation of this regulation and the development of derivative governor regulation related to this. In Papua, the Civil Society advocate for the recognition and protection of indigenous peoples in the programme location districts.</narrative>
+          </comment>
+        </baseline>
+        <period>
+          <period-start iso-date="2021-01-01" />
+          <period-end iso-date="2023-06-30" />
+          <target value="3">
+            <comment>
+              <narrative>National Medium-Term Planning - Low Carbon Development Policy: Improvement and implementation: More ambitious target for low-carbon development in the next medium-term planning and could highlight the justice aspect and recognise locally shaped climate solutions. Also, higher 
+involvement of marginalised group to participate and influence the decision-making process.
+
+Provincial Medium-Term Planning - Low Carbon Development Policy: Improvement and implementation: More ambitious target for low-carbon development in the next medium-term planning and could highlight the justice aspect and recognise locally-shaped climate solutions. Also, higher involvement of marginalised group to participate and influence decision making process</narrative>
+            </comment>
+          </target>
+          <actual value="5">
+            <comment>
+              <narrative />
+            </comment>
+          </actual>
+        </period>
+      </indicator>
+      <indicator measure="1" aggregation-status="true">
+        <title>
+          <narrative># of governmental policies for sustainable and inclusive developmentthat are better implemented as a result of CSO engagement;</narrative>
+        </title>
+        <reference vocabulary="99" code="SCS012" indicator-uri="https://helpdesk-opendata-minbuza.nl/indicator-codelist " />
+        <baseline year="2021" value="0">
+          <comment>
+            <narrative>Current National Medium-Term Planning (RPJMN) for 2020-2024 has already incorporated the law carbon development policy. It is one of important milestone in Indonesia where the government try to put environmental/climate-related indicator in the development planning. However, the implementation needs to be monitored especially at the provincial and local level. The development of next medium-term planning will be started in 2023. It will be one of the important advocacy agenda for civil society.
+
+For the Provincial Medium-Term Planning - Low Carbon Development Policy, Due to the differences of the timing on the election and medium-term planning at national, provincial, and district/city level, often there is a gap between the national and local development agenda. Therefore, the low-carbon development policy agenda has not been incorporated at the current provincial medium-term planning policy at the programme location such as East Nusa Tenggara (NTT). However, one of main focus in NTT's development planning is food security. The implementation of this regulation, and how it could benefit the community affected the most by climate change need to be advocated by civil society. In Jakarta, one of their development agenda is improvement of environment through providing green space and settlement area arrangement. Civil society needs to advocate for just transition in this process. In addition,  Civil society will advocate the incorporation of law-carbon development policy and climate justice aspects for next provincial medium-term planning document. One of the strategies including advocacy for conducting strategic environmental assessment (KLHS) and incorporation of this document in medium-term planning. 
+
+Customary Law Community Regulation (MHA): In West Papua, currently, they have already Special Province Regulation (PERDASUS) related to customary law community regulation. Civil society is advocating and guarding the implementation of this regulation and the development of derivative governor regulation related to this. In Papua, the Civil Society advocate for the recognition and protection of indigenous peoples in the programme location districts.</narrative>
+          </comment>
+        </baseline>
+        <period>
+          <period-start iso-date="2023-07-01" />
+          <period-end iso-date="2025-12-31" />
+          <target value="3">
+            <comment>
+              <narrative>National Medium-Term Planning - Low Carbon Development Policy: Improvement and implementation: More ambitious target for low-carbon development in the next medium-term planning and could highlight the justice aspect and recognise locally shaped climate solutions. Also, higher 
+involvement of marginalised group to participate and influence the decision-making process.
+
+Provincial Medium-Term Planning - Low Carbon Development Policy: Improvement and implementation: More ambitious target for low-carbon development in the next medium-term planning and could highlight the justice aspect and recognise locally-shaped climate solutions. Also, higher involvement of marginalised group to participate and influence decision making process</narrative>
+            </comment>
+          </target>
+          <actual value="5">
+            <comment>
+              <narrative />
+            </comment>
+          </actual>
+        </period>
+      </indicator>
+      <indicator measure="1" aggregation-status="true">
+        <title>
+          <narrative># of private sector company policiesfor sustainable and inclusive developmentthat are better implemented as a result of CSO engagement;</narrative>
+        </title>
+        <reference vocabulary="99" code="SCS013" indicator-uri="https://helpdesk-opendata-minbuza.nl/indicator-codelist " />
+        <baseline year="2021" value="0">
+          <comment>
+            <narrative />
+          </comment>
+        </baseline>
+        <period>
+          <period-start iso-date="2021-01-01" />
+          <period-end iso-date="2023-01-07" />
+          <target value="0">
+            <comment>
+              <narrative>There is still no target for specific private sector company policies. We will focus more on the government policies.</narrative>
+            </comment>
+          </target>
+          <actual value="0">
+            <comment>
+              <narrative />
+            </comment>
+          </actual>
+        </period>
+      </indicator>
+      <indicator measure="1" aggregation-status="true">
+        <title>
+          <narrative># of by-laws for sustainable and inclusive developmentthat are better implemented as a result of CSO engagement;</narrative>
+        </title>
+        <reference vocabulary="99" code="SCS014" indicator-uri="https://helpdesk-opendata-minbuza.nl/indicator-codelist " />
+        <baseline year="2021" value="0">
+          <comment>
+            <narrative />
+          </comment>
+        </baseline>
+        <period>
+          <period-start iso-date="2021-01-01" />
+          <period-end iso-date="2023-01-07" />
+          <target value="4">
+            <comment>
+              <narrative>There will be some by laws from local authorities that accommodate the voices of civil society alliances including marginalized groups or locally shaped climate solutions especially in the village level</narrative>
+            </comment>
+          </target>
+          <actual value="0">
+            <comment>
+              <narrative />
+            </comment>
+          </actual>
+        </period>
+      </indicator>
+      <indicator measure="1" aggregation-status="true">
+        <title>
+          <narrative># of international agreements for sustainable and inclusive developmentthat are better implemented as a result of CSO engagement;</narrative>
+        </title>
+        <reference vocabulary="99" code="SCS015" indicator-uri="https://helpdesk-opendata-minbuza.nl/indicator-codelist " />
+        <baseline year="2021" value="0">
+          <comment>
+            <narrative>NDC and Long-Term Strategies: Indonesia NDC has not much reflected a bottom-up process and potentially disregards local needs and aspirations. NDC emission targets consider the agriculture, forestry, and other land-use sectors as the most important sector since it is responsible for the most emission in 2014. However, this biophysical consideration neglects the forest contribution to local livelihood. Thus, in terms of recognition of justice, NDC does not recognize the local role in mitigating climate change. Social forestry is mentioned in the NDC documents as sustainable forest management by the local community. However, there is no clear guidance on how the locals are able to contribute to NDC. Furthermore, the Social Forestry agenda is being handled by the Directorate General of Social Forestry and Environmental Partnership and emission reduction for the NDC target is being managed by the Directorate General of Climate Change Control. Therefore, it will be also challenged by integration issues between climate change mitigation and social issues. There is a need for clear methodologies on how local community forestry is able to measure and account for their carbon sequestration contribution. There is also a need for recognition of local communities who successfully replant their forest area. The local efforts in contributing to fulfilling the NDC target also shall be recognized by providing clear incentives. Those absences indicated that social issues are missing out in the NDC.</narrative>
+          </comment>
+        </baseline>
+        <period>
+          <period-start iso-date="2021-01-01" />
+          <period-end iso-date="2023-01-07" />
+          <target value="1">
+            <comment>
+              <narrative>Locally-shaped climate solutions (including local food systems, new financial schemes, technology innovation and access, local knowledge and wisdom, governance of natural resources) are documented, formally recognized and adopted as part of NDC achievement</narrative>
+            </comment>
+          </target>
+          <actual value="0">
+            <comment>
+              <narrative>VCA organisations (Hivos) participated in civil society consultations for the public participation and access to cliamte change information draft regulations; and was in the validation process. Submissions were made on engaging communities without access to internet, and data protection among others. The regulations were validated and are undergoing the legislative process </narrative>
+            </comment>
+          </actual>
+        </period>
+      </indicator>
+    </result>
+    <result type="2" aggregation-status="true">
+      <title>
+        <narrative>laws and policies blocked/ adopted/improved for sustainable and inclusive development as a result of CSO engagement</narrative>
+      </title>
+      <indicator measure="1" aggregation-status="true">
+        <title>
+          <narrative># of laws blocked, adopted, improved for sustainable and inclusive development as a result of CSO engagement</narrative>
+        </title>
+        <reference vocabulary="99" code="SCS021" indicator-uri="https://helpdesk-opendata-minbuza.nl/indicator-codelist " />
+        <baseline year="2021" value="0">
+          <comment>
+            <narrative />
+          </comment>
+        </baseline>
+        <period>
+          <period-start iso-date="2021-01-01" />
+          <period-end iso-date="2025-12-31" />
+          <target value="0">
+            <comment>
+              <narrative>CSOs would like to influence the law ratification for customay community law which will strengthen the recognition to the right of indigenous group including their relation with environment and land territory</narrative>
+            </comment>
+          </target>
+          <actual value="0">
+            <comment>
+              <narrative />
+            </comment>
+          </actual>
+        </period>
+      </indicator>
+      <indicator measure="1" aggregation-status="true">
+        <title>
+          <narrative># of laws blocked, adopted, improved for sustainable and inclusive development as a result of CSO engagement</narrative>
+        </title>
+        <reference vocabulary="99" code="SCS021" indicator-uri="https://helpdesk-opendata-minbuza.nl/indicator-codelist " />
+        <baseline year="2021" value="0">
+          <comment>
+            <narrative />
+          </comment>
+        </baseline>
+        <period>
+          <period-start iso-date="2021-01-01" />
+          <period-end iso-date="2023-06-30" />
+          <target value="0">
+            <comment>
+              <narrative>CSOs would like to influence the law ratification for customay community law which will strengthen the recognition to the right of indigenous group including their relation with environment and land territory</narrative>
+            </comment>
+          </target>
+          <actual value="0">
+            <comment>
+              <narrative />
+            </comment>
+          </actual>
+        </period>
+      </indicator>
+      <indicator measure="1" aggregation-status="true">
+        <title>
+          <narrative># of laws blocked, adopted, improved for sustainable and inclusive development as a result of CSO engagement</narrative>
+        </title>
+        <reference vocabulary="99" code="SCS021" indicator-uri="https://helpdesk-opendata-minbuza.nl/indicator-codelist " />
+        <baseline year="2021" value="0">
+          <comment>
+            <narrative />
+          </comment>
+        </baseline>
+        <period>
+          <period-start iso-date="2023-07-01" />
+          <period-end iso-date="2025-12-31" />
+          <target value="0">
+            <comment>
+              <narrative>CSOs would like to influence the law ratification for customay community law which will strengthen the recognition to the right of indigenous group including their relation with environment and land territory</narrative>
+            </comment>
+          </target>
+          <actual value="0">
+            <comment>
+              <narrative />
+            </comment>
+          </actual>
+        </period>
+      </indicator>
+      <indicator measure="1" aggregation-status="true">
+        <title>
+          <narrative># of governmental policies blocked, adopted, improved for sustainable and inclusive development as a result of CSO engagement</narrative>
+        </title>
+        <reference vocabulary="99" code="SCS022" indicator-uri="https://helpdesk-opendata-minbuza.nl/indicator-codelist " />
+        <baseline year="2021" value="0">
+          <comment>
+            <narrative>In West Papua, currently they have already Special Province Regulation (PERDASUS) related to customary law community regulation. Civil society is advocating and guarding the implementation of this regulation and development of derivative governor regulation related to this. It is still in the draft process In Papua, Civil Society advocate for recognition and protection of indigenous peoples in the programme location districts. </narrative>
+          </comment>
+        </baseline>
+        <period>
+          <period-start iso-date="2021-01-01" />
+          <period-end iso-date="2025-12-31" />
+          <target value="2">
+            <comment>
+              <narrative>Customary Law Community Regulation (MHA): Inclusion, amendment, and implementation: Recognise the indigenous people rights, the importance of nature-based and locally-shaped climate solutions. It is expected that derivative governor regulation related to customary law community regulation will be adopted in West Papua and Papua Province</narrative>
+            </comment>
+          </target>
+          <actual value="0">
+            <comment>
+              <narrative>As a result of CSO engagement, 2 governmental policies were blocked, 15 were adopted, promoting sustainable and inclusive development across regional planning, climate resilience, waste management, and indigenous rights in Indonesia by December 2024.</narrative>
+            </comment>
+          </actual>
+        </period>
+      </indicator>
+      <indicator measure="1" aggregation-status="true">
+        <title>
+          <narrative># of governmental policies blocked, adopted, improved for sustainable and inclusive development as a result of CSO engagement</narrative>
+        </title>
+        <reference vocabulary="99" code="SCS022" indicator-uri="https://helpdesk-opendata-minbuza.nl/indicator-codelist " />
+        <baseline year="2021" value="0">
+          <comment>
+            <narrative>In West Papua, currently they have already Special Province Regulation (PERDASUS) related to customary law community regulation. Civil society is advocating and guarding the implementation of this regulation and development of derivative governor regulation related to this. It is still in the draft process In Papua, Civil Society advocate for recognition and protection of indigenous peoples in the programme location districts. </narrative>
+          </comment>
+        </baseline>
+        <period>
+          <period-start iso-date="2021-01-01" />
+          <period-end iso-date="2023-06-30" />
+          <target value="2">
+            <comment>
+              <narrative>Customary Law Community Regulation (MHA): Inclusion, amendment, and implementation: Recognise the indigenous people rights, the importance of nature-based and locally-shaped climate solutions. It is expected that derivative governor regulation related to customary law community regulation will be adopted in West Papua and Papua Province</narrative>
+            </comment>
+          </target>
+          <actual value="17">
+            <comment>
+              <narrative>In West Papua, currently they have already Special Province Regulation (PERDASUS) related to customary law community regulation. Civil society is advocating and guarding the implementation of this regulation and development of derivative governor regulation related to this. In Papua, Civil Society advocate for recognition and protection of indigenous peoples in the programme location districts. </narrative>
+            </comment>
+          </actual>
+        </period>
+      </indicator>
+      <indicator measure="1" aggregation-status="true">
+        <title>
+          <narrative># of governmental policies blocked, adopted, improved for sustainable and inclusive development as a result of CSO engagement</narrative>
+        </title>
+        <reference vocabulary="99" code="SCS022" indicator-uri="https://helpdesk-opendata-minbuza.nl/indicator-codelist " />
+        <baseline year="2021" value="0">
+          <comment>
+            <narrative>In West Papua, currently they have already Special Province Regulation (PERDASUS) related to customary law community regulation. Civil society is advocating and guarding the implementation of this regulation and development of derivative governor regulation related to this. It is still in the draft process In Papua, Civil Society advocate for recognition and protection of indigenous peoples in the programme location districts. </narrative>
+          </comment>
+        </baseline>
+        <period>
+          <period-start iso-date="2023-07-01" />
+          <period-end iso-date="2025-12-31" />
+          <target value="2">
+            <comment>
+              <narrative>Customary Law Community Regulation (MHA): Inclusion, amendment, and implementation: Recognise the indigenous people rights, the importance of nature-based and locally-shaped climate solutions. It is expected that derivative governor regulation related to customary law community regulation will be adopted in West Papua and Papua Province</narrative>
+            </comment>
+          </target>
+          <actual value="21">
+            <comment>
+              <narrative />
+            </comment>
+          </actual>
+        </period>
+      </indicator>
+      <indicator measure="1" aggregation-status="true">
+        <title>
+          <narrative># of private sector company policies blocked, adopted, improved for sustainable and inclusive development as a result of CSO engagement</narrative>
+        </title>
+        <reference vocabulary="99" code="SCS023" indicator-uri="https://helpdesk-opendata-minbuza.nl/indicator-codelist " />
+        <baseline year="2021" value="0">
+          <comment>
+            <narrative />
+          </comment>
+        </baseline>
+        <period>
+          <period-start iso-date="2021-01-01" />
+          <period-end iso-date="2023-01-07" />
+          <target value="0">
+            <comment>
+              <narrative>There is still no target for specific private sector company policies. We will focus more on the government policies.</narrative>
+            </comment>
+          </target>
+          <actual value="0">
+            <comment>
+              <narrative>There is still no target for specific private sector company policies. We will focus more on the government policies.</narrative>
+            </comment>
+          </actual>
+        </period>
+      </indicator>
+      <indicator measure="1" aggregation-status="true">
+        <title>
+          <narrative># of by-laws blocked, adopted, improved for sustainable and inclusive development as a result of CSO engagement</narrative>
+        </title>
+        <reference vocabulary="99" code="SCS024" indicator-uri="https://helpdesk-opendata-minbuza.nl/indicator-codelist " />
+        <baseline year="2021" value="0">
+          <comment>
+            <narrative />
+          </comment>
+        </baseline>
+        <period>
+          <period-start iso-date="2021-01-01" />
+          <period-end iso-date="2025-12-31" />
+          <target value="3">
+            <comment>
+              <narrative>Since we are dealing with various indigenous group and community, it is expected that CSOs will influence some by-laws in the indigenous community or in the village level to accomodate the voice of local community and marginalised group related to climate change</narrative>
+            </comment>
+          </target>
+          <actual value="0">
+            <comment>
+              <narrative />
+            </comment>
+          </actual>
+        </period>
+      </indicator>
+      <indicator measure="1" aggregation-status="true">
+        <title>
+          <narrative># of by-laws blocked, adopted, improved for sustainable and inclusive development as a result of CSO engagement</narrative>
+        </title>
+        <reference vocabulary="99" code="SCS024" indicator-uri="https://helpdesk-opendata-minbuza.nl/indicator-codelist " />
+        <baseline year="2021" value="0">
+          <comment>
+            <narrative />
+          </comment>
+        </baseline>
+        <period>
+          <period-start iso-date="2021-01-01" />
+          <period-end iso-date="2023-06-30" />
+          <target value="3">
+            <comment>
+              <narrative>Since we are dealing with various indigenous group and community, it is expected that CSOs will influence some by-laws in the indigenous community or in the village level to accomodate the voice of local community and marginalised group related to climate change</narrative>
+            </comment>
+          </target>
+          <actual value="0">
+            <comment>
+              <narrative>There is still no by laws that influenced by CSOs</narrative>
+            </comment>
+          </actual>
+        </period>
+      </indicator>
+      <indicator measure="1" aggregation-status="true">
+        <title>
+          <narrative># of by-laws blocked, adopted, improved for sustainable and inclusive development as a result of CSO engagement</narrative>
+        </title>
+        <reference vocabulary="99" code="SCS024" indicator-uri="https://helpdesk-opendata-minbuza.nl/indicator-codelist " />
+        <baseline year="2021" value="0">
+          <comment>
+            <narrative />
+          </comment>
+        </baseline>
+        <period>
+          <period-start iso-date="2023-07-01" />
+          <period-end iso-date="2025-12-31" />
+          <target value="3">
+            <comment>
+              <narrative>Since we are dealing with various indigenous group and community, it is expected that CSOs will influence some by-laws in the indigenous community or in the village level to accomodate the voice of local community and marginalised group related to climate change</narrative>
+            </comment>
+          </target>
+          <actual value="0">
+            <comment>
+              <narrative />
+            </comment>
+          </actual>
+        </period>
+      </indicator>
+      <indicator measure="1" aggregation-status="true">
+        <title>
+          <narrative># of international agreements blocked, adopted, improved for sustainable and inclusive development as a result of CSO engagement</narrative>
+        </title>
+        <reference vocabulary="99" code="SCS025" indicator-uri="https://helpdesk-opendata-minbuza.nl/indicator-codelist " />
+        <baseline year="2021" value="0">
+          <comment>
+            <narrative />
+          </comment>
+        </baseline>
+        <period>
+          <period-start iso-date="2021-01-01" />
+          <period-end iso-date="2023-01-07" />
+          <target value="0">
+            <comment>
+              <narrative>We will focus on influencing the implementation of NDC since the process is quite top-down in Indonesia, and it is quite hard to be part of decision making process for NDC.</narrative>
+            </comment>
+          </target>
+          <actual value="0">
+            <comment>
+              <narrative />
+            </comment>
+          </actual>
+        </period>
+      </indicator>
+    </result>
+    <result type="1" aggregation-status="true">
+      <title>
+        <narrative># of women led CSOs </narrative>
+      </title>
+      <indicator measure="1" aggregation-status="true">
+        <title>
+          <narrative># of women led CSOs </narrative>
+        </title>
+        <reference vocabulary="99" code="SCS061" indicator-uri="https://helpdesk-opendata-minbuza.nl/indicator-codelist " />
+        <baseline year="2021" value="0">
+          <comment>
+            <narrative>We have not engaged any partners up to June 2021</narrative>
+          </comment>
+        </baseline>
+        <period>
+          <period-start iso-date="2021-01-01" />
+          <period-end iso-date="2021-12-31" />
+          <target value="5">
+            <comment>
+              <narrative>Currently, we do not expect to engage with new partners. We are expecting to have more equal partnership with the partners and increase local ownership</narrative>
+            </comment>
+          </target>
+          <actual value="5">
+            <comment>
+              <narrative>We have 5 women-led organisations which are Perempuan Aman, Ingger Wewal, Penabulu, KPI, and Yayasan Pikul</narrative>
+            </comment>
+          </actual>
+        </period>
+      </indicator>
+      <indicator measure="1" aggregation-status="true">
+        <title>
+          <narrative># of women led CSOs </narrative>
+        </title>
+        <reference vocabulary="99" code="SCS061" indicator-uri="https://helpdesk-opendata-minbuza.nl/indicator-codelist " />
+        <baseline year="2021" value="0">
+          <comment>
+            <narrative>We have not engaged any partners up to June 2021</narrative>
+          </comment>
+        </baseline>
+        <period>
+          <period-start iso-date="2022-01-01" />
+          <period-end iso-date="2022-12-31" />
+          <target value="0">
+            <comment>
+              <narrative />
+            </comment>
+          </target>
+          <actual value="3">
+            <comment>
+              <narrative />
+            </comment>
+          </actual>
+        </period>
+      </indicator>
+      <indicator measure="1" aggregation-status="true">
+        <title>
+          <narrative># of women led CSOs </narrative>
+        </title>
+        <reference vocabulary="99" code="SCS061" indicator-uri="https://helpdesk-opendata-minbuza.nl/indicator-codelist " />
+        <baseline year="2021" value="0">
+          <comment>
+            <narrative>We have not engaged any partners up to June 2021</narrative>
+          </comment>
+        </baseline>
+        <period>
+          <period-start iso-date="2023-01-01" />
+          <period-end iso-date="2023-12-31" />
+          <target value="0">
+            <comment>
+              <narrative />
+            </comment>
+          </target>
+          <actual value="4">
+            <comment>
+              <narrative />
+            </comment>
+          </actual>
+        </period>
+      </indicator>
+      <indicator measure="1" aggregation-status="true">
+        <title>
+          <narrative># of women led CSOs </narrative>
+        </title>
+        <reference vocabulary="99" code="SCS061" indicator-uri="https://helpdesk-opendata-minbuza.nl/indicator-codelist " />
+        <baseline year="2021" value="0">
+          <comment>
+            <narrative>We have not engaged any partners up to June 2021</narrative>
+          </comment>
+        </baseline>
+        <period>
+          <period-start iso-date="2024-01-01" />
+          <period-end iso-date="2024-12-31" />
+          <target value="0">
+            <comment>
+              <narrative />
+            </comment>
+          </target>
+          <actual value="4">
+            <comment>
+              <narrative />
+            </comment>
+          </actual>
+        </period>
+      </indicator>
+      <indicator measure="1" aggregation-status="true">
+        <title>
+          <narrative># of women led CSOs </narrative>
+        </title>
+        <reference vocabulary="99" code="SCS061" indicator-uri="https://helpdesk-opendata-minbuza.nl/indicator-codelist " />
+        <baseline year="2021" value="0">
+          <comment>
+            <narrative>We have not engaged any partners up to June 2021</narrative>
+          </comment>
+        </baseline>
+        <period>
+          <period-start iso-date="2025-01-01" />
+          <period-end iso-date="2025-12-31" />
+          <target value="0">
+            <comment>
+              <narrative />
+            </comment>
+          </target>
+          <actual value="4">
+            <comment>
+              <narrative />
+            </comment>
+          </actual>
+        </period>
+      </indicator>
+    </result>
+    <result type="1" aggregation-status="true">
+      <title>
+        <narrative># of youth led CSOs</narrative>
+      </title>
+      <indicator measure="1" aggregation-status="true">
+        <title>
+          <narrative># of youth led CSOs</narrative>
+        </title>
+        <reference vocabulary="99" code="SCS062" indicator-uri="https://helpdesk-opendata-minbuza.nl/indicator-" />
+        <baseline year="2021" value="0">
+          <comment>
+            <narrative>We have not engaged any partners up to June 2021</narrative>
+          </comment>
+        </baseline>
+        <period>
+          <period-start iso-date="2021-01-01" />
+          <period-end iso-date="2021-12-31" />
+          <target value="4">
+            <comment>
+              <narrative>We are expecting to have one other partner that have focus more on youth</narrative>
+            </comment>
+          </target>
+          <actual value="3">
+            <comment>
+              <narrative>We have 3 youth-led organisations which are Perdu, Panah Papua, Pioner</narrative>
+            </comment>
+          </actual>
+        </period>
+      </indicator>
+      <indicator measure="1" aggregation-status="true">
+        <title>
+          <narrative># of youth led CSOs</narrative>
+        </title>
+        <reference vocabulary="99" code="SCS062" indicator-uri="https://helpdesk-opendata-minbuza.nl/indicator-" />
+        <baseline year="2021" value="0">
+          <comment>
+            <narrative>We have not engaged any partners up to June 2021</narrative>
+          </comment>
+        </baseline>
+        <period>
+          <period-start iso-date="2022-01-01" />
+          <period-end iso-date="2022-12-31" />
+          <target value="0">
+            <comment>
+              <narrative />
+            </comment>
+          </target>
+          <actual value="0">
+            <comment>
+              <narrative />
+            </comment>
+          </actual>
+        </period>
+      </indicator>
+      <indicator measure="1" aggregation-status="true">
+        <title>
+          <narrative># of youth led CSOs</narrative>
+        </title>
+        <reference vocabulary="99" code="SCS062" indicator-uri="https://helpdesk-opendata-minbuza.nl/indicator-" />
+        <baseline year="2021" value="0">
+          <comment>
+            <narrative>We have not engaged any partners up to June 2021</narrative>
+          </comment>
+        </baseline>
+        <period>
+          <period-start iso-date="2023-01-01" />
+          <period-end iso-date="2023-12-31" />
+          <target value="0">
+            <comment>
+              <narrative />
+            </comment>
+          </target>
+          <actual value="3">
+            <comment>
+              <narrative />
+            </comment>
+          </actual>
+        </period>
+      </indicator>
+      <indicator measure="1" aggregation-status="true">
+        <title>
+          <narrative># of youth led CSOs</narrative>
+        </title>
+        <reference vocabulary="99" code="SCS062" indicator-uri="https://helpdesk-opendata-minbuza.nl/indicator-" />
+        <baseline year="2021" value="0">
+          <comment>
+            <narrative>We have not engaged any partners up to June 2021</narrative>
+          </comment>
+        </baseline>
+        <period>
+          <period-start iso-date="2024-01-01" />
+          <period-end iso-date="2024-12-31" />
+          <target value="0">
+            <comment>
+              <narrative />
+            </comment>
+          </target>
+          <actual value="3">
+            <comment>
+              <narrative />
+            </comment>
+          </actual>
+        </period>
+      </indicator>
+      <indicator measure="1" aggregation-status="true">
+        <title>
+          <narrative># of youth led CSOs</narrative>
+        </title>
+        <reference vocabulary="99" code="SCS062" indicator-uri="https://helpdesk-opendata-minbuza.nl/indicator-" />
+        <baseline year="2021" value="0">
+          <comment>
+            <narrative>We have not engaged any partners up to June 2021</narrative>
+          </comment>
+        </baseline>
+        <period>
+          <period-start iso-date="2025-01-01" />
+          <period-end iso-date="2025-12-31" />
+          <target value="0">
+            <comment>
+              <narrative />
+            </comment>
+          </target>
+          <actual value="4">
+            <comment>
+              <narrative />
+            </comment>
+          </actual>
+        </period>
+      </indicator>
+    </result>
+    <result type="1" aggregation-status="true">
+      <title>
+        <narrative># of CSOs (not youth or women led) </narrative>
+      </title>
+      <indicator measure="1" aggregation-status="true">
+        <title>
+          <narrative># of CSOs (not youth or women led) </narrative>
+        </title>
+        <reference vocabulary="99" code="SCS063" indicator-uri="https://helpdesk-opendata-minbuza.nl/indicator-codelist " />
+        <baseline year="2021" value="0">
+          <comment>
+            <narrative>We have not engaged any partners up to June 2021</narrative>
+          </comment>
+        </baseline>
+        <period>
+          <period-start iso-date="2021-01-01" />
+          <period-end iso-date="2021-12-31" />
+          <target value="18">
+            <comment>
+              <narrative>We do not expect to engage new partners</narrative>
+            </comment>
+          </target>
+          <actual value="19">
+            <comment>
+              <narrative>Of these organisations, 2 is IP-led, 2 is faith-based, and 3 is local community-led</narrative>
+            </comment>
+          </actual>
+        </period>
+      </indicator>
+      <indicator measure="1" aggregation-status="true">
+        <title>
+          <narrative># of CSOs (not youth or women led) </narrative>
+        </title>
+        <reference vocabulary="99" code="SCS063" indicator-uri="https://helpdesk-opendata-minbuza.nl/indicator-codelist " />
+        <baseline year="2021" value="0">
+          <comment>
+            <narrative>We have not engaged any partners up to June 2021</narrative>
+          </comment>
+        </baseline>
+        <period>
+          <period-start iso-date="2022-01-01" />
+          <period-end iso-date="2022-12-31" />
+          <target value="0">
+            <comment>
+              <narrative />
+            </comment>
+          </target>
+          <actual value="21">
+            <comment>
+              <narrative />
+            </comment>
+          </actual>
+        </period>
+      </indicator>
+      <indicator measure="1" aggregation-status="true">
+        <title>
+          <narrative># of CSOs (not youth or women led) </narrative>
+        </title>
+        <reference vocabulary="99" code="SCS063" indicator-uri="https://helpdesk-opendata-minbuza.nl/indicator-codelist " />
+        <baseline year="2021" value="0">
+          <comment>
+            <narrative>We have not engaged any partners up to June 2021</narrative>
+          </comment>
+        </baseline>
+        <period>
+          <period-start iso-date="2023-01-01" />
+          <period-end iso-date="2023-12-31" />
+          <target value="0">
+            <comment>
+              <narrative />
+            </comment>
+          </target>
+          <actual value="21">
+            <comment>
+              <narrative />
+            </comment>
+          </actual>
+        </period>
+      </indicator>
+      <indicator measure="1" aggregation-status="true">
+        <title>
+          <narrative># of CSOs (not youth or women led) </narrative>
+        </title>
+        <reference vocabulary="99" code="SCS063" indicator-uri="https://helpdesk-opendata-minbuza.nl/indicator-codelist " />
+        <baseline year="2021" value="0">
+          <comment>
+            <narrative>We have not engaged any partners up to June 2021</narrative>
+          </comment>
+        </baseline>
+        <period>
+          <period-start iso-date="2024-01-01" />
+          <period-end iso-date="2024-12-31" />
+          <target value="0">
+            <comment>
+              <narrative />
+            </comment>
+          </target>
+          <actual value="21">
+            <comment>
+              <narrative />
+            </comment>
+          </actual>
+        </period>
+      </indicator>
+      <indicator measure="1" aggregation-status="true">
+        <title>
+          <narrative># of CSOs (not youth or women led) </narrative>
+        </title>
+        <reference vocabulary="99" code="SCS063" indicator-uri="https://helpdesk-opendata-minbuza.nl/indicator-codelist " />
+        <baseline year="2021" value="0">
+          <comment>
+            <narrative>We have not engaged any partners up to June 2021</narrative>
+          </comment>
+        </baseline>
+        <period>
+          <period-start iso-date="2025-01-01" />
+          <period-end iso-date="2025-12-31" />
+          <target value="0">
+            <comment>
+              <narrative />
+            </comment>
+          </target>
+          <actual value="28">
+            <comment>
+              <narrative />
+            </comment>
+          </actual>
+        </period>
+      </indicator>
+    </result>
+    <result type="1" aggregation-status="true">
+      <title>
+        <narrative># of CSOs which are both women and youth led</narrative>
+      </title>
+      <indicator measure="1" aggregation-status="true">
+        <title>
+          <narrative># of CSOs which are both women and youth led</narrative>
+        </title>
+        <reference vocabulary="99" code="SCS064" indicator-uri="https://helpdesk-opendata-minbuza.nl/indicator-codelist " />
+        <baseline year="2021" value="0">
+          <comment>
+            <narrative>We have not engaged any partners up to June 2021</narrative>
+          </comment>
+        </baseline>
+        <period>
+          <period-start iso-date="2021-01-01" />
+          <period-end iso-date="2021-12-31" />
+          <target value="1">
+            <comment>
+              <narrative>We do not expect to engage new partners</narrative>
+            </comment>
+          </target>
+          <actual value="0">
+            <comment>
+              <narrative />
+            </comment>
+          </actual>
+        </period>
+      </indicator>
+      <indicator measure="1" aggregation-status="true">
+        <title>
+          <narrative># of CSOs which are both women and youth led</narrative>
+        </title>
+        <reference vocabulary="99" code="SCS064" indicator-uri="https://helpdesk-opendata-minbuza.nl/indicator-codelist " />
+        <baseline year="2021" value="0">
+          <comment>
+            <narrative>We have not engaged any partners up to June 2021</narrative>
+          </comment>
+        </baseline>
+        <period>
+          <period-start iso-date="2022-01-01" />
+          <period-end iso-date="2022-12-31" />
+          <target value="0">
+            <comment>
+              <narrative />
+            </comment>
+          </target>
+          <actual value="2">
+            <comment>
+              <narrative />
+            </comment>
+          </actual>
+        </period>
+      </indicator>
+      <indicator measure="1" aggregation-status="true">
+        <title>
+          <narrative># of CSOs which are both women and youth led</narrative>
+        </title>
+        <reference vocabulary="99" code="SCS064" indicator-uri="https://helpdesk-opendata-minbuza.nl/indicator-codelist " />
+        <baseline year="2021" value="0">
+          <comment>
+            <narrative>We have not engaged any partners up to June 2021</narrative>
+          </comment>
+        </baseline>
+        <period>
+          <period-start iso-date="2023-01-01" />
+          <period-end iso-date="2023-12-31" />
+          <target value="0">
+            <comment>
+              <narrative />
+            </comment>
+          </target>
+          <actual value="0">
+            <comment>
+              <narrative />
+            </comment>
+          </actual>
+        </period>
+      </indicator>
+      <indicator measure="1" aggregation-status="true">
+        <title>
+          <narrative># of CSOs which are both women and youth led</narrative>
+        </title>
+        <reference vocabulary="99" code="SCS064" indicator-uri="https://helpdesk-opendata-minbuza.nl/indicator-codelist " />
+        <baseline year="2021" value="0">
+          <comment>
+            <narrative>We have not engaged any partners up to June 2021</narrative>
+          </comment>
+        </baseline>
+        <period>
+          <period-start iso-date="2024-01-01" />
+          <period-end iso-date="2024-12-31" />
+          <target value="0">
+            <comment>
+              <narrative />
+            </comment>
+          </target>
+          <actual value="0">
+            <comment>
+              <narrative />
+            </comment>
+          </actual>
+        </period>
+      </indicator>
+      <indicator measure="1" aggregation-status="true">
+        <title>
+          <narrative># of CSOs which are both women and youth led</narrative>
+        </title>
+        <reference vocabulary="99" code="SCS064" indicator-uri="https://helpdesk-opendata-minbuza.nl/indicator-codelist " />
+        <baseline year="2021" value="0">
+          <comment>
+            <narrative>We have not engaged any partners up to June 2021</narrative>
+          </comment>
+        </baseline>
+        <period>
+          <period-start iso-date="2025-01-01" />
+          <period-end iso-date="2025-12-31" />
+          <target value="0">
+            <comment>
+              <narrative />
+            </comment>
+          </target>
+          <actual value="0">
+            <comment>
+              <narrative />
+            </comment>
+          </actual>
+        </period>
+      </indicator>
+    </result>
+  </iati-activity>
+  

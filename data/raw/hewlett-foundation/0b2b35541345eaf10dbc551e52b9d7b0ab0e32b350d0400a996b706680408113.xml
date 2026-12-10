@@ -1,0 +1,68 @@
+<iati-activity last-updated-datetime="2026-09-03T14:22:04Z" xml:lang="en" default-currency="USD">
+    <iati-identifier>US-EIN-941655673-2025-05932-GRA</iati-identifier>
+    <reporting-org ref="US-EIN-941655673" type="60">
+      <narrative>The William and Flora Hewlett Foundation</narrative>
+    </reporting-org>
+    <title>
+      <narrative>for Vance Center legal support in Africa Program</narrative>
+    </title>
+    <description>
+      <narrative>Established in 2002, the Vance Center is a program of the Association of the Bar of the City of New York that advances global justice by engaging lawyers across borders to support civil society organizations and an ethically active legal profession.</narrative>
+    </description>
+    <participating-org role="1" type="60" ref="US-EIN-941655673">
+      <narrative>The William and Flora Hewlett Foundation</narrative>
+    </participating-org>
+    <participating-org role="4" ref="US-EIN-136003018">
+      <narrative>Association of the Bar of the City of New York</narrative>
+    </participating-org>
+    <other-identifier ref="2025-05932-GRA" type="A1" />
+    <activity-status code="2" />
+    <activity-date type="1" iso-date="2025-08-01" />
+    <activity-date type="3" iso-date="2027-08-01" />
+    <contact-info>
+      <organisation>
+        <narrative>Association of the Bar of the City of New York</narrative>
+      </organisation>
+      <telephone>None</telephone>
+      <website>http://www.abcny.org/</website>
+      <mailing-address>
+        <narrative>None</narrative>
+      </mailing-address>
+    </contact-info>
+    <recipient-region code="298" percentage="100.0">
+      <narrative>International &gt; Africa</narrative>
+    </recipient-region>
+    <sector vocabulary="99" percentage="100.0" code="998">
+      <narrative>Gender Equity &amp; Governance</narrative>
+    </sector>
+    <collaboration-type code="3" />
+    <default-flow-type code="30" />
+    <default-finance-type code="110" />
+    <default-aid-type code="B03" />
+    <default-tied-status code="5" />
+    <transaction>
+      <transaction-type code="2" />
+      <transaction-date iso-date="2025-07-17" />
+      <value value-date="2025-07-17">650000</value>
+      <provider-org ref="US-EIN-941655673">
+        <narrative>The William and Flora Hewlett Foundation</narrative>
+      </provider-org>
+      <receiver-org ref="US-EIN-136003018">
+        <narrative>Association of the Bar of the City of New York</narrative>
+      </receiver-org>
+      <disbursement-channel code="2" />
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2025-08-25" />
+      <value value-date="2025-08-25">650000</value>
+      <provider-org ref="US-EIN-941655673">
+        <narrative>The William and Flora Hewlett Foundation</narrative>
+      </provider-org>
+      <receiver-org ref="US-EIN-136003018">
+        <narrative>Association of the Bar of the City of New York</narrative>
+      </receiver-org>
+      <disbursement-channel code="2" />
+    </transaction>
+  </iati-activity>
+  

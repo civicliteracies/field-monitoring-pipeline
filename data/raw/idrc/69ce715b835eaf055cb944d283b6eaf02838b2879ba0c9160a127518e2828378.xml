@@ -1,0 +1,248 @@
+<iati-activity last-updated-datetime="2026-08-28T17:28:29Z" xml:lang="en">
+        <iati-identifier>XM-DAC-301-2-109707-002</iati-identifier>
+        <reporting-org type="15" ref="XM-DAC-301-2">
+            <narrative xml:lang="en">International Development Research Centre</narrative>
+            <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            <narrative xml:lang="es">Centro Internacional de Investigaciones para el Desarrollo</narrative>
+        </reporting-org>
+        <title>
+            <narrative xml:lang="en">Artificial intelligence for gender equality and inclusion innovation research network</narrative>
+            <narrative xml:lang="fr">Réseau de recherche sur l’innovation en matière d’IA pour l’égalité des genres et l’inclusion</narrative>
+        </title>
+        <description type="1">
+            <narrative xml:lang="en">A persistent challenge in the pursuit of sustainable development in Africa is the ongoing prevalence of gender inequalities and exclusions that limit access to resources, education and opportunity. Artificial intelligence (AI) technologies have the potential to address some persistent inequities and help advance the Sustainable Development Goal to achieve gender equality and empower all women and girls, contributing to the realization of sustainable and inclusive societies. However, AI technologies, if not deployed effectively, risk perpetuating or even increasing bias, due to flawed assumptions in algorithms and fairness modelling and datasets with unrepresentative samples or historical bias and trends. 
+Given the increasing adoption of AI technologies in Africa, this project will focus on building the field to promote a better understanding of the challenges and opportunities within Africa’s research and policy communities to use AI for gender equality and inclusion, including within specific domains such as agriculture, government service delivery and social policy. 
+
+The main objective of this initiative is to support the responsible development, deployment and scaling of AI innovations to help advance gender equality and inclusion in Africa by setting up, managing and supporting an innovation research network. This network will consist of six to 10 innovation research projects that will develop, deploy, test and seek to scale responsible and African-led AI innovations. This research will deepen our understanding of responsible AI and its link to gender equality and inclusion. The research will also be focusing on strengthening the capacity of AI researchers, especially women, to use AI to tackle important development challenges with local communities. 
+
+This project is part of the innovation stream of the AI for Development Africa (AI4D Africa) program, which is dedicated to a future where Africans across all regions create and use AI to lead healthier, happier and greener lives. AI4D Africa is co-funded by the Swedish International Development Cooperation Agency and IDRC.
+
+</narrative>
+            <narrative xml:lang="fr">Un défi constant dans la poursuite du développement durable en Afrique est la prévalence continue des inégalités et des exclusions liées au genre qui limitent l’accès aux ressources, à l’éducation et aux possibilités. Les technologies en matière d’intelligence artificielle (IA) ont le potentiel de s’attaquer à certaines inégalités persistantes et de contribuer à la réalisation de l’objectif de développement durable visant à assurer l’égalité des genres et l’autonomisation de toutes les femmes et les filles, en contribuant à la mise en place de sociétés durables et inclusives. Cependant, les technologies en matière d’IA, si elles ne sont pas déployées efficacement, risquent de perpétuer les préjugés, voire de les accroître, en raison d’hypothèses erronées dans les algorithmes et la modélisation de l’équité, et d’ensembles de données comportant des échantillons non représentatifs ou des préjugés et tendances historiques. 
+Compte tenu de l’adoption croissante des technologies en matière d’IA en Afrique, ce projet se concentrera sur le développement du terrain afin de promouvoir une meilleure compréhension des défis et des occasions au sein des communautés de recherche et de politique de l’Afrique pour utiliser l’AI pour l’égalité des genres et l’inclusion.
+
+L’objectif principal de cette initiative est de soutenir le développement, le déploiement et la mise à l’échelle responsables d’innovations en matière d’IA afin de faire progresser l’égalité et l’inclusion des genres en Afrique, en mettant en place, en gérant et en soutenant un réseau de recherche sur l’innovation. Ce réseau se composera de six à dix projets de recherche sur l’innovation qui développeront, déploieront, testeront et chercheront à faire évoluer les innovations responsables et dirigées par des Africains en matière d’IA. Cette recherche permettra d’approfondir notre compréhension de l’IA responsable et de son lien avec l’égalité des genres et l’inclusion. La recherche se concentrera également sur le renforcement de la capacité des chercheurs en matière d’IA, en particulier des femmes, à utiliser l’IA pour relever d’importants défis de développement avec les communautés locales. 
+
+Ce projet fait partie du programme Intelligence artificielle pour le développement en Afrique (IAPD Afrique), qui vise à préparer un avenir où des Africains de toutes les régions ont recours à l’IA pour mener une vie plus saine, plus heureuse et plus écologique. Le programme IAPD Afrique est cofinancé par l’Agence suédoise de coopération internationale au développement et le CRDI.
+</narrative>
+        </description>
+        <participating-org role="2" type="23">
+            <narrative xml:lang="fr">Initiative Prospective Agricole et Rurale</narrative>
+        </participating-org>
+        <participating-org role="4" type="23">
+            <narrative xml:lang="fr">Initiative Prospective Agricole et Rurale</narrative>
+        </participating-org>
+        <participating-org role="1" type="10" ref="SE-0">
+            <narrative xml:lang="en">Swedish International Development Cooperation Agency</narrative>
+            <narrative xml:lang="fr">Agence suédoise de coopération internationale au développement</narrative>
+            <narrative xml:lang="es">Agencia Sueca de Cooperación Internacional para el Desarrollo</narrative>
+        </participating-org>
+        <participating-org role="3" type="15" ref="XM-DAC-301-2">
+            <narrative xml:lang="en">International Development Research Centre</narrative>
+            <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+        </participating-org>
+        <activity-status code="4" />
+        <activity-date iso-date="2022-01-01" type="2" />
+        <activity-date iso-date="2025-01-01" type="3" />
+        <activity-date iso-date="2025-06-30" type="4" />
+        <contact-info type="1">
+            <organisation>
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </organisation>
+            <telephone>(+1) 613-236-6163</telephone>
+            <email>info@idrc.ca</email>
+            <website>http://www.idrc.ca</website>
+            <mailing-address>
+                <narrative xml:lang="en">PO Box 8500, Ottawa ON Canada, K1G 3H9</narrative>
+                <narrative xml:lang="fr">CP 8500, Ottawa ON Canada, K1G 3H9</narrative>
+            </mailing-address>
+        </contact-info>
+        <activity-scope code="3" />
+        <recipient-country code="UG" percentage="25" />
+        <recipient-country code="NG" percentage="25" />
+        <recipient-country code="SN" percentage="50" />
+        <sector vocabulary="1" code="43082" percentage="100" />
+        <policy-marker vocabulary="1" code="1" significance="2" />
+        <policy-marker vocabulary="1" code="2" significance="0" />
+        <policy-marker vocabulary="1" code="3" significance="0" />
+        <policy-marker vocabulary="1" code="4" significance="0" />
+        <policy-marker vocabulary="1" code="5" significance="0" />
+        <policy-marker vocabulary="1" code="6" significance="0" />
+        <policy-marker vocabulary="1" code="7" significance="0" />
+        <policy-marker vocabulary="1" code="8" significance="0" />
+        <policy-marker vocabulary="1" code="9" significance="0" />
+        <collaboration-type code="1" />
+        <default-flow-type code="10" />
+        <default-finance-type code="110" />
+        <default-aid-type code="C01" />
+        <default-tied-status code="5" />
+        <budget status="2" type="2">
+            <period-start iso-date="2025-04-01" />
+            <period-end iso-date="2026-03-31" />
+            <value currency="CAD" value-date="2026-03-31">2185.00</value>
+        </budget>
+        <budget status="2" type="2">
+            <period-start iso-date="2022-04-01" />
+            <period-end iso-date="2023-03-31" />
+            <value currency="CAD" value-date="2023-03-31">0.00</value>
+        </budget>
+        <budget status="2" type="2">
+            <period-start iso-date="2024-04-01" />
+            <period-end iso-date="2025-03-31" />
+            <value currency="CAD" value-date="2025-03-31">0.00</value>
+        </budget>
+        <budget status="2" type="2">
+            <period-start iso-date="2023-04-01" />
+            <period-end iso-date="2024-03-31" />
+            <value currency="CAD" value-date="2024-03-31">0.00</value>
+        </budget>
+        <budget status="2" type="1">
+            <period-start iso-date="2021-04-01" />
+            <period-end iso-date="2022-03-31" />
+            <value currency="CAD" value-date="2022-03-31">13157.00</value>
+        </budget>
+        <planned-disbursement type="1">
+            <period-start iso-date="2022-04-01" />
+            <period-end iso-date="2023-03-31" />
+            <value currency="CAD" value-date="2022-04-01">12236.00</value>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="23">
+                <narrative xml:lang="fr">Initiative Prospective Agricole et Rurale</narrative>
+            </receiver-org>
+        </planned-disbursement>
+        <planned-disbursement type="1">
+            <period-start iso-date="2025-04-01" />
+            <period-end iso-date="2026-03-31" />
+            <value currency="CAD" value-date="2025-04-01">3106.00</value>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="23">
+                <narrative xml:lang="fr">Initiative Prospective Agricole et Rurale</narrative>
+            </receiver-org>
+        </planned-disbursement>
+        <transaction>
+            <transaction-type code="3" />
+            <transaction-date iso-date="2023-03-31" />
+            <value currency="CAD" value-date="2023-03-31">12236.00</value>
+            <description>
+                <narrative xml:lang="en">Disbursement</narrative>
+                <narrative xml:lang="fr">Décaissement</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="23">
+                <narrative xml:lang="fr">Initiative Prospective Agricole et Rurale</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="3" />
+            <transaction-date iso-date="2025-06-30" />
+            <value currency="CAD" value-date="2025-06-30">3106.00</value>
+            <description>
+                <narrative xml:lang="en">Disbursement</narrative>
+                <narrative xml:lang="fr">Décaissement</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="23">
+                <narrative xml:lang="fr">Initiative Prospective Agricole et Rurale</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="2" />
+            <transaction-date iso-date="2023-03-31" />
+            <value currency="CAD" value-date="2023-03-31">12236.00</value>
+            <description>
+                <narrative xml:lang="en">Outgoing Commitment</narrative>
+                <narrative xml:lang="fr">Engagement sortant</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="23">
+                <narrative xml:lang="fr">Initiative Prospective Agricole et Rurale</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="2" />
+            <transaction-date iso-date="2025-06-30" />
+            <value currency="CAD" value-date="2025-06-30">3106.00</value>
+            <description>
+                <narrative xml:lang="en">Outgoing Commitment</narrative>
+                <narrative xml:lang="fr">Engagement sortant</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="23">
+                <narrative xml:lang="fr">Initiative Prospective Agricole et Rurale</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="11" />
+            <transaction-date iso-date="2025-06-30" />
+            <value currency="CAD" value-date="2025-06-30">2185.00</value>
+            <description>
+                <narrative xml:lang="en">Incoming Commitment</narrative>
+                <narrative xml:lang="fr">Engagement entrant</narrative>
+            </description>
+            <provider-org type="10" ref="SE-0">
+                <narrative xml:lang="en">Swedish International Development Cooperation Agency</narrative>
+                <narrative xml:lang="fr">Agence suédoise de coopération internationale au développement</narrative>
+                <narrative xml:lang="es">Agencia Sueca de Cooperación Internacional para el Desarrollo</narrative>
+            </provider-org>
+            <receiver-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="11" />
+            <transaction-date iso-date="2022-03-31" />
+            <value currency="CAD" value-date="2022-03-31">13157.00</value>
+            <description>
+                <narrative xml:lang="en">Incoming Commitment</narrative>
+                <narrative xml:lang="fr">Engagement entrant</narrative>
+            </description>
+            <provider-org type="10" ref="SE-0">
+                <narrative xml:lang="en">Swedish International Development Cooperation Agency</narrative>
+                <narrative xml:lang="fr">Agence suédoise de coopération internationale au développement</narrative>
+                <narrative xml:lang="es">Agencia Sueca de Cooperación Internacional para el Desarrollo</narrative>
+            </provider-org>
+            <receiver-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <related-activity ref="XM-DAC-301-2-109707-001" type="3" />
+        <conditions attached="1">
+            <condition type="2">
+                <narrative xml:lang="en">Grant is conditional on completion of specified terms of reference, receipt of specified deliverables</narrative>
+                <narrative xml:lang="fr">La bourse est octroyée à condition de respecter le mandat établi et de livrer les résultats attendus</narrative>
+            </condition>
+            <condition type="3">
+                <narrative xml:lang="en">Grant is conditional on periodic submission of a detailed accounting of expenditure of funds received from IDRC accompanied by estimation of budget for the next reporting period</narrative>
+                <narrative xml:lang="fr">La bourse est octroyée à condition de périodiquement présenter une justification détaillée de l'utilisation des fonds versés par le CRDI ainsi qu'une estimation budgétaire de la période de rapport suivante</narrative>
+            </condition>
+        </conditions>
+    </iati-activity>
+
+    

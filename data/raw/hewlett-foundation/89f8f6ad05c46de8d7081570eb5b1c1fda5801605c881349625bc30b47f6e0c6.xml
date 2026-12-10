@@ -1,0 +1,71 @@
+<iati-activity last-updated-datetime="2026-09-14T17:17:04Z" xml:lang="en" default-currency="USD">
+    <iati-identifier>US-EIN-941655673-2026-06796-GRA</iati-identifier>
+    <reporting-org ref="US-EIN-941655673" type="60">
+      <narrative>The William and Flora Hewlett Foundation</narrative>
+    </reporting-org>
+    <title>
+      <narrative>for the Data Hub: Africa program</narrative>
+    </title>
+    <description>
+      <narrative>Data4Change’s mission is to defend human rights with data by supporting civil society organizations to generate, interpret, and communicate evidence for advocacy and policy influence. This grant supports its Africa Hub, which engages with community-led organizations in East and West Africa to increase the consistent and responsible use of inclusive, community-generated evidence in policy and practice.</narrative>
+    </description>
+    <participating-org role="1" type="60" ref="US-EIN-941655673">
+      <narrative>The William and Flora Hewlett Foundation</narrative>
+    </participating-org>
+    <participating-org role="4" ref="null">
+      <narrative>Data4Change</narrative>
+    </participating-org>
+    <other-identifier ref="2026-06796-GRA" type="A1" />
+    <activity-status code="2" />
+    <activity-date type="1" iso-date="2026-03-01" />
+    <activity-date type="3" iso-date="2028-03-01" />
+    <contact-info>
+      <organisation>
+        <narrative>Data4Change</narrative>
+      </organisation>
+      <telephone>None</telephone>
+      <website>https://www.data4chan.ge/contact</website>
+      <mailing-address>
+        <narrative>None</narrative>
+      </mailing-address>
+    </contact-info>
+    <recipient-region code="298" percentage="100.0">
+      <narrative>International &gt; Africa</narrative>
+    </recipient-region>
+    <sector vocabulary="99" percentage="50.0" code="998">
+      <narrative>Gender Equity &amp; Governance</narrative>
+    </sector>
+    <sector vocabulary="99" percentage="50.0" code="998">
+      <narrative>Gender Equity &amp; Governance</narrative>
+    </sector>
+    <collaboration-type code="3" />
+    <default-flow-type code="30" />
+    <default-finance-type code="110" />
+    <default-aid-type code="B03" />
+    <default-tied-status code="5" />
+    <transaction>
+      <transaction-type code="2" />
+      <transaction-date iso-date="2026-02-12" />
+      <value value-date="2026-02-12">400000</value>
+      <provider-org ref="US-EIN-941655673">
+        <narrative>The William and Flora Hewlett Foundation</narrative>
+      </provider-org>
+      <receiver-org ref="null">
+        <narrative>Data4Change</narrative>
+      </receiver-org>
+      <disbursement-channel code="2" />
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2026-02-23" />
+      <value value-date="2026-02-23">200000</value>
+      <provider-org ref="US-EIN-941655673">
+        <narrative>The William and Flora Hewlett Foundation</narrative>
+      </provider-org>
+      <receiver-org ref="null">
+        <narrative>Data4Change</narrative>
+      </receiver-org>
+      <disbursement-channel code="2" />
+    </transaction>
+  </iati-activity>
+  

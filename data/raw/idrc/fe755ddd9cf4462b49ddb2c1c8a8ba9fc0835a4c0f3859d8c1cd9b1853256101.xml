@@ -1,0 +1,243 @@
+<iati-activity last-updated-datetime="2026-08-28T17:28:29Z" xml:lang="en">
+        <iati-identifier>XM-DAC-301-2-109705-002</iati-identifier>
+        <reporting-org type="15" ref="XM-DAC-301-2">
+            <narrative xml:lang="en">International Development Research Centre</narrative>
+            <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            <narrative xml:lang="es">Centro Internacional de Investigaciones para el Desarrollo</narrative>
+        </reporting-org>
+        <title>
+            <narrative xml:lang="en">Artificial intelligence for climate action innovation research network</narrative>
+            <narrative xml:lang="fr">L’intelligence artificielle pour un réseau de recherche sur l’innovation en matière d’action climatique</narrative>
+        </title>
+        <description type="1">
+            <narrative xml:lang="en">Climate variability and change remains one of the most significant challenges for Africa in the 21st century. It threatens to undo the development gains made over the last two decades and could potentially reduce the region’s ability to attain the Sustainable Development Goals by 2030. Action is required to bolster the region’s capacity to urgently address the debilitating effects climate variability and change has on agricultural production, water resources and energy as well as the propagation of conflicts. Deployment of artificial intelligence (AI) in other regions of the world, especially in the Global North, has proven critical because of its ability to increase adaptation and mitigation capacity and improve the precision of evidence-based decision making. 
+
+This project will implement and manage an AI and climate change innovation research network. This network will support development and scaling of responsible AI innovations for climate action in sub-Saharan Africa, capacity building of African innovators and researchers, and the increased contribution of African research to international AI policy and practice through its integration into a global network on machine learning and AI. The hub will fund and support 10 climate-change innovation research projects as well as 10 master’s students focused on the intersection of machine learning and climate change. 
+
+This project is part of the four-year Artificial Intelligence for Development Africa (AI4D Africa) partnership between the Swedish International Development Cooperation Agency and IDRC to support the policy, innovations and expanded leadership that will spur responsible AI development in Africa. This network is one of five innovation research networks that will be funded through the program. The other networks are involved in work on education, gender and inclusion, agriculture and food security, and sexual and reproductive health. 
+</narrative>
+            <narrative xml:lang="fr">La variabilité du climat et les changements climatiques restent l’un des défis les plus importants pour l’Afrique au XXIe siècle. Ces aspects menacent de réduire à néant les gains réalisés en matière de développement au cours des deux dernières décennies et pourraient potentiellement réduire la capacité de la région à atteindre les objectifs de développement durable d’ici 2030. Des mesures doivent être prises pour renforcer les capacités de la région à faire face de toute urgence aux effets dévastateurs de la variabilité du climat et des changements climatiques sur la production agricole, les ressources en eau et l’énergie, et à la menace que représentent ces effets dans la propagation de conflits. Le déploiement de l’intelligence artificielle (IA) dans d’autres régions du monde, en particulier dans les pays du Nord, s’avère crucial en raison de sa capacité à accroître les capacités d’adaptation et d’atténuation et à améliorer la précision de la prise de décision fondée sur des données probantes. 
+
+Ce projet permettra de mettre en œuvre et de gérer un réseau de recherche sur l’innovation en matière d’IA en lien avec les changements climatiques. Ce réseau soutiendra l’élaboration et la mise à l’échelle d’innovations responsables en matière d’IA pour l’action climatique en Afrique subsaharienne, le renforcement des capacités des innovateurs et des chercheurs africains, et la contribution accrue de la recherche africaine aux politiques et pratiques internationales en matière d’IA grâce à l’intégration de cette recherche dans un réseau mondial sur l’apprentissage automatique et l’IA. Le centre financera et soutiendra dix projets de recherche sur l’innovation dans le domaine des changements climatiques, ainsi que les travaux de dix étudiants à la maîtrise axés sur l’intersection de l’apprentissage automatique et des changements climatiques. 
+
+Ce projet s’inscrit dans le cadre du partenariat Intelligence artificielle pour le développement en Afrique (IAPD Afrique), d’une durée de quatre ans, entre l’Agence suédoise de coopération internationale au développement et le CRDI, qui vise à soutenir les politiques, les innovations et le leadership élargi qui stimuleront le développement de l’IA responsable en Afrique. Ce réseau est l’un des cinq réseaux de recherche sur l’innovation qui seront financés par le programme. Les autres réseaux mènent des travaux sur l’éducation, le genre et l’inclusion, l’agriculture et la sécurité alimentaire, et la santé sexuelle et reproductive. 
+</narrative>
+        </description>
+        <participating-org role="2" type="10">
+            <narrative xml:lang="en">West African Science Service Centre on Climate Change and Adapted Land Use</narrative>
+        </participating-org>
+        <participating-org role="4" type="10">
+            <narrative xml:lang="en">West African Science Service Centre on Climate Change and Adapted Land Use</narrative>
+        </participating-org>
+        <participating-org role="1" type="10" ref="SE-0">
+            <narrative xml:lang="en">Swedish International Development Cooperation Agency</narrative>
+            <narrative xml:lang="fr">Agence suédoise de coopération internationale au développement</narrative>
+            <narrative xml:lang="es">Agencia Sueca de Cooperación Internacional para el Desarrollo</narrative>
+        </participating-org>
+        <participating-org role="3" type="15" ref="XM-DAC-301-2">
+            <narrative xml:lang="en">International Development Research Centre</narrative>
+            <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+        </participating-org>
+        <activity-status code="4" />
+        <activity-date iso-date="2021-12-01" type="2" />
+        <activity-date iso-date="2024-09-01" type="3" />
+        <activity-date iso-date="2025-09-05" type="4" />
+        <contact-info type="1">
+            <organisation>
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </organisation>
+            <telephone>(+1) 613-236-6163</telephone>
+            <email>info@idrc.ca</email>
+            <website>http://www.idrc.ca</website>
+            <mailing-address>
+                <narrative xml:lang="en">PO Box 8500, Ottawa ON Canada, K1G 3H9</narrative>
+                <narrative xml:lang="fr">CP 8500, Ottawa ON Canada, K1G 3H9</narrative>
+            </mailing-address>
+        </contact-info>
+        <activity-scope code="2" />
+        <recipient-region code="289" percentage="100" vocabulary="1" />
+        <sector vocabulary="1" code="41082" percentage="100" />
+        <policy-marker vocabulary="1" code="1" significance="1" />
+        <policy-marker vocabulary="1" code="2" significance="1" />
+        <policy-marker vocabulary="1" code="3" significance="0" />
+        <policy-marker vocabulary="1" code="4" significance="0" />
+        <policy-marker vocabulary="1" code="5" significance="0" />
+        <policy-marker vocabulary="1" code="6" significance="0" />
+        <policy-marker vocabulary="1" code="7" significance="1" />
+        <policy-marker vocabulary="1" code="8" significance="0" />
+        <policy-marker vocabulary="1" code="9" significance="0" />
+        <collaboration-type code="1" />
+        <default-flow-type code="10" />
+        <default-finance-type code="110" />
+        <default-aid-type code="C01" />
+        <default-tied-status code="5" />
+        <budget status="2" type="2">
+            <period-start iso-date="2023-04-01" />
+            <period-end iso-date="2024-03-31" />
+            <value currency="CAD" value-date="2024-03-31">0.00</value>
+        </budget>
+        <budget status="2" type="2">
+            <period-start iso-date="2024-04-01" />
+            <period-end iso-date="2025-03-31" />
+            <value currency="CAD" value-date="2025-03-31">0.00</value>
+        </budget>
+        <budget status="2" type="2">
+            <period-start iso-date="2025-04-01" />
+            <period-end iso-date="2026-03-31" />
+            <value currency="CAD" value-date="2026-03-31">1809.00</value>
+        </budget>
+        <budget status="2" type="1">
+            <period-start iso-date="2021-04-01" />
+            <period-end iso-date="2022-03-31" />
+            <value currency="CAD" value-date="2022-03-31">18143.00</value>
+        </budget>
+        <budget status="2" type="2">
+            <period-start iso-date="2022-04-01" />
+            <period-end iso-date="2023-03-31" />
+            <value currency="CAD" value-date="2023-03-31">0.00</value>
+        </budget>
+        <planned-disbursement type="1">
+            <period-start iso-date="2024-04-01" />
+            <period-end iso-date="2025-03-31" />
+            <value currency="CAD" value-date="2024-04-01">3079.00</value>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="10">
+                <narrative xml:lang="en">West African Science Service Centre on Climate Change and Adapted Land Use</narrative>
+            </receiver-org>
+        </planned-disbursement>
+        <planned-disbursement type="1">
+            <period-start iso-date="2023-04-01" />
+            <period-end iso-date="2024-03-31" />
+            <value currency="CAD" value-date="2023-04-01">16873.00</value>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="10">
+                <narrative xml:lang="en">West African Science Service Centre on Climate Change and Adapted Land Use</narrative>
+            </receiver-org>
+        </planned-disbursement>
+        <transaction>
+            <transaction-type code="3" />
+            <transaction-date iso-date="2025-09-30" />
+            <value currency="CAD" value-date="2025-09-30">3079.00</value>
+            <description>
+                <narrative xml:lang="en">Disbursement</narrative>
+                <narrative xml:lang="fr">Décaissement</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="10">
+                <narrative xml:lang="en">West African Science Service Centre on Climate Change and Adapted Land Use</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="3" />
+            <transaction-date iso-date="2024-03-31" />
+            <value currency="CAD" value-date="2024-03-31">16873.00</value>
+            <description>
+                <narrative xml:lang="en">Disbursement</narrative>
+                <narrative xml:lang="fr">Décaissement</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="10">
+                <narrative xml:lang="en">West African Science Service Centre on Climate Change and Adapted Land Use</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="2" />
+            <transaction-date iso-date="2025-09-30" />
+            <value currency="CAD" value-date="2025-09-30">3079.00</value>
+            <description>
+                <narrative xml:lang="en">Outgoing Commitment</narrative>
+                <narrative xml:lang="fr">Engagement sortant</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="10">
+                <narrative xml:lang="en">West African Science Service Centre on Climate Change and Adapted Land Use</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="2" />
+            <transaction-date iso-date="2024-03-31" />
+            <value currency="CAD" value-date="2024-03-31">16873.00</value>
+            <description>
+                <narrative xml:lang="en">Outgoing Commitment</narrative>
+                <narrative xml:lang="fr">Engagement sortant</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="10">
+                <narrative xml:lang="en">West African Science Service Centre on Climate Change and Adapted Land Use</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="11" />
+            <transaction-date iso-date="2022-03-31" />
+            <value currency="CAD" value-date="2022-03-31">18143.00</value>
+            <description>
+                <narrative xml:lang="en">Incoming Commitment</narrative>
+                <narrative xml:lang="fr">Engagement entrant</narrative>
+            </description>
+            <provider-org type="10" ref="SE-0">
+                <narrative xml:lang="en">Swedish International Development Cooperation Agency</narrative>
+                <narrative xml:lang="fr">Agence suédoise de coopération internationale au développement</narrative>
+                <narrative xml:lang="es">Agencia Sueca de Cooperación Internacional para el Desarrollo</narrative>
+            </provider-org>
+            <receiver-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="11" />
+            <transaction-date iso-date="2025-09-30" />
+            <value currency="CAD" value-date="2025-09-30">1809.00</value>
+            <description>
+                <narrative xml:lang="en">Incoming Commitment</narrative>
+                <narrative xml:lang="fr">Engagement entrant</narrative>
+            </description>
+            <provider-org type="10" ref="SE-0">
+                <narrative xml:lang="en">Swedish International Development Cooperation Agency</narrative>
+                <narrative xml:lang="fr">Agence suédoise de coopération internationale au développement</narrative>
+                <narrative xml:lang="es">Agencia Sueca de Cooperación Internacional para el Desarrollo</narrative>
+            </provider-org>
+            <receiver-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <related-activity ref="XM-DAC-301-2-109705-001" type="3" />
+        <conditions attached="1">
+            <condition type="2">
+                <narrative xml:lang="en">Grant is conditional on completion of specified terms of reference, receipt of specified deliverables</narrative>
+                <narrative xml:lang="fr">La bourse est octroyée à condition de respecter le mandat établi et de livrer les résultats attendus</narrative>
+            </condition>
+            <condition type="3">
+                <narrative xml:lang="en">Grant is conditional on periodic submission of a detailed accounting of expenditure of funds received from IDRC accompanied by estimation of budget for the next reporting period</narrative>
+                <narrative xml:lang="fr">La bourse est octroyée à condition de périodiquement présenter une justification détaillée de l'utilisation des fonds versés par le CRDI ainsi qu'une estimation budgétaire de la période de rapport suivante</narrative>
+            </condition>
+        </conditions>
+    </iati-activity>
+
+    

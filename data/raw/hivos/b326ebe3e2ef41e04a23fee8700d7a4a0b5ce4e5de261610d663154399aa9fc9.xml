@@ -1,0 +1,1093 @@
+<iati-activity default-currency="EUR" last-updated-datetime="2026-04-28T10:35:00Z" xml:lang="en">
+    <iati-identifier>NL-KVK-41198677-00.0154 - Tunisia</iati-identifier>
+    <reporting-org ref="NL-KVK-41198677" type="21">
+      <narrative>Hivos</narrative>
+    </reporting-org>
+    <title>
+      <narrative>Voices for Climate Action - Tunisia</narrative>
+    </title>
+    <description type="1">
+      <narrative>Problem: Climate change, ecosystem degradation, and social inequality threaten human well-being and progress towards sustainable development. Current approaches to climate action often fail to consider the needs and perspectives of local communities, particularly marginalized groups.Solution: VCA aims to empower civil society to play a central role in shaping a just climate transition. By building collaboration and capacity among diverse civil society groups, VCA works to:Amplify local voices: Through innovative storytelling and communication strategies, the program helps marginalized communities express their concerns and solutions.Shape public discourse: VCA fosters a more supportive public environment for climate action by raising awareness and influencing public opinion.Influence policy and finance: By advocating for locally-shaped solutions, VCA aims to make climate policies and financing more inclusive and responsive to the needs of local communities.VCA operates on the principle of bottom-up change, supporting local civil society organizations (CSOs) to take the lead in co-creating solutions and influencing decision-making. This approach aims for increased local ownership and just and sustainable climate action.</narrative>
+    </description>
+    <description type="2">
+      <narrative>Here's a breakdown of each country's top achievement, highlighting how it aligns with the Hivos' Climate Justice Theory of Change:ZambiaReshaping Climate Narratives: Local partners produced research papers on climate finance and just climate action. This not only empowers local voices but also makes critical information accessible, promoting transparency and knowledge-sharing for a more informed public.Equitable Resource Distribution: The VCA database, filled with the research papers, ensures wider access to knowledge and resources on climate finance and solutions. This empowers local communities with crucial information to advocate for themselves.IndonesiaEquitable Resource Distribution: Establishing collaborations with diverse groups (media, artists, etc.) broadens the reach and impact of the climate justice message. Securing village-level policy and funding specifically targets marginalized communities, ensuring they benefit directly from climate action resources.Building Political Power: These collaborations also create a more powerful and unified voice for climate justice, increasing pressure on decision-makers.TunisiaBuilding Political Power: Collaborative advocacy campaigns successfully influenced policy frameworks and national dialogues on critical environmental issues. This demonstrates the program's ability to directly impact policy decisions.KenyaReshaping Climate Narratives: Influencing decision-making on climate change policies ensures local voices are heard and considered, shaping the narrative around climate action.Building Political Power: Mobilizing civil society participation in the Climate Summit People's March and amplifying youth and women's voices during the Africa Climate Summit/Week demonstrates the project's ability to empower key rightsholder groups and influence decision-making processes.BrazilReshaping Climate Narratives: Successfully incorporating "Climate Justice" into the narratives and practices of Amazonian civil society fundamentally changes the conversation around climate change.Building Political Power: This shift in the narrative, along with successful advocacy efforts, ultimately influenced policies at local, state, national, and even international levels.</narrative>
+    </description>
+    <description type="3">
+      <narrative>Local Empowerment and Tailored Solutions: Lessons from&#13;
+Zambia, Indonesia, and Kenya emphasize the significance of empowering local&#13;
+communities and tailoring solutions to their specific needs. This involves&#13;
+amplifying the voices of key stakeholders, including marginalized groups, and&#13;
+supporting locally-driven climate solutions. In Kenya, for example, efforts to&#13;
+amplify the voices of youth and women during climate summits and marches&#13;
+showcase the importance of grassroots engagement. In Indonesia, influencing&#13;
+policies from village to ministerial level focused on locally-shaped solutions&#13;
+and community rights.Building Strong&#13;
+Partnerships and Coalitions: Collaboration and&#13;
+coalition-building emerge as critical success factors. Establishing&#13;
+partnerships with diverse stakeholders, including media, artists, indigenous&#13;
+groups, and academics, strengthens the climate justice agenda and amplifies&#13;
+voices at the national level. The success of initiatives in Tunisia and Brazil&#13;
+demonstrates the effectiveness of collaborative advocacy campaigns and the&#13;
+broadening of outreach through connections with non-aligned movements.Evidence-Based&#13;
+Advocacy and Data Collection: Zambia's shift to data-driven&#13;
+advocacy, with research papers on carbon markets submitted for policy consideration,&#13;
+demonstrates the effectiveness of evidence in supporting policy change.&#13;
+Similarly, data from Kenya on waste management informed the Waste to Rivers&#13;
+Nairobi River Action Plan.</narrative>
+    </description>
+    <participating-org role="2" type="21" ref="NL-KVK-41198677">
+      <narrative>Hivos Foundation</narrative>
+    </participating-org>
+    <activity-status code="2" />
+    <activity-date type="2" iso-date="2021-01-01" />
+    <activity-date type="3" iso-date="2025-12-31" />
+    <sector percentage="50" code="41010" vocabulary="1">
+      <narrative />
+    </sector>
+    <sector percentage="50" code="15150" vocabulary="1">
+      <narrative />
+    </sector>
+    <collaboration-type code="1" />
+    <default-flow-type code="30" />
+    <default-finance-type code="110" />
+    <default-aid-type code="C01" />
+    <default-tied-status code="5" />
+    <related-activity ref="NL-KVK-41198677-00.0154" type="1" />
+    <result type="2" aggregation-status="true">
+      <title>
+        <narrative>laws and policies for sustainable and inclusive development that are better implemented as a result of CSO engagement</narrative>
+      </title>
+      <indicator measure="1" aggregation-status="true">
+        <title>
+          <narrative># of laws for sustainable and inclusive developmentthat are better implemented as a result of CSO engagement;</narrative>
+        </title>
+        <reference vocabulary="99" code="SCS011" indicator-uri="https://helpdesk-opendata-minbuza.nl/indicator-codelist " />
+        <baseline year="2021" value="0">
+          <comment>
+            <narrative>The law relating to renewables in Tunisia (Law No 2015-12) National solar plan: The Law was adopted due to the need to expand the installed capacity to ensure energy security in Tunisia, increase the share of renewable energy in the country’s energy mix and invite more private capital to participate in the sector. The Law aims at encouraging and facilitating tenders for private 
+investors in the renewable energy sector. The problem is actually related to the fact that the national company is monopolizing the renewable energy sector, in addition to that, energy transition in the country is based on mega projects and doesn’t foster the decentralization of renewable energy nor encourage entrepreneurs to invest at local level.
+
+Water Code and Water 2050 Strategy (to apply the water code): The water code update was adopted by the Tunisian parliament in 2021. However, water experts and CSOS were not happy with the version adopted. In this code, there was some unclarity in relation to the right to access to drinkable 
+water, lack of involving citizens in water management, gender issue was not included in this code despite the importance of this concept. Lack of involvement of local communities in the decision-making process, lack of decentralisation aspect. CSOs should make advocacy campaigns to influence decision-makers (ministry and parliament to adopt gender, inclusivity, and decentralization aspects).</narrative>
+          </comment>
+        </baseline>
+        <period>
+          <period-start iso-date="2021-01-01" />
+          <period-end iso-date="2023-01-07" />
+          <target value="0">
+            <comment>
+              <narrative>Water Code and Water 2050 Strategy (to apply the water code): Inclusion and implementation: Enable underrepresented 
+groups (mainly women and marginalized groups in rural and urban poor area) to participate and influence decision making process through advocacy campaigns and legal reviewing of the existing laws. Gender is included (2025) in the Water Code as cross-cutting pilar. At local level, citizens 
+are involved and actively participate in decision-making process and in integrated water management.</narrative>
+            </comment>
+          </target>
+          <actual value="0">
+            <comment>
+              <narrative />
+            </comment>
+          </actual>
+        </period>
+      </indicator>
+      <indicator measure="1" aggregation-status="true">
+        <title>
+          <narrative># of governmental policies for sustainable and inclusive developmentthat are better implemented as a result of CSO engagement;</narrative>
+        </title>
+        <reference vocabulary="99" code="SCS012" indicator-uri="https://helpdesk-opendata-minbuza.nl/indicator-codelist " />
+        <baseline year="2021" value="0">
+          <comment>
+            <narrative>Draft of the low carbon strategy is presented by external consultants, VCA CSOs not yet involved</narrative>
+          </comment>
+        </baseline>
+        <period>
+          <period-start iso-date="2021-01-01" />
+          <period-end iso-date="2025-12-31" />
+          <target value="1">
+            <comment>
+              <narrative>Just transition principles are well promoted and applied. The economic and social implications of the low carbon-strategy should be taken into account.
+
+National adaptation plan (Country orientations, food security, territorial management: Inclusion and adoption: Climate justice and gender are well 
+included as key pilar in the NAP. Local climate adaptation plan is adopted and well-presented within the national strategy. NBSs and local shaped climate solutions are 
+recognized by the governmental bodies and taken into account in the NAP document (actions).</narrative>
+            </comment>
+          </target>
+          <actual value="0">
+            <comment>
+              <narrative />
+            </comment>
+          </actual>
+        </period>
+      </indicator>
+      <indicator measure="1" aggregation-status="true">
+        <title>
+          <narrative># of governmental policies for sustainable and inclusive developmentthat are better implemented as a result of CSO engagement;</narrative>
+        </title>
+        <reference vocabulary="99" code="SCS012" indicator-uri="https://helpdesk-opendata-minbuza.nl/indicator-codelist " />
+        <baseline year="2021" value="0">
+          <comment>
+            <narrative>Draft of the low carbon strategy is presented by external consultants, VCA CSOs not yet involved</narrative>
+          </comment>
+        </baseline>
+        <period>
+          <period-start iso-date="2021-01-01" />
+          <period-end iso-date="2023-06-30" />
+          <target value="1">
+            <comment>
+              <narrative>Just transition principles are well promoted and applied. The economic and social implications of the low carbon-strategy should be taken into account.
+
+National adaptation plan (Country orientations, food security, territorial management: Inclusion and adoption: Climate justice and gender are well 
+included as key pilar in the NAP. Local climate adaptation plan is adopted and well-presented within the national strategy. NBSs and local shaped climate solutions are 
+recognized by the governmental bodies and taken into account in the NAP document (actions).</narrative>
+            </comment>
+          </target>
+          <actual value="0">
+            <comment>
+              <narrative>In Tunisia, CSOs have been involved in the revision of the last version of the law carbon strategy, comments and contributions were submitted</narrative>
+            </comment>
+          </actual>
+        </period>
+      </indicator>
+      <indicator measure="1" aggregation-status="true">
+        <title>
+          <narrative># of governmental policies for sustainable and inclusive developmentthat are better implemented as a result of CSO engagement;</narrative>
+        </title>
+        <reference vocabulary="99" code="SCS012" indicator-uri="https://helpdesk-opendata-minbuza.nl/indicator-codelist " />
+        <baseline year="2021" value="0">
+          <comment>
+            <narrative>Draft of the low carbon strategy is presented by external consultants, VCA CSOs not yet involved</narrative>
+          </comment>
+        </baseline>
+        <period>
+          <period-start iso-date="2023-07-01" />
+          <period-end iso-date="2025-12-31" />
+          <target value="1">
+            <comment>
+              <narrative />
+            </comment>
+          </target>
+          <actual value="0">
+            <comment>
+              <narrative />
+            </comment>
+          </actual>
+        </period>
+      </indicator>
+      <indicator measure="1" aggregation-status="true">
+        <title>
+          <narrative># of private sector company policiesfor sustainable and inclusive developmentthat are better implemented as a result of CSO engagement;</narrative>
+        </title>
+        <reference vocabulary="99" code="SCS013" indicator-uri="https://helpdesk-opendata-minbuza.nl/indicator-codelist " />
+        <baseline year="2021" value="0">
+          <comment>
+            <narrative />
+          </comment>
+        </baseline>
+        <period>
+          <period-start iso-date="2021-01-01" />
+          <period-end iso-date="2023-01-07" />
+          <target value="0">
+            <comment>
+              <narrative />
+            </comment>
+          </target>
+          <actual value="0">
+            <comment>
+              <narrative />
+            </comment>
+          </actual>
+        </period>
+      </indicator>
+      <indicator measure="1" aggregation-status="true">
+        <title>
+          <narrative># of by-laws for sustainable and inclusive developmentthat are better implemented as a result of CSO engagement;</narrative>
+        </title>
+        <reference vocabulary="99" code="SCS014" indicator-uri="https://helpdesk-opendata-minbuza.nl/indicator-codelist " />
+        <baseline year="2021" value="0">
+          <comment>
+            <narrative />
+          </comment>
+        </baseline>
+        <period>
+          <period-start iso-date="2021-01-01" />
+          <period-end iso-date="2023-01-07" />
+          <target value="0">
+            <comment>
+              <narrative />
+            </comment>
+          </target>
+          <actual value="0">
+            <comment>
+              <narrative />
+            </comment>
+          </actual>
+        </period>
+      </indicator>
+      <indicator measure="1" aggregation-status="true">
+        <title>
+          <narrative># of international agreements for sustainable and inclusive developmentthat are better implemented as a result of CSO engagement;</narrative>
+        </title>
+        <reference vocabulary="99" code="SCS015" indicator-uri="https://helpdesk-opendata-minbuza.nl/indicator-codelist " />
+        <baseline year="2021" value="0">
+          <comment>
+            <narrative />
+          </comment>
+        </baseline>
+        <period>
+          <period-start iso-date="2021-01-01" />
+          <period-end iso-date="2023-01-07" />
+          <target value="0">
+            <comment>
+              <narrative />
+            </comment>
+          </target>
+          <actual value="0">
+            <comment>
+              <narrative />
+            </comment>
+          </actual>
+        </period>
+      </indicator>
+    </result>
+    <result type="2" aggregation-status="true">
+      <title>
+        <narrative>laws and policies blocked/ adopted/improved for sustainable and inclusive development as a result of CSO engagement</narrative>
+      </title>
+      <indicator measure="1" aggregation-status="true">
+        <title>
+          <narrative># of laws blocked, adopted, improved for sustainable and inclusive development as a result of CSO engagement</narrative>
+        </title>
+        <reference vocabulary="99" code="SCS021" indicator-uri="https://helpdesk-opendata-minbuza.nl/indicator-codelist " />
+        <baseline year="2021" value="0">
+          <comment>
+            <narrative>The law relating to renewables in Tunisia (Law No 2015-12) National solar plan: The Law was adopted due to the need to expand the installed capacity to ensure energy security in Tunisia, increase the share of renewable energy in the country’s energy mix and invite more private capital to participate in the sector. The Law aims at encouraging and facilitating tenders for private 
+investors in the renewable energy sector. The problem is actually related to the fact that the national company is monopolizing the renewable energy sector, in addition to that, energy transition in the country is based on mega projects and doesn’t foster the decentralization of renewable energy nor encourage entrepreneurs to invest at local level.
+
+Water Code and Water 2050 Strategy (to apply the water code): The water code update was adopted by the Tunisian parliament in 2021. However, water experts and CSOS were not happy with the version adopted. In this code, there was some unclarity in relation to the right to access to drinkable 
+water, lack of involving citizens in water management, gender issue was not included in this code despite the importance of this concept. Lack of involvement of local communities in the decision-making process, lack of decentralisation aspect. CSOs should make advocacy campaigns to influence decision-makers (ministry and parliament to adopt gender, inclusivity, and decentralization aspects).</narrative>
+          </comment>
+        </baseline>
+        <period>
+          <period-start iso-date="2021-01-01" />
+          <period-end iso-date="2025-12-31" />
+          <target value="2">
+            <comment>
+              <narrative>The law relating to renewables in Tunisia (Law No 2015-12) National solar plan: Inclusion and amendment: Decentralized energy transition is involved within the law and the national solar plan. Involvement of women in energy transition action and 
+programs (young entrepreneurs is leading energy transition). A specific article related to social and climate justice is adopted (solar plan, law).</narrative>
+            </comment>
+          </target>
+          <actual value="0">
+            <comment>
+              <narrative>CSO engagement resulted in one law drafted, one policy partially adopted, and one governmental policy improved for sustainable and inclusive development, enhancing access to environmental information, local climate planning, and indigenous seed preservation in Tunisia.</narrative>
+            </comment>
+          </actual>
+        </period>
+      </indicator>
+      <indicator measure="1" aggregation-status="true">
+        <title>
+          <narrative># of laws blocked, adopted, improved for sustainable and inclusive development as a result of CSO engagement</narrative>
+        </title>
+        <reference vocabulary="99" code="SCS021" indicator-uri="https://helpdesk-opendata-minbuza.nl/indicator-codelist " />
+        <baseline year="2021" value="0">
+          <comment>
+            <narrative>The law relating to renewables in Tunisia (Law No 2015-12) National solar plan: The Law was adopted due to the need to expand the installed capacity to ensure energy security in Tunisia, increase the share of renewable energy in the country’s energy mix and invite more private capital to participate in the sector. The Law aims at encouraging and facilitating tenders for private 
+investors in the renewable energy sector. The problem is actually related to the fact that the national company is monopolizing the renewable energy sector, in addition to that, energy transition in the country is based on mega projects and doesn’t foster the decentralization of renewable energy nor encourage entrepreneurs to invest at local level.
+
+Water Code and Water 2050 Strategy (to apply the water code): The water code update was adopted by the Tunisian parliament in 2021. However, water experts and CSOS were not happy with the version adopted. In this code, there was some unclarity in relation to the right to access to drinkable 
+water, lack of involving citizens in water management, gender issue was not included in this code despite the importance of this concept. Lack of involvement of local communities in the decision-making process, lack of decentralisation aspect. CSOs should make advocacy campaigns to influence decision-makers (ministry and parliament to adopt gender, inclusivity, and decentralization aspects).</narrative>
+          </comment>
+        </baseline>
+        <period>
+          <period-start iso-date="2021-01-01" />
+          <period-end iso-date="2023-06-30" />
+          <target value="2">
+            <comment>
+              <narrative>The law relating to renewables in Tunisia (Law No 2015-12) National solar plan: Inclusion and amendment: Decentralized energy transition is involved within the law and the national solar plan. Involvement of women in energy transition action and 
+programs (young entrepreneurs is leading energy transition). A specific article related to social and climate justice is adopted (solar plan, law).</narrative>
+            </comment>
+          </target>
+          <actual value="1">
+            <comment>
+              <narrative />
+            </comment>
+          </actual>
+        </period>
+      </indicator>
+      <indicator measure="1" aggregation-status="true">
+        <title>
+          <narrative># of laws blocked, adopted, improved for sustainable and inclusive development as a result of CSO engagement</narrative>
+        </title>
+        <reference vocabulary="99" code="SCS021" indicator-uri="https://helpdesk-opendata-minbuza.nl/indicator-codelist " />
+        <baseline year="2021" value="0">
+          <comment>
+            <narrative>The law relating to renewables in Tunisia (Law No 2015-12) National solar plan: The Law was adopted due to the need to expand the installed capacity to ensure energy security in Tunisia, increase the share of renewable energy in the country’s energy mix and invite more private capital to participate in the sector. The Law aims at encouraging and facilitating tenders for private 
+investors in the renewable energy sector. The problem is actually related to the fact that the national company is monopolizing the renewable energy sector, in addition to that, energy transition in the country is based on mega projects and doesn’t foster the decentralization of renewable energy nor encourage entrepreneurs to invest at local level.
+
+Water Code and Water 2050 Strategy (to apply the water code): The water code update was adopted by the Tunisian parliament in 2021. However, water experts and CSOS were not happy with the version adopted. In this code, there was some unclarity in relation to the right to access to drinkable 
+water, lack of involving citizens in water management, gender issue was not included in this code despite the importance of this concept. Lack of involvement of local communities in the decision-making process, lack of decentralisation aspect. CSOs should make advocacy campaigns to influence decision-makers (ministry and parliament to adopt gender, inclusivity, and decentralization aspects).</narrative>
+          </comment>
+        </baseline>
+        <period>
+          <period-start iso-date="2023-07-01" />
+          <period-end iso-date="2025-12-31" />
+          <target value="2">
+            <comment>
+              <narrative>The law relating to renewables in Tunisia (Law No 2015-12) National solar plan: Inclusion and amendment: Decentralized energy transition is involved within the law and the national solar plan. Involvement of women in energy transition action and 
+programs (young entrepreneurs is leading energy transition). A specific article related to social and climate justice is adopted (solar plan, law).</narrative>
+            </comment>
+          </target>
+          <actual value="1">
+            <comment>
+              <narrative />
+            </comment>
+          </actual>
+        </period>
+      </indicator>
+      <indicator measure="1" aggregation-status="true">
+        <title>
+          <narrative># of governmental policies blocked, adopted, improved for sustainable and inclusive development as a result of CSO engagement</narrative>
+        </title>
+        <reference vocabulary="99" code="SCS022" indicator-uri="https://helpdesk-opendata-minbuza.nl/indicator-codelist " />
+        <baseline year="2021" value="0">
+          <comment>
+            <narrative>National adaptation plan (Country orientations, food security, territorial management: The national adaptation plan (NAP) is actually under 
+preparation. Three ministries are undertaking the coordination of the NAP (indicated in the actors column). The NAP is elaborated at national level without a concrete involvement of the local authorities. The approach is more top-down with a few consultation process (CSOs was consulted at national level). Local adaptation plans and actions should be involved within this NAP, gender and climate justice should be highlighted and taken as a key pillar to determine adequate actions.
+
+The process is actually supported by the UNDP and FAO and fully coordinated by the ministry of local affairs and environment. A group of experts is preparing the NAP. Green Climate Fund is supporting financially the elaboration of the Tunisian NAP. The role of CSOs is very crucial because climate vulnerability in the country is very high and adaptation policy should take into consideration the social and human effects of the climate crisis.
+
+Low carbon and resilient national strategy: The low carbon and resilient national strategy include three key components: mitigation, adaptation and resilience. The economic situation in the country is considered as the main challenge to address and how to balance between international engagement and national context. How to ensure that this strategy is well considering just transition and ensuring and equal access to resources and jobs to the most vulnerable groups. This strategy is actually drafted and presented for consultation to national and local stakeholders. CSOs participated in the preparatory process and during the elaboration of the strategy.</narrative>
+          </comment>
+        </baseline>
+        <period>
+          <period-start iso-date="2021-01-01" />
+          <period-end iso-date="2025-12-31" />
+          <target value="2">
+            <comment>
+              <narrative>Just transition principles are well promoted and applied. The economic and social implications of the low carbon-strategy should be taken into account.
+
+Low carbon and resilient national strategy: Adoption, improvement, and implementation: Just transition principles are well promoted and applied. The 
+economic and social implications of the low carbon-strategy should be taken into account.
+</narrative>
+            </comment>
+          </target>
+          <actual value="0">
+            <comment>
+              <narrative>Civil society organization (CSO) engagement resulted in one environmental information policy brief drafted, two local climate planning guides partially adopted, and ongoing discussions to improve indigenous seed-saving policies for sustainable and inclusive development.</narrative>
+            </comment>
+          </actual>
+        </period>
+      </indicator>
+      <indicator measure="1" aggregation-status="true">
+        <title>
+          <narrative># of governmental policies blocked, adopted, improved for sustainable and inclusive development as a result of CSO engagement</narrative>
+        </title>
+        <reference vocabulary="99" code="SCS022" indicator-uri="https://helpdesk-opendata-minbuza.nl/indicator-codelist " />
+        <baseline year="2021" value="0">
+          <comment>
+            <narrative>National adaptation plan (Country orientations, food security, territorial management: The national adaptation plan (NAP) is actually under 
+preparation. Three ministries are undertaking the coordination of the NAP (indicated in the actors column). The NAP is elaborated at national level without a concrete involvement of the local authorities. The approach is more top-down with a few consultation process (CSOs was consulted at national level). Local adaptation plans and actions should be involved within this NAP, gender and climate justice should be highlighted and taken as a key pillar to determine adequate actions.
+
+The process is actually supported by the UNDP and FAO and fully coordinated by the ministry of local affairs and environment. A group of experts is preparing the NAP. Green Climate Fund is supporting financially the elaboration of the Tunisian NAP. The role of CSOs is very crucial because climate vulnerability in the country is very high and adaptation policy should take into consideration the social and human effects of the climate crisis.
+
+Low carbon and resilient national strategy: The low carbon and resilient national strategy include three key components: mitigation, adaptation and resilience. The economic situation in the country is considered as the main challenge to address and how to balance between international engagement and national context. How to ensure that this strategy is well considering just transition and ensuring and equal access to resources and jobs to the most vulnerable groups. This strategy is actually drafted and presented for consultation to national and local stakeholders. CSOs participated in the preparatory process and during the elaboration of the strategy.</narrative>
+          </comment>
+        </baseline>
+        <period>
+          <period-start iso-date="2021-01-01" />
+          <period-end iso-date="2023-06-30" />
+          <target value="2">
+            <comment>
+              <narrative>Just transition principles are well promoted and applied. The economic and social implications of the low carbon-strategy should be taken into account.
+
+Low carbon and resilient national strategy: Adoption, improvement, and implementation: Just transition principles are well promoted and applied. The 
+economic and social implications of the low carbon-strategy should be taken into account.
+</narrative>
+            </comment>
+          </target>
+          <actual value="3">
+            <comment>
+              <narrative />
+            </comment>
+          </actual>
+        </period>
+      </indicator>
+      <indicator measure="1" aggregation-status="true">
+        <title>
+          <narrative># of governmental policies blocked, adopted, improved for sustainable and inclusive development as a result of CSO engagement</narrative>
+        </title>
+        <reference vocabulary="99" code="SCS022" indicator-uri="https://helpdesk-opendata-minbuza.nl/indicator-codelist " />
+        <baseline year="2021" value="0">
+          <comment>
+            <narrative>National adaptation plan (Country orientations, food security, territorial management: The national adaptation plan (NAP) is actually under 
+preparation. Three ministries are undertaking the coordination of the NAP (indicated in the actors column). The NAP is elaborated at national level without a concrete involvement of the local authorities. The approach is more top-down with a few consultation process (CSOs was consulted at national level). Local adaptation plans and actions should be involved within this NAP, gender and climate justice should be highlighted and taken as a key pillar to determine adequate actions.
+
+The process is actually supported by the UNDP and FAO and fully coordinated by the ministry of local affairs and environment. A group of experts is preparing the NAP. Green Climate Fund is supporting financially the elaboration of the Tunisian NAP. The role of CSOs is very crucial because climate vulnerability in the country is very high and adaptation policy should take into consideration the social and human effects of the climate crisis.
+
+Low carbon and resilient national strategy: The low carbon and resilient national strategy include three key components: mitigation, adaptation and resilience. The economic situation in the country is considered as the main challenge to address and how to balance between international engagement and national context. How to ensure that this strategy is well considering just transition and ensuring and equal access to resources and jobs to the most vulnerable groups. This strategy is actually drafted and presented for consultation to national and local stakeholders. CSOs participated in the preparatory process and during the elaboration of the strategy.</narrative>
+          </comment>
+        </baseline>
+        <period>
+          <period-start iso-date="2023-07-01" />
+          <period-end iso-date="2025-12-31" />
+          <target value="2">
+            <comment>
+              <narrative>Just transition principles are well promoted and applied. The economic and social implications of the low carbon-strategy should be taken into account.
+
+Low carbon and resilient national strategy: Adoption, improvement, and implementation: Just transition principles are well promoted and applied. The 
+economic and social implications of the low carbon-strategy should be taken into account.
+</narrative>
+            </comment>
+          </target>
+          <actual value="3">
+            <comment>
+              <narrative />
+            </comment>
+          </actual>
+        </period>
+      </indicator>
+      <indicator measure="1" aggregation-status="true">
+        <title>
+          <narrative># of private sector company policies blocked, adopted, improved for sustainable and inclusive development as a result of CSO engagement</narrative>
+        </title>
+        <reference vocabulary="99" code="SCS023" indicator-uri="https://helpdesk-opendata-minbuza.nl/indicator-codelist " />
+        <baseline year="2021" value="0">
+          <comment>
+            <narrative />
+          </comment>
+        </baseline>
+        <period>
+          <period-start iso-date="2021-01-01" />
+          <period-end iso-date="2023-01-07" />
+          <target value="0">
+            <comment>
+              <narrative />
+            </comment>
+          </target>
+          <actual value="0">
+            <comment>
+              <narrative />
+            </comment>
+          </actual>
+        </period>
+      </indicator>
+      <indicator measure="1" aggregation-status="true">
+        <title>
+          <narrative># of by-laws blocked, adopted, improved for sustainable and inclusive development as a result of CSO engagement</narrative>
+        </title>
+        <reference vocabulary="99" code="SCS024" indicator-uri="https://helpdesk-opendata-minbuza.nl/indicator-codelist " />
+        <baseline year="2021" value="0">
+          <comment>
+            <narrative />
+          </comment>
+        </baseline>
+        <period>
+          <period-start iso-date="2021-01-01" />
+          <period-end iso-date="2025-12-31" />
+          <target value="0">
+            <comment>
+              <narrative />
+            </comment>
+          </target>
+          <actual value="0">
+            <comment>
+              <narrative />
+            </comment>
+          </actual>
+        </period>
+      </indicator>
+      <indicator measure="1" aggregation-status="true">
+        <title>
+          <narrative># of by-laws blocked, adopted, improved for sustainable and inclusive development as a result of CSO engagement</narrative>
+        </title>
+        <reference vocabulary="99" code="SCS024" indicator-uri="https://helpdesk-opendata-minbuza.nl/indicator-codelist " />
+        <baseline year="2021" value="0">
+          <comment>
+            <narrative />
+          </comment>
+        </baseline>
+        <period>
+          <period-start iso-date="2021-01-01" />
+          <period-end iso-date="2023-06-30" />
+          <target value="0">
+            <comment>
+              <narrative />
+            </comment>
+          </target>
+          <actual value="0">
+            <comment>
+              <narrative />
+            </comment>
+          </actual>
+        </period>
+      </indicator>
+      <indicator measure="1" aggregation-status="true">
+        <title>
+          <narrative># of by-laws blocked, adopted, improved for sustainable and inclusive development as a result of CSO engagement</narrative>
+        </title>
+        <reference vocabulary="99" code="SCS024" indicator-uri="https://helpdesk-opendata-minbuza.nl/indicator-codelist " />
+        <baseline year="2021" value="0">
+          <comment>
+            <narrative />
+          </comment>
+        </baseline>
+        <period>
+          <period-start iso-date="2023-07-01" />
+          <period-end iso-date="2025-12-31" />
+          <target value="0">
+            <comment>
+              <narrative />
+            </comment>
+          </target>
+          <actual value="0">
+            <comment>
+              <narrative />
+            </comment>
+          </actual>
+        </period>
+      </indicator>
+      <indicator measure="1" aggregation-status="true">
+        <title>
+          <narrative># of international agreements blocked, adopted, improved for sustainable and inclusive development as a result of CSO engagement</narrative>
+        </title>
+        <reference vocabulary="99" code="SCS025" indicator-uri="https://helpdesk-opendata-minbuza.nl/indicator-codelist " />
+        <baseline year="2021" value="0">
+          <comment>
+            <narrative />
+          </comment>
+        </baseline>
+        <period>
+          <period-start iso-date="2021-01-01" />
+          <period-end iso-date="2023-01-07" />
+          <target value="0">
+            <comment>
+              <narrative />
+            </comment>
+          </target>
+          <actual value="0">
+            <comment>
+              <narrative />
+            </comment>
+          </actual>
+        </period>
+      </indicator>
+    </result>
+    <result type="1" aggregation-status="true">
+      <title>
+        <narrative># of women led CSOs </narrative>
+      </title>
+      <indicator measure="1" aggregation-status="true">
+        <title>
+          <narrative># of women led CSOs </narrative>
+        </title>
+        <reference vocabulary="99" code="SCS061" indicator-uri="https://helpdesk-opendata-minbuza.nl/indicator-codelist " />
+        <baseline year="2021" value="0">
+          <comment>
+            <narrative />
+          </comment>
+        </baseline>
+        <period>
+          <period-start iso-date="2021-01-01" />
+          <period-end iso-date="2021-12-31" />
+          <target value="2">
+            <comment>
+              <narrative>We expect to engage new partners </narrative>
+            </comment>
+          </target>
+          <actual value="0">
+            <comment>
+              <narrative />
+            </comment>
+          </actual>
+        </period>
+      </indicator>
+      <indicator measure="1" aggregation-status="true">
+        <title>
+          <narrative># of women led CSOs </narrative>
+        </title>
+        <reference vocabulary="99" code="SCS061" indicator-uri="https://helpdesk-opendata-minbuza.nl/indicator-codelist " />
+        <baseline year="2021" value="0">
+          <comment>
+            <narrative />
+          </comment>
+        </baseline>
+        <period>
+          <period-start iso-date="2022-01-01" />
+          <period-end iso-date="2022-12-31" />
+          <target value="0">
+            <comment>
+              <narrative>We expect to engage new partners </narrative>
+            </comment>
+          </target>
+          <actual value="1">
+            <comment>
+              <narrative />
+            </comment>
+          </actual>
+        </period>
+      </indicator>
+      <indicator measure="1" aggregation-status="true">
+        <title>
+          <narrative># of women led CSOs </narrative>
+        </title>
+        <reference vocabulary="99" code="SCS061" indicator-uri="https://helpdesk-opendata-minbuza.nl/indicator-codelist " />
+        <baseline year="2021" value="0">
+          <comment>
+            <narrative />
+          </comment>
+        </baseline>
+        <period>
+          <period-start iso-date="2023-01-01" />
+          <period-end iso-date="2023-12-31" />
+          <target value="0">
+            <comment>
+              <narrative>We expect to engage new partners </narrative>
+            </comment>
+          </target>
+          <actual value="2">
+            <comment>
+              <narrative />
+            </comment>
+          </actual>
+        </period>
+      </indicator>
+      <indicator measure="1" aggregation-status="true">
+        <title>
+          <narrative># of women led CSOs </narrative>
+        </title>
+        <reference vocabulary="99" code="SCS061" indicator-uri="https://helpdesk-opendata-minbuza.nl/indicator-codelist " />
+        <baseline year="2021" value="0">
+          <comment>
+            <narrative />
+          </comment>
+        </baseline>
+        <period>
+          <period-start iso-date="2024-01-01" />
+          <period-end iso-date="2024-12-31" />
+          <target value="0">
+            <comment>
+              <narrative />
+            </comment>
+          </target>
+          <actual value="2">
+            <comment>
+              <narrative />
+            </comment>
+          </actual>
+        </period>
+      </indicator>
+      <indicator measure="1" aggregation-status="true">
+        <title>
+          <narrative># of women led CSOs </narrative>
+        </title>
+        <reference vocabulary="99" code="SCS061" indicator-uri="https://helpdesk-opendata-minbuza.nl/indicator-codelist " />
+        <baseline year="2021" value="0">
+          <comment>
+            <narrative />
+          </comment>
+        </baseline>
+        <period>
+          <period-start iso-date="2025-01-01" />
+          <period-end iso-date="2025-12-31" />
+          <target value="0">
+            <comment>
+              <narrative />
+            </comment>
+          </target>
+          <actual value="0">
+            <comment>
+              <narrative />
+            </comment>
+          </actual>
+        </period>
+      </indicator>
+    </result>
+    <result type="1" aggregation-status="true">
+      <title>
+        <narrative># of youth led CSOs</narrative>
+      </title>
+      <indicator measure="1" aggregation-status="true">
+        <title>
+          <narrative># of youth led CSOs</narrative>
+        </title>
+        <reference vocabulary="99" code="SCS062" indicator-uri="https://helpdesk-opendata-minbuza.nl/indicator-codelist " />
+        <baseline year="2021" value="0">
+          <comment>
+            <narrative />
+          </comment>
+        </baseline>
+        <period>
+          <period-start iso-date="2021-01-01" />
+          <period-end iso-date="2021-12-31" />
+          <target value="2">
+            <comment>
+              <narrative>We expect to engage new partners </narrative>
+            </comment>
+          </target>
+          <actual value="2">
+            <comment>
+              <narrative />
+            </comment>
+          </actual>
+        </period>
+      </indicator>
+      <indicator measure="1" aggregation-status="true">
+        <title>
+          <narrative># of youth led CSOs</narrative>
+        </title>
+        <reference vocabulary="99" code="SCS062" indicator-uri="https://helpdesk-opendata-minbuza.nl/indicator-codelist " />
+        <baseline year="2021" value="0">
+          <comment>
+            <narrative />
+          </comment>
+        </baseline>
+        <period>
+          <period-start iso-date="2022-01-01" />
+          <period-end iso-date="2022-12-31" />
+          <target value="0">
+            <comment>
+              <narrative>We expect to engage new partners </narrative>
+            </comment>
+          </target>
+          <actual value="5">
+            <comment>
+              <narrative />
+            </comment>
+          </actual>
+        </period>
+      </indicator>
+      <indicator measure="1" aggregation-status="true">
+        <title>
+          <narrative># of youth led CSOs</narrative>
+        </title>
+        <reference vocabulary="99" code="SCS062" indicator-uri="https://helpdesk-opendata-minbuza.nl/indicator-codelist " />
+        <baseline year="2021" value="0">
+          <comment>
+            <narrative />
+          </comment>
+        </baseline>
+        <period>
+          <period-start iso-date="2023-01-01" />
+          <period-end iso-date="2023-12-31" />
+          <target value="0">
+            <comment>
+              <narrative>We expect to engage new partners </narrative>
+            </comment>
+          </target>
+          <actual value="6">
+            <comment>
+              <narrative />
+            </comment>
+          </actual>
+        </period>
+      </indicator>
+      <indicator measure="1" aggregation-status="true">
+        <title>
+          <narrative># of youth led CSOs</narrative>
+        </title>
+        <reference vocabulary="99" code="SCS062" indicator-uri="https://helpdesk-opendata-minbuza.nl/indicator-codelist " />
+        <baseline year="2021" value="0">
+          <comment>
+            <narrative />
+          </comment>
+        </baseline>
+        <period>
+          <period-start iso-date="2024-01-01" />
+          <period-end iso-date="2024-12-31" />
+          <target value="0">
+            <comment>
+              <narrative />
+            </comment>
+          </target>
+          <actual value="6">
+            <comment>
+              <narrative />
+            </comment>
+          </actual>
+        </period>
+      </indicator>
+      <indicator measure="1" aggregation-status="true">
+        <title>
+          <narrative># of youth led CSOs</narrative>
+        </title>
+        <reference vocabulary="99" code="SCS062" indicator-uri="https://helpdesk-opendata-minbuza.nl/indicator-codelist " />
+        <baseline year="2021" value="0">
+          <comment>
+            <narrative />
+          </comment>
+        </baseline>
+        <period>
+          <period-start iso-date="2025-01-01" />
+          <period-end iso-date="2025-12-31" />
+          <target value="0">
+            <comment>
+              <narrative />
+            </comment>
+          </target>
+          <actual value="8">
+            <comment>
+              <narrative />
+            </comment>
+          </actual>
+        </period>
+      </indicator>
+    </result>
+    <result type="1" aggregation-status="true">
+      <title>
+        <narrative># of CSOs (not youth or women led) </narrative>
+      </title>
+      <indicator measure="1" aggregation-status="true">
+        <title>
+          <narrative># of CSOs (not youth or women led) </narrative>
+        </title>
+        <reference vocabulary="99" code="SCS063" indicator-uri="https://helpdesk-opendata-minbuza.nl/indicator-codelist " />
+        <baseline year="2021" value="0">
+          <comment>
+            <narrative />
+          </comment>
+        </baseline>
+        <period>
+          <period-start iso-date="2021-01-01" />
+          <period-end iso-date="2021-12-31" />
+          <target value="6">
+            <comment>
+              <narrative>We expect to engage new partners </narrative>
+            </comment>
+          </target>
+          <actual value="1">
+            <comment>
+              <narrative>We have one organization not women not youth led</narrative>
+            </comment>
+          </actual>
+        </period>
+      </indicator>
+      <indicator measure="1" aggregation-status="true">
+        <title>
+          <narrative># of CSOs (not youth or women led) </narrative>
+        </title>
+        <reference vocabulary="99" code="SCS063" indicator-uri="https://helpdesk-opendata-minbuza.nl/indicator-codelist " />
+        <baseline year="2021" value="0">
+          <comment>
+            <narrative />
+          </comment>
+        </baseline>
+        <period>
+          <period-start iso-date="2022-01-01" />
+          <period-end iso-date="2022-12-31" />
+          <target value="0">
+            <comment>
+              <narrative>We expect to engage new partners </narrative>
+            </comment>
+          </target>
+          <actual value="3">
+            <comment>
+              <narrative />
+            </comment>
+          </actual>
+        </period>
+      </indicator>
+      <indicator measure="1" aggregation-status="true">
+        <title>
+          <narrative># of CSOs (not youth or women led) </narrative>
+        </title>
+        <reference vocabulary="99" code="SCS063" indicator-uri="https://helpdesk-opendata-minbuza.nl/indicator-codelist " />
+        <baseline year="2021" value="0">
+          <comment>
+            <narrative />
+          </comment>
+        </baseline>
+        <period>
+          <period-start iso-date="2023-01-01" />
+          <period-end iso-date="2023-12-31" />
+          <target value="0">
+            <comment>
+              <narrative>We expect to engage new partners </narrative>
+            </comment>
+          </target>
+          <actual value="7">
+            <comment>
+              <narrative />
+            </comment>
+          </actual>
+        </period>
+      </indicator>
+      <indicator measure="1" aggregation-status="true">
+        <title>
+          <narrative># of CSOs (not youth or women led) </narrative>
+        </title>
+        <reference vocabulary="99" code="SCS063" indicator-uri="https://helpdesk-opendata-minbuza.nl/indicator-codelist " />
+        <baseline year="2021" value="0">
+          <comment>
+            <narrative />
+          </comment>
+        </baseline>
+        <period>
+          <period-start iso-date="2024-01-01" />
+          <period-end iso-date="2024-12-31" />
+          <target value="0">
+            <comment>
+              <narrative />
+            </comment>
+          </target>
+          <actual value="7">
+            <comment>
+              <narrative />
+            </comment>
+          </actual>
+        </period>
+      </indicator>
+      <indicator measure="1" aggregation-status="true">
+        <title>
+          <narrative># of CSOs (not youth or women led) </narrative>
+        </title>
+        <reference vocabulary="99" code="SCS063" indicator-uri="https://helpdesk-opendata-minbuza.nl/indicator-codelist " />
+        <baseline year="2021" value="0">
+          <comment>
+            <narrative />
+          </comment>
+        </baseline>
+        <period>
+          <period-start iso-date="2025-01-01" />
+          <period-end iso-date="2025-12-31" />
+          <target value="0">
+            <comment>
+              <narrative />
+            </comment>
+          </target>
+          <actual value="7">
+            <comment>
+              <narrative />
+            </comment>
+          </actual>
+        </period>
+      </indicator>
+    </result>
+    <result type="1" aggregation-status="true">
+      <title>
+        <narrative># of CSOs which are both women and youth led</narrative>
+      </title>
+      <indicator measure="1" aggregation-status="true">
+        <title>
+          <narrative># of CSOs which are both women and youth led</narrative>
+        </title>
+        <reference vocabulary="99" code="SCS064" indicator-uri="https://helpdesk-opendata-minbuza.nl/indicator-codelist " />
+        <baseline year="2021" value="0">
+          <comment>
+            <narrative />
+          </comment>
+        </baseline>
+        <period>
+          <period-start iso-date="2021-01-01" />
+          <period-end iso-date="2021-12-31" />
+          <target value="5">
+            <comment>
+              <narrative>We expect to engage new partners </narrative>
+            </comment>
+          </target>
+          <actual value="3">
+            <comment>
+              <narrative />
+            </comment>
+          </actual>
+        </period>
+      </indicator>
+      <indicator measure="1" aggregation-status="true">
+        <title>
+          <narrative># of CSOs which are both women and youth led</narrative>
+        </title>
+        <reference vocabulary="99" code="SCS064" indicator-uri="https://helpdesk-opendata-minbuza.nl/indicator-codelist " />
+        <baseline year="2021" value="0">
+          <comment>
+            <narrative />
+          </comment>
+        </baseline>
+        <period>
+          <period-start iso-date="2022-01-01" />
+          <period-end iso-date="2022-12-31" />
+          <target value="0">
+            <comment>
+              <narrative>We expect to engage new partners </narrative>
+            </comment>
+          </target>
+          <actual value="6">
+            <comment>
+              <narrative />
+            </comment>
+          </actual>
+        </period>
+      </indicator>
+      <indicator measure="1" aggregation-status="true">
+        <title>
+          <narrative># of CSOs which are both women and youth led</narrative>
+        </title>
+        <reference vocabulary="99" code="SCS064" indicator-uri="https://helpdesk-opendata-minbuza.nl/indicator-codelist " />
+        <baseline year="2021" value="0">
+          <comment>
+            <narrative />
+          </comment>
+        </baseline>
+        <period>
+          <period-start iso-date="2023-01-01" />
+          <period-end iso-date="2023-12-31" />
+          <target value="0">
+            <comment>
+              <narrative>We expect to engage new partners </narrative>
+            </comment>
+          </target>
+          <actual value="12">
+            <comment>
+              <narrative />
+            </comment>
+          </actual>
+        </period>
+      </indicator>
+      <indicator measure="1" aggregation-status="true">
+        <title>
+          <narrative># of CSOs which are both women and youth led</narrative>
+        </title>
+        <reference vocabulary="99" code="SCS064" indicator-uri="https://helpdesk-opendata-minbuza.nl/indicator-codelist " />
+        <baseline year="2021" value="0">
+          <comment>
+            <narrative />
+          </comment>
+        </baseline>
+        <period>
+          <period-start iso-date="2024-01-01" />
+          <period-end iso-date="2024-12-31" />
+          <target value="0">
+            <comment>
+              <narrative />
+            </comment>
+          </target>
+          <actual value="12">
+            <comment>
+              <narrative />
+            </comment>
+          </actual>
+        </period>
+      </indicator>
+      <indicator measure="1" aggregation-status="true">
+        <title>
+          <narrative># of CSOs which are both women and youth led</narrative>
+        </title>
+        <reference vocabulary="99" code="SCS064" indicator-uri="https://helpdesk-opendata-minbuza.nl/indicator-codelist " />
+        <baseline year="2021" value="0">
+          <comment>
+            <narrative />
+          </comment>
+        </baseline>
+        <period>
+          <period-start iso-date="2025-01-01" />
+          <period-end iso-date="2025-12-31" />
+          <target value="0">
+            <comment>
+              <narrative />
+            </comment>
+          </target>
+          <actual value="11">
+            <comment>
+              <narrative />
+            </comment>
+          </actual>
+        </period>
+      </indicator>
+    </result>
+  </iati-activity>
+  

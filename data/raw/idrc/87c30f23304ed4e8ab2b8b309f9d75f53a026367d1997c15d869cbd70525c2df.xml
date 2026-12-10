@@ -1,0 +1,235 @@
+<iati-activity last-updated-datetime="2026-09-01T15:01:40Z" xml:lang="en">
+        <iati-identifier>XM-DAC-301-2-110944-001</iati-identifier>
+        <reporting-org type="15" ref="XM-DAC-301-2">
+            <narrative xml:lang="en">International Development Research Centre</narrative>
+            <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            <narrative xml:lang="es">Centro Internacional de Investigaciones para el Desarrollo</narrative>
+        </reporting-org>
+        <title>
+            <narrative xml:lang="en">ACT4Equity: Action and accountability for equity in research for development</narrative>
+            <narrative xml:lang="fr">ACT4Equity : action et responsabilité en faveur de l’équité dans la recherche pour le développement</narrative>
+        </title>
+        <description type="1">
+            <narrative xml:lang="en">This project aims to refine a Southern-led vision of equity in research and to develop an action-oriented framework that enables Global South and North actors, such as funders, research institutions and evidence intermediaries, to embed this vision in their research and funding practices. The ultimate goal is to drive change in the research-for-development ecosystem through practical, evidence-based approaches. It emphasizes a shift in South-North and South-South relations in knowledge production, ensuring that historically underrepresented voices, including those of women, have a stronger role. 
+
+Among the project’s activities are an expanded understanding of the concept of equity in research that can translate into practical action and development of mechanisms to assess equity in South-North and South-South research partnerships and collaborations involving selected funders, researchers and other knowledge actors. This will help to assure greater accountability for actions and outcomes and enhance Southern leadership, collaboration and agency. 
+
+The project also includes seeking diverse funding partners and building relationships with global organizations and agencies. Efforts focus on mobilizing financial support and fostering collaborative learning and action between Global North and South actors, research funders, policy bodies and other stakeholders. These partnerships aim to catalyze more inclusive, trust-based and effective research initiatives and to align with related projects for greater systemic impact.</narrative>
+            <narrative xml:lang="fr">Ce projet vise à affiner une vision de l’équité en recherche portée par le Sud et à élaborer un cadre opérationnel permettant aux acteurs et actrices du Sud et du Nord, tels que les organismes subventionnaires de la recherche, les institutions de recherche et les intermédiaires de la connaissance, d’intégrer cette vision dans leurs pratiques de recherche et de financement. L’objectif final est de favoriser le changement dans l’écosystème de la recherche pour le développement grâce à des approches pratiques fondées sur les données probantes. Il met l’accent sur un changement dans les relations Sud-Nord et Sud-Sud en matière de production de connaissances, afin de veiller à ce que les voix historiquement sous-représentées, y compris celles des femmes, jouent un rôle plus important. 
+
+Parmi les activités du projet figure une compréhension élargie du concept d’équité en recherche, qui peut se traduire par des actions pratiques et l’élaboration de mécanismes pour évaluer l’équité des partenariats et collaborations Sud-Nord et Sud-Sud impliquant des organismes subventionnaires de la recherche, des chercheurs et chercheuses et d’autres parties prenantes du savoir données. Cela contribuera à assurer une plus grande responsabilité quant aux actions et aux résultats et renforcera le leadership, la collaboration et l’autonomie du Sud. 
+
+Le projet vise également la recherche de partenaires de financement diversifiés et l’établissement de relations avec des organismes et agences mondiaux. Les efforts visent à mobiliser un soutien financier et à favoriser l’apprentissage collaboratif et l’action entre les acteurs et actrices du Nord et du Sud, les organismes subventionnaires de la recherche, les organismes politiques et d’autres parties prenantes. Ces partenariats visent à catalyser des initiatives de recherche plus inclusives, fondées sur la confiance et efficaces, et à s’aligner sur les projets connexes pour un effet systémique plus important.</narrative>
+        </description>
+        <participating-org role="2" type="21">
+            <narrative xml:lang="en">Group of Analysis for Development</narrative>
+            <narrative xml:lang="fr">Groupe d'analyse pour le développement</narrative>
+            <narrative xml:lang="es">Grupo de Análisis para el Desarrollo</narrative>
+        </participating-org>
+        <participating-org role="3" type="15" ref="XM-DAC-301-2">
+            <narrative xml:lang="en">International Development Research Centre</narrative>
+            <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+        </participating-org>
+        <participating-org role="4" type="21">
+            <narrative xml:lang="en">Group of Analysis for Development</narrative>
+            <narrative xml:lang="fr">Groupe d'analyse pour le développement</narrative>
+            <narrative xml:lang="es">Grupo de Análisis para el Desarrollo</narrative>
+        </participating-org>
+        <participating-org role="1" type="10" ref="XM-DAC-301-2">
+            <narrative xml:lang="en">Canada. Parliament</narrative>
+            <narrative xml:lang="fr">Canada. Parlement</narrative>
+            <narrative xml:lang="es">Canadá. Parlamento</narrative>
+        </participating-org>
+        <activity-status code="2" />
+        <activity-date iso-date="2025-11-01" type="2" />
+        <activity-date iso-date="2027-05-01" type="3" />
+        <contact-info type="1">
+            <organisation>
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </organisation>
+            <telephone>(+1) 613-236-6163</telephone>
+            <email>info@idrc.ca</email>
+            <website>http://www.idrc.ca</website>
+            <mailing-address>
+                <narrative xml:lang="en">PO Box 8500, Ottawa ON Canada, K1G 3H9</narrative>
+                <narrative xml:lang="fr">CP 8500, Ottawa ON Canada, K1G 3H9</narrative>
+            </mailing-address>
+        </contact-info>
+        <activity-scope code="1" />
+        <recipient-region code="998" percentage="100" vocabulary="1" />
+        <sector vocabulary="1" code="43082" percentage="100" />
+        <policy-marker vocabulary="1" code="1" significance="1" />
+        <policy-marker vocabulary="1" code="2" significance="0" />
+        <policy-marker vocabulary="1" code="3" significance="0" />
+        <policy-marker vocabulary="1" code="4" significance="0" />
+        <policy-marker vocabulary="1" code="5" significance="0" />
+        <policy-marker vocabulary="1" code="6" significance="0" />
+        <policy-marker vocabulary="1" code="7" significance="0" />
+        <policy-marker vocabulary="1" code="8" significance="0" />
+        <policy-marker vocabulary="1" code="9" significance="0" />
+        <collaboration-type code="1" />
+        <default-flow-type code="10" />
+        <default-finance-type code="110" />
+        <default-aid-type code="C01" />
+        <default-tied-status code="5" />
+        <budget status="2" type="2">
+            <period-start iso-date="2026-04-01" />
+            <period-end iso-date="2027-03-31" />
+            <value currency="CAD" value-date="2027-03-31">0.00</value>
+        </budget>
+        <budget status="2" type="1">
+            <period-start iso-date="2025-04-01" />
+            <period-end iso-date="2026-03-31" />
+            <value currency="CAD" value-date="2026-03-31">448400.00</value>
+        </budget>
+        <planned-disbursement type="1">
+            <period-start iso-date="2027-04-01" />
+            <period-end iso-date="2028-03-31" />
+            <value currency="CAD" value-date="2027-04-01">22420.00</value>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="21">
+                <narrative xml:lang="en">Group of Analysis for Development</narrative>
+                <narrative xml:lang="fr">Groupe d'analyse pour le développement</narrative>
+                <narrative xml:lang="es">Grupo de Análisis para el Desarrollo</narrative>
+            </receiver-org>
+        </planned-disbursement>
+        <planned-disbursement type="1">
+            <period-start iso-date="2025-04-01" />
+            <period-end iso-date="2026-03-31" />
+            <value currency="CAD" value-date="2025-04-01">150500.00</value>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="21">
+                <narrative xml:lang="en">Group of Analysis for Development</narrative>
+                <narrative xml:lang="fr">Groupe d'analyse pour le développement</narrative>
+                <narrative xml:lang="es">Grupo de Análisis para el Desarrollo</narrative>
+            </receiver-org>
+        </planned-disbursement>
+        <planned-disbursement type="1">
+            <period-start iso-date="2026-04-01" />
+            <period-end iso-date="2027-03-31" />
+            <value currency="CAD" value-date="2026-04-01">275480.00</value>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="21">
+                <narrative xml:lang="en">Group of Analysis for Development</narrative>
+                <narrative xml:lang="fr">Groupe d'analyse pour le développement</narrative>
+                <narrative xml:lang="es">Grupo de Análisis para el Desarrollo</narrative>
+            </receiver-org>
+        </planned-disbursement>
+        <transaction>
+            <transaction-type code="3" />
+            <transaction-date iso-date="2025-12-31" />
+            <value currency="CAD" value-date="2025-12-31">150500.00</value>
+            <description>
+                <narrative xml:lang="en">Disbursement</narrative>
+                <narrative xml:lang="fr">Décaissement</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="21">
+                <narrative xml:lang="en">Group of Analysis for Development</narrative>
+                <narrative xml:lang="fr">Groupe d'analyse pour le développement</narrative>
+                <narrative xml:lang="es">Grupo de Análisis para el Desarrollo</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="3" />
+            <transaction-date iso-date="2026-06-30" />
+            <value currency="CAD" value-date="2026-06-30">103700.00</value>
+            <description>
+                <narrative xml:lang="en">Disbursement</narrative>
+                <narrative xml:lang="fr">Décaissement</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="21">
+                <narrative xml:lang="en">Group of Analysis for Development</narrative>
+                <narrative xml:lang="fr">Groupe d'analyse pour le développement</narrative>
+                <narrative xml:lang="es">Grupo de Análisis para el Desarrollo</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="2" />
+            <transaction-date iso-date="2025-12-31" />
+            <value currency="CAD" value-date="2025-12-31">150500.00</value>
+            <description>
+                <narrative xml:lang="en">Outgoing Commitment</narrative>
+                <narrative xml:lang="fr">Engagement sortant</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="21">
+                <narrative xml:lang="en">Group of Analysis for Development</narrative>
+                <narrative xml:lang="fr">Groupe d'analyse pour le développement</narrative>
+                <narrative xml:lang="es">Grupo de Análisis para el Desarrollo</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="2" />
+            <transaction-date iso-date="2026-06-30" />
+            <value currency="CAD" value-date="2026-06-30">103700.00</value>
+            <description>
+                <narrative xml:lang="en">Outgoing Commitment</narrative>
+                <narrative xml:lang="fr">Engagement sortant</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="21">
+                <narrative xml:lang="en">Group of Analysis for Development</narrative>
+                <narrative xml:lang="fr">Groupe d'analyse pour le développement</narrative>
+                <narrative xml:lang="es">Grupo de Análisis para el Desarrollo</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="11" />
+            <transaction-date iso-date="2025-12-31" />
+            <value currency="CAD" value-date="2025-12-31">448400.00</value>
+            <description>
+                <narrative xml:lang="en">Incoming Commitment</narrative>
+                <narrative xml:lang="fr">Engagement entrant</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">Canada. Parliament</narrative>
+                <narrative xml:lang="fr">Canada. Parlement</narrative>
+                <narrative xml:lang="es">Canadá. Parlamento</narrative>
+            </provider-org>
+            <receiver-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <conditions attached="1">
+            <condition type="2">
+                <narrative xml:lang="en">Grant is conditional on completion of specified terms of reference, receipt of specified deliverables</narrative>
+                <narrative xml:lang="fr">La bourse est octroyée à condition de respecter le mandat établi et de livrer les résultats attendus</narrative>
+            </condition>
+            <condition type="3">
+                <narrative xml:lang="en">Grant is conditional on periodic submission of a detailed accounting of expenditure of funds received from IDRC accompanied by estimation of budget for the next reporting period</narrative>
+                <narrative xml:lang="fr">La bourse est octroyée à condition de périodiquement présenter une justification détaillée de l'utilisation des fonds versés par le CRDI ainsi qu'une estimation budgétaire de la période de rapport suivante</narrative>
+            </condition>
+        </conditions>
+    </iati-activity>
+
+    

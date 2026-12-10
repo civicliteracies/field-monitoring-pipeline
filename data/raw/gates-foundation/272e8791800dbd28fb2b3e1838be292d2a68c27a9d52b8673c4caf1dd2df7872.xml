@@ -1,0 +1,228 @@
+<iati-activity xml:lang="en" default-currency="USD" hierarchy="1" last-updated-datetime="2026-12-07T16:40:35" humanitarian="0">
+    <iati-identifier>DAC-1601-INV-073932</iati-identifier>
+    <reporting-org ref="DAC-1601" type="60" secondary-reporter="0">
+      <narrative>Gates Foundation</narrative>
+    </reporting-org>
+    <title>
+      <narrative>HCA 2024 Reinvestment reinvestment planning grant</narrative>
+    </title>
+    <description type="2">
+      <narrative>to raise the political salience of foundational literacy and numeracy (FLN), and encourage the use of data to track progress and for accountability in achieving learning outcomes</narrative>
+    </description>
+    <participating-org ref="DAC-1601" type="60" role="1">
+      <narrative>Gates Foundation</narrative>
+    </participating-org>
+    <participating-org role="4" ref="XM-DAC-23000" type="24" crs-channel-code="23000">
+      <narrative>Human Capital Africa</narrative>
+    </participating-org>
+    <activity-status code="4" />
+    <activity-date type="1" iso-date="2024-05-01">
+      <narrative>Planned start date of the activity</narrative>
+    </activity-date>
+    <activity-date type="2" iso-date="2024-05-01" />
+    <activity-date type="3" iso-date="2025-01-15" />
+    <activity-date type="4" iso-date="2025-11-21" />
+    <contact-info type="1">
+      <email>info@gatesfoundation.org</email>
+      <mailing-address>
+        <narrative>PO Box 23350 Seattle, WA 98102-0650</narrative>
+      </mailing-address>
+    </contact-info>
+    <activity-scope code="2" />
+    <recipient-region code="289" vocabulary="1" percentage="100.0" />
+    <location>
+      <location-reach code="2" />
+      <name>
+        <narrative>South of Sahara, regional</narrative>
+      </name>
+      <description>
+        <narrative>South of Sahara, regional</narrative>
+      </description>
+      <exactness code="2" />
+    </location>
+    <sector percentage="100.0" code="11110" vocabulary="1" />
+    <tag code="1" vocabulary="2" />
+    <tag code="4" vocabulary="2" />
+    <tag code="17" vocabulary="2" />
+    <policy-marker code="1" significance="0" vocabulary="1" />
+    <policy-marker code="7" significance="0" vocabulary="1" />
+    <policy-marker code="9" significance="0" vocabulary="1" />
+    <policy-marker code="10" significance="0" vocabulary="1" />
+    <policy-marker code="12" significance="0" vocabulary="1" />
+    <collaboration-type code="6" />
+    <default-flow-type code="30" />
+    <default-finance-type code="110" />
+    <default-aid-type code="C01" vocabulary="1" />
+    <default-tied-status code="5" />
+    <budget type="1" status="2">
+      <period-start iso-date="2024-01-01" />
+      <period-end iso-date="2024-12-31" />
+      <value currency="USD" value-date="2024-01-01">500000.00</value>
+    </budget>
+    <capital-spend percentage="0" />
+    <transaction>
+      <transaction-type code="2" />
+      <transaction-date iso-date="2024-05-01" />
+      <value currency="USD" value-date="2024-05-01">500000.00</value>
+      <provider-org type="60" ref="DAC-1601">
+        <narrative>Gates Foundation</narrative>
+      </provider-org>
+      <receiver-org ref="XM-DAC-23000" type="24">
+        <narrative>Human Capital Africa</narrative>
+      </receiver-org>
+      <disbursement-channel code="4" />
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2024-05-01" />
+      <value currency="USD" value-date="2024-05-01">500000.00</value>
+      <provider-org type="60" ref="DAC-1601">
+        <narrative>Gates Foundation</narrative>
+      </provider-org>
+      <receiver-org ref="XM-DAC-23000" type="24">
+        <narrative>Human Capital Africa</narrative>
+      </receiver-org>
+      <disbursement-channel code="4" />
+    </transaction>
+    <document-link url="https://www.gatesfoundation.org/about/how-we-work/grant-opportunities" format="text/html">
+      <title>
+        <narrative>Tenders</narrative>
+      </title>
+      <category code="A10" />
+      <language code="en" />
+    </document-link>
+    <document-link url="https://docs.gatesfoundation.org/documents/TI_Contributions.xlsx" format="text/html">
+      <title>
+        <narrative>Revenue</narrative>
+      </title>
+      <category code="B01" />
+      <language code="en" />
+    </document-link>
+    <document-link url="https://www.gatesfoundation.org/about/financials/annual-reports" format="text/html">
+      <title>
+        <narrative>Annual report</narrative>
+      </title>
+      <category code="B02" />
+      <language code="en" />
+    </document-link>
+    <document-link url="https://www.gatesfoundation.org/about/how-we-work" format="text/html">
+      <title>
+        <narrative>Institutional Strategy Paper</narrative>
+      </title>
+      <category code="B02" />
+      <language code="en" />
+    </document-link>
+    <document-link url="https://www.gatesfoundation.org/about/policies-and-resources/evaluation-policy" format="text/html">
+      <title>
+        <narrative>Institutional Strategy Paper</narrative>
+      </title>
+      <category code="B02" />
+      <language code="en" />
+    </document-link>
+    <document-link url="https://www.gatesfoundation.org/about/committed-grants" format="text/html">
+      <title>
+        <narrative>Institutional Strategy Paper</narrative>
+      </title>
+      <category code="B02" />
+      <language code="en" />
+    </document-link>
+    <document-link url="https://www.gatesfoundation.org/about/policies-and-resources/information-sharing-approach" format="text/html">
+      <title>
+        <narrative>Institutional Strategy Paper</narrative>
+      </title>
+      <category code="B02" />
+      <language code="en" />
+    </document-link>
+    <document-link url="https://www.gatesfoundation.org/about/how-we-work/our-commitment-to-grantees" format="text/html">
+      <title>
+        <narrative>Institutional Strategy Paper</narrative>
+      </title>
+      <category code="B02" />
+      <language code="en" />
+    </document-link>
+    <document-link url="https://www.gatesfoundation.org/ideas/media-center" format="text/html">
+      <title>
+        <narrative>Institutional Strategy Paper</narrative>
+      </title>
+      <category code="B02" />
+      <language code="en" />
+    </document-link>
+    <document-link url="https://www.gatesfoundation.org/ideas/annual-letters" format="text/html">
+      <title>
+        <narrative>Institutional Strategy Paper</narrative>
+      </title>
+      <category code="B02" />
+      <language code="en" />
+    </document-link>
+    <document-link url="https://www.gatesfoundation.org/about/policies-and-resources/open-access-policy" format="text/html">
+      <title>
+        <narrative>Open access policy</narrative>
+      </title>
+      <category code="B02" />
+      <language code="en" />
+    </document-link>
+    <document-link url="https://www.gatesfoundation.org/our-work" format="text/html">
+      <title>
+        <narrative>Aid Allocation Policy</narrative>
+      </title>
+      <category code="B04" />
+      <language code="en" />
+    </document-link>
+    <document-link url="https://www.gatesfoundation.org/about/how-we-work/grant-applicant-faq" format="text/html">
+      <title>
+        <narrative>Procurement Policy and Procedure</narrative>
+      </title>
+      <category code="B05" />
+      <language code="en" />
+    </document-link>
+    <document-link url="https://www.gatesfoundation.org/about/financials" format="text/html">
+      <title>
+        <narrative>Institutional Audit Report</narrative>
+      </title>
+      <category code="B06" />
+      <language code="en" />
+    </document-link>
+    <document-link url="https://www.gatesfoundation.org/about/financials" format="text/html">
+      <title>
+        <narrative>Country Audit Report</narrative>
+      </title>
+      <category code="B07" />
+      <language code="en" />
+    </document-link>
+    <document-link url="https://www.gatesfoundation.org/about/how-we-work/what-we-do-not-fund" format="text/html">
+      <title>
+        <narrative>Exclusions Policy</narrative>
+      </title>
+      <category code="B08" />
+      <language code="en" />
+    </document-link>
+    <document-link url="https://www.gatesfoundation.org/our-work" format="text/html">
+      <title>
+        <narrative>Thematic Strategy</narrative>
+      </title>
+      <category code="B12" />
+      <language code="en" />
+    </document-link>
+    <document-link url="https://www.gatesfoundation.org/about/policies-and-resources/evaluation-policy" format="text/html">
+      <title>
+        <narrative>Evaluations policy</narrative>
+      </title>
+      <category code="B14" />
+      <language code="en" />
+    </document-link>
+    <document-link url="https://www.gatesfoundation.org/about/policies-and-resources/global-access-statement" format="text/html">
+      <title>
+        <narrative>General terms and conditions</narrative>
+      </title>
+      <category code="B15" />
+      <language code="en" />
+    </document-link>
+    <document-link url="https://www.gatesfoundation.org" format="text/html">
+      <title>
+        <narrative>Organization web page</narrative>
+      </title>
+      <category code="B16" />
+      <language code="en" />
+    </document-link>
+  </iati-activity>
+  

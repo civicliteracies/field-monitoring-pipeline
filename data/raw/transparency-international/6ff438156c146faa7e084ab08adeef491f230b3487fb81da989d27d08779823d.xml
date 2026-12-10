@@ -1,0 +1,692 @@
+<iati-activity last-updated-datetime="2026-09-20T15:00:00" xml:lang="en" default-currency="BDT">
+    <iati-identifier>1301-4.000039</iati-identifier>
+    <reporting-org ref="BD-NAB-1301" type="22" secondary-reporter="0">
+      <narrative>Transparency International Bangladesh</narrative>
+    </reporting-org>
+    <title>
+      <narrative>Operating Budget - PACTA Project</narrative>
+    </title>
+    <description type="1">
+      <narrative>Transparency International Bangladesh aims to reduce corruption by engaging citizens, adding the use of an innovative digital tool for community monitoring. Based on the evidence collected on corruption incidences, the project will reinforce policy advocacy and engagement at different levels.</narrative>
+    </description>
+    <participating-org ref="GB-GOV-1" role="1" type="10">
+      <narrative>Foreign, Commonwealth &amp; Development Office (FCDO)</narrative>
+    </participating-org>    
+    <participating-org role="1" type="10">
+      <narrative>Swiss Agency for Development and Cooperation (SDC)</narrative>
+    </participating-org>
+    <participating-org role="1" type="10">
+      <narrative>Swedish International Development Cooperation Agency (SIDA)</narrative>
+    </participating-org>
+    <participating-org role="1" type="10">
+      <narrative>Government of the Netherlands</narrative>
+    </participating-org>
+    <participating-org role="1" type="10">
+      <narrative>FCDO / USAID</narrative>
+    </participating-org>
+    <participating-org role="1" type="21">
+      <narrative>Open Society Foundations (OSF)</narrative>
+    </participating-org>
+    <participating-org ref="BD-NAB-1301" role="4" type="22">
+      <narrative>Transparency International Bangladesh</narrative>
+    </participating-org>		
+    <other-identifier ref="1301" type="B1" />
+    <activity-status code="2" />
+    <activity-date iso-date="2022-04-01" type="2" />
+    <activity-date iso-date="2026-06-30" type="3" />
+    <contact-info>
+      <organisation>
+        <narrative>Transparency International Bangladesh</narrative>
+      </organisation>
+      <person-name>
+        <narrative>Mehboob Elahi</narrative>
+      </person-name>
+      <email>mehboob.elahi@ti-bangladesh.org</email>
+      <website>www.ti-bangladesh.org</website>
+      <mailing-address>
+        <narrative>MIDAS Centre (4th &amp; 5th Floor), House 5, Road 16 (new) 27 (old), Dhanmondi, Dhaka-1209, Bangladesh.</narrative>
+      </mailing-address>
+    </contact-info>
+    <activity-scope code="4" />
+    <recipient-country code="BD" />
+    <sector code="15113" percentage="100" />
+    <collaboration-type code="3" />
+    <default-flow-type code="10" />
+    <default-tied-status code="4" />
+	
+    <budget type="1">
+      <period-start iso-date="2026-01-01" />
+      <period-end iso-date="2026-12-31" /> 
+      <value currency="BDT" value-date="2026-01-01">796260405</value>
+    </budget>
+    <budget type="2">
+      <period-start iso-date="2026-01-01" />
+      <period-end iso-date="2026-12-31" />
+      <value currency="BDT" value-date="2025-05-23">796002098</value>
+    </budget>
+
+    
+    <transaction>
+      <transaction-type code="1" />
+      <transaction-date iso-date="2022-04-21" />
+      <value currency="BDT" value-date="2022-04-21">44500000</value>
+      <description>
+        <narrative>Installment</narrative>
+      </description>
+      <provider-org>
+        <narrative>Swiss Agency for Development and Cooperation (SDC)</narrative>
+      </provider-org>
+    </transaction>
+    <transaction>
+      <transaction-type code="1" />
+      <transaction-date iso-date="2022-08-11" />
+      <value currency="BDT" value-date="2022-08-11">17889800</value>
+      <description>
+        <narrative>Installment</narrative>
+      </description>
+      <provider-org>
+        <narrative>Swiss Agency for Development and Cooperation (SDC)</narrative>
+      </provider-org>
+    </transaction>
+    <transaction>
+      <transaction-type code="1" />
+      <transaction-date iso-date="2022-09-22" />
+      <value currency="BDT" value-date="2022-09-22">62389800</value>
+      <description>
+        <narrative>Installment</narrative>
+      </description>
+      <provider-org>
+        <narrative>Swiss Agency for Development and Cooperation (SDC)</narrative>
+      </provider-org>
+    </transaction>
+    <transaction>
+      <transaction-type code="1" />
+      <transaction-date iso-date="2023-01-31" />
+      <value currency="BDT" value-date="2023-01-31">50287058</value>
+      <description>
+        <narrative>Installment</narrative>
+      </description>
+      <provider-org>
+        <narrative>Swiss Agency for Development and Cooperation (SDC)</narrative>
+      </provider-org>
+    </transaction>
+    <transaction>
+      <transaction-type code="1" />
+      <transaction-date iso-date="2023-08-17" />
+      <value currency="BDT" value-date="2023-08-17">62389800</value>
+      <description>
+        <narrative>Installment</narrative>
+      </description>
+      <provider-org>
+        <narrative>Swiss Agency for Development and Cooperation (SDC)</narrative>
+      </provider-org>
+    </transaction>
+    <transaction>
+      <transaction-type code="1" />
+      <transaction-date iso-date="2024-03-12" />
+      <value currency="BDT" value-date="2024-03-12">62389800</value>
+      <description>
+        <narrative>Installment</narrative>
+      </description>
+      <provider-org>
+        <narrative>Swiss Agency for Development and Cooperation (SDC)</narrative>
+      </provider-org>
+    </transaction>
+    <transaction>
+      <transaction-type code="1" />
+      <transaction-date iso-date="2024-09-17" />
+      <value currency="BDT" value-date="2024-09-17">62389800</value>
+      <description>
+        <narrative>Installment</narrative>
+      </description>
+      <provider-org>
+        <narrative>Swiss Agency for Development and Cooperation (SDC)</narrative>
+      </provider-org>
+    </transaction>
+    <transaction>
+      <transaction-type code="1" />
+      <transaction-date iso-date="2025-03-19" />
+      <value currency="BDT" value-date="2025-03-19">62389800</value>
+      <description>
+        <narrative>Installment</narrative>
+      </description>
+      <provider-org>
+        <narrative>Swiss Agency for Development and Cooperation (SDC)</narrative>
+      </provider-org>
+    </transaction>
+    <transaction>
+      <transaction-type code="1" />
+      <transaction-date iso-date="2025-09-22" />
+      <value currency="BDT" value-date="2025-09-22">62389800</value>
+      <description>
+        <narrative>Installment</narrative>
+      </description>
+      <provider-org>
+        <narrative>Swiss Agency for Development and Cooperation (SDC)</narrative>
+      </provider-org>
+    </transaction>
+    <transaction>
+      <transaction-type code="1" />
+      <transaction-date iso-date="2026-06-24" />
+      <value currency="BDT" value-date="2026-06-24">62389800</value>
+      <description>
+        <narrative>Installment</narrative>
+      </description>
+      <provider-org>
+        <narrative>Swiss Agency for Development and Cooperation (SDC)</narrative>
+      </provider-org>
+    </transaction>
+
+    
+    <transaction>
+      <transaction-type code="1" />
+      <transaction-date iso-date="2022-05-05" />
+      <value currency="BDT" value-date="2022-05-05">86819244</value>
+      <description>
+        <narrative>Installment</narrative>
+      </description>
+      <provider-org>
+        <narrative>Swedish International Development Cooperation Agency (SIDA)</narrative>
+      </provider-org>
+    </transaction>
+    <transaction>
+      <transaction-type code="1" />
+      <transaction-date iso-date="2022-09-27" />
+      <value currency="BDT" value-date="2022-09-27">58023548</value>
+      <description>
+        <narrative>Installment</narrative>
+      </description>
+      <provider-org>
+        <narrative>Swedish International Development Cooperation Agency (SIDA)</narrative>
+      </provider-org>
+    </transaction>
+    <transaction>
+      <transaction-type code="1" />
+      <transaction-date iso-date="2023-04-24" />
+      <value currency="BDT" value-date="2023-04-24">35644922</value>
+      <description>
+        <narrative>Installment</narrative>
+      </description>
+      <provider-org>
+        <narrative>Swedish International Development Cooperation Agency (SIDA)</narrative>
+      </provider-org>
+    </transaction>
+    <transaction>
+      <transaction-type code="1" />
+      <transaction-date iso-date="2024-04-23" />
+      <value currency="BDT" value-date="2024-04-23">50270232.36</value>
+      <description>
+        <narrative>Installment</narrative>
+      </description>
+      <provider-org>
+        <narrative>Swedish International Development Cooperation Agency (SIDA)</narrative>
+      </provider-org>
+    </transaction>
+    <transaction>
+      <transaction-type code="1" />
+      <transaction-date iso-date="2024-09-29" />
+      <value currency="BDT" value-date="2024-09-29">54165456.10</value>
+      <description>
+        <narrative>Installment</narrative>
+      </description>
+      <provider-org>
+        <narrative>Swedish International Development Cooperation Agency (SIDA)</narrative>
+      </provider-org>
+    </transaction>
+    <transaction>
+      <transaction-type code="1" />
+      <transaction-date iso-date="2025-05-14" />
+      <value currency="BDT" value-date="2025-05-14">61552277.71</value>
+      <description>
+        <narrative>Installment</narrative>
+      </description>
+      <provider-org>
+        <narrative>Swedish International Development Cooperation Agency (SIDA)</narrative>
+      </provider-org>
+    </transaction>
+    <transaction>
+      <transaction-type code="1" />
+      <transaction-date iso-date="2025-07-14" />
+      <value currency="BDT" value-date="2025-07-14">120872191.33</value>
+      <description>
+        <narrative>Installment</narrative>
+      </description>
+      <provider-org>
+        <narrative>Swedish International Development Cooperation Agency (SIDA)</narrative>
+      </provider-org>
+    </transaction>
+    <transaction>
+      <transaction-type code="1" />
+      <transaction-date iso-date="2025-09-04" />
+      <value currency="BDT" value-date="2025-09-04">64315823.07</value>
+      <description>
+        <narrative>Installment</narrative>
+      </description>
+      <provider-org>
+        <narrative>Swedish International Development Cooperation Agency (SIDA)</narrative>
+      </provider-org>
+    </transaction>
+    <transaction>
+      <transaction-type code="1" />
+      <transaction-date iso-date="2026-03-25" />
+      <value currency="BDT" value-date="2026-03-25">64669146.34</value>
+      <description>
+        <narrative>Installment</narrative>
+      </description>
+      <provider-org>
+        <narrative>Swedish International Development Cooperation Agency (SIDA)</narrative>
+      </provider-org>
+    </transaction>
+    <transaction>
+      <transaction-type code="1" />
+      <transaction-date iso-date="2026-06-22" />
+      <value currency="BDT" value-date="2026-06-22">69415776.74</value>
+      <description>
+        <narrative>Installment</narrative>
+      </description>
+      <provider-org>
+        <narrative>Swedish International Development Cooperation Agency (SIDA)</narrative>
+      </provider-org>
+    </transaction>
+
+    
+    <transaction>
+      <transaction-type code="1" />
+      <transaction-date iso-date="2023-03-12" />
+      <value currency="BDT" value-date="2023-03-12">8500000</value>
+      <description>
+        <narrative>Installment</narrative>
+      </description>
+      <provider-org>
+        <narrative>Government of the Netherlands</narrative>
+      </provider-org>
+    </transaction>
+    <transaction>
+      <transaction-type code="1" />
+      <transaction-date iso-date="2023-12-05" />
+      <value currency="BDT" value-date="2023-12-05">8176140</value>
+      <description>
+        <narrative>Installment</narrative>
+      </description>
+      <provider-org>
+        <narrative>Government of the Netherlands</narrative>
+      </provider-org>
+    </transaction>
+    <transaction>
+      <transaction-type code="1" />
+      <transaction-date iso-date="2024-12-09" />
+      <value currency="BDT" value-date="2024-12-09">8500000</value>
+      <description>
+        <narrative>Installment</narrative>
+      </description>
+      <provider-org>
+        <narrative>Government of the Netherlands</narrative>
+      </provider-org>
+    </transaction>
+    <transaction>
+      <transaction-type code="1" />
+      <transaction-date iso-date="2025-06-01" />
+      <value currency="BDT" value-date="2025-06-01">15198860</value>
+      <description>
+        <narrative>Installment</narrative>
+      </description>
+      <provider-org>
+        <narrative>Government of the Netherlands</narrative>
+      </provider-org>
+    </transaction>
+
+    
+    <transaction>
+      <transaction-type code="1" />
+      <transaction-date iso-date="2023-04-27" />
+      <value currency="BDT" value-date="2023-04-27">49106550</value>
+      <description>
+        <narrative>Installment</narrative>
+      </description>
+      <provider-org ref="GB-GOV-1">
+        <narrative>Foreign, Commonwealth &amp; Development Office (FCDO)</narrative>
+      </provider-org>
+    </transaction>
+    <transaction>
+      <transaction-type code="1" />
+      <transaction-date iso-date="2023-06-19" />
+      <value currency="BDT" value-date="2023-06-19">51404138</value>
+      <description>
+        <narrative>Installment</narrative>
+      </description>
+      <provider-org ref="GB-GOV-1">
+        <narrative>Foreign, Commonwealth &amp; Development Office (FCDO)</narrative>
+      </provider-org>
+    </transaction>
+    <transaction>
+      <transaction-type code="1" />
+      <transaction-date iso-date="2024-02-27" />
+      <value currency="BDT" value-date="2024-02-27">51954937.5</value>
+      <description>
+        <narrative>Installment</narrative>
+      </description>
+      <provider-org ref="GB-GOV-1">
+        <narrative>Foreign, Commonwealth &amp; Development Office (FCDO)</narrative>
+      </provider-org>
+    </transaction>
+    <transaction>
+      <transaction-type code="1" />
+      <transaction-date iso-date="2024-06-03" />
+      <value currency="BDT" value-date="2024-06-03">44701800</value>
+      <description>
+        <narrative>Installment</narrative>
+      </description>
+      <provider-org ref="GB-GOV-1">
+        <narrative>Foreign, Commonwealth &amp; Development Office (FCDO)</narrative>
+      </provider-org>
+    </transaction>
+    <transaction>
+      <transaction-type code="1" />
+      <transaction-date iso-date="2024-09-09" />
+      <value currency="BDT" value-date="2024-09-09">46484910</value>
+      <description>
+        <narrative>Installment</narrative>
+      </description>
+      <provider-org ref="GB-GOV-1">
+        <narrative>Foreign, Commonwealth &amp; Development Office (FCDO)</narrative>
+      </provider-org>
+    </transaction>
+    <transaction>
+      <transaction-type code="1" />
+      <transaction-date iso-date="2025-02-24" />
+      <value currency="BDT" value-date="2025-02-24">46057740</value>
+      <description>
+        <narrative>Installment</narrative>
+      </description>
+      <provider-org ref="GB-GOV-1">
+        <narrative>Foreign, Commonwealth &amp; Development Office (FCDO)</narrative>
+      </provider-org>
+    </transaction>
+    <transaction>
+      <transaction-type code="1" />
+      <transaction-date iso-date="2025-05-26" />
+      <value currency="BDT" value-date="2025-05-26">49107270</value>
+      <description>
+        <narrative>Installment</narrative>
+      </description>
+      <provider-org ref="GB-GOV-1">
+        <narrative>Foreign, Commonwealth &amp; Development Office (FCDO)</narrative>
+      </provider-org>
+    </transaction>
+    <transaction>
+      <transaction-type code="1" />
+      <transaction-date iso-date="2025-11-06" />
+      <value currency="BDT" value-date="2025-11-06">47233560</value>
+      <description>
+        <narrative>Installment</narrative>
+      </description>
+      <provider-org ref="GB-GOV-1">
+        <narrative>Foreign, Commonwealth &amp; Development Office (FCDO)</narrative>
+      </provider-org>
+    </transaction>
+    <transaction>
+      <transaction-type code="1" />
+      <transaction-date iso-date="2026-02-10" />
+      <value currency="BDT" value-date="2026-02-10">66091440</value>
+      <description>
+        <narrative>Installment</narrative>
+      </description>
+      <provider-org ref="GB-GOV-1">
+        <narrative>Foreign, Commonwealth &amp; Development Office (FCDO)</narrative>
+      </provider-org>
+    </transaction>
+    <transaction>
+      <transaction-type code="1" />
+      <transaction-date iso-date="2026-05-14" />
+      <value currency="BDT" value-date="2026-05-14">16404730</value>
+      <description>
+        <narrative>Installment</narrative>
+      </description>
+      <provider-org ref="GB-GOV-1">
+        <narrative>Foreign, Commonwealth &amp; Development Office (FCDO)</narrative>
+      </provider-org>
+    </transaction>
+
+    
+    <transaction>
+      <transaction-type code="1" />
+      <transaction-date iso-date="2023-09-21" />
+      <value currency="BDT" value-date="2023-09-21">157680000</value>
+      <description>
+        <narrative>Installment</narrative>
+      </description>
+      <provider-org>
+        <narrative>FCDO/USAID</narrative>
+      </provider-org>
+    </transaction>
+    <transaction>
+      <transaction-type code="1" />
+      <transaction-date iso-date="2023-12-19" />
+      <value currency="BDT" value-date="2023-12-19">174105000</value>
+      <description>
+        <narrative>Installment</narrative>
+      </description>
+      <provider-org>
+        <narrative>FCDO/USAID</narrative>
+      </provider-org>
+    </transaction>
+    <transaction>
+      <transaction-type code="1" />
+      <transaction-date iso-date="2024-12-31" />
+      <value currency="BDT" value-date="2024-12-31">36300000</value>
+      <description>
+        <narrative>Installment</narrative>
+      </description>
+      <provider-org>
+        <narrative>FCDO/USAID</narrative>
+      </provider-org>
+    </transaction>
+    <transaction>
+      <transaction-type code="1" />
+      <transaction-date iso-date="2025-07-22" />
+      <value currency="BDT" value-date="2025-07-22">29421433.75</value>
+      <description>
+        <narrative>Installment</narrative>
+      </description>
+      <provider-org>
+        <narrative>FCDO / USAID</narrative>
+      </provider-org>
+    </transaction>
+
+    
+    <transaction>
+      <transaction-type code="1" />
+      <transaction-date iso-date="2025-07-07" />
+      <value currency="BDT" value-date="2025-07-07">30425000</value>
+      <description>
+        <narrative>Installment</narrative>
+      </description>
+      <provider-org>
+        <narrative>Open Society Foundations (OSF)</narrative>
+      </provider-org>
+    </transaction>
+
+    
+    <transaction>
+      <transaction-type code="4" />
+      <transaction-date iso-date="2022-06-30" />
+      <value currency="BDT" value-date="2022-06-30">88809924</value>
+      <description>
+        <narrative>Expenditure of April to June 2022</narrative>
+      </description>
+    </transaction>
+    <transaction>
+      <transaction-type code="4" />
+      <transaction-date iso-date="2022-09-30" />
+      <value currency="BDT" value-date="2022-09-30">75144334</value>
+      <description>
+        <narrative>Expenditure of July to September 2022</narrative>
+      </description>
+    </transaction>
+    <transaction>
+      <transaction-type code="4" />
+      <transaction-date iso-date="2022-12-31" />
+      <value currency="BDT" value-date="2022-12-31">88599943</value>
+      <description>
+        <narrative>Expenditure of October to December 2022</narrative>
+      </description>
+    </transaction>
+    <transaction>
+      <transaction-type code="4" />
+      <transaction-date iso-date="2023-03-31" />
+      <value currency="BDT" value-date="2023-03-31">81364378</value>
+      <description>
+        <narrative>Expenditure of January to March 2023</narrative>
+      </description>
+    </transaction>
+    <transaction>
+      <transaction-type code="4" />
+      <transaction-date iso-date="2023-06-30" />
+      <value currency="BDT" value-date="2023-06-30">102400171</value>
+      <description>
+        <narrative>Expenditure of April to June 2023</narrative>
+      </description>
+    </transaction>
+    <transaction>
+      <transaction-type code="4" />
+      <transaction-date iso-date="2023-09-30" />
+      <value currency="BDT" value-date="2023-09-30">84759826</value>
+      <description>
+        <narrative>Expenditure of July to September 2023</narrative>
+      </description>
+    </transaction>
+    <transaction>
+      <transaction-type code="4" />
+      <transaction-date iso-date="2023-12-31" />
+      <value currency="BDT" value-date="2023-12-31">137769455</value>
+      <description>
+        <narrative>Expenditure of October to December 2023</narrative>
+      </description>
+    </transaction>
+    <transaction>
+      <transaction-type code="4" />
+      <transaction-date iso-date="2024-03-31" />
+      <value currency="BDT" value-date="2024-03-31">127698547</value>
+      <description>
+        <narrative>Expenditure of January to March 2024</narrative>
+      </description>
+    </transaction>
+    <transaction>
+      <transaction-type code="4" />
+      <transaction-date iso-date="2024-06-30" />
+      <value currency="BDT" value-date="2024-06-30">140733932</value>
+      <description>
+        <narrative>Expenditure of April to June 2024</narrative>
+      </description>
+    </transaction>
+    <transaction>
+      <transaction-type code="4" />
+      <transaction-date iso-date="2024-09-30" />
+      <value currency="BDT" value-date="2024-09-30">113935035</value>
+      <description>
+        <narrative>Expenditure of July to September 2024</narrative>
+      </description>
+    </transaction>
+    <transaction>
+      <transaction-type code="4" />
+      <transaction-date iso-date="2024-12-31" />
+      <value currency="BDT" value-date="2024-12-31">168773672</value>
+      <description>
+        <narrative>Expenditure of October to December 2024</narrative>
+      </description>
+    </transaction>
+    <transaction>
+      <transaction-type code="4" />
+      <transaction-date iso-date="2025-03-31" />
+      <value currency="BDT" value-date="2025-03-31">139198312</value>
+      <description>
+        <narrative>Expenditure of January to March 2025</narrative>
+      </description>
+    </transaction>
+    <transaction>
+      <transaction-type code="4" />
+      <transaction-date iso-date="2025-06-30" />
+      <value currency="BDT" value-date="2025-06-30">115410501</value>
+      <description>
+        <narrative>Expenditure of April to June 2025</narrative>
+      </description>
+    </transaction>
+    <transaction>
+      <transaction-type code="4" />
+      <transaction-date iso-date="2025-12-31" />
+      <value currency="BDT" value-date="2025-12-31">253251578</value>
+      <description>
+        <narrative>Expenditure of July to December 2025</narrative>
+      </description>
+    </transaction>
+    <transaction>
+      <transaction-type code="4" />
+      <transaction-date iso-date="2026-06-30" />
+      <value currency="BDT" value-date="2026-06-30">261121435</value>
+      <description>
+        <narrative>Expenditure of January to June 2026</narrative>
+      </description>
+    </transaction>
+
+    
+    <document-link url="https://www.ti-bangladesh.org" format="text/html">
+      <title>
+        <narrative>Organisation Website</narrative>
+      </title>
+      <category code="B16" />
+    </document-link>
+    <document-link url="https://www.ti-bangladesh.org/images/2022/finance-report/Financial_Report_2022_from_July_2021_to_June_2022.pdf" format="application/pdf">
+      <title>
+        <narrative>Audited Financial Statements 2022 (July 2021-June 2022)</narrative>
+      </title>
+      <category code="B06" />
+    </document-link>
+    <document-link url="https://www.ti-bangladesh.org/images/assets/1704012872_TIB-Financial-Report-July-2022-June-2023.pdf" format="application/pdf">
+      <title>
+        <narrative>Audited Financial Statements 2023 (July 2022-June 2023)</narrative>
+      </title>
+      <category code="B06" />
+    </document-link>
+    <document-link url="https://www.ti-bangladesh.org/images/assets/1735629760_TIB-Financial-Report-July-2023-June-2024.pdf" format="application/pdf">
+      <title>
+        <narrative>Audited Financial Statements 2024 (July 2023-June 2024)</narrative>
+      </title>
+      <category code="B06" />
+    </document-link>
+    <document-link url="https://www.ti-bangladesh.org/images/assets/1767763564_TIB-Financial-Report-July-2024-June-2025.pdf" format="application/pdf">
+      <title>
+        <narrative>Audited Financial Statements 2025 (July 2024-June 2025)</narrative>
+      </title>
+      <category code="B06" />
+    </document-link>
+    <document-link url="https://www.ti-bangladesh.org/images/2022/annual_budget/TIB_Annual_Budget_July_2022_to_June_2023.pdf" format="application/pdf">
+      <title>
+        <narrative>Annual Operating Budget of FY 2022-2023</narrative>
+      </title>
+      <category code="B01" />
+    </document-link>
+    <document-link url="https://www.ti-bangladesh.org/images/resources/operating-budget/TIB-Annual-Budget-July-2023-to-June-2024.pdf" format="application/pdf">
+      <title>
+        <narrative>Annual Operating Budget of FY 2023-2024</narrative>
+      </title>
+      <category code="B01" />
+    </document-link>
+    <document-link url="https://www.ti-bangladesh.org/images/assets/1719134653_TIB-Annual-Budget-July-2024-to-June-2025.pdf" format="application/pdf">
+      <title>
+        <narrative>Annual Operating Budget of FY 2024-2025</narrative>
+      </title>
+      <category code="B01" />
+    </document-link>
+    <document-link url="https://www.ti-bangladesh.org/images/assets/1752664695_TIB-Annual-Budget-July-2025-to-June-2026.pdf" format="application/pdf">
+      <title>
+        <narrative>Annual Operating Budget of FY 2025-2026</narrative>
+      </title>
+      <category code="B01" />
+    </document-link>
+    <document-link url="https://www.ti-bangladesh.org/images/assets/1786010652_TIB-Annual-Budget-July-2026-to-June-2027.pdf" format="application/pdf">
+      <title>
+        <narrative>Annual Operating Budget of FY 2026-2027</narrative>
+      </title>
+      <category code="B01" />
+    </document-link>
+  </iati-activity>

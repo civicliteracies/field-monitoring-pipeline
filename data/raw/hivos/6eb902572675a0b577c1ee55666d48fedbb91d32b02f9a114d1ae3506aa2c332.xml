@@ -1,0 +1,3082 @@
+<iati-activity last-updated-datetime="2026-04-28T10:35:00Z" xml:lang="en">
+    <iati-identifier>NL-KVK-41198677-00.0154</iati-identifier>
+    <reporting-org ref="NL-KVK-41198677" type="21">
+      <narrative>Hivos</narrative>
+    </reporting-org>
+    <title>
+      <narrative>Voices for Just Climate Action</narrative>
+    </title>
+    <description type="1">
+      <narrative>Problem: Climate change, ecosystem degradation, and social inequality threaten human well-being and progress towards sustainable development. Current approaches to climate action often fail to consider the needs and perspectives of local communities, particularly marginalized groups.Solution: VCA aims to empower civil society to play a central role in shaping a just climate transition. By building collaboration and capacity among diverse civil society groups, VCA works to:Amplify local voices: Through innovative storytelling and communication strategies, the program helps marginalized communities express their concerns and solutions.Shape public discourse: VCA fosters a more supportive public environment for climate action by raising awareness and influencing public opinion.Influence policy and finance: By advocating for locally-shaped solutions, VCA aims to make climate policies and financing more inclusive and responsive to the needs of local communities.VCA operates on the principle of bottom-up change, supporting local civil society organizations (CSOs) to take the lead in co-creating solutions and influencing decision-making. This approach aims for increased local ownership and just and sustainable climate action.</narrative>
+    </description>
+    <description type="2">
+      <narrative>Here's a breakdown of each country's top achievement, highlighting how it aligns with the Hivos' Climate Justice Theory of Change:ZambiaReshaping Climate Narratives: Local partners produced research papers on climate finance and just climate action. This not only empowers local voices but also makes critical information accessible, promoting transparency and knowledge-sharing for a more informed public.Equitable Resource Distribution: The VCA database, filled with the research papers, ensures wider access to knowledge and resources on climate finance and solutions. This empowers local communities with crucial information to advocate for themselves.IndonesiaEquitable Resource Distribution: Establishing collaborations with diverse groups (media, artists, etc.) broadens the reach and impact of the climate justice message. Securing village-level policy and funding specifically targets marginalized communities, ensuring they benefit directly from climate action resources.Building Political Power: These collaborations also create a more powerful and unified voice for climate justice, increasing pressure on decision-makers.TunisiaBuilding Political Power: Collaborative advocacy campaigns successfully influenced policy frameworks and national dialogues on critical environmental issues. This demonstrates the program's ability to directly impact policy decisions.KenyaReshaping Climate Narratives: Influencing decision-making on climate change policies ensures local voices are heard and considered, shaping the narrative around climate action.Building Political Power: Mobilizing civil society participation in the Climate Summit People's March and amplifying youth and women's voices during the Africa Climate Summit/Week demonstrates the project's ability to empower key rightsholder groups and influence decision-making processes.BrazilReshaping Climate Narratives: Successfully incorporating "Climate Justice" into the narratives and practices of Amazonian civil society fundamentally changes the conversation around climate change.Building Political Power: This shift in the narrative, along with successful advocacy efforts, ultimately influenced policies at local, state, national, and even international levels.</narrative>
+    </description>
+    <description type="3">
+      <narrative>Local Empowerment and Tailored Solutions: Lessons from&#13;
+Zambia, Indonesia, and Kenya emphasize the significance of empowering local&#13;
+communities and tailoring solutions to their specific needs. This involves&#13;
+amplifying the voices of key stakeholders, including marginalized groups, and&#13;
+supporting locally-driven climate solutions. In Kenya, for example, efforts to&#13;
+amplify the voices of youth and women during climate summits and marches&#13;
+showcase the importance of grassroots engagement. In Indonesia, influencing&#13;
+policies from village to ministerial level focused on locally-shaped solutions&#13;
+and community rights.Building Strong&#13;
+Partnerships and Coalitions: Collaboration and&#13;
+coalition-building emerge as critical success factors. Establishing&#13;
+partnerships with diverse stakeholders, including media, artists, indigenous&#13;
+groups, and academics, strengthens the climate justice agenda and amplifies&#13;
+voices at the national level. The success of initiatives in Tunisia and Brazil&#13;
+demonstrates the effectiveness of collaborative advocacy campaigns and the&#13;
+broadening of outreach through connections with non-aligned movements.Evidence-Based&#13;
+Advocacy and Data Collection: Zambia's shift to data-driven&#13;
+advocacy, with research papers on carbon markets submitted for policy consideration,&#13;
+demonstrates the effectiveness of evidence in supporting policy change.&#13;
+Similarly, data from Kenya on waste management informed the Waste to Rivers&#13;
+Nairobi River Action Plan.</narrative>
+    </description>
+    <participating-org role="1" ref="NL-KVK-41177588" type="60">
+      <narrative>WWF NETHERLANDS</narrative>
+    </participating-org>
+    <participating-org role="2" type="21" ref="NL-KVK-41198677">
+      <narrative>Hivos Foundation</narrative>
+    </participating-org>
+    <participating-org role="4" type="24">
+      <narrative>Zambian Governance Foundation for Civil Society</narrative>
+    </participating-org>
+    <participating-org role="4" type="">
+      <narrative>Africa Uncensored Ltd</narrative>
+    </participating-org>
+    <participating-org role="4" type="60">
+      <narrative>Pastoralist Community Initiative Development and  Assistance</narrative>
+    </participating-org>
+    <participating-org role="4" type="">
+      <narrative>Civil Society for Poverty Reduction</narrative>
+    </participating-org>
+    <participating-org role="4" type="">
+      <narrative>Zambia Civil Society Scaling Up Nutrition Alliance</narrative>
+    </participating-org>
+    <participating-org role="4" type="">
+      <narrative>Keepers Zambia Foundation</narrative>
+    </participating-org>
+    <participating-org role="4" type="">
+      <narrative>Free Press Initiative</narrative>
+    </participating-org>
+    <participating-org role="4" type="">
+      <narrative>Save Lamu</narrative>
+    </participating-org>
+    <participating-org role="4" type="60">
+      <narrative>Legal Resources Foundation Trust</narrative>
+    </participating-org>
+    <participating-org role="4" type="60">
+      <narrative>Greeneration Foundation Indonesia</narrative>
+    </participating-org>
+    <participating-org role="4" type="">
+      <narrative>Generation Shapers Youth Group</narrative>
+    </participating-org>
+    <participating-org role="4" type="">
+      <narrative>KENYA INSTITUTE OF PUPPET THEATRE</narrative>
+    </participating-org>
+    <participating-org role="4" type="24">
+      <narrative>Open knowledge brasil</narrative>
+    </participating-org>
+    <participating-org role="4" type="24">
+      <narrative>INSTITUTO TUCUNDUBA</narrative>
+    </participating-org>
+    <participating-org role="4" type="24">
+      <narrative>Instituto EQUIT – Gênero, Economia e Cidadania Global</narrative>
+    </participating-org>
+    <participating-org role="4" type="24">
+      <narrative>Rede Internacional de Ação Comunitária - Interação</narrative>
+    </participating-org>
+    <participating-org role="4" type="24">
+      <narrative>Coordenação das Organizações Indígenas da Amazônia Brasileir</narrative>
+    </participating-org>
+    <participating-org role="4" type="24">
+      <narrative>MOVIMENTOS DE PIMPADORES</narrative>
+    </participating-org>
+    <participating-org role="4" type="">
+      <narrative>Yayasan Penabulu</narrative>
+    </participating-org>
+    <activity-status code="2" />
+    <activity-date type="2" iso-date="2021-01-01" />
+    <activity-date type="3" iso-date="2025-12-31" />
+    <recipient-country code="KE" percentage="23.2">
+      <narrative>Kenya</narrative>
+    </recipient-country>
+    <recipient-country code="ZM" percentage="14.13">
+      <narrative>Zambia</narrative>
+    </recipient-country>
+    <recipient-country code="ID" percentage="31.93">
+      <narrative>Indonesia</narrative>
+    </recipient-country>
+    <recipient-country code="TN" percentage="8.39">
+      <narrative>Tunisia</narrative>
+    </recipient-country>
+    <recipient-country code="BR" percentage="22.35">
+      <narrative>Brazil</narrative>
+    </recipient-country>
+    <sector percentage="50" code="41010" vocabulary="1">
+      <narrative />
+    </sector>
+    <sector percentage="50" code="15150" vocabulary="1">
+      <narrative />
+    </sector>
+    <policy-marker significance="1" code="1" vocabulary="1" />
+    <policy-marker significance="2" code="2" vocabulary="1" />
+    <policy-marker significance="2" code="3" vocabulary="1" />
+    <policy-marker significance="2" code="6" vocabulary="1" />
+    <policy-marker significance="1" code="7" vocabulary="1" />
+    <collaboration-type code="1" />
+    <default-flow-type code="30" />
+    <default-finance-type code="110" />
+    <default-aid-type code="C01" />
+    <default-tied-status code="5" />
+    <budget>
+      <period-start iso-date="2021-01-01" />
+      <period-end iso-date="2021-12-31" />
+      <value currency="EUR" value-date="2021-01-01">1771362.17</value>
+    </budget>
+    <budget>
+      <period-start iso-date="2022-01-01" />
+      <period-end iso-date="2022-12-31" />
+      <value currency="EUR" value-date="2021-01-01">4078195.7</value>
+    </budget>
+    <budget>
+      <period-start iso-date="2023-01-01" />
+      <period-end iso-date="2023-12-31" />
+      <value currency="EUR" value-date="2021-01-01">3708277.7</value>
+    </budget>
+    <budget>
+      <period-start iso-date="2024-01-01" />
+      <period-end iso-date="2024-12-31" />
+      <value currency="EUR" value-date="2021-01-01">4164910.48</value>
+    </budget>
+    <budget>
+      <period-start iso-date="2025-01-01" />
+      <period-end iso-date="2025-12-31" />
+      <value currency="EUR" value-date="2021-01-01">2437927.02</value>
+    </budget>
+    <budget>
+      <period-start iso-date="2026-01-01" />
+      <period-end iso-date="2026-12-31" />
+      <value currency="EUR" value-date="2021-01-01">47746</value>
+    </budget>
+    <transaction>
+      <transaction-type code="1" />
+      <transaction-date iso-date="2021-04-23" />
+      <value value-date="2021-04-23" currency="EUR">2683132</value>
+      <provider-org ref="NL-KVK-41177588" provider-activity-id="NL-KVK-41177588-201975" type="10">
+        <narrative>WWF NETHERLANDS</narrative>
+      </provider-org>
+    </transaction>
+    <transaction>
+      <transaction-type code="1" />
+      <transaction-date iso-date="2022-04-01" />
+      <value value-date="2022-04-01" currency="EUR">3766187</value>
+      <provider-org ref="NL-KVK-41177588" provider-activity-id="NL-KVK-41177588-201975" type="10">
+        <narrative>WWF NETHERLANDS</narrative>
+      </provider-org>
+    </transaction>
+    <transaction>
+      <transaction-type code="1" />
+      <transaction-date iso-date="2023-04-01" />
+      <value value-date="2023-04-01" currency="EUR">3767107</value>
+      <provider-org ref="NL-KVK-41177588" provider-activity-id="NL-KVK-41177588-201975" type="10">
+        <narrative>WWF NETHERLANDS</narrative>
+      </provider-org>
+    </transaction>
+    <transaction>
+      <transaction-type code="1" />
+      <transaction-date iso-date="2024-04-19" />
+      <value value-date="2024-04-19" currency="EUR">3153733</value>
+      <provider-org ref="NL-KVK-41177588" provider-activity-id="NL-KVK-41177588-201975" type="10">
+        <narrative>WWF NETHERLANDS</narrative>
+      </provider-org>
+    </transaction>
+    <transaction>
+      <transaction-type code="1" />
+      <transaction-date iso-date="2025-01-01" />
+      <value value-date="2025-01-01" currency="EUR">2188190</value>
+      <provider-org ref="NL-KVK-41177588" provider-activity-id="NL-KVK-41177588-201975" type="10">
+        <narrative>WWF NETHERLANDS</narrative>
+      </provider-org>
+    </transaction>
+    <transaction>
+      <transaction-type code="1" />
+      <transaction-date iso-date="2022-04-01" />
+      <value value-date="2022-04-01" currency="EUR">28309</value>
+      <provider-org ref="NL-KVK-41177588" provider-activity-id="NL-KVK-41177588-201975" type="10">
+        <narrative>WWF NETHERLANDS</narrative>
+      </provider-org>
+    </transaction>
+    <transaction>
+      <transaction-type code="1" />
+      <transaction-date iso-date="2022-06-16" />
+      <value value-date="2022-06-16" currency="EUR">56298</value>
+      <provider-org ref="NL-KVK-41177588" provider-activity-id="NL-KVK-41177588-201975" type="10">
+        <narrative>WWF NETHERLANDS</narrative>
+      </provider-org>
+    </transaction>
+    <transaction>
+      <transaction-type code="1" />
+      <transaction-date iso-date="2023-04-01" />
+      <value value-date="2023-04-01" currency="EUR">82081</value>
+      <provider-org ref="NL-KVK-41177588" provider-activity-id="NL-KVK-41177588-201975" type="10">
+        <narrative>WWF NETHERLANDS</narrative>
+      </provider-org>
+    </transaction>
+    <transaction>
+      <transaction-type code="1" />
+      <transaction-date iso-date="2024-12-31" />
+      <value value-date="2024-12-31" currency="EUR">397157</value>
+      <provider-org ref="NL-KVK-41177588" provider-activity-id="NL-KVK-41177588-201975" type="10">
+        <narrative>WWF NETHERLANDS</narrative>
+      </provider-org>
+    </transaction>
+    <transaction>
+      <transaction-type code="1" />
+      <transaction-date iso-date="2025-01-01" />
+      <value value-date="2025-01-01" currency="EUR">-2188190</value>
+      <provider-org ref="NL-KVK-41177588" provider-activity-id="NL-KVK-41177588-201975" type="10">
+        <narrative>WWF NETHERLANDS</narrative>
+      </provider-org>
+    </transaction>
+    <transaction>
+      <transaction-type code="1" />
+      <transaction-date iso-date="2025-03-13" />
+      <value value-date="2025-03-13" currency="EUR">1750552</value>
+      <provider-org ref="NL-KVK-41177588" provider-activity-id="NL-KVK-41177588-201975" type="10">
+        <narrative>WWF NETHERLANDS</narrative>
+      </provider-org>
+    </transaction>
+    <transaction>
+      <transaction-type code="1" />
+      <transaction-date iso-date="2025-03-21" />
+      <value value-date="2025-03-21" currency="EUR">112394</value>
+      <provider-org ref="NL-KVK-41177588" provider-activity-id="NL-KVK-41177588-201975" type="10">
+        <narrative>WWF NETHERLANDS</narrative>
+      </provider-org>
+    </transaction>
+    <transaction>
+      <transaction-type code="1" />
+      <transaction-date iso-date="2025-07-17" />
+      <value value-date="2025-07-17" currency="EUR">282444</value>
+      <provider-org ref="NL-KVK-41177588" provider-activity-id="NL-KVK-41177588-201975" type="10">
+        <narrative>WWF NETHERLANDS</narrative>
+      </provider-org>
+    </transaction>
+    <transaction>
+      <transaction-type code="11" />
+      <transaction-date iso-date="2021-01-01" />
+      <value value-date="2021-01-01" currency="EUR">16158045</value>
+      <provider-org ref="NL-KVK-41177588" provider-activity-id="NL-KVK-41177588-201975" type="10">
+        <narrative>WWF NETHERLANDS</narrative>
+      </provider-org>
+    </transaction>
+    <transaction>
+      <transaction-type code="11" />
+      <transaction-date iso-date="2022-08-26" />
+      <value value-date="2022-08-26" currency="EUR">82081</value>
+      <provider-org ref="NL-KVK-41177588" provider-activity-id="NL-KVK-41177588-201975" type="10">
+        <narrative>WWF NETHERLANDS</narrative>
+      </provider-org>
+    </transaction>
+    <transaction>
+      <transaction-type code="4" />
+      <transaction-date iso-date="2020-03-30" />
+      <value value-date="2020-03-30" currency="EUR">0</value>
+    </transaction>
+    <transaction>
+      <transaction-type code="4" />
+      <transaction-date iso-date="2020-06-30" />
+      <value value-date="2020-06-30" currency="EUR">13750.9</value>
+    </transaction>
+    <transaction>
+      <transaction-type code="4" />
+      <transaction-date iso-date="2020-09-30" />
+      <value value-date="2020-09-30" currency="EUR">0</value>
+    </transaction>
+    <transaction>
+      <transaction-type code="4" />
+      <transaction-date iso-date="2020-12-31" />
+      <value value-date="2020-12-31" currency="EUR">0</value>
+    </transaction>
+    <transaction>
+      <transaction-type code="4" />
+      <transaction-date iso-date="2021-03-30" />
+      <value value-date="2021-03-30" currency="EUR">755.28</value>
+    </transaction>
+    <transaction>
+      <transaction-type code="4" />
+      <transaction-date iso-date="2021-06-30" />
+      <value value-date="2021-06-30" currency="EUR">6855.68</value>
+    </transaction>
+    <transaction>
+      <transaction-type code="4" />
+      <transaction-date iso-date="2021-09-30" />
+      <value value-date="2021-09-30" currency="EUR">74627.13</value>
+    </transaction>
+    <transaction>
+      <transaction-type code="4" />
+      <transaction-date iso-date="2021-12-31" />
+      <value value-date="2021-12-31" currency="EUR">462381.01</value>
+    </transaction>
+    <transaction>
+      <transaction-type code="4" />
+      <transaction-date iso-date="2022-03-30" />
+      <value value-date="2022-03-30" currency="EUR">160727.24</value>
+    </transaction>
+    <transaction>
+      <transaction-type code="4" />
+      <transaction-date iso-date="2022-06-30" />
+      <value value-date="2022-06-30" currency="EUR">313081.6</value>
+    </transaction>
+    <transaction>
+      <transaction-type code="4" />
+      <transaction-date iso-date="2022-09-30" />
+      <value value-date="2022-09-30" currency="EUR">307644.25</value>
+    </transaction>
+    <transaction>
+      <transaction-type code="4" />
+      <transaction-date iso-date="2022-12-31" />
+      <value value-date="2022-12-31" currency="EUR">590768.54</value>
+    </transaction>
+    <transaction>
+      <transaction-type code="4" />
+      <transaction-date iso-date="2023-03-30" />
+      <value value-date="2023-03-30" currency="EUR">197096.01</value>
+    </transaction>
+    <transaction>
+      <transaction-type code="4" />
+      <transaction-date iso-date="2023-06-30" />
+      <value value-date="2023-06-30" currency="EUR">327046.12</value>
+    </transaction>
+    <transaction>
+      <transaction-type code="4" />
+      <transaction-date iso-date="2023-09-30" />
+      <value value-date="2023-09-30" currency="EUR">293336.85</value>
+    </transaction>
+    <transaction>
+      <transaction-type code="4" />
+      <transaction-date iso-date="2023-12-31" />
+      <value value-date="2023-12-31" currency="EUR">538399</value>
+    </transaction>
+    <transaction>
+      <transaction-type code="4" />
+      <transaction-date iso-date="2024-03-30" />
+      <value value-date="2024-03-30" currency="EUR">139432.06</value>
+    </transaction>
+    <transaction>
+      <transaction-type code="4" />
+      <transaction-date iso-date="2024-06-30" />
+      <value value-date="2024-06-30" currency="EUR">300028.48</value>
+    </transaction>
+    <transaction>
+      <transaction-type code="4" />
+      <transaction-date iso-date="2024-09-30" />
+      <value value-date="2024-09-30" currency="EUR">330859.26</value>
+    </transaction>
+    <transaction>
+      <transaction-type code="4" />
+      <transaction-date iso-date="2024-12-31" />
+      <value value-date="2024-12-31" currency="EUR">393381.04</value>
+    </transaction>
+    <transaction>
+      <transaction-type code="4" />
+      <transaction-date iso-date="2025-03-30" />
+      <value value-date="2025-03-30" currency="EUR">140587.85</value>
+    </transaction>
+    <transaction>
+      <transaction-type code="4" />
+      <transaction-date iso-date="2025-06-30" />
+      <value value-date="2025-06-30" currency="EUR">163338.7</value>
+    </transaction>
+    <transaction>
+      <transaction-type code="4" />
+      <transaction-date iso-date="2025-09-30" />
+      <value value-date="2025-09-30" currency="EUR">153290.43</value>
+    </transaction>
+    <transaction>
+      <transaction-type code="4" />
+      <transaction-date iso-date="2025-12-31" />
+      <value value-date="2025-12-31" currency="EUR">226621.18</value>
+    </transaction>
+    <transaction>
+      <transaction-type code="4" />
+      <transaction-date iso-date="2026-03-30" />
+      <value value-date="2026-03-30" currency="EUR">7383.08</value>
+    </transaction>
+    <transaction>
+      <transaction-type code="4" />
+      <transaction-date iso-date="2026-06-30" />
+      <value value-date="2026-06-30" currency="EUR">0</value>
+    </transaction>
+    <transaction>
+      <transaction-type code="4" />
+      <transaction-date iso-date="2026-09-30" />
+      <value value-date="2026-09-30" currency="EUR">0</value>
+    </transaction>
+    <transaction>
+      <transaction-type code="4" />
+      <transaction-date iso-date="2026-12-31" />
+      <value value-date="2026-12-31" currency="EUR">0</value>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2021-09-29" />
+      <value value-date="2021-09-29" currency="EUR">20000</value>
+      <receiver-org>
+        <narrative>Africa Uncensored Ltd</narrative>
+      </receiver-org>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2021-12-21" />
+      <value value-date="2021-12-21" currency="EUR">30000</value>
+      <receiver-org>
+        <narrative>Africa Uncensored Ltd</narrative>
+      </receiver-org>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2023-01-25" />
+      <value value-date="2023-01-25" currency="EUR">9060.44</value>
+      <receiver-org>
+        <narrative>Africa Uncensored Ltd</narrative>
+      </receiver-org>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2022-08-10" />
+      <value value-date="2022-08-10" currency="EUR">29000</value>
+      <receiver-org>
+        <narrative>Africa Uncensored Ltd</narrative>
+      </receiver-org>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2022-05-17" />
+      <value value-date="2022-05-17" currency="EUR">29000</value>
+      <receiver-org>
+        <narrative>Africa Uncensored Ltd</narrative>
+      </receiver-org>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2021-09-29" />
+      <value value-date="2021-09-29" currency="EUR">35000</value>
+      <receiver-org type="60">
+        <narrative>Legal Resources Foundation Trust</narrative>
+      </receiver-org>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2022-12-13" />
+      <value value-date="2022-12-13" currency="EUR">15755.1</value>
+      <receiver-org type="60">
+        <narrative>Legal Resources Foundation Trust</narrative>
+      </receiver-org>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2022-08-03" />
+      <value value-date="2022-08-03" currency="EUR">54500</value>
+      <receiver-org type="60">
+        <narrative>Legal Resources Foundation Trust</narrative>
+      </receiver-org>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2022-05-17" />
+      <value value-date="2022-05-17" currency="EUR">54500</value>
+      <receiver-org type="60">
+        <narrative>Legal Resources Foundation Trust</narrative>
+      </receiver-org>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2022-02-16" />
+      <value value-date="2022-02-16" currency="EUR">45000</value>
+      <receiver-org type="60">
+        <narrative>Legal Resources Foundation Trust</narrative>
+      </receiver-org>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2021-09-29" />
+      <value value-date="2021-09-29" currency="EUR">35000</value>
+      <receiver-org type="60">
+        <narrative>Pastoralist Community Initiative Development and  Assistance</narrative>
+      </receiver-org>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2021-12-21" />
+      <value value-date="2021-12-21" currency="EUR">45000</value>
+      <receiver-org type="60">
+        <narrative>Pastoralist Community Initiative Development and  Assistance</narrative>
+      </receiver-org>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2022-06-21" />
+      <value value-date="2022-06-21" currency="EUR">54500</value>
+      <receiver-org type="60">
+        <narrative>Pastoralist Community Initiative Development and  Assistance</narrative>
+      </receiver-org>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2022-11-16" />
+      <value value-date="2022-11-16" currency="EUR">40000</value>
+      <receiver-org type="60">
+        <narrative>Pastoralist Community Initiative Development and  Assistance</narrative>
+      </receiver-org>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2023-04-20" />
+      <value value-date="2023-04-20" currency="EUR">10500</value>
+      <receiver-org type="60">
+        <narrative>Pastoralist Community Initiative Development and  Assistance</narrative>
+      </receiver-org>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2021-10-07" />
+      <value value-date="2021-10-07" currency="EUR">15000</value>
+      <receiver-org>
+        <narrative>Save Lamu</narrative>
+      </receiver-org>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2022-10-31" />
+      <value value-date="2022-10-31" currency="EUR">-5953.95</value>
+      <receiver-org>
+        <narrative>Save Lamu</narrative>
+      </receiver-org>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2021-11-01" />
+      <value value-date="2021-11-01" currency="EUR">25000</value>
+      <receiver-org type="24">
+        <narrative>Zambian Governance Foundation for Civil Society</narrative>
+      </receiver-org>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2022-05-31" />
+      <value value-date="2022-05-31" currency="EUR">70000</value>
+      <receiver-org type="24">
+        <narrative>Zambian Governance Foundation for Civil Society</narrative>
+      </receiver-org>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2023-02-09" />
+      <value value-date="2023-02-09" currency="EUR">3230.6</value>
+      <receiver-org type="24">
+        <narrative>Zambian Governance Foundation for Civil Society</narrative>
+      </receiver-org>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2025-12-31" />
+      <value value-date="2025-12-31" currency="EUR">-1980</value>
+      <receiver-org type="24">
+        <narrative>Zambian Governance Foundation for Civil Society</narrative>
+      </receiver-org>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2021-10-20" />
+      <value value-date="2021-10-20" currency="EUR">50000</value>
+      <receiver-org>
+        <narrative>Civil Society for Poverty Reduction</narrative>
+      </receiver-org>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2022-04-25" />
+      <value value-date="2022-04-25" currency="EUR">85000</value>
+      <receiver-org>
+        <narrative>Civil Society for Poverty Reduction</narrative>
+      </receiver-org>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2023-03-28" />
+      <value value-date="2023-03-28" currency="EUR">5000</value>
+      <receiver-org>
+        <narrative>Civil Society for Poverty Reduction</narrative>
+      </receiver-org>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2021-10-20" />
+      <value value-date="2021-10-20" currency="EUR">50000</value>
+      <receiver-org>
+        <narrative>Zambia Civil Society Scaling Up Nutrition Alliance</narrative>
+      </receiver-org>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2022-03-28" />
+      <value value-date="2022-03-28" currency="EUR">85000</value>
+      <receiver-org>
+        <narrative>Zambia Civil Society Scaling Up Nutrition Alliance</narrative>
+      </receiver-org>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2023-04-05" />
+      <value value-date="2023-04-05" currency="EUR">5000</value>
+      <receiver-org>
+        <narrative>Zambia Civil Society Scaling Up Nutrition Alliance</narrative>
+      </receiver-org>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2021-10-20" />
+      <value value-date="2021-10-20" currency="EUR">25000</value>
+      <receiver-org>
+        <narrative>Keepers Zambia Foundation</narrative>
+      </receiver-org>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2022-03-28" />
+      <value value-date="2022-03-28" currency="EUR">50000</value>
+      <receiver-org>
+        <narrative>Keepers Zambia Foundation</narrative>
+      </receiver-org>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2023-02-09" />
+      <value value-date="2023-02-09" currency="EUR">4242.39</value>
+      <receiver-org>
+        <narrative>Keepers Zambia Foundation</narrative>
+      </receiver-org>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2021-10-20" />
+      <value value-date="2021-10-20" currency="EUR">40000</value>
+      <receiver-org>
+        <narrative>Free Press Initiative</narrative>
+      </receiver-org>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2022-03-28" />
+      <value value-date="2022-03-28" currency="EUR">67000</value>
+      <receiver-org>
+        <narrative>Free Press Initiative</narrative>
+      </receiver-org>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2021-09-29" />
+      <value value-date="2021-09-29" currency="EUR">31763</value>
+      <receiver-org>
+        <narrative>Yayasan Penabulu</narrative>
+      </receiver-org>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2022-06-03" />
+      <value value-date="2022-06-03" currency="EUR">46944.35</value>
+      <receiver-org>
+        <narrative>Yayasan Penabulu</narrative>
+      </receiver-org>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2022-09-20" />
+      <value value-date="2022-09-20" currency="EUR">26307.79</value>
+      <receiver-org>
+        <narrative>Yayasan Penabulu</narrative>
+      </receiver-org>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2022-12-08" />
+      <value value-date="2022-12-08" currency="EUR">92181.88</value>
+      <receiver-org>
+        <narrative>Yayasan Penabulu</narrative>
+      </receiver-org>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2022-01-28" />
+      <value value-date="2022-01-28" currency="EUR">43358.86</value>
+      <receiver-org>
+        <narrative>Yayasan Penabulu</narrative>
+      </receiver-org>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2023-07-11" />
+      <value value-date="2023-07-11" currency="EUR">48624.82</value>
+      <receiver-org>
+        <narrative>Yayasan Penabulu</narrative>
+      </receiver-org>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2023-12-11" />
+      <value value-date="2023-12-11" currency="EUR">31741.41</value>
+      <receiver-org>
+        <narrative>Yayasan Penabulu</narrative>
+      </receiver-org>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2024-12-09" />
+      <value value-date="2024-12-09" currency="EUR">43895.83</value>
+      <receiver-org>
+        <narrative>Yayasan Penabulu</narrative>
+      </receiver-org>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2024-07-31" />
+      <value value-date="2024-07-31" currency="EUR">28494</value>
+      <receiver-org>
+        <narrative>Yayasan Penabulu</narrative>
+      </receiver-org>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2024-07-16" />
+      <value value-date="2024-07-16" currency="EUR">69559</value>
+      <receiver-org>
+        <narrative>Yayasan Penabulu</narrative>
+      </receiver-org>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2025-10-07" />
+      <value value-date="2025-10-07" currency="EUR">6183.34</value>
+      <receiver-org>
+        <narrative>Yayasan Penabulu</narrative>
+      </receiver-org>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2025-05-08" />
+      <value value-date="2025-05-08" currency="EUR">30629.06</value>
+      <receiver-org>
+        <narrative>Yayasan Penabulu</narrative>
+      </receiver-org>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2021-09-29" />
+      <value value-date="2021-09-29" currency="EUR">34326</value>
+      <receiver-org>
+        <narrative>Yayasan Koaksi Indonesia</narrative>
+      </receiver-org>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2021-12-20" />
+      <value value-date="2021-12-20" currency="EUR">33089</value>
+      <receiver-org>
+        <narrative>Yayasan Koaksi Indonesia</narrative>
+      </receiver-org>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2022-06-20" />
+      <value value-date="2022-06-20" currency="EUR">8088.31</value>
+      <receiver-org>
+        <narrative>Yayasan Koaksi Indonesia</narrative>
+      </receiver-org>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2022-09-14" />
+      <value value-date="2022-09-14" currency="EUR">30308</value>
+      <receiver-org>
+        <narrative>Yayasan Koaksi Indonesia</narrative>
+      </receiver-org>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2022-04-27" />
+      <value value-date="2022-04-27" currency="EUR">19554.77</value>
+      <receiver-org>
+        <narrative>Yayasan Koaksi Indonesia</narrative>
+      </receiver-org>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2023-07-21" />
+      <value value-date="2023-07-21" currency="EUR">48782.24</value>
+      <receiver-org>
+        <narrative>Yayasan Koaksi Indonesia</narrative>
+      </receiver-org>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2023-12-11" />
+      <value value-date="2023-12-11" currency="EUR">44660.61</value>
+      <receiver-org>
+        <narrative>Yayasan Koaksi Indonesia</narrative>
+      </receiver-org>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2023-01-30" />
+      <value value-date="2023-01-30" currency="EUR">51795.54</value>
+      <receiver-org>
+        <narrative>Yayasan Koaksi Indonesia</narrative>
+      </receiver-org>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2024-09-12" />
+      <value value-date="2024-09-12" currency="EUR">6807.51</value>
+      <receiver-org>
+        <narrative>Yayasan Koaksi Indonesia</narrative>
+      </receiver-org>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2024-12-10" />
+      <value value-date="2024-12-10" currency="EUR">45509.84</value>
+      <receiver-org>
+        <narrative>Yayasan Koaksi Indonesia</narrative>
+      </receiver-org>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2024-07-17" />
+      <value value-date="2024-07-17" currency="EUR">38575.89</value>
+      <receiver-org>
+        <narrative>Yayasan Koaksi Indonesia</narrative>
+      </receiver-org>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2025-05-08" />
+      <value value-date="2025-05-08" currency="EUR">33302.17</value>
+      <receiver-org>
+        <narrative>Yayasan Koaksi Indonesia</narrative>
+      </receiver-org>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2025-11-18" />
+      <value value-date="2025-11-18" currency="EUR">4205.66</value>
+      <receiver-org>
+        <narrative>Yayasan Koaksi Indonesia</narrative>
+      </receiver-org>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2021-10-05" />
+      <value value-date="2021-10-05" currency="EUR">27117</value>
+      <receiver-org>
+        <narrative>Perkumpulan Hutan Itu Indonesia</narrative>
+      </receiver-org>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2022-09-27" />
+      <value value-date="2022-09-27" currency="EUR">29136.48</value>
+      <receiver-org>
+        <narrative>Perkumpulan Hutan Itu Indonesia</narrative>
+      </receiver-org>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2022-01-17" />
+      <value value-date="2022-01-17" currency="EUR">16282.85</value>
+      <receiver-org>
+        <narrative>Perkumpulan Hutan Itu Indonesia</narrative>
+      </receiver-org>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2022-12-13" />
+      <value value-date="2022-12-13" currency="EUR">38756.36</value>
+      <receiver-org>
+        <narrative>Perkumpulan Hutan Itu Indonesia</narrative>
+      </receiver-org>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2022-04-28" />
+      <value value-date="2022-04-28" currency="EUR">28407.48</value>
+      <receiver-org>
+        <narrative>Perkumpulan Hutan Itu Indonesia</narrative>
+      </receiver-org>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2022-06-20" />
+      <value value-date="2022-06-20" currency="EUR">6913.77</value>
+      <receiver-org>
+        <narrative>Perkumpulan Hutan Itu Indonesia</narrative>
+      </receiver-org>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2023-05-19" />
+      <value value-date="2023-05-19" currency="EUR">41509.12</value>
+      <receiver-org>
+        <narrative>Perkumpulan Hutan Itu Indonesia</narrative>
+      </receiver-org>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2023-08-25" />
+      <value value-date="2023-08-25" currency="EUR">19914.79</value>
+      <receiver-org>
+        <narrative>Perkumpulan Hutan Itu Indonesia</narrative>
+      </receiver-org>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2023-12-11" />
+      <value value-date="2023-12-11" currency="EUR">18184.54</value>
+      <receiver-org>
+        <narrative>Perkumpulan Hutan Itu Indonesia</narrative>
+      </receiver-org>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2024-03-15" />
+      <value value-date="2024-03-15" currency="EUR">7793.37</value>
+      <receiver-org>
+        <narrative>Perkumpulan Hutan Itu Indonesia</narrative>
+      </receiver-org>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2024-09-12" />
+      <value value-date="2024-09-12" currency="EUR">10671.91</value>
+      <receiver-org>
+        <narrative>Perkumpulan Hutan Itu Indonesia</narrative>
+      </receiver-org>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2024-12-09" />
+      <value value-date="2024-12-09" currency="EUR">46095.88</value>
+      <receiver-org>
+        <narrative>Perkumpulan Hutan Itu Indonesia</narrative>
+      </receiver-org>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2024-07-31" />
+      <value value-date="2024-07-31" currency="EUR">24901.12</value>
+      <receiver-org>
+        <narrative>Perkumpulan Hutan Itu Indonesia</narrative>
+      </receiver-org>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2024-05-15" />
+      <value value-date="2024-05-15" currency="EUR">35009.86</value>
+      <receiver-org>
+        <narrative>Perkumpulan Hutan Itu Indonesia</narrative>
+      </receiver-org>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2025-10-07" />
+      <value value-date="2025-10-07" currency="EUR">5095.05</value>
+      <receiver-org>
+        <narrative>Perkumpulan Hutan Itu Indonesia</narrative>
+      </receiver-org>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2025-05-20" />
+      <value value-date="2025-05-20" currency="EUR">40735.32</value>
+      <receiver-org>
+        <narrative>Perkumpulan Hutan Itu Indonesia</narrative>
+      </receiver-org>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2021-10-25" />
+      <value value-date="2021-10-25" currency="EUR">23444</value>
+      <receiver-org>
+        <narrative>Yayasan SPEAK Indonesia</narrative>
+      </receiver-org>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2022-04-28" />
+      <value value-date="2022-04-28" currency="EUR">45113.73</value>
+      <receiver-org>
+        <narrative>Yayasan SPEAK Indonesia</narrative>
+      </receiver-org>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2022-10-20" />
+      <value value-date="2022-10-20" currency="EUR">30308</value>
+      <receiver-org>
+        <narrative>Yayasan SPEAK Indonesia</narrative>
+      </receiver-org>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2023-02-07" />
+      <value value-date="2023-02-07" currency="EUR">35920.96</value>
+      <receiver-org>
+        <narrative>Yayasan SPEAK Indonesia</narrative>
+      </receiver-org>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2023-04-12" />
+      <value value-date="2023-04-12" currency="EUR">6338.99</value>
+      <receiver-org>
+        <narrative>Yayasan SPEAK Indonesia</narrative>
+      </receiver-org>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2024-03-05" />
+      <value value-date="2024-03-05" currency="EUR">3294.96</value>
+      <receiver-org>
+        <narrative>Yayasan SPEAK Indonesia</narrative>
+      </receiver-org>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2021-12-09" />
+      <value value-date="2021-12-09" currency="EUR">37000</value>
+      <receiver-org>
+        <narrative>ASS TUNISIAN YOUTH IMPACT</narrative>
+      </receiver-org>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2022-08-31" />
+      <value value-date="2022-08-31" currency="EUR">46200</value>
+      <receiver-org>
+        <narrative>ASS TUNISIAN YOUTH IMPACT</narrative>
+      </receiver-org>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2025-01-15" />
+      <value value-date="2025-01-15" currency="EUR">8987.94</value>
+      <receiver-org>
+        <narrative>ASS TUNISIAN YOUTH IMPACT</narrative>
+      </receiver-org>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2021-11-10" />
+      <value value-date="2021-11-10" currency="EUR">33227</value>
+      <receiver-org>
+        <narrative>Yayasan KEHATI</narrative>
+      </receiver-org>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2022-06-02" />
+      <value value-date="2022-06-02" currency="EUR">30978.35</value>
+      <receiver-org>
+        <narrative>Yayasan KEHATI</narrative>
+      </receiver-org>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2022-07-26" />
+      <value value-date="2022-07-26" currency="EUR">13276.43</value>
+      <receiver-org>
+        <narrative>Yayasan KEHATI</narrative>
+      </receiver-org>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2022-01-17" />
+      <value value-date="2022-01-17" currency="EUR">30112</value>
+      <receiver-org>
+        <narrative>Yayasan KEHATI</narrative>
+      </receiver-org>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2022-09-27" />
+      <value value-date="2022-09-27" currency="EUR">27801.23</value>
+      <receiver-org>
+        <narrative>Yayasan KEHATI</narrative>
+      </receiver-org>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2023-10-30" />
+      <value value-date="2023-10-30" currency="EUR">36262.45</value>
+      <receiver-org>
+        <narrative>Yayasan KEHATI</narrative>
+      </receiver-org>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2023-12-06" />
+      <value value-date="2023-12-06" currency="EUR">29156.37</value>
+      <receiver-org>
+        <narrative>Yayasan KEHATI</narrative>
+      </receiver-org>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2023-02-06" />
+      <value value-date="2023-02-06" currency="EUR">109071.81</value>
+      <receiver-org>
+        <narrative>Yayasan KEHATI</narrative>
+      </receiver-org>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2024-08-28" />
+      <value value-date="2024-08-28" currency="EUR">10570.94</value>
+      <receiver-org>
+        <narrative>Yayasan KEHATI</narrative>
+      </receiver-org>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2024-07-23" />
+      <value value-date="2024-07-23" currency="EUR">42283.77</value>
+      <receiver-org>
+        <narrative>Yayasan KEHATI</narrative>
+      </receiver-org>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2025-05-08" />
+      <value value-date="2025-05-08" currency="EUR">55564.23</value>
+      <receiver-org>
+        <narrative>Yayasan KEHATI</narrative>
+      </receiver-org>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2025-01-15" />
+      <value value-date="2025-01-15" currency="EUR">58316.14</value>
+      <receiver-org>
+        <narrative>Yayasan KEHATI</narrative>
+      </receiver-org>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2025-11-30" />
+      <value value-date="2025-11-30" currency="EUR">3502.29</value>
+      <receiver-org>
+        <narrative>Yayasan KEHATI</narrative>
+      </receiver-org>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2021-12-07" />
+      <value value-date="2021-12-07" currency="EUR">75000</value>
+      <receiver-org type="24">
+        <narrative>REDE INTERNACIONAL DE ACAO COMUNITARIA - INTERACAO</narrative>
+      </receiver-org>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2022-09-15" />
+      <value value-date="2022-09-15" currency="EUR">37500</value>
+      <receiver-org type="24">
+        <narrative>REDE INTERNACIONAL DE ACAO COMUNITARIA - INTERACAO</narrative>
+      </receiver-org>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2022-12-16" />
+      <value value-date="2022-12-16" currency="EUR">11000</value>
+      <receiver-org>
+        <narrative>Association Collectif Créatif</narrative>
+      </receiver-org>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2022-03-10" />
+      <value value-date="2022-03-10" currency="EUR">22000</value>
+      <receiver-org>
+        <narrative>Association Collectif Créatif</narrative>
+      </receiver-org>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2023-04-06" />
+      <value value-date="2023-04-06" currency="EUR">10820</value>
+      <receiver-org>
+        <narrative>Association Collectif Créatif</narrative>
+      </receiver-org>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2022-12-15" />
+      <value value-date="2022-12-15" currency="EUR">29995</value>
+      <receiver-org type="24">
+        <narrative>INSTITUTO EQUIT – Genero, Economia e Cidadania Global</narrative>
+      </receiver-org>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2022-09-07" />
+      <value value-date="2022-09-07" currency="EUR">29995</value>
+      <receiver-org type="24">
+        <narrative>INSTITUTO EQUIT – Genero, Economia e Cidadania Global</narrative>
+      </receiver-org>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2023-05-15" />
+      <value value-date="2023-05-15" currency="EUR">37493.75</value>
+      <receiver-org type="24">
+        <narrative>INSTITUTO EQUIT – Genero, Economia e Cidadania Global</narrative>
+      </receiver-org>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2021-12-21" />
+      <value value-date="2021-12-21" currency="EUR">44992.5</value>
+      <receiver-org type="24">
+        <narrative>INSTITUTO EQUIT – Genero, Economia e Cidadania Global</narrative>
+      </receiver-org>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2024-04-04" />
+      <value value-date="2024-04-04" currency="EUR">7498.75</value>
+      <receiver-org type="24">
+        <narrative>INSTITUTO EQUIT – Genero, Economia e Cidadania Global</narrative>
+      </receiver-org>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2023-12-12" />
+      <value value-date="2023-12-12" currency="EUR">-3528.66</value>
+      <receiver-org>
+        <narrative>Association les Amis des Oiseaux</narrative>
+      </receiver-org>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2022-01-13" />
+      <value value-date="2022-01-13" currency="EUR">30000</value>
+      <receiver-org>
+        <narrative>Association les Amis des Oiseaux</narrative>
+      </receiver-org>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2022-11-23" />
+      <value value-date="2022-11-23" currency="EUR">15000</value>
+      <receiver-org>
+        <narrative>ATPNE</narrative>
+      </receiver-org>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2022-03-31" />
+      <value value-date="2022-03-31" currency="EUR">12000</value>
+      <receiver-org>
+        <narrative>ATPNE</narrative>
+      </receiver-org>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2023-06-22" />
+      <value value-date="2023-06-22" currency="EUR">6869</value>
+      <receiver-org>
+        <narrative>ATPNE</narrative>
+      </receiver-org>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2024-10-22" />
+      <value value-date="2024-10-22" currency="EUR">1864.01</value>
+      <receiver-org>
+        <narrative>ATPNE</narrative>
+      </receiver-org>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2022-01-20" />
+      <value value-date="2022-01-20" currency="EUR">54404.92</value>
+      <receiver-org type="24">
+        <narrative>MOVIMENTOS DE PIMPADORES</narrative>
+      </receiver-org>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2022-11-18" />
+      <value value-date="2022-11-18" currency="EUR">37588.85</value>
+      <receiver-org type="24">
+        <narrative>MOVIMENTOS DE PIMPADORES</narrative>
+      </receiver-org>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2023-10-19" />
+      <value value-date="2023-10-19" currency="EUR">6077.68</value>
+      <receiver-org type="24">
+        <narrative>MOVIMENTOS DE PIMPADORES</narrative>
+      </receiver-org>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2022-02-17" />
+      <value value-date="2022-02-17" currency="EUR">31495.38</value>
+      <receiver-org type="24">
+        <narrative>INSTITUTO TUCUNDUBA</narrative>
+      </receiver-org>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2022-10-19" />
+      <value value-date="2022-10-19" currency="EUR">11248.35</value>
+      <receiver-org type="24">
+        <narrative>INSTITUTO TUCUNDUBA</narrative>
+      </receiver-org>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2023-10-06" />
+      <value value-date="2023-10-06" currency="EUR">1.97</value>
+      <receiver-org type="24">
+        <narrative>INSTITUTO TUCUNDUBA</narrative>
+      </receiver-org>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2023-10-06" />
+      <value value-date="2023-10-06" currency="EUR">1969.93</value>
+      <receiver-org type="24">
+        <narrative>INSTITUTO TUCUNDUBA</narrative>
+      </receiver-org>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2022-08-29" />
+      <value value-date="2022-08-29" currency="EUR">21000</value>
+      <receiver-org>
+        <narrative>Ass. Tunisienne pour le Dévelop. de la Culture Électronique</narrative>
+      </receiver-org>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2023-08-08" />
+      <value value-date="2023-08-08" currency="EUR">22415</value>
+      <receiver-org>
+        <narrative>Ass. Tunisienne pour le Dévelop. de la Culture Électronique</narrative>
+      </receiver-org>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2025-01-16" />
+      <value value-date="2025-01-16" currency="EUR">1902.56</value>
+      <receiver-org>
+        <narrative>Ass. Tunisienne pour le Dévelop. de la Culture Électronique</narrative>
+      </receiver-org>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2022-07-19" />
+      <value value-date="2022-07-19" currency="EUR">20000</value>
+      <receiver-org>
+        <narrative>Observatoire de la Souveraineté Alimentaire et de l'Environn</narrative>
+      </receiver-org>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2022-10-31" />
+      <value value-date="2022-10-31" currency="EUR">25000</value>
+      <receiver-org>
+        <narrative>Observatoire de la Souveraineté Alimentaire et de l'Environn</narrative>
+      </receiver-org>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2023-04-24" />
+      <value value-date="2023-04-24" currency="EUR">25000</value>
+      <receiver-org>
+        <narrative>Observatoire de la Souveraineté Alimentaire et de l'Environn</narrative>
+      </receiver-org>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2023-10-24" />
+      <value value-date="2023-10-24" currency="EUR">20000</value>
+      <receiver-org>
+        <narrative>Observatoire de la Souveraineté Alimentaire et de l'Environn</narrative>
+      </receiver-org>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2024-12-23" />
+      <value value-date="2024-12-23" currency="EUR">9732.23</value>
+      <receiver-org>
+        <narrative>Observatoire de la Souveraineté Alimentaire et de l'Environn</narrative>
+      </receiver-org>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2022-05-13" />
+      <value value-date="2022-05-13" currency="EUR">84200</value>
+      <receiver-org type="24">
+        <narrative>OPEN KNOWLEDGE BRASIL</narrative>
+      </receiver-org>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2022-11-18" />
+      <value value-date="2022-11-18" currency="EUR">56012.2</value>
+      <receiver-org type="24">
+        <narrative>OPEN KNOWLEDGE BRASIL</narrative>
+      </receiver-org>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2023-06-09" />
+      <value value-date="2023-06-09" currency="EUR">70905</value>
+      <receiver-org type="24">
+        <narrative>OPEN KNOWLEDGE BRASIL</narrative>
+      </receiver-org>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2023-11-28" />
+      <value value-date="2023-11-28" currency="EUR">47271</value>
+      <receiver-org type="24">
+        <narrative>OPEN KNOWLEDGE BRASIL</narrative>
+      </receiver-org>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2024-09-25" />
+      <value value-date="2024-09-25" currency="EUR">12395.36</value>
+      <receiver-org type="24">
+        <narrative>OPEN KNOWLEDGE BRASIL</narrative>
+      </receiver-org>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2024-06-19" />
+      <value value-date="2024-06-19" currency="EUR">21000</value>
+      <receiver-org type="24">
+        <narrative>OPEN KNOWLEDGE BRASIL</narrative>
+      </receiver-org>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2022-08-02" />
+      <value value-date="2022-08-02" currency="EUR">27000</value>
+      <receiver-org>
+        <narrative>Ass La Ruche de la Citoyennete Activ</narrative>
+      </receiver-org>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2023-05-08" />
+      <value value-date="2023-05-08" currency="EUR">42000</value>
+      <receiver-org>
+        <narrative>Ass La Ruche de la Citoyennete Activ</narrative>
+      </receiver-org>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2024-01-16" />
+      <value value-date="2024-01-16" currency="EUR">17040.34</value>
+      <receiver-org>
+        <narrative>Ass La Ruche de la Citoyennete Activ</narrative>
+      </receiver-org>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2024-01-16" />
+      <value value-date="2024-01-16" currency="EUR">3528.66</value>
+      <receiver-org>
+        <narrative>Ass La Ruche de la Citoyennete Activ</narrative>
+      </receiver-org>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2025-05-20" />
+      <value value-date="2025-05-20" currency="EUR">8554.45</value>
+      <receiver-org>
+        <narrative>Ass La Ruche de la Citoyennete Activ</narrative>
+      </receiver-org>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2022-09-16" />
+      <value value-date="2022-09-16" currency="EUR">70000</value>
+      <receiver-org type="24">
+        <narrative>COORDENACAO DAS ORGANIZACOES INDIGENAS DA AMAZONIA BRASILEIR</narrative>
+      </receiver-org>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2023-11-20" />
+      <value value-date="2023-11-20" currency="EUR">60000</value>
+      <receiver-org type="24">
+        <narrative>COORDENACAO DAS ORGANIZACOES INDIGENAS DA AMAZONIA BRASILEIR</narrative>
+      </receiver-org>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2023-06-16" />
+      <value value-date="2023-06-16" currency="EUR">60000</value>
+      <receiver-org type="24">
+        <narrative>COORDENACAO DAS ORGANIZACOES INDIGENAS DA AMAZONIA BRASILEIR</narrative>
+      </receiver-org>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2024-06-20" />
+      <value value-date="2024-06-20" currency="EUR">47500</value>
+      <receiver-org type="24">
+        <narrative>COORDENACAO DAS ORGANIZACOES INDIGENAS DA AMAZONIA BRASILEIR</narrative>
+      </receiver-org>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2022-12-02" />
+      <value value-date="2022-12-02" currency="EUR">1000</value>
+      <receiver-org>
+        <narrative>Generation Shapers Youth Group</narrative>
+      </receiver-org>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2022-07-01" />
+      <value value-date="2022-07-01" currency="EUR">4000</value>
+      <receiver-org>
+        <narrative>Generation Shapers Youth Group</narrative>
+      </receiver-org>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2022-12-05" />
+      <value value-date="2022-12-05" currency="EUR">1000</value>
+      <receiver-org>
+        <narrative>KENYA INSTITUTE OF PUPPET THEATRE</narrative>
+      </receiver-org>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2022-07-01" />
+      <value value-date="2022-07-01" currency="EUR">4000</value>
+      <receiver-org>
+        <narrative>KENYA INSTITUTE OF PUPPET THEATRE</narrative>
+      </receiver-org>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2022-06-24" />
+      <value value-date="2022-06-24" currency="EUR">13052.62</value>
+      <receiver-org type="60">
+        <narrative>Greeneration Foundation Indonesia</narrative>
+      </receiver-org>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2022-11-04" />
+      <value value-date="2022-11-04" currency="EUR">5272.5</value>
+      <receiver-org type="60">
+        <narrative>Greeneration Foundation Indonesia</narrative>
+      </receiver-org>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2023-03-28" />
+      <value value-date="2023-03-28" currency="EUR">859.63</value>
+      <receiver-org type="60">
+        <narrative>Greeneration Foundation Indonesia</narrative>
+      </receiver-org>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2022-08-11" />
+      <value value-date="2022-08-11" currency="EUR">34000</value>
+      <receiver-org>
+        <narrative>Consumer Unity &amp; Trust Society-CITEE</narrative>
+      </receiver-org>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2022-12-14" />
+      <value value-date="2022-12-14" currency="EUR">6000</value>
+      <receiver-org>
+        <narrative>Consumer Unity &amp; Trust Society-CITEE</narrative>
+      </receiver-org>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2022-12-15" />
+      <value value-date="2022-12-15" currency="EUR">5000</value>
+      <receiver-org>
+        <narrative>SUSTAINABLE ENVIROMENTAL DVELOPMENT WATCH</narrative>
+      </receiver-org>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2022-08-15" />
+      <value value-date="2022-08-15" currency="EUR">20000</value>
+      <receiver-org>
+        <narrative>SUSTAINABLE ENVIROMENTAL DVELOPMENT WATCH</narrative>
+      </receiver-org>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2022-12-15" />
+      <value value-date="2022-12-15" currency="EUR">23786.41</value>
+      <receiver-org>
+        <narrative>Young Women's Christian Association of Kenya</narrative>
+      </receiver-org>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2022-10-05" />
+      <value value-date="2022-10-05" currency="EUR">40000</value>
+      <receiver-org>
+        <narrative>Young Women's Christian Association of Kenya</narrative>
+      </receiver-org>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2022-10-14" />
+      <value value-date="2022-10-14" currency="EUR">30000</value>
+      <receiver-org>
+        <narrative>Article 19 Brazil</narrative>
+      </receiver-org>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2023-09-14" />
+      <value value-date="2023-09-14" currency="EUR">12500</value>
+      <receiver-org>
+        <narrative>Article 19 Brazil</narrative>
+      </receiver-org>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2024-09-12" />
+      <value value-date="2024-09-12" currency="EUR">2490.41</value>
+      <receiver-org>
+        <narrative>Article 19 Brazil</narrative>
+      </receiver-org>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2022-12-15" />
+      <value value-date="2022-12-15" currency="EUR">12000</value>
+      <receiver-org>
+        <narrative>New Generation for the development and the environment</narrative>
+      </receiver-org>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2023-04-20" />
+      <value value-date="2023-04-20" currency="EUR">16844</value>
+      <receiver-org>
+        <narrative>New Generation for the development and the environment</narrative>
+      </receiver-org>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2023-07-18" />
+      <value value-date="2023-07-18" currency="EUR">67500</value>
+      <receiver-org type="24">
+        <narrative>REDE INTERNACIONAL DE ACAO COMUNITARIA - INTERACAO</narrative>
+      </receiver-org>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2023-02-08" />
+      <value value-date="2023-02-08" currency="EUR">50000</value>
+      <receiver-org type="24">
+        <narrative>REDE INTERNACIONAL DE ACAO COMUNITARIA - INTERACAO</narrative>
+      </receiver-org>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2024-02-12" />
+      <value value-date="2024-02-12" currency="EUR">10000</value>
+      <receiver-org type="24">
+        <narrative>REDE INTERNACIONAL DE ACAO COMUNITARIA - INTERACAO</narrative>
+      </receiver-org>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2024-08-13" />
+      <value value-date="2024-08-13" currency="EUR">10000</value>
+      <receiver-org type="24">
+        <narrative>REDE INTERNACIONAL DE ACAO COMUNITARIA - INTERACAO</narrative>
+      </receiver-org>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2023-08-23" />
+      <value value-date="2023-08-23" currency="EUR">20000</value>
+      <receiver-org>
+        <narrative>Consumer Unity &amp; Trust Society-CITEE</narrative>
+      </receiver-org>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2023-04-05" />
+      <value value-date="2023-04-05" currency="EUR">30000</value>
+      <receiver-org>
+        <narrative>Consumer Unity &amp; Trust Society-CITEE</narrative>
+      </receiver-org>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2024-09-27" />
+      <value value-date="2024-09-27" currency="EUR">20000</value>
+      <receiver-org>
+        <narrative>Consumer Unity &amp; Trust Society-CITEE</narrative>
+      </receiver-org>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2024-04-05" />
+      <value value-date="2024-04-05" currency="EUR">25000</value>
+      <receiver-org>
+        <narrative>Consumer Unity &amp; Trust Society-CITEE</narrative>
+      </receiver-org>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2025-04-29" />
+      <value value-date="2025-04-29" currency="EUR">3992.19</value>
+      <receiver-org>
+        <narrative>Consumer Unity &amp; Trust Society-CITEE</narrative>
+      </receiver-org>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2023-04-05" />
+      <value value-date="2023-04-05" currency="EUR">12000</value>
+      <receiver-org>
+        <narrative>KENYA INSTITUTE OF PUPPET THEATRE</narrative>
+      </receiver-org>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2024-02-20" />
+      <value value-date="2024-02-20" currency="EUR">2684.03</value>
+      <receiver-org>
+        <narrative>KENYA INSTITUTE OF PUPPET THEATRE</narrative>
+      </receiver-org>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2023-11-22" />
+      <value value-date="2023-11-22" currency="EUR">40000</value>
+      <receiver-org>
+        <narrative>Young Women's Christian Association of Kenya</narrative>
+      </receiver-org>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2023-04-05" />
+      <value value-date="2023-04-05" currency="EUR">45000</value>
+      <receiver-org>
+        <narrative>Young Women's Christian Association of Kenya</narrative>
+      </receiver-org>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2024-04-08" />
+      <value value-date="2024-04-08" currency="EUR">40000</value>
+      <receiver-org>
+        <narrative>Young Women's Christian Association of Kenya</narrative>
+      </receiver-org>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2024-10-31" />
+      <value value-date="2024-10-31" currency="EUR">20000</value>
+      <receiver-org>
+        <narrative>Young Women's Christian Association of Kenya</narrative>
+      </receiver-org>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2025-06-25" />
+      <value value-date="2025-06-25" currency="EUR">11232.59</value>
+      <receiver-org>
+        <narrative>Young Women's Christian Association of Kenya</narrative>
+      </receiver-org>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2023-04-05" />
+      <value value-date="2023-04-05" currency="EUR">38000</value>
+      <receiver-org>
+        <narrative>SUSTAINABLE ENVIROMENTAL DVELOPMENT WATCH</narrative>
+      </receiver-org>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2023-11-23" />
+      <value value-date="2023-11-23" currency="EUR">16000</value>
+      <receiver-org>
+        <narrative>SUSTAINABLE ENVIROMENTAL DVELOPMENT WATCH</narrative>
+      </receiver-org>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2024-09-19" />
+      <value value-date="2024-09-19" currency="EUR">4814.7</value>
+      <receiver-org>
+        <narrative>SUSTAINABLE ENVIROMENTAL DVELOPMENT WATCH</narrative>
+      </receiver-org>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2023-05-17" />
+      <value value-date="2023-05-17" currency="EUR">22000</value>
+      <receiver-org>
+        <narrative>Green Agricultural  Youth organization</narrative>
+      </receiver-org>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2025-06-12" />
+      <value value-date="2025-06-12" currency="EUR">-16974</value>
+      <receiver-org>
+        <narrative>Green Agricultural  Youth organization</narrative>
+      </receiver-org>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2023-05-17" />
+      <value value-date="2023-05-17" currency="EUR">22000</value>
+      <receiver-org>
+        <narrative>Keepers Zambia Foundation</narrative>
+      </receiver-org>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2024-06-05" />
+      <value value-date="2024-06-05" currency="EUR">42500</value>
+      <receiver-org>
+        <narrative>Keepers Zambia Foundation</narrative>
+      </receiver-org>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2024-12-06" />
+      <value value-date="2024-12-06" currency="EUR">42500</value>
+      <receiver-org>
+        <narrative>Keepers Zambia Foundation</narrative>
+      </receiver-org>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2025-11-11" />
+      <value value-date="2025-11-11" currency="EUR">174.22</value>
+      <receiver-org>
+        <narrative>Keepers Zambia Foundation</narrative>
+      </receiver-org>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2023-05-18" />
+      <value value-date="2023-05-18" currency="EUR">20000</value>
+      <receiver-org>
+        <narrative>KALEMBA MULTIMEDIA LTD</narrative>
+      </receiver-org>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2023-10-23" />
+      <value value-date="2023-10-23" currency="EUR">-20000</value>
+      <receiver-org>
+        <narrative>KALEMBA MULTIMEDIA LTD</narrative>
+      </receiver-org>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2023-04-05" />
+      <value value-date="2023-04-05" currency="EUR">10000</value>
+      <receiver-org>
+        <narrative>Youth and Urbanism</narrative>
+      </receiver-org>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2023-07-25" />
+      <value value-date="2023-07-25" currency="EUR">3500</value>
+      <receiver-org>
+        <narrative>Youth and Urbanism</narrative>
+      </receiver-org>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2024-03-19" />
+      <value value-date="2024-03-19" currency="EUR">1217.05</value>
+      <receiver-org>
+        <narrative>Youth and Urbanism</narrative>
+      </receiver-org>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2023-07-06" />
+      <value value-date="2023-07-06" currency="EUR">11889</value>
+      <receiver-org>
+        <narrative>Danseurs Citoyens Sud</narrative>
+      </receiver-org>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2023-12-13" />
+      <value value-date="2023-12-13" currency="EUR">11337</value>
+      <receiver-org>
+        <narrative>Danseurs Citoyens Sud</narrative>
+      </receiver-org>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2024-05-21" />
+      <value value-date="2024-05-21" currency="EUR">11772</value>
+      <receiver-org>
+        <narrative>Danseurs Citoyens Sud</narrative>
+      </receiver-org>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2024-11-28" />
+      <value value-date="2024-11-28" currency="EUR">10000</value>
+      <receiver-org>
+        <narrative>Danseurs Citoyens Sud</narrative>
+      </receiver-org>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2025-03-04" />
+      <value value-date="2025-03-04" currency="EUR">3371</value>
+      <receiver-org>
+        <narrative>Danseurs Citoyens Sud</narrative>
+      </receiver-org>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2023-05-17" />
+      <value value-date="2023-05-17" currency="EUR">22000</value>
+      <receiver-org>
+        <narrative>Zambia Civil Society Scaling Up Nutrition Alliance</narrative>
+      </receiver-org>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2023-10-23" />
+      <value value-date="2023-10-23" currency="EUR">-22000</value>
+      <receiver-org>
+        <narrative>Zambia Civil Society Scaling Up Nutrition Alliance</narrative>
+      </receiver-org>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2023-05-18" />
+      <value value-date="2023-05-18" currency="EUR">22000</value>
+      <receiver-org type="24">
+        <narrative>Zambian Governance Foundation for Civil Society</narrative>
+      </receiver-org>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2024-06-07" />
+      <value value-date="2024-06-07" currency="EUR">44500</value>
+      <receiver-org type="24">
+        <narrative>Zambian Governance Foundation for Civil Society</narrative>
+      </receiver-org>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2024-12-06" />
+      <value value-date="2024-12-06" currency="EUR">42000</value>
+      <receiver-org type="24">
+        <narrative>Zambian Governance Foundation for Civil Society</narrative>
+      </receiver-org>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2025-10-16" />
+      <value value-date="2025-10-16" currency="EUR">3929.42</value>
+      <receiver-org type="24">
+        <narrative>Zambian Governance Foundation for Civil Society</narrative>
+      </receiver-org>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2023-05-17" />
+      <value value-date="2023-05-17" currency="EUR">40000</value>
+      <receiver-org>
+        <narrative>Civil Society for Poverty Reduction</narrative>
+      </receiver-org>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2024-06-05" />
+      <value value-date="2024-06-05" currency="EUR">85000</value>
+      <receiver-org>
+        <narrative>Civil Society for Poverty Reduction</narrative>
+      </receiver-org>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2025-03-21" />
+      <value value-date="2025-03-21" currency="EUR">22854</value>
+      <receiver-org>
+        <narrative>Civil Society for Poverty Reduction</narrative>
+      </receiver-org>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2025-02-17" />
+      <value value-date="2025-02-17" currency="EUR">45000</value>
+      <receiver-org>
+        <narrative>Civil Society for Poverty Reduction</narrative>
+      </receiver-org>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2025-06-20" />
+      <value value-date="2025-06-20" currency="EUR">17146</value>
+      <receiver-org>
+        <narrative>Civil Society for Poverty Reduction</narrative>
+      </receiver-org>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2025-11-27" />
+      <value value-date="2025-11-27" currency="EUR">-12166.72</value>
+      <receiver-org>
+        <narrative>Civil Society for Poverty Reduction</narrative>
+      </receiver-org>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2025-12-11" />
+      <value value-date="2025-12-11" currency="EUR">-17146</value>
+      <receiver-org>
+        <narrative>Civil Society for Poverty Reduction</narrative>
+      </receiver-org>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2026-03-04" />
+      <value value-date="2026-03-04" currency="EUR">4781.38</value>
+      <receiver-org>
+        <narrative>Civil Society for Poverty Reduction</narrative>
+      </receiver-org>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2026-03-04" />
+      <value value-date="2026-03-04" currency="EUR">-4781.38</value>
+      <receiver-org>
+        <narrative>Civil Society for Poverty Reduction</narrative>
+      </receiver-org>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2026-02-23" />
+      <value value-date="2026-02-23" currency="EUR">12364.62</value>
+      <receiver-org>
+        <narrative>Civil Society for Poverty Reduction</narrative>
+      </receiver-org>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2026-03-16" />
+      <value value-date="2026-03-16" currency="EUR">-1604.72</value>
+      <receiver-org>
+        <narrative>Civil Society for Poverty Reduction</narrative>
+      </receiver-org>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2023-05-24" />
+      <value value-date="2023-05-24" currency="EUR">60000</value>
+      <receiver-org type="60">
+        <narrative>Pastoralist Community Initiative Development and  Assistance</narrative>
+      </receiver-org>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2023-12-14" />
+      <value value-date="2023-12-14" currency="EUR">50000</value>
+      <receiver-org type="60">
+        <narrative>Pastoralist Community Initiative Development and  Assistance</narrative>
+      </receiver-org>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2024-06-28" />
+      <value value-date="2024-06-28" currency="EUR">64000</value>
+      <receiver-org type="60">
+        <narrative>Pastoralist Community Initiative Development and  Assistance</narrative>
+      </receiver-org>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2024-12-04" />
+      <value value-date="2024-12-04" currency="EUR">60000</value>
+      <receiver-org type="60">
+        <narrative>Pastoralist Community Initiative Development and  Assistance</narrative>
+      </receiver-org>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2025-11-24" />
+      <value value-date="2025-11-24" currency="EUR">26000</value>
+      <receiver-org type="60">
+        <narrative>Pastoralist Community Initiative Development and  Assistance</narrative>
+      </receiver-org>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2023-10-30" />
+      <value value-date="2023-10-30" currency="EUR">40000</value>
+      <receiver-org type="24">
+        <narrative>INSTITUTO TUCUNDUBA</narrative>
+      </receiver-org>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2024-07-17" />
+      <value value-date="2024-07-17" currency="EUR">30000</value>
+      <receiver-org type="24">
+        <narrative>INSTITUTO TUCUNDUBA</narrative>
+      </receiver-org>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2024-12-03" />
+      <value value-date="2024-12-03" currency="EUR">30000</value>
+      <receiver-org type="24">
+        <narrative>INSTITUTO TUCUNDUBA</narrative>
+      </receiver-org>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2025-08-08" />
+      <value value-date="2025-08-08" currency="EUR">20000</value>
+      <receiver-org type="24">
+        <narrative>INSTITUTO TUCUNDUBA</narrative>
+      </receiver-org>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2025-12-10" />
+      <value value-date="2025-12-10" currency="EUR">15000</value>
+      <receiver-org type="24">
+        <narrative>INSTITUTO TUCUNDUBA</narrative>
+      </receiver-org>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2023-10-30" />
+      <value value-date="2023-10-30" currency="EUR">45000</value>
+      <receiver-org type="24">
+        <narrative>MOVIMENTOS DE PIMPADORES</narrative>
+      </receiver-org>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2024-06-26" />
+      <value value-date="2024-06-26" currency="EUR">30000</value>
+      <receiver-org type="24">
+        <narrative>MOVIMENTOS DE PIMPADORES</narrative>
+      </receiver-org>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2024-09-24" />
+      <value value-date="2024-09-24" currency="EUR">30000</value>
+      <receiver-org type="24">
+        <narrative>MOVIMENTOS DE PIMPADORES</narrative>
+      </receiver-org>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2025-05-07" />
+      <value value-date="2025-05-07" currency="EUR">27381</value>
+      <receiver-org type="24">
+        <narrative>MOVIMENTOS DE PIMPADORES</narrative>
+      </receiver-org>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2024-10-21" />
+      <value value-date="2024-10-21" currency="EUR">45000</value>
+      <receiver-org type="24">
+        <narrative>INSTITUTO EQUIT – Genero, Economia e Cidadania Global</narrative>
+      </receiver-org>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2024-05-06" />
+      <value value-date="2024-05-06" currency="EUR">50000</value>
+      <receiver-org type="24">
+        <narrative>INSTITUTO EQUIT – Genero, Economia e Cidadania Global</narrative>
+      </receiver-org>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2025-09-24" />
+      <value value-date="2025-09-24" currency="EUR">4282.15</value>
+      <receiver-org type="24">
+        <narrative>INSTITUTO EQUIT – Genero, Economia e Cidadania Global</narrative>
+      </receiver-org>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2025-05-07" />
+      <value value-date="2025-05-07" currency="EUR">25000</value>
+      <receiver-org type="24">
+        <narrative>INSTITUTO EQUIT – Genero, Economia e Cidadania Global</narrative>
+      </receiver-org>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2023-06-14" />
+      <value value-date="2023-06-14" currency="EUR">60000</value>
+      <receiver-org type="60">
+        <narrative>Legal Resources Foundation Trust</narrative>
+      </receiver-org>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2024-03-01" />
+      <value value-date="2024-03-01" currency="EUR">50000</value>
+      <receiver-org type="60">
+        <narrative>Legal Resources Foundation Trust</narrative>
+      </receiver-org>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2025-02-14" />
+      <value value-date="2025-02-14" currency="EUR">30000</value>
+      <receiver-org type="60">
+        <narrative>Legal Resources Foundation Trust</narrative>
+      </receiver-org>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2025-09-22" />
+      <value value-date="2025-09-22" currency="EUR">16734.36</value>
+      <receiver-org type="60">
+        <narrative>Legal Resources Foundation Trust</narrative>
+      </receiver-org>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2024-08-21" />
+      <value value-date="2024-08-21" currency="EUR">40000</value>
+      <receiver-org type="60">
+        <narrative>Legal Resources Foundation Trust</narrative>
+      </receiver-org>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2023-10-02" />
+      <value value-date="2023-10-02" currency="EUR">20000</value>
+      <receiver-org>
+        <narrative>TAPAJOS DE FATO</narrative>
+      </receiver-org>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2024-11-14" />
+      <value value-date="2024-11-14" currency="EUR">15000</value>
+      <receiver-org>
+        <narrative>TAPAJOS DE FATO</narrative>
+      </receiver-org>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2024-11-14" />
+      <value value-date="2024-11-14" currency="EUR">15000</value>
+      <receiver-org>
+        <narrative>TAPAJOS DE FATO</narrative>
+      </receiver-org>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2025-08-04" />
+      <value value-date="2025-08-04" currency="EUR">15000</value>
+      <receiver-org>
+        <narrative>TAPAJOS DE FATO</narrative>
+      </receiver-org>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2025-11-10" />
+      <value value-date="2025-11-10" currency="EUR">7202</value>
+      <receiver-org>
+        <narrative>TAPAJOS DE FATO</narrative>
+      </receiver-org>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2023-11-17" />
+      <value value-date="2023-11-17" currency="EUR">25500</value>
+      <receiver-org>
+        <narrative>East African Documentary Film Fund- Docubox</narrative>
+      </receiver-org>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2024-06-10" />
+      <value value-date="2024-06-10" currency="EUR">30000</value>
+      <receiver-org>
+        <narrative>East African Documentary Film Fund- Docubox</narrative>
+      </receiver-org>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2024-10-31" />
+      <value value-date="2024-10-31" currency="EUR">25500</value>
+      <receiver-org>
+        <narrative>East African Documentary Film Fund- Docubox</narrative>
+      </receiver-org>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2025-10-31" />
+      <value value-date="2025-10-31" currency="EUR">-1501.44</value>
+      <receiver-org>
+        <narrative>East African Documentary Film Fund- Docubox</narrative>
+      </receiver-org>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2024-12-09" />
+      <value value-date="2024-12-09" currency="EUR">10000</value>
+      <receiver-org>
+        <narrative>NewZambian Innovations</narrative>
+      </receiver-org>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2024-08-02" />
+      <value value-date="2024-08-02" currency="EUR">5000</value>
+      <receiver-org>
+        <narrative>NewZambian Innovations</narrative>
+      </receiver-org>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2025-03-31" />
+      <value value-date="2025-03-31" currency="EUR">10000</value>
+      <receiver-org>
+        <narrative>NewZambian Innovations</narrative>
+      </receiver-org>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2024-03-14" />
+      <value value-date="2024-03-14" currency="EUR">7622</value>
+      <receiver-org>
+        <narrative>Nomad08</narrative>
+      </receiver-org>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2024-06-25" />
+      <value value-date="2024-06-25" currency="EUR">15244</value>
+      <receiver-org>
+        <narrative>Nomad08</narrative>
+      </receiver-org>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2024-12-11" />
+      <value value-date="2024-12-11" currency="EUR">2541</value>
+      <receiver-org>
+        <narrative>Nomad08</narrative>
+      </receiver-org>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2024-12-20" />
+      <value value-date="2024-12-20" currency="EUR">2500</value>
+      <receiver-org>
+        <narrative>Impact Foundation for Research &amp; Development</narrative>
+      </receiver-org>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2024-04-22" />
+      <value value-date="2024-04-22" currency="EUR">7500</value>
+      <receiver-org>
+        <narrative>Impact Foundation for Research &amp; Development</narrative>
+      </receiver-org>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2024-09-12" />
+      <value value-date="2024-09-12" currency="EUR">15000</value>
+      <receiver-org>
+        <narrative>Impact Foundation for Research &amp; Development</narrative>
+      </receiver-org>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2024-07-31" />
+      <value value-date="2024-07-31" currency="EUR">10000</value>
+      <receiver-org>
+        <narrative>Youth and Urbanism</narrative>
+      </receiver-org>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2024-12-04" />
+      <value value-date="2024-12-04" currency="EUR">5000</value>
+      <receiver-org>
+        <narrative>Youth and Urbanism</narrative>
+      </receiver-org>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2024-03-22" />
+      <value value-date="2024-03-22" currency="EUR">17000</value>
+      <receiver-org>
+        <narrative>Youth and Urbanism</narrative>
+      </receiver-org>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2025-09-26" />
+      <value value-date="2025-09-26" currency="EUR">3000</value>
+      <receiver-org>
+        <narrative>Youth and Urbanism</narrative>
+      </receiver-org>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2024-04-01" />
+      <value value-date="2024-04-01" currency="EUR">17000</value>
+      <receiver-org>
+        <narrative>KENYA INSTITUTE OF PUPPET THEATRE</narrative>
+      </receiver-org>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2024-08-31" />
+      <value value-date="2024-08-31" currency="EUR">10000</value>
+      <receiver-org>
+        <narrative>KENYA INSTITUTE OF PUPPET THEATRE</narrative>
+      </receiver-org>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2024-11-19" />
+      <value value-date="2024-11-19" currency="EUR">5000</value>
+      <receiver-org>
+        <narrative>KENYA INSTITUTE OF PUPPET THEATRE</narrative>
+      </receiver-org>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2025-07-23" />
+      <value value-date="2025-07-23" currency="EUR">2949.12</value>
+      <receiver-org>
+        <narrative>KENYA INSTITUTE OF PUPPET THEATRE</narrative>
+      </receiver-org>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2024-05-16" />
+      <value value-date="2024-05-16" currency="EUR">11000</value>
+      <receiver-org>
+        <narrative>ASS TUNISIAN YOUTH IMPACT</narrative>
+      </receiver-org>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2025-01-16" />
+      <value value-date="2025-01-16" currency="EUR">3400</value>
+      <receiver-org>
+        <narrative>ASS TUNISIAN YOUTH IMPACT</narrative>
+      </receiver-org>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2025-01-16" />
+      <value value-date="2025-01-16" currency="EUR">1600</value>
+      <receiver-org>
+        <narrative>ASS TUNISIAN YOUTH IMPACT</narrative>
+      </receiver-org>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2024-05-07" />
+      <value value-date="2024-05-07" currency="EUR">17000</value>
+      <receiver-org>
+        <narrative>Observatoire de la Souveraineté Alimentaire et de l'Environn</narrative>
+      </receiver-org>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2025-02-04" />
+      <value value-date="2025-02-04" currency="EUR">8671.4</value>
+      <receiver-org>
+        <narrative>Observatoire de la Souveraineté Alimentaire et de l'Environn</narrative>
+      </receiver-org>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2024-05-16" />
+      <value value-date="2024-05-16" currency="EUR">8000</value>
+      <receiver-org>
+        <narrative>ATPNE</narrative>
+      </receiver-org>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2024-11-07" />
+      <value value-date="2024-11-07" currency="EUR">3178.12</value>
+      <receiver-org>
+        <narrative>ATPNE</narrative>
+      </receiver-org>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2025-02-06" />
+      <value value-date="2025-02-06" currency="EUR">1241</value>
+      <receiver-org>
+        <narrative>ATPNE</narrative>
+      </receiver-org>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2024-09-27" />
+      <value value-date="2024-09-27" currency="EUR">22140</value>
+      <receiver-org>
+        <narrative>National Coalition of Human Rights Defenders-Kenya</narrative>
+      </receiver-org>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2024-05-02" />
+      <value value-date="2024-05-02" currency="EUR">21447</value>
+      <receiver-org>
+        <narrative>National Coalition of Human Rights Defenders-Kenya</narrative>
+      </receiver-org>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2024-11-22" />
+      <value value-date="2024-11-22" currency="EUR">19413</value>
+      <receiver-org>
+        <narrative>National Coalition of Human Rights Defenders-Kenya</narrative>
+      </receiver-org>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2025-07-16" />
+      <value value-date="2025-07-16" currency="EUR">7000</value>
+      <receiver-org>
+        <narrative>National Coalition of Human Rights Defenders-Kenya</narrative>
+      </receiver-org>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2024-11-28" />
+      <value value-date="2024-11-28" currency="EUR">17365</value>
+      <receiver-org>
+        <narrative>HAKI in Afrika Trust</narrative>
+      </receiver-org>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2024-08-31" />
+      <value value-date="2024-08-31" currency="EUR">17202</value>
+      <receiver-org>
+        <narrative>HAKI in Afrika Trust</narrative>
+      </receiver-org>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2024-05-02" />
+      <value value-date="2024-05-02" currency="EUR">23933</value>
+      <receiver-org>
+        <narrative>HAKI in Afrika Trust</narrative>
+      </receiver-org>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2025-09-23" />
+      <value value-date="2025-09-23" currency="EUR">6500</value>
+      <receiver-org>
+        <narrative>HAKI in Afrika Trust</narrative>
+      </receiver-org>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2024-12-09" />
+      <value value-date="2024-12-09" currency="EUR">124747.6</value>
+      <receiver-org>
+        <narrative>Perkumpulan Institut Samdhana</narrative>
+      </receiver-org>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2024-04-30" />
+      <value value-date="2024-04-30" currency="EUR">157319.49</value>
+      <receiver-org>
+        <narrative>Perkumpulan Institut Samdhana</narrative>
+      </receiver-org>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2025-06-30" />
+      <value value-date="2025-06-30" currency="EUR">219853.63</value>
+      <receiver-org>
+        <narrative>Perkumpulan Institut Samdhana</narrative>
+      </receiver-org>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2025-12-17" />
+      <value value-date="2025-12-17" currency="EUR">-13466.17</value>
+      <receiver-org>
+        <narrative>Perkumpulan Institut Samdhana</narrative>
+      </receiver-org>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2024-12-06" />
+      <value value-date="2024-12-06" currency="EUR">12000</value>
+      <receiver-org>
+        <narrative>Zambia Free Press Initiative</narrative>
+      </receiver-org>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2024-07-09" />
+      <value value-date="2024-07-09" currency="EUR">15000</value>
+      <receiver-org>
+        <narrative>Zambia Free Press Initiative</narrative>
+      </receiver-org>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2024-12-03" />
+      <value value-date="2024-12-03" currency="EUR">23000</value>
+      <receiver-org>
+        <narrative>Associacao de Afro Envolvimento Casa Preta</narrative>
+      </receiver-org>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2024-08-20" />
+      <value value-date="2024-08-20" currency="EUR">23000</value>
+      <receiver-org>
+        <narrative>Associacao de Afro Envolvimento Casa Preta</narrative>
+      </receiver-org>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2025-09-22" />
+      <value value-date="2025-09-22" currency="EUR">3000</value>
+      <receiver-org>
+        <narrative>Associacao de Afro Envolvimento Casa Preta</narrative>
+      </receiver-org>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2024-08-23" />
+      <value value-date="2024-08-23" currency="EUR">42600</value>
+      <receiver-org>
+        <narrative>Centre for Trade Policy and Development</narrative>
+      </receiver-org>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2025-10-30" />
+      <value value-date="2025-10-30" currency="EUR">7100</value>
+      <receiver-org>
+        <narrative>Centre for Trade Policy and Development</narrative>
+      </receiver-org>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2025-05-02" />
+      <value value-date="2025-05-02" currency="EUR">21300</value>
+      <receiver-org>
+        <narrative>Centre for Trade Policy and Development</narrative>
+      </receiver-org>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2024-08-23" />
+      <value value-date="2024-08-23" currency="EUR">42600</value>
+      <receiver-org>
+        <narrative>JESUIT CENTRE FOR THEOLOGICAL REFLECTION (JCTR)</narrative>
+      </receiver-org>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2025-04-02" />
+      <value value-date="2025-04-02" currency="EUR">21300</value>
+      <receiver-org>
+        <narrative>JESUIT CENTRE FOR THEOLOGICAL REFLECTION (JCTR)</narrative>
+      </receiver-org>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2025-11-05" />
+      <value value-date="2025-11-05" currency="EUR">-5544.32</value>
+      <receiver-org>
+        <narrative>JESUIT CENTRE FOR THEOLOGICAL REFLECTION (JCTR)</narrative>
+      </receiver-org>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2024-08-26" />
+      <value value-date="2024-08-26" currency="EUR">42018</value>
+      <receiver-org>
+        <narrative>Zambia Civic Education Association</narrative>
+      </receiver-org>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2025-03-31" />
+      <value value-date="2025-03-31" currency="EUR">21009</value>
+      <receiver-org>
+        <narrative>Zambia Civic Education Association</narrative>
+      </receiver-org>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2025-11-11" />
+      <value value-date="2025-11-11" currency="EUR">6756.17</value>
+      <receiver-org>
+        <narrative>Zambia Civic Education Association</narrative>
+      </receiver-org>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2024-12-20" />
+      <value value-date="2024-12-20" currency="EUR">7500</value>
+      <receiver-org>
+        <narrative>Danseurs Citoyens Sud</narrative>
+      </receiver-org>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2024-09-02" />
+      <value value-date="2024-09-02" currency="EUR">7500</value>
+      <receiver-org>
+        <narrative>Danseurs Citoyens Sud</narrative>
+      </receiver-org>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2024-11-07" />
+      <value value-date="2024-11-07" currency="EUR">6500</value>
+      <receiver-org>
+        <narrative>Tozzo Films</narrative>
+      </receiver-org>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2025-05-23" />
+      <value value-date="2025-05-23" currency="EUR">2500</value>
+      <receiver-org>
+        <narrative>Tozzo Films</narrative>
+      </receiver-org>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2025-03-12" />
+      <value value-date="2025-03-12" currency="EUR">4000</value>
+      <receiver-org>
+        <narrative>Instituto de Pesquisa Ambiental da Amazonia - IPAM</narrative>
+      </receiver-org>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2025-07-15" />
+      <value value-date="2025-07-15" currency="EUR">1000</value>
+      <receiver-org>
+        <narrative>Instituto de Pesquisa Ambiental da Amazonia - IPAM</narrative>
+      </receiver-org>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2025-07-11" />
+      <value value-date="2025-07-11" currency="EUR">975</value>
+      <receiver-org>
+        <narrative>KYANDULU ELITES YOUTH GROUP</narrative>
+      </receiver-org>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2025-05-23" />
+      <value value-date="2025-05-23" currency="EUR">8775</value>
+      <receiver-org>
+        <narrative>KYANDULU ELITES YOUTH GROUP</narrative>
+      </receiver-org>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2025-06-20" />
+      <value value-date="2025-06-20" currency="EUR">10500</value>
+      <receiver-org type="24">
+        <narrative>INSTITUTO EQUIT – Genero, Economia e Cidadania Global</narrative>
+      </receiver-org>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2025-11-07" />
+      <value value-date="2025-11-07" currency="EUR">4500</value>
+      <receiver-org type="24">
+        <narrative>INSTITUTO EQUIT – Genero, Economia e Cidadania Global</narrative>
+      </receiver-org>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2025-07-14" />
+      <value value-date="2025-07-14" currency="EUR">7700</value>
+      <receiver-org type="24">
+        <narrative>MOVIMENTOS DE PIMPADORES</narrative>
+      </receiver-org>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2025-08-20" />
+      <value value-date="2025-08-20" currency="EUR">3300</value>
+      <receiver-org type="24">
+        <narrative>MOVIMENTOS DE PIMPADORES</narrative>
+      </receiver-org>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2025-08-01" />
+      <value value-date="2025-08-01" currency="EUR">4000</value>
+      <receiver-org>
+        <narrative>TAPAJOS DE FATO</narrative>
+      </receiver-org>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2025-09-01" />
+      <value value-date="2025-09-01" currency="EUR">1000</value>
+      <receiver-org>
+        <narrative>TAPAJOS DE FATO</narrative>
+      </receiver-org>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2025-08-04" />
+      <value value-date="2025-08-04" currency="EUR">2951.1</value>
+      <receiver-org type="24">
+        <narrative>COORDENACAO DAS ORGANIZACOES INDIGENAS DA AMAZONIA BRASILEIR</narrative>
+      </receiver-org>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2025-08-21" />
+      <value value-date="2025-08-21" currency="EUR">327.9</value>
+      <receiver-org type="24">
+        <narrative>COORDENACAO DAS ORGANIZACOES INDIGENAS DA AMAZONIA BRASILEIR</narrative>
+      </receiver-org>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2025-10-24" />
+      <value value-date="2025-10-24" currency="EUR">4500</value>
+      <receiver-org>
+        <narrative>Article 19 Brazil</narrative>
+      </receiver-org>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2025-11-03" />
+      <value value-date="2025-11-03" currency="EUR">2500</value>
+      <receiver-org>
+        <narrative>Open Knowledge Brazil</narrative>
+      </receiver-org>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2025-09-16" />
+      <value value-date="2025-09-16" currency="EUR">2500</value>
+      <receiver-org>
+        <narrative>Open Knowledge Brazil</narrative>
+      </receiver-org>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2025-11-18" />
+      <value value-date="2025-11-18" currency="EUR">2500</value>
+      <receiver-org>
+        <narrative>Open Knowledge Brazil</narrative>
+      </receiver-org>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2025-11-26" />
+      <value value-date="2025-11-26" currency="EUR">1417.27</value>
+      <receiver-org>
+        <narrative>KYANDULU ELITES YOUTH GROUP</narrative>
+      </receiver-org>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2025-10-09" />
+      <value value-date="2025-10-09" currency="EUR">13777.32</value>
+      <receiver-org>
+        <narrative>KYANDULU ELITES YOUTH GROUP</narrative>
+      </receiver-org>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2025-11-04" />
+      <value value-date="2025-11-04" currency="EUR">6160</value>
+      <receiver-org>
+        <narrative>Associacao de Afro Envolvimento Casa Preta</narrative>
+      </receiver-org>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2025-12-04" />
+      <value value-date="2025-12-04" currency="EUR">2640</value>
+      <receiver-org>
+        <narrative>Associacao de Afro Envolvimento Casa Preta</narrative>
+      </receiver-org>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2025-12-31" />
+      <value value-date="2025-12-31" currency="EUR">1980</value>
+      <receiver-org type="24">
+        <narrative />
+      </receiver-org>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2023-10-01" />
+      <value value-date="2023-10-01" currency="EUR">-1980</value>
+      <receiver-org type="24">
+        <narrative />
+      </receiver-org>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2023-10-01" />
+      <value value-date="2023-10-01" currency="EUR">-1391</value>
+      <receiver-org>
+        <narrative />
+      </receiver-org>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2023-10-01" />
+      <value value-date="2023-10-01" currency="EUR">-828</value>
+      <receiver-org>
+        <narrative />
+      </receiver-org>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2023-10-01" />
+      <value value-date="2023-10-01" currency="EUR">-85000</value>
+      <receiver-org>
+        <narrative />
+      </receiver-org>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2023-10-01" />
+      <value value-date="2023-10-01" currency="EUR">-5000</value>
+      <receiver-org>
+        <narrative />
+      </receiver-org>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2023-10-01" />
+      <value value-date="2023-10-01" currency="EUR">-4644</value>
+      <receiver-org>
+        <narrative />
+      </receiver-org>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2023-10-01" />
+      <value value-date="2023-10-01" currency="EUR">-40000</value>
+      <receiver-org>
+        <narrative />
+      </receiver-org>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2023-10-01" />
+      <value value-date="2023-10-01" currency="EUR">-18726</value>
+      <receiver-org>
+        <narrative />
+      </receiver-org>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2023-10-01" />
+      <value value-date="2023-10-01" currency="EUR">959</value>
+      <receiver-org>
+        <narrative />
+      </receiver-org>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2023-10-01" />
+      <value value-date="2023-10-01" currency="EUR">-959</value>
+      <receiver-org>
+        <narrative />
+      </receiver-org>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2025-02-17" />
+      <value value-date="2025-02-17" currency="EUR">45000</value>
+      <receiver-org>
+        <narrative />
+      </receiver-org>
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2025-02-17" />
+      <value value-date="2025-02-17" currency="EUR">-45000</value>
+      <receiver-org>
+        <narrative />
+      </receiver-org>
+    </transaction>
+    <document-link format="text/html" url="https://voicesforjustclimateaction.org/resources/">
+      <title>
+        <narrative>VCA Reports (2021-2025)</narrative>
+      </title>
+      <category code="A08" />
+      <language code="en" />
+      <document-date iso-date="2024-08-06" />
+    </document-link>
+  </iati-activity>
+  

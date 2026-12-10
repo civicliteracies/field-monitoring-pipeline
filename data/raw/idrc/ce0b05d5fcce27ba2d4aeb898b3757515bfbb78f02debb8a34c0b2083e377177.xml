@@ -1,0 +1,196 @@
+<iati-activity last-updated-datetime="2026-09-01T15:01:40Z" xml:lang="en">
+        <iati-identifier>XM-DAC-301-2-110552-002</iati-identifier>
+        <reporting-org type="15" ref="XM-DAC-301-2">
+            <narrative xml:lang="en">International Development Research Centre</narrative>
+            <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            <narrative xml:lang="es">Centro Internacional de Investigaciones para el Desarrollo</narrative>
+        </reporting-org>
+        <title>
+            <narrative xml:lang="en">AI4D-FCDO Innovation: Scaling and sustaining AI solutions to improve sexual, reproductive and maternal health in sub-Saharan Africa</narrative>
+            <narrative xml:lang="fr">Mise à l’échelle et pérennisation des solutions d’IA pour améliorer la santé sexuelle, reproductive et maternelle en Afrique subsaharienne</narrative>
+        </title>
+        <description type="1">
+            <narrative xml:lang="en">In sub-Saharan Africa, indicators for maternal, sexual and reproductive health continue to lag other health indicators. For example, the continent is not on track to achieve the Sustainable Development Goal’s target of ensuring universal access to sexual and reproductive health-care services. Artificial intelligence (AI) holds the potential to be a transformative tool in tackling the continent’s ongoing maternal, sexual and reproductive health challenges. However, significant concerns remain about the potential harms and risks of using AI in this sector. 
+
+IDRC supported the establishment of a Hub for Artificial Intelligence in Maternal, Sexual and Reproductive Health in sub-Saharan Africa, which, among other things, has funded development of  a tool for predicting miscarriages among women in Uganda. In this new project, the hub seeks to scale a subset of promising AI innovations for maternal, sexual and reproductive health from the previous project. The new project will also strengthen the capacity of AI innovators to create solutions for local maternal, sexual and reproductive health priorities based on large datasets. By the end of the project, the project teams aim to have AI solutions scaled in five African countries and four new AI innovations developed through an open innovation competition.
+
+IDRC is supporting a five-year partnership, called Artificial Intelligence for Development: Responsible AI, Empowering People, with the United Kingdom’s Foreign, Commonwealth and Development Office to support policy, innovations and expanded leadership to spur safe and responsible AI development in Africa and beyond. The vision of the partnership is to support an inclusive, responsible AI ecosystem that improves quality of life for all.</narrative>
+            <narrative xml:lang="fr">En Afrique subsaharienne, les indicateurs relatifs à la santé maternelle, sexuelle et reproductive restent inférieurs aux autres indicateurs de santé. Par exemple, le continent n’est pas en passe d’atteindre les Objectifs de développement durable des Nations Unies visant à garantir l’accès universel aux services de santé sexuelle et reproductive. L’intelligence artificielle (IA) a le potentiel d’être un outil transformateur pour relever les défis actuels du continent en matière de santé maternelle, sexuelle et reproductive. Toutefois, des préoccupations importantes subsistent quant aux méfaits et aux risques inhérents à l’utilisation de l’IA dans ce secteur. 
+
+Le CRDI a soutenu la création du Pôle d’innovation sur l’intelligence artificielle pour la santé sexuelle, reproductive et maternelle en Afrique, qui a notamment financé le développement d’un outil permettant de prédire les fausses couches chez les femmes en Ouganda. Dans le cadre de ce nouveau projet, le Pôle cherche à élaborer un sous-ensemble d’innovations prometteuses en matière d’IA pour la santé maternelle, sexuelle et reproductive, issues du projet précédent. Le nouveau projet renforcera également la capacité des personnes qui innovent au moyen de l’IA afin de les amener à concevoir des solutions pour les priorités locales en matière de santé maternelle, sexuelle et reproductive, sur la base de vastes ensembles de données. À la fin du projet, les équipes ont pour objectif de mettre en place des solutions qui font appel à l’IA dans cinq pays africains et d’élaborer quatre innovations soutenues par l’IA dans le cadre d’un concours d’innovation collaborative.
+
+Le CRDI soutient un partenariat quinquennal intitulé Intelligence artificielle pour le développement de l’Afrique, avec le Foreign, Commonwealth &amp; Development Office du Royaume-Uni, aussi connu sous le nom d’IAPD-FCDO, afin d’appuyer les politiques, les innovations et un leadership accru pour favoriser le développement sécuritaire et responsable de l’IA en Afrique et ailleurs dans le monde. La vision de ce nouveau partenariat est de soutenir un écosystème de l’IA inclusif et responsable qui améliore la qualité de vie de tout le monde.</narrative>
+        </description>
+        <participating-org role="2" type="23">
+            <narrative xml:lang="en">The Infectious Disease Institute Limited</narrative>
+        </participating-org>
+        <participating-org role="3" type="15" ref="XM-DAC-301-2">
+            <narrative xml:lang="en">International Development Research Centre</narrative>
+            <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+        </participating-org>
+        <participating-org role="4" type="23">
+            <narrative xml:lang="en">The Infectious Disease Institute Limited</narrative>
+        </participating-org>
+        <participating-org role="1" type="10" ref="GB-GOV-1" activity-id="GB-GOV-1-400191">
+            <narrative xml:lang="en">Great Britain. Foreign, Commonwealth &amp; Development Office</narrative>
+        </participating-org>
+        <participating-org role="1" type="10" ref="XM-DAC-301-2">
+            <narrative xml:lang="en">Canada. Parliament</narrative>
+            <narrative xml:lang="fr">Canada. Parlement</narrative>
+            <narrative xml:lang="es">Canadá. Parlamento</narrative>
+        </participating-org>
+        <activity-status code="2" />
+        <activity-date iso-date="2025-08-01" type="2" />
+        <activity-date iso-date="2026-08-01" type="3" />
+        <contact-info type="1">
+            <organisation>
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </organisation>
+            <telephone>(+1) 613-236-6163</telephone>
+            <email>info@idrc.ca</email>
+            <website>http://www.idrc.ca</website>
+            <mailing-address>
+                <narrative xml:lang="en">PO Box 8500, Ottawa ON Canada, K1G 3H9</narrative>
+                <narrative xml:lang="fr">CP 8500, Ottawa ON Canada, K1G 3H9</narrative>
+            </mailing-address>
+        </contact-info>
+        <activity-scope code="3" />
+        <recipient-country code="KE" percentage="20" />
+        <recipient-country code="NP" percentage="20" />
+        <recipient-country code="PK" percentage="20" />
+        <recipient-country code="UG" percentage="20" />
+        <recipient-country code="NG" percentage="20" />
+        <sector vocabulary="1" code="12110" percentage="100" />
+        <policy-marker vocabulary="1" code="1" significance="1" />
+        <policy-marker vocabulary="1" code="2" significance="0" />
+        <policy-marker vocabulary="1" code="3" significance="0" />
+        <policy-marker vocabulary="1" code="4" significance="0" />
+        <policy-marker vocabulary="1" code="5" significance="0" />
+        <policy-marker vocabulary="1" code="6" significance="0" />
+        <policy-marker vocabulary="1" code="7" significance="0" />
+        <policy-marker vocabulary="1" code="8" significance="0" />
+        <policy-marker vocabulary="1" code="9" significance="2" />
+        <collaboration-type code="1" />
+        <default-flow-type code="10" />
+        <default-finance-type code="110" />
+        <default-aid-type code="C01" />
+        <default-tied-status code="5" />
+        <budget status="2" type="2">
+            <period-start iso-date="2026-04-01" />
+            <period-end iso-date="2027-03-31" />
+            <value currency="CAD" value-date="2027-03-31">0.00</value>
+        </budget>
+        <budget status="2" type="1">
+            <period-start iso-date="2025-04-01" />
+            <period-end iso-date="2026-03-31" />
+            <value currency="CAD" value-date="2026-03-31">95100.00</value>
+        </budget>
+        <planned-disbursement type="1">
+            <period-start iso-date="2025-04-01" />
+            <period-end iso-date="2026-03-31" />
+            <value currency="CAD" value-date="2025-04-01">88443.00</value>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="23">
+                <narrative xml:lang="en">The Infectious Disease Institute Limited</narrative>
+            </receiver-org>
+        </planned-disbursement>
+        <planned-disbursement type="1">
+            <period-start iso-date="2026-04-01" />
+            <period-end iso-date="2027-03-31" />
+            <value currency="CAD" value-date="2026-04-01">6657.00</value>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="23">
+                <narrative xml:lang="en">The Infectious Disease Institute Limited</narrative>
+            </receiver-org>
+        </planned-disbursement>
+        <transaction>
+            <transaction-type code="3" />
+            <transaction-date iso-date="2025-09-30" />
+            <value currency="CAD" value-date="2025-09-30">88443.00</value>
+            <description>
+                <narrative xml:lang="en">Disbursement</narrative>
+                <narrative xml:lang="fr">Décaissement</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="23">
+                <narrative xml:lang="en">The Infectious Disease Institute Limited</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="2" />
+            <transaction-date iso-date="2025-09-30" />
+            <value currency="CAD" value-date="2025-09-30">88443.00</value>
+            <description>
+                <narrative xml:lang="en">Outgoing Commitment</narrative>
+                <narrative xml:lang="fr">Engagement sortant</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="23">
+                <narrative xml:lang="en">The Infectious Disease Institute Limited</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="11" />
+            <transaction-date iso-date="2025-09-30" />
+            <value currency="CAD" value-date="2025-09-30">79250.04</value>
+            <description>
+                <narrative xml:lang="en">Incoming Commitment</narrative>
+                <narrative xml:lang="fr">Engagement entrant</narrative>
+            </description>
+            <provider-org type="10" provider-activity-id="GB-GOV-1-400191" ref="GB-GOV-1">
+                <narrative xml:lang="en">Great Britain. Foreign, Commonwealth &amp; Development Office</narrative>
+            </provider-org>
+            <receiver-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="11" />
+            <transaction-date iso-date="2025-09-30" />
+            <value currency="CAD" value-date="2025-09-30">15849.96</value>
+            <description>
+                <narrative xml:lang="en">Incoming Commitment</narrative>
+                <narrative xml:lang="fr">Engagement entrant</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">Canada. Parliament</narrative>
+                <narrative xml:lang="fr">Canada. Parlement</narrative>
+                <narrative xml:lang="es">Canadá. Parlamento</narrative>
+            </provider-org>
+            <receiver-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <related-activity ref="XM-DAC-301-2-110552-001" type="3" />
+        <conditions attached="1">
+            <condition type="2">
+                <narrative xml:lang="en">Grant is conditional on completion of specified terms of reference, receipt of specified deliverables</narrative>
+                <narrative xml:lang="fr">La bourse est octroyée à condition de respecter le mandat établi et de livrer les résultats attendus</narrative>
+            </condition>
+            <condition type="3">
+                <narrative xml:lang="en">Grant is conditional on periodic submission of a detailed accounting of expenditure of funds received from IDRC accompanied by estimation of budget for the next reporting period</narrative>
+                <narrative xml:lang="fr">La bourse est octroyée à condition de périodiquement présenter une justification détaillée de l'utilisation des fonds versés par le CRDI ainsi qu'une estimation budgétaire de la période de rapport suivante</narrative>
+            </condition>
+        </conditions>
+    </iati-activity>
+
+    

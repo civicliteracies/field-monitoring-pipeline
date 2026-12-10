@@ -1,0 +1,159 @@
+<iati-activity last-updated-datetime="2026-08-28T17:28:29Z" xml:lang="en">
+        <iati-identifier>XM-DAC-301-2-109957-001</iati-identifier>
+        <reporting-org type="15" ref="XM-DAC-301-2">
+            <narrative xml:lang="en">International Development Research Centre</narrative>
+            <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            <narrative xml:lang="es">Centro Internacional de Investigaciones para el Desarrollo</narrative>
+        </reporting-org>
+        <title>
+            <narrative xml:lang="en">The Human Rights Defenders’ Well-being Collective</narrative>
+            <narrative xml:lang="fr">Le collectif pour le bien-être des parties prenantes qui défendent les droits de la personne</narrative>
+        </title>
+        <description type="1">
+            <narrative xml:lang="en">Over the past decade, increasing attention has been paid to the psychological well-being of human rights defenders as part of larger efforts to sustain the human rights field. Recent surveys revealed the levels of potential trauma, stress and personal risk that human rights activists and leaders face, in addition to the barriers encountered by organizations and movements as they attempt to promote well-being and address the mental health consequences of human rights work.   
+
+This project will support a network of grassroots human rights defenders and leaders to deepen a culture of well-being in their organizations, communities or movements and the broader human rights field. To that end, the project will support the establishment of two learning groups of 15 to 20 human rights defenders from the Global South (one in Spanish, one in English). Through a series of online and in-person activities, the two groups will capture lessons and experiences of exposure to stress and trauma in their work and in promoting strategies for mental health well-being in the face of such risks. This support will help to amplify the sharing of lessons across organizations, create peer support among leaders and community-based advocates within the human rights field and feed a larger body of work under an existing human rights resilience project.
+</narrative>
+            <narrative xml:lang="fr">Au cours de la dernière décennie, une attention croissante a été accordée au bien-être psychologique des parties prenantes qui défendent les droits de la personne dans le cadre d’efforts plus larges visant à soutenir le domaine des droits de la personne. Des enquêtes récentes ont révélé les niveaux de traumatisme potentiel, de stress et de risque personnel auxquels sont confrontés les responsables et les parties prenantes qui défendent les droits de la personne, ainsi que les obstacles rencontrés par les organismes et les mouvements qui tentent de promouvoir le bien-être et de se pencher sur les conséquences concernant la santé mentale relative au travail dans le domaine des droits de la personne. 
+
+Ce projet soutiendra un réseau de leaders et de parties prenantes qui défendent les droits de la personne à la base afin d’approfondir une culture du bien-être dans leurs organismes, communautés ou mouvements et dans le domaine plus large des droits de la personne. À cette fin, le projet soutiendra la création de deux groupes d’apprentissage de 15 à 20 parties prenantes qui défendent les droits de la personne de pays du Sud (un en espagnol, un en anglais). Grâce à une série d’activités en ligne et en personne, les deux groupes tireront les leçons et les expériences de l’exposition au stress et aux traumatismes dans leur travail et dans la promotion de stratégies en matière de bien-être qui favorisent une meilleure santé mentale face à de tels risques. Ce soutien permettra d’amplifier l’échange des leçons entre les organismes, de créer un soutien par les pairs parmi la direction et les parties prenantes communautaires qui défendent les droits de la personne et d’alimenter un ensemble plus important de travaux dans le cadre d’un projet existant portant sur la résilience des droits de la personne.
+</narrative>
+        </description>
+        <participating-org role="2" type="80">
+            <narrative xml:lang="en">New York University</narrative>
+        </participating-org>
+        <participating-org role="4" type="80">
+            <narrative xml:lang="en">New York University</narrative>
+        </participating-org>
+        <participating-org role="1" type="10" ref="XM-DAC-301-2">
+            <narrative xml:lang="en">Canada. Parliament</narrative>
+            <narrative xml:lang="fr">Canada. Parlement</narrative>
+            <narrative xml:lang="es">Canadá. Parlamento</narrative>
+        </participating-org>
+        <participating-org role="3" type="15" ref="XM-DAC-301-2">
+            <narrative xml:lang="en">International Development Research Centre</narrative>
+            <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+        </participating-org>
+        <activity-status code="4" />
+        <activity-date iso-date="2022-11-01" type="2" />
+        <activity-date iso-date="2024-11-01" type="3" />
+        <activity-date iso-date="2026-03-24" type="4" />
+        <contact-info type="1">
+            <organisation>
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </organisation>
+            <telephone>(+1) 613-236-6163</telephone>
+            <email>info@idrc.ca</email>
+            <website>http://www.idrc.ca</website>
+            <mailing-address>
+                <narrative xml:lang="en">PO Box 8500, Ottawa ON Canada, K1G 3H9</narrative>
+                <narrative xml:lang="fr">CP 8500, Ottawa ON Canada, K1G 3H9</narrative>
+            </mailing-address>
+        </contact-info>
+        <activity-scope code="1" />
+        <recipient-region code="998" percentage="100" vocabulary="1" />
+        <sector vocabulary="1" code="15160" percentage="100" />
+        <policy-marker vocabulary="1" code="1" significance="1" />
+        <policy-marker vocabulary="1" code="2" significance="0" />
+        <policy-marker vocabulary="1" code="3" significance="2" />
+        <policy-marker vocabulary="1" code="4" significance="0" />
+        <policy-marker vocabulary="1" code="5" significance="0" />
+        <policy-marker vocabulary="1" code="6" significance="0" />
+        <policy-marker vocabulary="1" code="7" significance="0" />
+        <policy-marker vocabulary="1" code="8" significance="0" />
+        <policy-marker vocabulary="1" code="9" significance="0" />
+        <collaboration-type code="1" />
+        <default-flow-type code="10" />
+        <default-finance-type code="110" />
+        <default-aid-type code="C01" />
+        <default-tied-status code="5" />
+        <budget status="2" type="2">
+            <period-start iso-date="2024-04-01" />
+            <period-end iso-date="2025-03-31" />
+            <value currency="CAD" value-date="2025-03-31">0.00</value>
+        </budget>
+        <budget status="2" type="1">
+            <period-start iso-date="2022-04-01" />
+            <period-end iso-date="2023-03-31" />
+            <value currency="CAD" value-date="2023-03-31">50100.00</value>
+        </budget>
+        <budget status="2" type="2">
+            <period-start iso-date="2023-04-01" />
+            <period-end iso-date="2024-03-31" />
+            <value currency="CAD" value-date="2024-03-31">0.00</value>
+        </budget>
+        <budget status="2" type="2">
+            <period-start iso-date="2025-04-01" />
+            <period-end iso-date="2026-03-31" />
+            <value currency="CAD" value-date="2026-03-31">0.00</value>
+        </budget>
+        <planned-disbursement type="1">
+            <period-start iso-date="2022-04-01" />
+            <period-end iso-date="2023-03-31" />
+            <value currency="CAD" value-date="2022-04-01">50100.00</value>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="80">
+                <narrative xml:lang="en">New York University</narrative>
+            </receiver-org>
+        </planned-disbursement>
+        <transaction>
+            <transaction-type code="3" />
+            <transaction-date iso-date="2022-12-31" />
+            <value currency="CAD" value-date="2022-12-31">50100.00</value>
+            <description>
+                <narrative xml:lang="en">Disbursement</narrative>
+                <narrative xml:lang="fr">Décaissement</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="80">
+                <narrative xml:lang="en">New York University</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="2" />
+            <transaction-date iso-date="2022-12-31" />
+            <value currency="CAD" value-date="2022-12-31">50100.00</value>
+            <description>
+                <narrative xml:lang="en">Outgoing Commitment</narrative>
+                <narrative xml:lang="fr">Engagement sortant</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="80">
+                <narrative xml:lang="en">New York University</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="11" />
+            <transaction-date iso-date="2022-12-31" />
+            <value currency="CAD" value-date="2022-12-31">50100.00</value>
+            <description>
+                <narrative xml:lang="en">Incoming Commitment</narrative>
+                <narrative xml:lang="fr">Engagement entrant</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">Canada. Parliament</narrative>
+                <narrative xml:lang="fr">Canada. Parlement</narrative>
+                <narrative xml:lang="es">Canadá. Parlamento</narrative>
+            </provider-org>
+            <receiver-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <conditions attached="0" />
+    </iati-activity>
+
+    

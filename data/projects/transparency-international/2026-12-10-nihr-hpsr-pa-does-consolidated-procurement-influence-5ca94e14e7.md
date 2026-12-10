@@ -1,0 +1,25 @@
+---
+title: "NIHR HPSR-PA - Does consolidated procurement influence affordable access to medicines? An Indonesian experiment (Transparency International Global Health component)"
+descriptions: [{"line": "description type=\"1\"; narrative: Transparency International Global Health (TIGH), part of Transparency International UK, is the downstream collaborator on this NIHR Global Health Policy and Systems Research project (PROmeds), led by Universitas Pancasila in Indonesia and funded by the UK Department of Health and Social Care (DHSC) as Official Development Assistance. The project examines how changes to Indonesia's medicine procurement system affect the price, availability and governance of medicines under the national health insurance scheme. TIGH contributes anti-corruption expertise and supports the project by helping to sort, structure and analyse the procurement data.", "type": "general", "text": "Transparency International Global Health (TIGH), part of Transparency International UK, is the downstream collaborator on this NIHR Global Health Policy and Systems Research project (PROmeds), led by Universitas Pancasila in Indonesia and funded by the UK Department of Health and Social Care (DHSC) as Official Development Assistance. The project examines how changes to Indonesia's medicine procurement system affect the price, availability and governance of medicines under the national health insurance scheme. TIGH contributes anti-corruption expertise and supports the project by helping to sort, structure and analyse the procurement data."}]
+status: "implementation"
+planned_start:
+  line: "activity-date type=\"1\" iso-date=\"2025-01-01\""
+  date: "2025-01-01"
+actual_start:
+  line: "activity-date type=\"2\" iso-date=\"2025-01-01\""
+  date: "2025-01-01"
+planned_end:
+  line: "activity-date type=\"3\" iso-date=\"2026-12-31\""
+  date: "2026-12-31"
+actual_end: null
+places: [{"line": "recipient-country code=\"ID\" percentage=\"100\"; narrative: Indonesia", "kind": "country", "code": "ID", "name": "Indonesia", "percentage": "100"}]
+sectors: [{"line": "sector code=\"12182\" percentage=\"100\" vocabulary=\"1\"; narrative: Medical research", "vocabulary": "1", "code": "12182", "name": "Medical research"}]
+organisations: [{"line": "participating-org ref=\"GB-GOV-10\" type=\"10\" role=\"1\"; narrative: UK - Department of Health and Social Care (DHSC)", "name": "UK - Department of Health and Social Care (DHSC)", "reference": "GB-GOV-10", "roles": ["funding"]}, {"line": "participating-org type=\"80\" role=\"2\"; narrative: Universitas Pancasila | participating-org type=\"80\" role=\"3\"; narrative: Universitas Pancasila", "name": "Universitas Pancasila", "reference": null, "roles": ["accountable", "extending"]}, {"line": "participating-org ref=\"GB-CHC-1112842\" type=\"22\" role=\"4\"; narrative: Transparency International Global Health", "name": "Transparency International Global Health", "reference": "GB-CHC-1112842", "roles": ["implementing"]}]
+commitments: [{"line": "transaction; transaction-type code=\"11\"; transaction-date iso-date=\"2025-01-01\"; value currency=\"GBP\" value-date=\"2025-01-01\": 98625.61; description; narrative: Sub-grant committed to Transparency International Global Health under the collaboration agreement for NIHR157754.; provider-org; narrative: Universitas Pancasila; receiver-org ref=\"GB-CHC-1112842\"; narrative: Transparency International Global Health", "kind": "incoming", "value": "98625.61", "date": "2025-01-01", "currency": "GBP"}]
+budgets: [{"line": "budget type=\"1\" status=\"1\"; period-start iso-date=\"2024-04-01\"; period-end iso-date=\"2025-03-31\"; value currency=\"GBP\" value-date=\"2025-01-01\": 10773.37", "kind": "original", "status": "indicative", "value": "10773.37", "currency": "GBP", "start": "2024-04-01", "end": "2025-03-31"}, {"line": "budget type=\"1\" status=\"1\"; period-start iso-date=\"2025-04-01\"; period-end iso-date=\"2026-03-31\"; value currency=\"GBP\" value-date=\"2025-01-01\": 47485.80", "kind": "original", "status": "indicative", "value": "47485.80", "currency": "GBP", "start": "2025-04-01", "end": "2026-03-31"}, {"line": "budget type=\"1\" status=\"1\"; period-start iso-date=\"2026-04-01\"; period-end iso-date=\"2027-03-31\"; value currency=\"GBP\" value-date=\"2025-01-01\": 40366.44", "kind": "original", "status": "indicative", "value": "40366.44", "currency": "GBP", "start": "2026-04-01", "end": "2027-03-31"}]
+documents: [{"line": "document-link url=\"https://fundingawards.nihr.ac.uk/award/NIHR157754\" format=\"text/html\"; title; narrative: NIHR Funding and Award Page; category code=\"A08\"; language code=\"en\"; document-date iso-date=\"2025-01-01\"", "url": "https://fundingawards.nihr.ac.uk/award/NIHR157754", "category": "A08", "format": "text/html", "title": "NIHR Funding and Award Page"}]
+grade: "sure"
+topics: [{"name": "transparency", "mark": "primary"}, {"name": "anti-corruption", "mark": "primary"}]
+link: "https://datastore.iatistandard.org/activity/GB-CHC-1112842-NIHR157754"
+identifier: "GB-CHC-1112842-NIHR157754"
+---

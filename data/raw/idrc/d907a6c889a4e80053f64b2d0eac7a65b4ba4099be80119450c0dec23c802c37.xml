@@ -1,0 +1,202 @@
+<iati-activity last-updated-datetime="2026-09-01T15:01:40Z" xml:lang="en">
+        <iati-identifier>XM-DAC-301-2-110788-001</iati-identifier>
+        <reporting-org type="15" ref="XM-DAC-301-2">
+            <narrative xml:lang="en">International Development Research Centre</narrative>
+            <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            <narrative xml:lang="es">Centro Internacional de Investigaciones para el Desarrollo</narrative>
+        </reporting-org>
+        <title>
+            <narrative xml:lang="en">Reclaiming democratic spaces in the Sahel</narrative>
+            <narrative xml:lang="fr">Se réapproprier les espaces démocratiques au Sahel</narrative>
+        </title>
+        <description type="1">
+            <narrative xml:lang="en">Democratic governance in the Sahel (the semi-arid zone south of the Sahara Desert in North Africa) has experienced a deepening crisis over the past decade, marked by successive military takeovers, attacks on civic space and declining public trust in democratic institutions to deliver essential services. In some cases, overlapping security crises (such as communal violence and organized crime) have been used by military leaders to justify the seizure of power. These developments, compounded with new geopolitical alliances — and competing political narratives — have encouraged governments to deprioritize democratic principles and processes in favor of the promise of stability. Military rule, however, has not resulted in either improved security or service delivery for ordinary people.
+
+Youth, community members and civil society actors continue to mobilize, resist and adapt. However, their strategies, narratives and resilience mechanisms remain largely undocumented and underexplored. This project will investigate how democratic norms can regain legitimacy, how youth can be mobilized in a positive way for democracy and what new coalitions can be built for democratic renewal and inclusive governance.
+
+The research will explore how authoritarianism reshapes civic space and democratic legitimacy, including the effects of repression and disinformation on pro-democracy organizations and community members. It will examine the strategies these groups use to adapt and build resilience, such as digital mobilization and transnational solidarity networks. It will also investigate how youth and marginalized communities perceive and engage with democracy, focusing on narratives shaped by lived experiences and aspirations. 
+
+The project will identify concrete ways forward for a democratic future in the Sahel, with recommendations for the roles of local, regional and international decision-makers in enabling democratic practices within a shifting geopolitical landscape. Research will be conducted through a combination of in-country interviews, diaspora engagement and digital ethnography, with a strong emphasis on participatory methods and civic-tech tools. The project will also leverage regional networks to disseminate findings and support coordinated use of the findings.</narrative>
+            <narrative xml:lang="fr">La gouvernance démocratique au Sahel (la zone semi-aride au sud du désert du Sahara en Afrique du Nord) a connu une crise de plus en plus profonde au cours de la dernière décennie, marquée par des prises de contrôle militaires successives, des attaques contre l’espace civique et une confiance décroissante du public envers les institutions démocratiques pour fournir des services essentiels. Dans certains cas, des crises sécuritaires qui se chevauchent ont été utilisées par les chefs militaires pour justifier la prise du pouvoir. Ces développements combinés à de nouvelles alliances géopolitiques – et à des récits politiques concurrents – ont encouragé les gouvernements à retirer la priorité accordée aux principes et processus démocratiques au profit de la promesse de stabilité. Le régime militaire, cependant, n’a pas permis d’améliorer la sécurité ou la prestation de services pour les gens ordinaires.
+
+Les jeunes, les membres de la communauté et les parties prenantes de la société civile continuent de mobiliser, de résister et de s’adapter. Cependant, leurs stratégies, récits et mécanismes de résilience demeurent largement non documentés et peu explorés. Ce projet étudiera comment les normes démocratiques peuvent retrouver leur légitimité, comment les jeunes peuvent être mobilisés positivement pour la démocratie et quelles nouvelles coalitions peuvent être bâties pour un renouveau démocratique et une gouvernance inclusive.
+
+La recherche explorera comment l’autoritarisme transforme l’espace civique et la légitimité démocratique, y compris les effets de la répression et de la désinformation sur les organisations prodémocratie et les membres de la communauté. Il examinera les stratégies utilisées par ces groupes pour s’adapter et renforcer leur résilience, comme la mobilisation numérique et les réseaux de solidarité transnationaux. Cela permettra également de chercher à mieux comprendre comment les jeunes et les communautés marginalisées perçoivent et se mobilisent avec la démocratie, en se concentrant sur des récits façonnés par les expériences vécues et les aspirations. 
+
+Cela permettra de cerner des voies concrètes pour un avenir démocratique au Sahel, avec des recommandations sur le rôle des décisionnaires locaux, régionaux et internationaux pour permettre des pratiques démocratiques dans un paysage géopolitique en mutation. La recherche sera menée à l’aide d’une combinaison d’entrevues sur le territoire, de mobilisation de la diaspora et d’ethnographie numérique, avec un fort accent sur les méthodes participatives et les outils de technologie propres aux citoyennes et citoyens. Le projet exploitera également les réseaux régionaux pour diffuser les résultats et soutenir une utilisation coordonnée de ces résultats.</narrative>
+        </description>
+        <participating-org role="2" type="23">
+            <narrative xml:lang="en">Ghana Center For Democratic Development</narrative>
+        </participating-org>
+        <participating-org role="3" type="15" ref="XM-DAC-301-2">
+            <narrative xml:lang="en">International Development Research Centre</narrative>
+            <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+        </participating-org>
+        <participating-org role="4" type="23">
+            <narrative xml:lang="en">Ghana Center For Democratic Development</narrative>
+        </participating-org>
+        <participating-org role="1" type="10" ref="XM-DAC-301-2">
+            <narrative xml:lang="en">Canada. Parliament</narrative>
+            <narrative xml:lang="fr">Canada. Parlement</narrative>
+            <narrative xml:lang="es">Canadá. Parlamento</narrative>
+        </participating-org>
+        <activity-status code="2" />
+        <activity-date iso-date="2025-11-01" type="2" />
+        <activity-date iso-date="2028-11-01" type="3" />
+        <contact-info type="1">
+            <organisation>
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </organisation>
+            <telephone>(+1) 613-236-6163</telephone>
+            <email>info@idrc.ca</email>
+            <website>http://www.idrc.ca</website>
+            <mailing-address>
+                <narrative xml:lang="en">PO Box 8500, Ottawa ON Canada, K1G 3H9</narrative>
+                <narrative xml:lang="fr">CP 8500, Ottawa ON Canada, K1G 3H9</narrative>
+            </mailing-address>
+        </contact-info>
+        <activity-scope code="3" />
+        <recipient-country code="NE" percentage="20" />
+        <recipient-country code="BJ" percentage="40" />
+        <recipient-country code="BF" percentage="20" />
+        <recipient-country code="ML" percentage="20" />
+        <sector vocabulary="1" code="15150" percentage="100" />
+        <policy-marker vocabulary="1" code="1" significance="1" />
+        <policy-marker vocabulary="1" code="2" significance="0" />
+        <policy-marker vocabulary="1" code="3" significance="2" />
+        <policy-marker vocabulary="1" code="4" significance="0" />
+        <policy-marker vocabulary="1" code="5" significance="0" />
+        <policy-marker vocabulary="1" code="6" significance="0" />
+        <policy-marker vocabulary="1" code="7" significance="0" />
+        <policy-marker vocabulary="1" code="8" significance="0" />
+        <policy-marker vocabulary="1" code="9" significance="0" />
+        <collaboration-type code="1" />
+        <default-flow-type code="10" />
+        <default-finance-type code="110" />
+        <default-aid-type code="C01" />
+        <default-tied-status code="5" />
+        <budget status="2" type="2">
+            <period-start iso-date="2026-04-01" />
+            <period-end iso-date="2027-03-31" />
+            <value currency="CAD" value-date="2027-03-31">0.00</value>
+        </budget>
+        <budget status="2" type="1">
+            <period-start iso-date="2025-04-01" />
+            <period-end iso-date="2026-03-31" />
+            <value currency="CAD" value-date="2026-03-31">799700.00</value>
+        </budget>
+        <planned-disbursement type="1">
+            <period-start iso-date="2028-04-01" />
+            <period-end iso-date="2029-03-31" />
+            <value currency="CAD" value-date="2028-04-01">59191.00</value>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="23">
+                <narrative xml:lang="en">Ghana Center For Democratic Development</narrative>
+            </receiver-org>
+        </planned-disbursement>
+        <planned-disbursement type="1">
+            <period-start iso-date="2026-04-01" />
+            <period-end iso-date="2027-03-31" />
+            <value currency="CAD" value-date="2026-04-01">220701.00</value>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="23">
+                <narrative xml:lang="en">Ghana Center For Democratic Development</narrative>
+            </receiver-org>
+        </planned-disbursement>
+        <planned-disbursement type="1">
+            <period-start iso-date="2027-04-01" />
+            <period-end iso-date="2028-03-31" />
+            <value currency="CAD" value-date="2027-04-01">112508.00</value>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="23">
+                <narrative xml:lang="en">Ghana Center For Democratic Development</narrative>
+            </receiver-org>
+        </planned-disbursement>
+        <planned-disbursement type="1">
+            <period-start iso-date="2025-04-01" />
+            <period-end iso-date="2026-03-31" />
+            <value currency="CAD" value-date="2025-04-01">407300.00</value>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="23">
+                <narrative xml:lang="en">Ghana Center For Democratic Development</narrative>
+            </receiver-org>
+        </planned-disbursement>
+        <transaction>
+            <transaction-type code="3" />
+            <transaction-date iso-date="2025-12-31" />
+            <value currency="CAD" value-date="2025-12-31">407300.00</value>
+            <description>
+                <narrative xml:lang="en">Disbursement</narrative>
+                <narrative xml:lang="fr">Décaissement</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="23">
+                <narrative xml:lang="en">Ghana Center For Democratic Development</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="2" />
+            <transaction-date iso-date="2025-12-31" />
+            <value currency="CAD" value-date="2025-12-31">407300.00</value>
+            <description>
+                <narrative xml:lang="en">Outgoing Commitment</narrative>
+                <narrative xml:lang="fr">Engagement sortant</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="23">
+                <narrative xml:lang="en">Ghana Center For Democratic Development</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="11" />
+            <transaction-date iso-date="2025-12-31" />
+            <value currency="CAD" value-date="2025-12-31">799700.00</value>
+            <description>
+                <narrative xml:lang="en">Incoming Commitment</narrative>
+                <narrative xml:lang="fr">Engagement entrant</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">Canada. Parliament</narrative>
+                <narrative xml:lang="fr">Canada. Parlement</narrative>
+                <narrative xml:lang="es">Canadá. Parlamento</narrative>
+            </provider-org>
+            <receiver-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <conditions attached="1">
+            <condition type="2">
+                <narrative xml:lang="en">Grant is conditional on completion of specified terms of reference, receipt of specified deliverables</narrative>
+                <narrative xml:lang="fr">La bourse est octroyée à condition de respecter le mandat établi et de livrer les résultats attendus</narrative>
+            </condition>
+            <condition type="3">
+                <narrative xml:lang="en">Grant is conditional on periodic submission of a detailed accounting of expenditure of funds received from IDRC accompanied by estimation of budget for the next reporting period</narrative>
+                <narrative xml:lang="fr">La bourse est octroyée à condition de périodiquement présenter une justification détaillée de l'utilisation des fonds versés par le CRDI ainsi qu'une estimation budgétaire de la période de rapport suivante</narrative>
+            </condition>
+        </conditions>
+    </iati-activity>
+
+    

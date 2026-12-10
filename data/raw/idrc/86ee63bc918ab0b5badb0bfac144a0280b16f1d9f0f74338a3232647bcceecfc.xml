@@ -1,0 +1,132 @@
+<iati-activity last-updated-datetime="2026-09-01T15:01:40Z" xml:lang="en">
+        <iati-identifier>XM-DAC-301-2-110694-002</iati-identifier>
+        <reporting-org type="15" ref="XM-DAC-301-2">
+            <narrative xml:lang="en">International Development Research Centre</narrative>
+            <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            <narrative xml:lang="es">Centro Internacional de Investigaciones para el Desarrollo</narrative>
+        </reporting-org>
+        <title>
+            <narrative xml:lang="en">AI4D-FCDO Labs: Rwanda (University of Rwanda)</narrative>
+            <narrative xml:lang="fr">Laboratoires d’Intelligence artificielle pour le développement du FCDO : Rwanda (Université du Rwanda)</narrative>
+        </title>
+        <description type="1">
+            <narrative xml:lang="en">Rwanda recognizes that technology such as artificial intelligence (AI) can effectively accelerate the realization of its strategic plans to transition from an agrarian economy into a globally competitive, knowledge-based country. At the same time, it also acknowledges that there is a critical gap in relevant knowledge and skills needed to ensure AI is developed and used responsibly, and that there is therefore a need to address gaps in AI research capacity, talent development and application of locally relevant solutions to key challenges in agriculture, health and the environment. 
+
+This project will provide inclusion training and mentorship for PhD and MSc students in AI research and innovation, strengthen inclusive inter-laboratory collaboration through joint research initiatives, implement exchange programs and facilitate lab visits for knowledge transfer, and promote industry-academia collaboration to connect research with practical applications. It will also develop evidence-based guidelines for policymakers on the responsible integration of AI technologies into sustainable development strategies, ensuring they contribute effectively to achieving the Sustainable Development Goals. 
+
+This project is a part of the Artificial Intelligence for Development program, a five-year partnership between IDRC and the United Kingdom’s Foreign, Commonwealth and Development Office to support policy, innovations and expanded leadership to spur safe and responsible AI development and use in Africa.</narrative>
+            <narrative xml:lang="fr">Le Rwanda reconnaît que les technologies comme l’intelligence artificielle (IA) peuvent accélérer efficacement la réalisation de ses plans stratégiques pour passer d’une économie agraire à un pays concurrentiel à l’échelle mondiale, fondé sur le savoir. Dans le même temps, le pays reconnaît également qu’il existe une lacune critique dans les connaissances et les compétences pertinentes nécessaires pour s’assurer que l’IA est développée et utilisée de manière responsable, et qu’il est donc nécessaire de combler les lacunes dans la capacité de recherche en IA, le développement des talents et l’application de solutions pertinentes localement aux principaux défis de l’agriculture, de la santé et de l’environnement. 
+
+Ce projet offrira une formation et un mentorat en matière d’inclusion aux étudiantes et étudiants au doctorat et à la maîtrise en recherche et en innovation en matière d’IA, renforcera la collaboration interlaboratoire inclusive grâce à des initiatives de recherche conjointes, mettra en œuvre des programmes d’échange et facilitera les visites de laboratoire pour le transfert des connaissances, et favorisera la collaboration entre l’industrie et le milieu universitaire pour arrimer la recherche à des applications pratiques. Il permettra également d’élaborer des lignes directrices fondées sur des données probantes à l’intention des décisionnaires portant sur l’intégration responsable des technologies qui font appel à l’IA dans les stratégies de développement durable, en veillant à ce qu’elles contribuent efficacement à la réalisation des Objectifs de développement durable des Nations-Unies. 
+
+Ce projet s’inscrit dans le cadre du programme Intelligence artificielle pour le développement, un partenariat quinquennal entre le CRDI et le Foreign, Commonwealth &amp; Development Office du Royaume-Uni visant à soutenir les politiques, les innovations et un leadership élargi afin de stimuler l’utilisation et le développement sûrs et responsables de l’IA en Afrique.</narrative>
+        </description>
+        <participating-org role="2" type="24">
+            <narrative xml:lang="en">Recipient(s) to be Determined -- Holding Tank</narrative>
+            <narrative xml:lang="fr">Bénéficiaire(s) non spécifié(s) -- Réservoir</narrative>
+        </participating-org>
+        <participating-org role="3" type="15" ref="XM-DAC-301-2">
+            <narrative xml:lang="en">International Development Research Centre</narrative>
+            <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+        </participating-org>
+        <participating-org role="4" type="24">
+            <narrative xml:lang="en">Recipient(s) to be Determined -- Holding Tank</narrative>
+            <narrative xml:lang="fr">Bénéficiaire(s) non spécifié(s) -- Réservoir</narrative>
+        </participating-org>
+        <participating-org role="1" type="10" ref="GB-GOV-1" activity-id="GB-GOV-1-400191">
+            <narrative xml:lang="en">Great Britain. Foreign, Commonwealth &amp; Development Office</narrative>
+        </participating-org>
+        <participating-org role="1" type="10" ref="XM-DAC-301-2">
+            <narrative xml:lang="en">Canada. Parliament</narrative>
+            <narrative xml:lang="fr">Canada. Parlement</narrative>
+            <narrative xml:lang="es">Canadá. Parlamento</narrative>
+        </participating-org>
+        <activity-status code="2" />
+        <activity-date iso-date="2025-01-01" type="2" />
+        <activity-date iso-date="2027-01-01" type="3" />
+        <contact-info type="1">
+            <organisation>
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </organisation>
+            <telephone>(+1) 613-236-6163</telephone>
+            <email>info@idrc.ca</email>
+            <website>http://www.idrc.ca</website>
+            <mailing-address>
+                <narrative xml:lang="en">PO Box 8500, Ottawa ON Canada, K1G 3H9</narrative>
+                <narrative xml:lang="fr">CP 8500, Ottawa ON Canada, K1G 3H9</narrative>
+            </mailing-address>
+        </contact-info>
+        <activity-scope code="4" />
+        <recipient-country code="RW" percentage="100" />
+        <sector vocabulary="1" code="43082" percentage="100" />
+        <policy-marker vocabulary="1" code="1" significance="1" />
+        <policy-marker vocabulary="1" code="2" significance="0" />
+        <policy-marker vocabulary="1" code="3" significance="0" />
+        <policy-marker vocabulary="1" code="4" significance="0" />
+        <policy-marker vocabulary="1" code="5" significance="0" />
+        <policy-marker vocabulary="1" code="6" significance="0" />
+        <policy-marker vocabulary="1" code="7" significance="0" />
+        <policy-marker vocabulary="1" code="8" significance="0" />
+        <policy-marker vocabulary="1" code="9" significance="0" />
+        <collaboration-type code="1" />
+        <default-flow-type code="10" />
+        <default-finance-type code="110" />
+        <default-aid-type code="C01" />
+        <default-tied-status code="5" />
+        <budget status="2" type="2">
+            <period-start iso-date="2025-04-01" />
+            <period-end iso-date="2026-03-31" />
+            <value currency="CAD" value-date="2026-03-31">0.00</value>
+        </budget>
+        <budget status="2" type="1">
+            <period-start iso-date="2024-04-01" />
+            <period-end iso-date="2025-03-31" />
+            <value currency="CAD" value-date="2025-03-31">447100.00</value>
+        </budget>
+        <budget status="2" type="2">
+            <period-start iso-date="2026-04-01" />
+            <period-end iso-date="2027-03-31" />
+            <value currency="CAD" value-date="2027-03-31">0.00</value>
+        </budget>
+        <transaction>
+            <transaction-type code="11" />
+            <transaction-date iso-date="2025-03-31" />
+            <value currency="CAD" value-date="2025-03-31">421399.99</value>
+            <description>
+                <narrative xml:lang="en">Incoming Commitment</narrative>
+                <narrative xml:lang="fr">Engagement entrant</narrative>
+            </description>
+            <provider-org type="10" provider-activity-id="GB-GOV-1-400191" ref="GB-GOV-1">
+                <narrative xml:lang="en">Great Britain. Foreign, Commonwealth &amp; Development Office</narrative>
+            </provider-org>
+            <receiver-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="11" />
+            <transaction-date iso-date="2025-03-31" />
+            <value currency="CAD" value-date="2025-03-31">25700.01</value>
+            <description>
+                <narrative xml:lang="en">Incoming Commitment</narrative>
+                <narrative xml:lang="fr">Engagement entrant</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">Canada. Parliament</narrative>
+                <narrative xml:lang="fr">Canada. Parlement</narrative>
+                <narrative xml:lang="es">Canadá. Parlamento</narrative>
+            </provider-org>
+            <receiver-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <related-activity ref="XM-DAC-301-2-110694-001" type="3" />
+        <conditions attached="0" />
+    </iati-activity>
+
+    

@@ -1,0 +1,261 @@
+<!doctype html>
+
+<html lang="en">
+  <head>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    <title>Search - NIHR Funding and Awards</title>
+
+    <script>
+      // Get the api url from the spring properties file.
+        var API_ROOT = "https:\/\/fundingawards.nihr.ac.uk\/api";
+        var GTM_ACCOUNT = null;
+        var RECAPTCHA_KEY = "6Le4lvoqAAAAAODuoPw9CvJ6U5I2JrW7D-VMICQn";
+        var USE_AUTOSUGGEST = "true";
+    </script>
+
+    
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    <!-- Hotjar Tracking Code for https://fundingawards.nihr.ac.uk/ -->
+    <script>
+      (function (h, o, t, j, a, r) {
+        h.hj =
+          h.hj ||
+          function () {
+            (h.hj.q = h.hj.q || []).push(arguments);
+          };
+        h._hjSettings = { hjid: 3343282, hjsv: 6 };
+        a = o.getElementsByTagName('head')[0];
+        r = o.createElement('script');
+        r.async = 1;
+        r.src = t + h._hjSettings.hjid + j + h._hjSettings.hjsv;
+        a.appendChild(r);
+      })(window, document, 'https://static.hotjar.com/c/hotjar-', '.js?sv=');
+    </script>
+
+    <!-- Google Tag Manager -->
+    <script>
+      (function (w, d, s, l, i) {
+        w[l] = w[l] || [];
+        w[l].push({ 'gtm.start': new Date().getTime(), event: 'gtm.js' });
+        var f = d.getElementsByTagName(s)[0],
+          j = d.createElement(s),
+          dl = l != 'dataLayer' ? '&l=' + l : '';
+        j.async = true;
+        j.src = 'https://www.googletagmanager.com/gtm.js?id=' + i + dl;
+        f.parentNode.insertBefore(j, f);
+      })(window, document, 'script', 'dataLayer', 'GTM-M3CNGSV');
+    </script>
+    <!-- End Google Tag Manager -->
+
+    <link
+      rel="stylesheet"
+      type="text/css"
+      media="all"
+      href="/css/styles-fa7f28a788a5c77941e7fa9741d4f8b9.css"
+    />
+
+    <link
+      rel="stylesheet"
+      type="text/css"
+      media="all"
+      href="/css/all.min-07a04d43d67adc55c158f590a82769b8.css"
+    />
+
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+  
+  </head>
+  <body>
+    
+      <!-- Google Tag Manager (noscript) -->
+      <noscript
+        ><iframe
+          src="https://www.googletagmanager.com/ns.html?id=GTM-M3CNGSV"
+          height="0"
+          width="0"
+          style="display: none; visibility: hidden"
+        ></iframe
+      ></noscript>
+      <!-- End Google Tag Manager (noscript) -->
+    
+    <header id="main-header" class="bg-white">
+      <div class="container">
+        <a
+          href="/"
+          title="Funding & Awards - National Institute for Health and Care Research (NIHR)"
+          class="main-logo"
+          ><img
+            src="/img/NIHR_Core_Logo_Horizontal_CMYK.svg"
+            alt="National Institute for Health and Care Research (NIHR)"
+        /></a>
+      </div>
+    </header>
+    <nav
+      id="navigation"
+      class="navbar navbar-expand-lg navbar-light"
+    >
+      <div class="container">
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarNavDropdown"
+          aria-controls="navbarNavDropdown"
+          aria-expanded="false"
+          aria-label="Toggle navigation"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNavDropdown">
+          <ul class="navbar-nav">
+            <li class="nav-item">
+              <a
+                class="nav-link"
+                aria-current="page"
+                href="/"
+                >Awards and outputs</a
+              >
+            </li>
+            <li class="nav-item">
+              <a
+                class="nav-link"
+                href="https://www.nihr.ac.uk/research-funding/starting-a-funding-journey"
+                >Apply for funding
+              </a>
+            </li>
+            <li class="nav-item">
+              <a
+                class="nav-link"
+                href="/feedback"
+                >Contact and feedback</a
+              >
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <div id="page-container">
+      <!-- Add a root div for the React app DOM -->
+      <div id="root"></div>
+    </div>
+    <!-- page-container -->
+
+    <footer>
+      <div class="container">
+        <div class="row">
+          <nav class="footer-nav">
+            <ul>
+              <li>
+                <a
+                  href="/accessibility"
+                  >Accessibility</a
+                >
+              </li>
+              <li>
+                <a
+                  href="/terms"
+                  >Terms & Conditions</a
+                >
+              </li>
+              <li>
+                <a
+                  href="/glossary"
+                  >Glossary</a
+                >
+              </li>
+              <li>
+                <a
+                  href="https://www.nihr.ac.uk/nihr-privacy-policy"
+                  >Privacy Policy</a
+                >
+              </li>
+              <li>
+                <a
+                  href="/foi"
+                  >Freedom of Information</a
+                >
+              </li>
+              <li>
+                <a
+                  href="/data_sources"
+                  >Data Source</a
+                >
+              </li>
+              <li>
+                <a
+                  href="/feedback"
+                  >Feedback</a
+                >
+              </li>
+            </ul>
+          </nav>
+        </div>
+        <hr />
+        <!-- .row -->
+        <div class="d-md-flex justify-content-between align-items-center">
+          <div class="social-links">
+            <a
+              href="https://www.linkedin.com/company/nihr-research"
+              class="fa-link fa-brands fa-linkedin"
+              rel="noopener noreferrer"
+              target="_blank"
+            >
+              <span class="visually-hidden">LinkedIn</span>
+            </a>
+            <a
+              href="https://x.com/NIHRresearch"
+              class="fa-link fa-brands fa-x-twitter"
+              rel="noopener noreferrer"
+              target="_blank"
+            >
+              <span class="visually-hidden">X / Twitter</span>
+            </a>
+            <a
+              href="https://en-gb.facebook.com/OfficialNIHR/"
+              class="fa-link fa-brands fa-facebook"
+              rel="noopener noreferrer"
+              target="_blank"
+            >
+              <span class="visually-hidden">Facebook</span>
+            </a>
+            <a
+              href="https://www.youtube.com/NIHRtv"
+              class="fa-link fa-brands fa-youtube"
+              rel="noopener noreferrer"
+              target="_blank"
+            >
+              <span class="visually-hidden">YouTube</span>
+            </a>
+            <a
+              href="https://www.instagram.com/nihr_research/"
+              class="fa-link fa-brands fa-instagram"
+              rel="noopener noreferrer"
+              target="_blank"
+            >
+              <span class="visually-hidden">Instagram</span>
+            </a>
+          </div>
+          <a
+            href="https://www.gov.uk/government/organisations/department-of-health-and-social-care"
+            class="funded-by-department-of-health-and-social-care-logo"
+            ><img
+              src="/img/DHSC_Funded_WHT.png"
+              alt="Funded by Department of Health & Social Care"
+          /></a>
+        </div>
+        <!-- .d-flex -->
+      </div>
+      <!-- .container -->
+    </footer>
+
+    <!-- Load up the Webpack bundle that contains the React javascript components, css, fonts etc. -->
+    <script type="text/javascript" src="/built/bundle-748ca8a7434fe9efe319094f8e47d0c1.js"></script>
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-ka7Sk0Gln4gmtz2MlQnikT1wXgYsOg+OMhuP+IlRH9sENBO0LRn5q+8nbTov4+1p"
+      crossorigin="anonymous"
+    ></script>
+  </body>
+</html>

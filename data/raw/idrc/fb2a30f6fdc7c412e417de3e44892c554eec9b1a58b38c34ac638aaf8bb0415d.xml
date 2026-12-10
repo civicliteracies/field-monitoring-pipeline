@@ -1,0 +1,119 @@
+<iati-activity last-updated-datetime="2026-09-01T15:01:40Z" xml:lang="en">
+        <iati-identifier>XM-DAC-301-2-110790-001</iati-identifier>
+        <reporting-org type="15" ref="XM-DAC-301-2">
+            <narrative xml:lang="en">International Development Research Centre</narrative>
+            <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            <narrative xml:lang="es">Centro Internacional de Investigaciones para el Desarrollo</narrative>
+        </reporting-org>
+        <title>
+            <narrative xml:lang="en">Coalitions for Democracy in El Salvador and Nicaragua</narrative>
+            <narrative xml:lang="fr">Coalitions pour la démocratie au Salvador et au Nicaragua</narrative>
+        </title>
+        <description type="1">
+            <narrative xml:lang="en">In recent years, several countries in Central America have experienced significant democratic backsliding. Pretexts such as law and order and security, and promises of freedom, have been used to justify concentration of power in the executive branch, undermining of political opposition, attacks on judicial independence, militarization of public security, censorship of media and criminalization of human rights defenders. 
+
+This project investigates the democratic backsliding underway in Central America, with El Salvador and Nicaragua as two case studies, to identify effective strategies for communities to defend democratic norms and the rule of law. It aims to generate evidence-based insights to assist civil society, policymakers and international actors to effectively reinforce democratic institutions and protect vibrant civic spaces in the region and beyond. 
+
+The research will focus on tactics as well as narratives used to legitimize the concentration of power and attacks on democratic norms, institutions and processes. Expected outcomes include new methods for communities to engage; regional initiatives that build the demand for democracy and resist false narratives that promote the consolidation of power; educational workshops at the grassroots level that develop positive narratives on what democracy entails and how it can work for all; and manuals, guides, reports and policy briefs for public dissemination.
+
+Strengthening democratic resilience within these countries and the wider region can lead to greater stability and economic progress, which in turn can provide increased individual security, respect for fundamental human rights and a viable social compact between government and the population it represents and to whom it is responsible.</narrative>
+            <narrative xml:lang="fr">Ces dernières années, plusieurs pays d’Amérique centrale ont connu un recul démocratique important. Des prétextes tels que la loi, l’ordre et la sécurité, ainsi que les promesses de liberté, ont été utilisés pour justifier la concentration du pouvoir dans l’exécutif, l’affaiblissement de l’opposition politique, les attaques contre l’indépendance judiciaire, la militarisation de la sécurité publique, la censure des médias, ainsi que la criminalisation des défenderesses et défenseurs des droits humains. 
+
+Ce projet étudie le recul démocratique actuel en Amérique centrale, avec l’étude des cas du Salvador et du Nicaragua, afin de définir des stratégies efficaces permettant aux communautés de défendre les normes démocratiques et l’état de droit. Il vise à générer des analyses fondées sur des données probantes pour aider la société civile, les responsables politiques et les parties prenantes internationales à renforcer efficacement les institutions démocratiques et à protéger les espaces civiques dynamiques dans la région et au-delà. 
+
+La recherche portera sur les tactiques ainsi que sur les récits utilisés pour légitimer la concentration du pouvoir et les attaques contre les normes, les institutions et les processus démocratiques. Les résultats attendus incluent de nouvelles méthodes pour mobiliser les communautés; des initiatives régionales qui renforcent la demande de démocratie et résistent aux faux récits favorisant la consolidation du pouvoir; des ateliers éducatifs à l’échelle locale qui développent des récits positifs sur ce qu’implique la démocratie et comment elle peut fonctionner pour tout le monde; ainsi que des manuels, des guides, des rapports et des notes de synthèse de politiques pour diffusion publique.
+
+Renforcer la résilience démocratique au sein de ces pays et de la région au sens large peut favoriser la stabilité et les progrès économiques et, par ricochet, offrir une sécurité individuelle accrue, un respect des droits humains fondamentaux et un pacte social viable entre le gouvernement et la population qu’il représente et dont il est responsable.</narrative>
+        </description>
+        <participating-org role="3" type="15" ref="XM-DAC-301-2">
+            <narrative xml:lang="en">International Development Research Centre</narrative>
+            <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+        </participating-org>
+        <participating-org role="4" type="21">
+            <narrative xml:lang="en">The Aspen Institute, Inc.</narrative>
+        </participating-org>
+        <participating-org role="1" type="10" ref="XM-DAC-301-2">
+            <narrative xml:lang="en">Canada. Parliament</narrative>
+            <narrative xml:lang="fr">Canada. Parlement</narrative>
+            <narrative xml:lang="es">Canadá. Parlamento</narrative>
+        </participating-org>
+        <participating-org role="2" type="21">
+            <narrative xml:lang="en">The Aspen Institute, Inc.</narrative>
+        </participating-org>
+        <activity-status code="4" />
+        <activity-date iso-date="2026-02-01" type="2" />
+        <activity-date iso-date="2029-02-01" type="3" />
+        <activity-date iso-date="2026-06-02" type="4" />
+        <contact-info type="1">
+            <organisation>
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </organisation>
+            <telephone>(+1) 613-236-6163</telephone>
+            <email>info@idrc.ca</email>
+            <website>http://www.idrc.ca</website>
+            <mailing-address>
+                <narrative xml:lang="en">PO Box 8500, Ottawa ON Canada, K1G 3H9</narrative>
+                <narrative xml:lang="fr">CP 8500, Ottawa ON Canada, K1G 3H9</narrative>
+            </mailing-address>
+        </contact-info>
+        <activity-scope code="3" />
+        <recipient-country code="SV" percentage="50" />
+        <recipient-country code="NI" percentage="50" />
+        <sector vocabulary="1" code="15150" percentage="100" />
+        <policy-marker vocabulary="1" code="1" significance="1" />
+        <policy-marker vocabulary="1" code="2" significance="1" />
+        <policy-marker vocabulary="1" code="3" significance="2" />
+        <policy-marker vocabulary="1" code="4" significance="0" />
+        <policy-marker vocabulary="1" code="5" significance="0" />
+        <policy-marker vocabulary="1" code="6" significance="0" />
+        <policy-marker vocabulary="1" code="7" significance="0" />
+        <policy-marker vocabulary="1" code="8" significance="0" />
+        <policy-marker vocabulary="1" code="9" significance="0" />
+        <collaboration-type code="1" />
+        <default-flow-type code="10" />
+        <default-finance-type code="110" />
+        <default-aid-type code="C01" />
+        <default-tied-status code="5" />
+        <budget status="2" type="2">
+            <period-start iso-date="2026-04-01" />
+            <period-end iso-date="2027-03-31" />
+            <value currency="CAD" value-date="2027-03-31">0.00</value>
+        </budget>
+        <budget status="2" type="1">
+            <period-start iso-date="2025-04-01" />
+            <period-end iso-date="2026-03-31" />
+            <value currency="CAD" value-date="2026-03-31">792200.00</value>
+        </budget>
+        <transaction>
+            <transaction-type code="11" />
+            <transaction-date iso-date="2026-03-31" />
+            <value currency="CAD" value-date="2026-03-31">792200.00</value>
+            <description>
+                <narrative xml:lang="en">Incoming Commitment</narrative>
+                <narrative xml:lang="fr">Engagement entrant</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">Canada. Parliament</narrative>
+                <narrative xml:lang="fr">Canada. Parlement</narrative>
+                <narrative xml:lang="es">Canadá. Parlamento</narrative>
+            </provider-org>
+            <receiver-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <conditions attached="1">
+            <condition type="3">
+                <narrative xml:lang="en">Grant is conditional on periodic submission of a detailed accounting of expenditure of funds received from IDRC accompanied by estimation of budget for the next reporting period</narrative>
+                <narrative xml:lang="fr">La bourse est octroyée à condition de périodiquement présenter une justification détaillée de l'utilisation des fonds versés par le CRDI ainsi qu'une estimation budgétaire de la période de rapport suivante</narrative>
+            </condition>
+            <condition type="2">
+                <narrative xml:lang="en">Grant is conditional on completion of specified terms of reference, receipt of specified deliverables</narrative>
+                <narrative xml:lang="fr">La bourse est octroyée à condition de respecter le mandat établi et de livrer les résultats attendus</narrative>
+            </condition>
+        </conditions>
+    </iati-activity>
+
+    

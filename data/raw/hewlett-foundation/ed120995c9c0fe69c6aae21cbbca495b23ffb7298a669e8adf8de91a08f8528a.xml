@@ -1,0 +1,93 @@
+<iati-activity last-updated-datetime="2026-09-11T21:17:38Z" xml:lang="en" default-currency="USD">
+    <iati-identifier>US-EIN-941655673-2024-03958-GRA</iati-identifier>
+    <reporting-org ref="US-EIN-941655673" type="60">
+      <narrative>The William and Flora Hewlett Foundation</narrative>
+    </reporting-org>
+    <title>
+      <narrative>for general operating support</narrative>
+    </title>
+    <description>
+      <narrative>The Institute for Social Accountability is a Kenyan civil society organization committed to promoting transparency, participation, and accountability through research, policy, and advocacy. It facilitates citizen oversight of the decentralization of Kenya’s governance and resource allocation through monitoring and campaigns such as the Okoa Uchumi campaigns for more public scrutiny of Kenya’s growing sovereign debt. (Strategy: Inclusive Governance)</narrative>
+    </description>
+    <participating-org role="1" type="60" ref="US-EIN-941655673">
+      <narrative>The William and Flora Hewlett Foundation</narrative>
+    </participating-org>
+    <participating-org role="4" ref="null">
+      <narrative>The Institute for Social Accountability</narrative>
+    </participating-org>
+    <other-identifier ref="2024-03958-GRA" type="A1" />
+    <activity-status code="2" />
+    <activity-date type="1" iso-date="2024-07-01" />
+    <activity-date type="3" iso-date="2027-07-01" />
+    <contact-info>
+      <organisation>
+        <narrative>The Institute for Social Accountability</narrative>
+      </organisation>
+      <telephone>None</telephone>
+      <website>http://www.tisa.or.ke/</website>
+      <mailing-address>
+        <narrative>None</narrative>
+      </mailing-address>
+    </contact-info>
+    <recipient-country code="KE" percentage="100.0" />
+    <recipient-region code="298" percentage="100.0">
+      <narrative>International &gt; Africa &gt; Eastern Africa &gt; Kenya</narrative>
+    </recipient-region>
+    <sector vocabulary="99" percentage="100.0" code="998">
+      <narrative>Gender Equity &amp; Governance</narrative>
+    </sector>
+    <collaboration-type code="3" />
+    <default-flow-type code="30" />
+    <default-finance-type code="110" />
+    <default-aid-type code="B01" />
+    <default-tied-status code="5" />
+    <transaction>
+      <transaction-type code="2" />
+      <transaction-date iso-date="2024-07-20" />
+      <value value-date="2024-07-20">750000</value>
+      <provider-org ref="US-EIN-941655673">
+        <narrative>The William and Flora Hewlett Foundation</narrative>
+      </provider-org>
+      <receiver-org ref="null">
+        <narrative>The Institute for Social Accountability</narrative>
+      </receiver-org>
+      <disbursement-channel code="2" />
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2024-07-29" />
+      <value value-date="2024-07-29">250000</value>
+      <provider-org ref="US-EIN-941655673">
+        <narrative>The William and Flora Hewlett Foundation</narrative>
+      </provider-org>
+      <receiver-org ref="null">
+        <narrative>The Institute for Social Accountability</narrative>
+      </receiver-org>
+      <disbursement-channel code="2" />
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2025-07-08" />
+      <value value-date="2025-07-08">250000</value>
+      <provider-org ref="US-EIN-941655673">
+        <narrative>The William and Flora Hewlett Foundation</narrative>
+      </provider-org>
+      <receiver-org ref="null">
+        <narrative>The Institute for Social Accountability</narrative>
+      </receiver-org>
+      <disbursement-channel code="2" />
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2026-07-07" />
+      <value value-date="2026-07-07">250000</value>
+      <provider-org ref="US-EIN-941655673">
+        <narrative>The William and Flora Hewlett Foundation</narrative>
+      </provider-org>
+      <receiver-org ref="null">
+        <narrative>The Institute for Social Accountability</narrative>
+      </receiver-org>
+      <disbursement-channel code="2" />
+    </transaction>
+  </iati-activity>
+  

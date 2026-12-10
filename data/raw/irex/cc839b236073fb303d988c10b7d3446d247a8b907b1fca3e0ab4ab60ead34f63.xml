@@ -1,0 +1,164 @@
+<iati-activity last-updated-datetime="2019-10-14T11:18:51+00:00" xml:lang="en" default-currency="JOD" humanitarian="0" hierarchy="1" linked-data-uri="">
+    <iati-identifier>US-EIN-22-3087809-Esma'niQ5</iati-identifier>
+    <reporting-org type="21" ref="US-EIN-22-3087809" secondary-reporter="0">
+      <narrative xml:lang="en">International Research and Exchange Board</narrative>
+    </reporting-org>
+    <title>
+      <narrative xml:lang="en">Esma'ni Program Quarterly Report -January-March 2019</narrative>
+    </title>
+    <description type="1">
+      <narrative xml:lang="en">Esm3ni ampliﬁes youth voice and agency, strengthens community media, builds critical thinking skills while producing and disseminating positive alternative narratives and youth-led media content. In a whole-of-community approach, the project engages community leaders, building the capacity of educators, local government institutions, and civil society to engage and to act as positive mentors to youth-led media projects. By building students’ media production skills and providing them with practical media experience, the program increases youth job-readiness and opens new employment opportunities. Esm3ni is funded by the ministry of foriegn affairs of the Netherlands. IREX will implement the program in partnership with a public university and a national NGO.</narrative>
+    </description>
+    <participating-org ref="XM-DAC-7" type="10" role="1" activity-id="DSH-4000000930">
+      <narrative xml:lang="en">Netherlands - Ministry of Foreign Affairs</narrative>
+    </participating-org>
+    <activity-status code="2" />
+    <activity-date type="2" iso-date="2017-12-01">
+      <narrative xml:lang="en">Actual start</narrative>
+    </activity-date>
+    <contact-info type="2">
+      <organisation>
+        <narrative xml:lang="en">IREX</narrative>
+      </organisation>
+      <department>
+        <narrative xml:lang="en">Management</narrative>
+      </department>
+      <person-name>
+        <narrative xml:lang="en">Francesca Ciriaci</narrative>
+      </person-name>
+      <job-title>
+        <narrative xml:lang="en">Country Manager</narrative>
+      </job-title>
+      <telephone>+962799999473</telephone>
+      <email>fciriaci@irex.org</email>
+      <website>https://www.irex.org/</website>
+      <mailing-address>
+        <narrative xml:lang="en">Abraj Al Hijaz Bldg - 158, Mecca St. Office No: 304 Amman - Jordan</narrative>
+      </mailing-address>
+    </contact-info>
+    <recipient-country code="JO" percentage="100">
+      <narrative xml:lang="en">Esma'ni program is targeting young jordanians aged between 18-24. Mainly residing in Irbid city. But will also target young people from middle region such as Amman, Zarqa, Salt and Sabahb</narrative>
+    </recipient-country>
+    <sector code="11120" percentage="30" vocabulary="1" vocabulary-uri="http://iatistandard.org/201/codelists/SectorCategory/#sectorcategory">
+      <narrative xml:lang="en">ESM3NI builds the capacities of a state university (Yarmouk university), by provisioning of highly needed equipment and building capacities of young volunteers (aged between 18-24). In addition, this quarter Esma'ni established a partnership with Jordanian civil society organization the Jordan Hashemite Fund for Human Development (JOHUD).</narrative>
+    </sector>
+    <sector code="15153" percentage="30" vocabulary="1" vocabulary-uri="http://iatistandard.org/201/codelists/SectorCategory/#sectorcategory">
+      <narrative xml:lang="en">ESM3NI also aims at building capacities of Youth to be more conscientious consumers of information and creators of vibrant information</narrative>
+    </sector>
+    <sector code="11231" percentage="40" vocabulary="1" vocabulary-uri="http://iatistandard.org/201/codelists/SectorCategory/#sectorcategory">
+      <narrative>ESM3NI's overall objective is : Jordanian youth are more empowered &amp; resilient to propaganda</narrative>
+    </sector>
+    <budget type="1" status="2">
+      <period-start iso-date="2017-12-01" />
+      <period-end iso-date="2018-11-30" />
+      <value currency="EUR" value-date="2018-07-16">317000</value>
+    </budget>
+    <result type="1" aggregation-status="1">
+      <title>
+        <narrative xml:lang="en">Curricula finalized and designed</narrative>
+      </title>
+      <description>
+        <narrative xml:lang="en">Drawing on lessons learnt from the three cycles of training, the Esma’ni team and curriculum development experts finalized the Esma’ni curricula. The curricula was designed and translated for Esma’ni to leave behind a high standard comprehensive curricula that makes it easier for programme partners to replicate the Esma’ni model in the future.</narrative>
+      </description>
+      <indicator measure="1" ascending="1">
+        <title>
+          <narrative xml:lang="en">Finalization and design of the curricula</narrative>
+        </title>
+        <description>
+          <narrative xml:lang="en">Development of a comprehensive curricula that builds the capacities of young people aged between 18-24, to become more resilient to violent extremism.</narrative>
+        </description>
+        <reference vocabulary="99" code="11120" indicator-uri="http://iatistandard.org/201/codelists/SectorCategory/#sectorcategory" />
+        <baseline year="2019" value="0" />
+        <period>
+          <period-start iso-date="2019-01-02" />
+          <period-end iso-date="2019-03-28" />
+          <target value="1" />
+          <actual value="1" />
+        </period>
+      </indicator>
+    </result>
+    <result type="1" aggregation-status="1">
+      <title>
+        <narrative xml:lang="en">Partnership with a civil organization</narrative>
+      </title>
+      <description>
+        <narrative xml:lang="en">During this quarter Esma’ni issued a subgrant to the education initiative Madrasati, to deliver part of the Esma’ni curriculum in 10 public schools. Madrasati is an initiative launched by Queen Rania Al Abdullah to tackle both the educational and physical situation of the neediest public schools in Jordan. IREX this quarter partnered with Madrasati on the Esma’ni programme to implement a Media Literacy Club for six consecutive weeks in ten public schools across five governorates; Amman, Zarqa, Irbid, Mafrak and Ajloun.</narrative>
+      </description>
+      <indicator measure="1" ascending="1">
+        <title>
+          <narrative xml:lang="en">Awarding a subcontract</narrative>
+        </title>
+        <reference vocabulary="99" code="15153" indicator-uri="http://iatistandard.org/201/codelists/SectorCategory/#sectorcategory" />
+        <period>
+          <period-start iso-date="2019-02-03" />
+          <period-end iso-date="2019-03-03" />
+        </period>
+      </indicator>
+    </result>
+    <result type="2" aggregation-status="1">
+      <title>
+        <narrative>Training of Trainers (TOT) for 20 public school teachers</narrative>
+      </title>
+      <description>
+        <narrative xml:lang="en">The Training of Trainers was completed in this quarter for 20 school teachers from 10 public schools across five governorates in Jordan. The training for 200 children aged between 14 and 16 years old, will occur over six weeks in the coming quarter.</narrative>
+      </description>
+      <indicator measure="1">
+        <title>
+          <narrative xml:lang="en">Number of new trainers</narrative>
+        </title>
+        <reference vocabulary="99" code="15153" indicator-uri="http://iatistandard.org/201/codelists/SectorCategory/#sectorcategory" />
+        <baseline year="2018" value="0" />
+        <period>
+          <period-start iso-date="2019-03-03" />
+          <period-end iso-date="2019-03-28" />
+          <actual value="20" />
+        </period>
+      </indicator>
+    </result>
+    <result type="2" aggregation-status="1">
+      <title>
+        <narrative xml:lang="en">Youth led radio programs produced and broadcast</narrative>
+      </title>
+      <description>
+        <narrative>The second and third cohorts of Esma’ni participants used the skills learnt during the radio production training to produce their programs, with the help and supervision of members of the Community Leaders Committee, which includes representatives of key local government and civil society institutions and was established earlier on in the program to mentor participants through the design and production of the radio shows. This quarter 10 programs were produced, each consisting of 6 episodes. The programs were broadcast on two radio stations; Farah Al Nas and Yarmouk FM.</narrative>
+      </description>
+      <indicator measure="1" ascending="1">
+        <title>
+          <narrative xml:lang="en">Radio programs produced and broadcast</narrative>
+        </title>
+        <reference vocabulary="99" code="15153" indicator-uri="http://iatistandard.org/201/codelists/SectorCategory/#sectorcategory" />
+        <period>
+          <period-start iso-date="2019-01-02" />
+          <period-end iso-date="2019-03-28" />
+          <target value="48 episodes">
+            <comment>
+              <narrative xml:lang="en">The target number of radio shows were 8, consisting of 6 episodes each. The actual number of radio shows produced and broadcast were 16, consisting of 6 episodes each.</narrative>
+            </comment>
+          </target>
+          <actual value="96 episodes" />
+        </period>
+      </indicator>
+    </result>
+    <result type="9" aggregation-status="1">
+      <title>
+        <narrative xml:lang="en">Esma'ni radio programs evaluation and comparison with the baseline</narrative>
+      </title>
+      <description>
+        <narrative xml:lang="en">To be able to evaluate the quality of the Esma’ni radio programs, the Yarmouk FM Listeners club assessed the six programs produced by the second cohort of participants and broadcast on Yarmouk FM. These results were compared to the baseline, previously established in the fourth quarter, and to the results of the first cohort. The Listeners Club used IREX’s Media Content Analysis Tool (MCAT) to evaluate the programs.</narrative>
+      </description>
+      <indicator measure="3" ascending="1">
+        <title>
+          <narrative>Measuring the quality of Esma’ni radio programs and improvements in quality of Yarmouk FM programming.</narrative>
+        </title>
+        <reference vocabulary="99" code="15153" indicator-uri="http://iatistandard.org/201/codelists/SectorCategory/#sectorcategory" />
+        <baseline year="2018" value="12.46" />
+        <period>
+          <period-start iso-date="2019-01-02" />
+          <period-end iso-date="2019-03-28" />
+          <actual value="17.72" />
+        </period>
+      </indicator>
+    </result>
+  </iati-activity>
+
+  

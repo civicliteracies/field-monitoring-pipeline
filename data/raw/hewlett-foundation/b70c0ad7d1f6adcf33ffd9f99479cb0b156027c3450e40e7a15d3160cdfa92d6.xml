@@ -1,0 +1,75 @@
+<iati-activity last-updated-datetime="2026-09-23T19:50:53Z" xml:lang="en" default-currency="USD">
+    <iati-identifier>US-EIN-941655673-2026-06464-GRA</iati-identifier>
+    <reporting-org ref="US-EIN-941655673" type="60">
+      <narrative>The William and Flora Hewlett Foundation</narrative>
+    </reporting-org>
+    <title>
+      <narrative>for general operating support</narrative>
+    </title>
+    <description>
+      <narrative>The International Center for Not-for-Profit Law is a nonpartisan organization that works to improve the legal environment for civil society, philanthropy, and public participation.</narrative>
+    </description>
+    <participating-org role="1" type="60" ref="US-EIN-941655673">
+      <narrative>The William and Flora Hewlett Foundation</narrative>
+    </participating-org>
+    <participating-org role="4" ref="US-EIN-521818273">
+      <narrative>International Center for Not-for-Profit Law</narrative>
+    </participating-org>
+    <other-identifier ref="2026-06464-GRA" type="A1" />
+    <activity-status code="2" />
+    <activity-date type="1" iso-date="2026-02-10" />
+    <activity-date type="3" iso-date="2027-02-10" />
+    <contact-info>
+      <organisation>
+        <narrative>International Center for Not-for-Profit Law</narrative>
+      </organisation>
+      <telephone>None</telephone>
+      <website>http://www.icnl.org/</website>
+      <mailing-address>
+        <narrative>None</narrative>
+      </mailing-address>
+    </contact-info>
+    <recipient-country code="US" percentage="100.0" />
+    <sector vocabulary="99" percentage="25.0" code="998">
+      <narrative>U.S. Democracy</narrative>
+    </sector>
+    <sector vocabulary="99" percentage="25.0" code="998">
+      <narrative>Gender Equity &amp; Governance</narrative>
+    </sector>
+    <sector vocabulary="99" percentage="25.0" code="430">
+      <narrative>Special Projects</narrative>
+    </sector>
+    <sector vocabulary="99" percentage="25.0" code="998">
+      <narrative>Climate Change Initiative</narrative>
+    </sector>
+    <collaboration-type code="3" />
+    <default-flow-type code="30" />
+    <default-finance-type code="110" />
+    <default-aid-type code="B01" />
+    <default-tied-status code="5" />
+    <transaction>
+      <transaction-type code="2" />
+      <transaction-date iso-date="2026-03-16" />
+      <value value-date="2026-03-16">500000</value>
+      <provider-org ref="US-EIN-941655673">
+        <narrative>The William and Flora Hewlett Foundation</narrative>
+      </provider-org>
+      <receiver-org ref="US-EIN-521818273">
+        <narrative>International Center for Not-for-Profit Law</narrative>
+      </receiver-org>
+      <disbursement-channel code="2" />
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2026-03-30" />
+      <value value-date="2026-03-30">500000</value>
+      <provider-org ref="US-EIN-941655673">
+        <narrative>The William and Flora Hewlett Foundation</narrative>
+      </provider-org>
+      <receiver-org ref="US-EIN-521818273">
+        <narrative>International Center for Not-for-Profit Law</narrative>
+      </receiver-org>
+      <disbursement-channel code="2" />
+    </transaction>
+  </iati-activity>
+  

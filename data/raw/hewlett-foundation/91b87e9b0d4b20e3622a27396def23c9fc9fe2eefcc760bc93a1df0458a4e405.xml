@@ -1,0 +1,84 @@
+<iati-activity last-updated-datetime="2026-11-18T19:04:11Z" xml:lang="en" default-currency="USD">
+    <iati-identifier>US-EIN-941655673-2025-05086-GRA</iati-identifier>
+    <reporting-org ref="US-EIN-941655673" type="60">
+      <narrative>The William and Flora Hewlett Foundation</narrative>
+    </reporting-org>
+    <title>
+      <narrative>for strengthening data governance in Kenya and East Africa</narrative>
+    </title>
+    <description>
+      <narrative>The partnership between  the Open Institute of Kenya and Amnesty International Kenya advances data privacy and protection by empowering individuals and institutions to understand and safeguard personal data through policy advocacy; cross-border collaborations that work to strengthen data governance frameworks across East Africa; regional, national, and local-level awareness campaigns; and capacity-building workshops.</narrative>
+    </description>
+    <participating-org role="1" type="60" ref="US-EIN-941655673">
+      <narrative>The William and Flora Hewlett Foundation</narrative>
+    </participating-org>
+    <participating-org role="4" ref="null">
+      <narrative>Open Institute</narrative>
+    </participating-org>
+    <other-identifier ref="2025-05086-GRA" type="A1" />
+    <activity-status code="2" />
+    <activity-date type="1" iso-date="2025-10-15" />
+    <activity-date type="3" iso-date="2028-10-15" />
+    <contact-info>
+      <organisation>
+        <narrative>Open Institute</narrative>
+      </organisation>
+      <telephone>None</telephone>
+      <website>http://www.openinstitute.com/</website>
+      <mailing-address>
+        <narrative>None</narrative>
+      </mailing-address>
+    </contact-info>
+    <recipient-country code="KE" percentage="50.0" />
+    <recipient-region code="298" percentage="50.0">
+      <narrative>International &gt; Africa &gt; Eastern Africa &gt; Kenya</narrative>
+    </recipient-region>
+    <recipient-region code="298" percentage="50.0">
+      <narrative>International &gt; Africa &gt; Eastern Africa</narrative>
+    </recipient-region>
+    <sector vocabulary="99" percentage="100.0" code="998">
+      <narrative>Gender Equity &amp; Governance</narrative>
+    </sector>
+    <collaboration-type code="3" />
+    <default-flow-type code="30" />
+    <default-finance-type code="110" />
+    <default-aid-type code="B03" />
+    <default-tied-status code="5" />
+    <transaction>
+      <transaction-type code="2" />
+      <transaction-date iso-date="2025-09-14" />
+      <value value-date="2025-09-14">750000</value>
+      <provider-org ref="US-EIN-941655673">
+        <narrative>The William and Flora Hewlett Foundation</narrative>
+      </provider-org>
+      <receiver-org ref="null">
+        <narrative>Open Institute</narrative>
+      </receiver-org>
+      <disbursement-channel code="2" />
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2025-10-20" />
+      <value value-date="2025-10-20">250000</value>
+      <provider-org ref="US-EIN-941655673">
+        <narrative>The William and Flora Hewlett Foundation</narrative>
+      </provider-org>
+      <receiver-org ref="null">
+        <narrative>Open Institute</narrative>
+      </receiver-org>
+      <disbursement-channel code="2" />
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2026-10-27" />
+      <value value-date="2026-10-27">300000</value>
+      <provider-org ref="US-EIN-941655673">
+        <narrative>The William and Flora Hewlett Foundation</narrative>
+      </provider-org>
+      <receiver-org ref="null">
+        <narrative>Open Institute</narrative>
+      </receiver-org>
+      <disbursement-channel code="2" />
+    </transaction>
+  </iati-activity>
+  

@@ -1,0 +1,84 @@
+<iati-activity last-updated-datetime="2026-11-11T00:00:11Z" xml:lang="en" default-currency="USD">
+    <iati-identifier>US-EIN-941655673-2025-05088-GRA</iati-identifier>
+    <reporting-org ref="US-EIN-941655673" type="60">
+      <narrative>The William and Flora Hewlett Foundation</narrative>
+    </reporting-org>
+    <title>
+      <narrative>for strengthening data governance in Kenya and East Africa</narrative>
+    </title>
+    <description>
+      <narrative>This grant renews support to a collaboration between Amnesty International Kenya and the Open Institute in Kenya. The partnership advances data privacy and protection by empowering individuals and institutions to understand and safeguard personal data through policy advocacy; cross-border collaborations that work to strengthen data governance frameworks across East Africa; regional, national, and local-level awareness campaigns; and capacity-building workshops.</narrative>
+    </description>
+    <participating-org role="1" type="60" ref="US-EIN-941655673">
+      <narrative>The William and Flora Hewlett Foundation</narrative>
+    </participating-org>
+    <participating-org role="4" ref="null">
+      <narrative>Amnesty International Kenya</narrative>
+    </participating-org>
+    <other-identifier ref="2025-05088-GRA" type="A1" />
+    <activity-status code="2" />
+    <activity-date type="1" iso-date="2025-10-15" />
+    <activity-date type="3" iso-date="2028-10-15" />
+    <contact-info>
+      <organisation>
+        <narrative>Amnesty International Kenya</narrative>
+      </organisation>
+      <telephone>None</telephone>
+      <website>https://www.amnestykenya.org/</website>
+      <mailing-address>
+        <narrative>None</narrative>
+      </mailing-address>
+    </contact-info>
+    <recipient-country code="KE" percentage="50.0" />
+    <recipient-region code="298" percentage="50.0">
+      <narrative>International &gt; Africa &gt; Eastern Africa &gt; Kenya</narrative>
+    </recipient-region>
+    <recipient-region code="298" percentage="50.0">
+      <narrative>International &gt; Africa</narrative>
+    </recipient-region>
+    <sector vocabulary="99" percentage="100.0" code="998">
+      <narrative>Gender Equity &amp; Governance</narrative>
+    </sector>
+    <collaboration-type code="3" />
+    <default-flow-type code="30" />
+    <default-finance-type code="110" />
+    <default-aid-type code="C01" />
+    <default-tied-status code="5" />
+    <transaction>
+      <transaction-type code="2" />
+      <transaction-date iso-date="2025-10-07" />
+      <value value-date="2025-10-07">750000</value>
+      <provider-org ref="US-EIN-941655673">
+        <narrative>The William and Flora Hewlett Foundation</narrative>
+      </provider-org>
+      <receiver-org ref="null">
+        <narrative>Amnesty International Kenya</narrative>
+      </receiver-org>
+      <disbursement-channel code="2" />
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2025-10-20" />
+      <value value-date="2025-10-20">300000</value>
+      <provider-org ref="US-EIN-941655673">
+        <narrative>The William and Flora Hewlett Foundation</narrative>
+      </provider-org>
+      <receiver-org ref="null">
+        <narrative>Amnesty International Kenya</narrative>
+      </receiver-org>
+      <disbursement-channel code="2" />
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2026-11-10" />
+      <value value-date="2026-11-10">250000</value>
+      <provider-org ref="US-EIN-941655673">
+        <narrative>The William and Flora Hewlett Foundation</narrative>
+      </provider-org>
+      <receiver-org ref="null">
+        <narrative>Amnesty International Kenya</narrative>
+      </receiver-org>
+      <disbursement-channel code="2" />
+    </transaction>
+  </iati-activity>
+  

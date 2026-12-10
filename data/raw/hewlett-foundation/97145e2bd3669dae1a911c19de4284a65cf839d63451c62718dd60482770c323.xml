@@ -1,0 +1,80 @@
+<iati-activity last-updated-datetime="2026-11-20T18:52:37Z" xml:lang="en" default-currency="USD">
+    <iati-identifier>US-EIN-941655673-2025-05030-GRA</iati-identifier>
+    <reporting-org ref="US-EIN-941655673" type="60">
+      <narrative>The William and Flora Hewlett Foundation</narrative>
+    </reporting-org>
+    <title>
+      <narrative>for general operating support</narrative>
+    </title>
+    <description>
+      <narrative>This grant renews support to Flowminder, a nonprofit organization whose mission is to enable decision makers to access the data they need to transform the lives of vulnerable people, using mobile network operator, geospatial, and survey data at scale. It provides information and capacity strengthening to governments, mobile network operators, national and international agencies, and researchers for both humanitarian and development purposes. Ultimately, Flowminder strives to create a world in which decisions that can improve the lives of vulnerable people are based on the most appropriate evidence — especially in Africa. (Strategy: Evidence-Informed Policymaking)</narrative>
+    </description>
+    <participating-org role="1" type="60" ref="US-EIN-941655673">
+      <narrative>The William and Flora Hewlett Foundation</narrative>
+    </participating-org>
+    <participating-org role="4" ref="null">
+      <narrative>Flowminder Foundation</narrative>
+    </participating-org>
+    <other-identifier ref="2025-05030-GRA" type="A1" />
+    <activity-status code="2" />
+    <activity-date type="1" iso-date="2025-01-10" />
+    <activity-date type="3" iso-date="2027-01-10" />
+    <contact-info>
+      <organisation>
+        <narrative>Flowminder Foundation</narrative>
+      </organisation>
+      <telephone>None</telephone>
+      <website>http://web.flowminder.org/</website>
+      <mailing-address>
+        <narrative>None</narrative>
+      </mailing-address>
+    </contact-info>
+    <recipient-region code="298" percentage="100.0">
+      <narrative>International &gt; Africa</narrative>
+    </recipient-region>
+    <sector vocabulary="99" percentage="100.0" code="998">
+      <narrative>Gender Equity &amp; Governance</narrative>
+    </sector>
+    <collaboration-type code="3" />
+    <default-flow-type code="30" />
+    <default-finance-type code="110" />
+    <default-aid-type code="B01" />
+    <default-tied-status code="5" />
+    <transaction>
+      <transaction-type code="2" />
+      <transaction-date iso-date="2025-01-09" />
+      <value value-date="2025-01-09">1000000</value>
+      <provider-org ref="US-EIN-941655673">
+        <narrative>The William and Flora Hewlett Foundation</narrative>
+      </provider-org>
+      <receiver-org ref="null">
+        <narrative>Flowminder Foundation</narrative>
+      </receiver-org>
+      <disbursement-channel code="2" />
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2025-01-21" />
+      <value value-date="2025-01-21">500000</value>
+      <provider-org ref="US-EIN-941655673">
+        <narrative>The William and Flora Hewlett Foundation</narrative>
+      </provider-org>
+      <receiver-org ref="null">
+        <narrative>Flowminder Foundation</narrative>
+      </receiver-org>
+      <disbursement-channel code="2" />
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2025-06-02" />
+      <value value-date="2025-06-02">500000</value>
+      <provider-org ref="US-EIN-941655673">
+        <narrative>The William and Flora Hewlett Foundation</narrative>
+      </provider-org>
+      <receiver-org ref="null">
+        <narrative>Flowminder Foundation</narrative>
+      </receiver-org>
+      <disbursement-channel code="2" />
+    </transaction>
+  </iati-activity>
+  

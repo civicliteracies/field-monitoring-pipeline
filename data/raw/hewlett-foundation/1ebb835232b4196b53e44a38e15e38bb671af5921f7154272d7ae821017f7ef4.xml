@@ -1,0 +1,69 @@
+<iati-activity last-updated-datetime="2026-10-02T12:31:02Z" xml:lang="en" default-currency="USD">
+    <iati-identifier>US-EIN-941655673-2025-05680-GRA</iati-identifier>
+    <reporting-org ref="US-EIN-941655673" type="60">
+      <narrative>The William and Flora Hewlett Foundation</narrative>
+    </reporting-org>
+    <title>
+      <narrative>for development of a communications strategy</narrative>
+    </title>
+    <description>
+      <narrative>Based in Senegal, the Afrikajom Center was created in 2018 to contribute to the construction of a more just and equitable world by providing a space for social interaction on the continent’s challenges and opportunities with the view to building, thinking, achieving, innovating, and giving birth to a peaceful democratic Africa, respectful of the legitimate governance of human rights and fundamental freedoms. The center is a think tank, a laboratory of ideas and a regional training and research hub whose objective is also to strengthen the capacities of states, civil society organizations, national and regional human rights institutions, and African citizens as well as the assessment of democracy in Africa. This OE grant will allow the Center to develop its internal communication strategy.</narrative>
+    </description>
+    <participating-org role="1" type="60" ref="US-EIN-941655673">
+      <narrative>The William and Flora Hewlett Foundation</narrative>
+    </participating-org>
+    <participating-org role="4" ref="null">
+      <narrative>Afrikajom Center</narrative>
+    </participating-org>
+    <other-identifier ref="2025-05680-GRA" type="A1" />
+    <activity-status code="2" />
+    <activity-date type="1" iso-date="2025-09-01" />
+    <activity-date type="3" iso-date="2026-09-01" />
+    <contact-info>
+      <organisation>
+        <narrative>Afrikajom Center</narrative>
+      </organisation>
+      <telephone>None</telephone>
+      <website>https://afrikajomcenter.net</website>
+      <mailing-address>
+        <narrative>None</narrative>
+      </mailing-address>
+    </contact-info>
+    <recipient-country code="SN" percentage="100.0" />
+    <recipient-region code="298" percentage="100.0">
+      <narrative>International &gt; Africa &gt; Western Africa &gt; Senegal</narrative>
+    </recipient-region>
+    <sector vocabulary="99" percentage="100.0" code="998">
+      <narrative>OE</narrative>
+    </sector>
+    <collaboration-type code="3" />
+    <default-flow-type code="30" />
+    <default-finance-type code="110" />
+    <default-aid-type code="C01" />
+    <default-tied-status code="5" />
+    <transaction>
+      <transaction-type code="2" />
+      <transaction-date iso-date="2025-08-22" />
+      <value value-date="2025-08-22">30000</value>
+      <provider-org ref="US-EIN-941655673">
+        <narrative>The William and Flora Hewlett Foundation</narrative>
+      </provider-org>
+      <receiver-org ref="null">
+        <narrative>Afrikajom Center</narrative>
+      </receiver-org>
+      <disbursement-channel code="2" />
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2025-09-15" />
+      <value value-date="2025-09-15">30000</value>
+      <provider-org ref="US-EIN-941655673">
+        <narrative>The William and Flora Hewlett Foundation</narrative>
+      </provider-org>
+      <receiver-org ref="null">
+        <narrative>Afrikajom Center</narrative>
+      </receiver-org>
+      <disbursement-channel code="2" />
+    </transaction>
+  </iati-activity>
+  

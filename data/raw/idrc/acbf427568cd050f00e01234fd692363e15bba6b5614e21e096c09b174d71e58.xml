@@ -1,0 +1,316 @@
+<iati-activity last-updated-datetime="2026-09-01T15:01:40Z" xml:lang="en">
+        <iati-identifier>XM-DAC-301-2-109721-001</iati-identifier>
+        <reporting-org type="15" ref="XM-DAC-301-2">
+            <narrative xml:lang="en">International Development Research Centre</narrative>
+            <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            <narrative xml:lang="es">Centro Internacional de Investigaciones para el Desarrollo</narrative>
+        </reporting-org>
+        <title>
+            <narrative xml:lang="en">Expanding global capacity in civil registration and vital statistics (CRVS): hosting the Centre of Excellence in CRVS Systems at UNFPA</narrative>
+            <narrative xml:lang="fr">Accueil du Centre d'excellence sur les systèmes d'enregistrement et de statistiques de l'état civil (ESEC) au FNUAP</narrative>
+        </title>
+        <description type="1">
+            <narrative xml:lang="en">Civil registration (of such events as births, deaths, and marriages) provides legal identity to individuals, enabling them to fulfill their rights and obligations, and access a whole array of benefits. In addition, a continuous, reliable, and permanent flow of data generated from civil registration supports improved and evidence-based national planning and constitutes the basis of an administrative system of a country. However, despite significant investments in strengthening civil registration and vital statistics (CRVS) systems, coverage of registration of vital events remains critically low, especially in low- and middle-income countries. Moreover, gender-related aspects of civil-registration systems still need attention and further research.
+
+This project builds upon the past achievements and expands the global impact of the Centre of Excellence for CRVS Systems. The United Nations Population Fund (UNFPA) will be hosting the Centre of Excellence for the next 2.5 years. With its 130 country offices and five strategically positioned regional offices, UNFPA is well suited to host and expand the work of the Centre of Excellence. UNFPA has also closely collaborated with the Centre of Excellence on leveraging gender equity in health systems and improving vital statistics at scale in 14 countries. 
+
+There will be alignment and integration between the Centre of Excellence technical offerings and UNFPA support to census, geospatial data, and health information systems. Integration of the Centre of Excellence’s work within the UN’s system-wide efforts on civil registration, vital statistics, and legal identity strengthening is expected as well. Other expected results include: innovative knowledge generation to continue thought leadership in gender and civil registration; augmenting the cadre of early-career experts and practitioners within governments and UNFPA; and an increased number of countries producing quality annual vital statistics reports from health and civil-registration data, contributing towards monitoring the Sustainable Development Goals.
+</narrative>
+            <narrative xml:lang="fr">L'enregistrement des faits d'état civil (d'événements tels que les naissances, les décès et les mariages) confère une identité légale aux individus, leur permettant d'exercer leurs droits et d'accomplir leurs devoirs, et d'accéder à une vaste gamme d'avantages. En outre, un flux continu, fiable et permanent de données générées par l'enregistrement des faits d'état civil favorise une planification nationale améliorée, et constitue la base du système administratif d'un pays. Toutefois, en dépit d'investissements importants dans le renforcement des systèmes d'enregistrement et de statistiques de l'état civil (ESEC), la couverture de l'enregistrement des faits d'état civil reste très insuffisante, en particulier dans les pays à revenu faible et intermédiaire. De plus, les aspects relatifs au genre, dans les systèmes d'enregistrement des faits d'état civil, doivent encore faire l'objet d'une attention et de recherches supplémentaires.
+
+Ce projet s'appuie sur les réalisations passées et élargit l'incidence mondiale du Centre d'excellence sur les systèmes ESEC. Le Fonds des Nations Unies pour la population (FNUAP) tiendra le Centre d'excellence durant les deux prochaines années et demie. Avec ses 130 bureaux nationaux et ses cinq bureaux régionaux stratégiquement positionnés, le FNUAP est bien placé pour accueillir et développer le travail du Centre d'excellence. Le FNUAP a également collaboré étroitement avec le Centre d'excellence pour tirer parti de l'équité entre les sexes dans les systèmes de santé et améliorer les statistiques d'état civil à grande échelle dans 14 pays. 
+
+Il y aura alignement et intégration entre les offres techniques du Centre d'excellence et le soutien du FNUAP au recensement, aux données géospatiales et aux systèmes d'information sur la santé. L'intégration du travail du Centre d'excellence dans les efforts à l'échelle du système des Nations Unies sur l'enregistrement des faits d'état civil, les statistiques d'état civil et le renforcement de l'identité légale est également prévue. Parmi les autres résultats escomptés, citons : la production de connaissances novatrices afin de poursuivre un leadership éclairé en matière de genre et d'enregistrement des faits d'état civil; l'augmentation du nombre d'experts et de praticiens en début de carrière au sein des gouvernements et du FNUAP; et l'augmentation du nombre de pays produisant des rapports annuels de qualité sur les statistiques de l'état civil à partir de données sur la santé et l'enregistrement des faits d'état civil, contribuant ainsi au suivi des objectifs de développement durable.
+</narrative>
+        </description>
+        <participating-org role="2" type="40">
+            <narrative xml:lang="en">United Nations Population Fund</narrative>
+            <narrative xml:lang="fr">Fonds des Nations Unies pour la population</narrative>
+            <narrative xml:lang="es">Fondo de Población de las Naciones Unidas</narrative>
+        </participating-org>
+        <participating-org role="3" type="15" ref="XM-DAC-301-2">
+            <narrative xml:lang="en">International Development Research Centre</narrative>
+            <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+        </participating-org>
+        <participating-org role="4" type="40">
+            <narrative xml:lang="en">United Nations Population Fund</narrative>
+            <narrative xml:lang="fr">Fonds des Nations Unies pour la population</narrative>
+            <narrative xml:lang="es">Fondo de Población de las Naciones Unidas</narrative>
+        </participating-org>
+        <participating-org role="1" type="10" ref="XM-DAC-301-2">
+            <narrative xml:lang="en">Canada. Parliament</narrative>
+            <narrative xml:lang="fr">Canada. Parlement</narrative>
+            <narrative xml:lang="es">Canadá. Parlamento</narrative>
+        </participating-org>
+        <activity-status code="4" />
+        <activity-date iso-date="2021-08-01" type="2" />
+        <activity-date iso-date="2024-07-01" type="3" />
+        <activity-date iso-date="2026-04-24" type="4" />
+        <contact-info type="1">
+            <organisation>
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </organisation>
+            <telephone>(+1) 613-236-6163</telephone>
+            <email>info@idrc.ca</email>
+            <website>http://www.idrc.ca</website>
+            <mailing-address>
+                <narrative xml:lang="en">PO Box 8500, Ottawa ON Canada, K1G 3H9</narrative>
+                <narrative xml:lang="fr">CP 8500, Ottawa ON Canada, K1G 3H9</narrative>
+            </mailing-address>
+        </contact-info>
+        <activity-scope code="1" />
+        <recipient-region code="998" percentage="75" vocabulary="1" />
+        <recipient-region code="289" percentage="25" vocabulary="1" />
+        <sector vocabulary="1" code="13010" percentage="100" />
+        <policy-marker vocabulary="1" code="1" significance="1" />
+        <policy-marker vocabulary="1" code="2" significance="0" />
+        <policy-marker vocabulary="1" code="3" significance="0" />
+        <policy-marker vocabulary="1" code="4" significance="0" />
+        <policy-marker vocabulary="1" code="5" significance="0" />
+        <policy-marker vocabulary="1" code="6" significance="0" />
+        <policy-marker vocabulary="1" code="7" significance="0" />
+        <policy-marker vocabulary="1" code="8" significance="0" />
+        <policy-marker vocabulary="1" code="9" significance="0" />
+        <collaboration-type code="1" />
+        <default-flow-type code="10" />
+        <default-finance-type code="110" />
+        <default-aid-type code="C01" />
+        <default-tied-status code="5" />
+        <budget status="2" type="2">
+            <period-start iso-date="2025-04-01" />
+            <period-end iso-date="2026-03-31" />
+            <value currency="CAD" value-date="2026-03-31">0.00</value>
+        </budget>
+        <budget status="2" type="2">
+            <period-start iso-date="2024-04-01" />
+            <period-end iso-date="2025-03-31" />
+            <value currency="CAD" value-date="2025-03-31">0.00</value>
+        </budget>
+        <budget status="2" type="2">
+            <period-start iso-date="2026-04-01" />
+            <period-end iso-date="2027-03-31" />
+            <value currency="CAD" value-date="2027-03-31">0.00</value>
+        </budget>
+        <budget status="2" type="1">
+            <period-start iso-date="2021-04-01" />
+            <period-end iso-date="2022-03-31" />
+            <value currency="CAD" value-date="2022-03-31">2000000.00</value>
+        </budget>
+        <budget status="2" type="2">
+            <period-start iso-date="2023-04-01" />
+            <period-end iso-date="2024-03-31" />
+            <value currency="CAD" value-date="2024-03-31">0.00</value>
+        </budget>
+        <budget status="2" type="2">
+            <period-start iso-date="2022-04-01" />
+            <period-end iso-date="2023-03-31" />
+            <value currency="CAD" value-date="2023-03-31">0.00</value>
+        </budget>
+        <planned-disbursement type="1">
+            <period-start iso-date="2021-04-01" />
+            <period-end iso-date="2022-03-31" />
+            <value currency="CAD" value-date="2021-04-01">1000000.00</value>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="40">
+                <narrative xml:lang="en">United Nations Population Fund</narrative>
+                <narrative xml:lang="fr">Fonds des Nations Unies pour la population</narrative>
+                <narrative xml:lang="es">Fondo de Población de las Naciones Unidas</narrative>
+            </receiver-org>
+        </planned-disbursement>
+        <planned-disbursement type="1">
+            <period-start iso-date="2022-04-01" />
+            <period-end iso-date="2023-03-31" />
+            <value currency="CAD" value-date="2022-04-01">1000000.00</value>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="40">
+                <narrative xml:lang="en">United Nations Population Fund</narrative>
+                <narrative xml:lang="fr">Fonds des Nations Unies pour la population</narrative>
+                <narrative xml:lang="es">Fondo de Población de las Naciones Unidas</narrative>
+            </receiver-org>
+        </planned-disbursement>
+        <planned-disbursement type="1">
+            <period-start iso-date="2024-04-01" />
+            <period-end iso-date="2025-03-31" />
+            <value currency="CAD" value-date="2024-04-01">-35897.00</value>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="40">
+                <narrative xml:lang="en">United Nations Population Fund</narrative>
+                <narrative xml:lang="fr">Fonds des Nations Unies pour la population</narrative>
+                <narrative xml:lang="es">Fondo de Población de las Naciones Unidas</narrative>
+            </receiver-org>
+        </planned-disbursement>
+        <transaction>
+            <transaction-type code="3" />
+            <transaction-date iso-date="2021-09-30" />
+            <value currency="CAD" value-date="2021-09-30">1000000.00</value>
+            <description>
+                <narrative xml:lang="en">Disbursement</narrative>
+                <narrative xml:lang="fr">Décaissement</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="40">
+                <narrative xml:lang="en">United Nations Population Fund</narrative>
+                <narrative xml:lang="fr">Fonds des Nations Unies pour la population</narrative>
+                <narrative xml:lang="es">Fondo de Población de las Naciones Unidas</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="3" />
+            <transaction-date iso-date="2022-12-31" />
+            <value currency="CAD" value-date="2022-12-31">1000000.00</value>
+            <description>
+                <narrative xml:lang="en">Disbursement</narrative>
+                <narrative xml:lang="fr">Décaissement</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="40">
+                <narrative xml:lang="en">United Nations Population Fund</narrative>
+                <narrative xml:lang="fr">Fonds des Nations Unies pour la population</narrative>
+                <narrative xml:lang="es">Fondo de Población de las Naciones Unidas</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="3" />
+            <transaction-date iso-date="2026-03-31" />
+            <value currency="CAD" value-date="2026-03-31">-35897.00</value>
+            <description>
+                <narrative xml:lang="en">Disbursement</narrative>
+                <narrative xml:lang="fr">Décaissement</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="40">
+                <narrative xml:lang="en">United Nations Population Fund</narrative>
+                <narrative xml:lang="fr">Fonds des Nations Unies pour la population</narrative>
+                <narrative xml:lang="es">Fondo de Población de las Naciones Unidas</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="2" />
+            <transaction-date iso-date="2021-09-30" />
+            <value currency="CAD" value-date="2021-09-30">1000000.00</value>
+            <description>
+                <narrative xml:lang="en">Outgoing Commitment</narrative>
+                <narrative xml:lang="fr">Engagement sortant</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="40">
+                <narrative xml:lang="en">United Nations Population Fund</narrative>
+                <narrative xml:lang="fr">Fonds des Nations Unies pour la population</narrative>
+                <narrative xml:lang="es">Fondo de Población de las Naciones Unidas</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="2" />
+            <transaction-date iso-date="2024-09-30" />
+            <value currency="CAD" value-date="2024-09-30">35897.00</value>
+            <description>
+                <narrative xml:lang="en">Outgoing Commitment</narrative>
+                <narrative xml:lang="fr">Engagement sortant</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="40">
+                <narrative xml:lang="en">United Nations Population Fund</narrative>
+                <narrative xml:lang="fr">Fonds des Nations Unies pour la population</narrative>
+                <narrative xml:lang="es">Fondo de Población de las Naciones Unidas</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="2" />
+            <transaction-date iso-date="2022-12-31" />
+            <value currency="CAD" value-date="2022-12-31">1000000.00</value>
+            <description>
+                <narrative xml:lang="en">Outgoing Commitment</narrative>
+                <narrative xml:lang="fr">Engagement sortant</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="40">
+                <narrative xml:lang="en">United Nations Population Fund</narrative>
+                <narrative xml:lang="fr">Fonds des Nations Unies pour la population</narrative>
+                <narrative xml:lang="es">Fondo de Población de las Naciones Unidas</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="2" />
+            <transaction-date iso-date="2026-03-31" />
+            <value currency="CAD" value-date="2026-03-31">-35897.00</value>
+            <description>
+                <narrative xml:lang="en">Outgoing Commitment</narrative>
+                <narrative xml:lang="fr">Engagement sortant</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="40">
+                <narrative xml:lang="en">United Nations Population Fund</narrative>
+                <narrative xml:lang="fr">Fonds des Nations Unies pour la population</narrative>
+                <narrative xml:lang="es">Fondo de Población de las Naciones Unidas</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="11" />
+            <transaction-date iso-date="2021-09-30" />
+            <value currency="CAD" value-date="2021-09-30">2000000.00</value>
+            <description>
+                <narrative xml:lang="en">Incoming Commitment</narrative>
+                <narrative xml:lang="fr">Engagement entrant</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">Canada. Parliament</narrative>
+                <narrative xml:lang="fr">Canada. Parlement</narrative>
+                <narrative xml:lang="es">Canadá. Parlamento</narrative>
+            </provider-org>
+            <receiver-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <conditions attached="1">
+            <condition type="2">
+                <narrative xml:lang="en">Grant is conditional on completion of specified terms of reference, receipt of specified deliverables</narrative>
+                <narrative xml:lang="fr">La bourse est octroyée à condition de respecter le mandat établi et de livrer les résultats attendus</narrative>
+            </condition>
+            <condition type="3">
+                <narrative xml:lang="en">Grant is conditional on periodic submission of a detailed accounting of expenditure of funds received from IDRC accompanied by estimation of budget for the next reporting period</narrative>
+                <narrative xml:lang="fr">La bourse est octroyée à condition de périodiquement présenter une justification détaillée de l'utilisation des fonds versés par le CRDI ainsi qu'une estimation budgétaire de la période de rapport suivante</narrative>
+            </condition>
+        </conditions>
+    </iati-activity>
+
+    

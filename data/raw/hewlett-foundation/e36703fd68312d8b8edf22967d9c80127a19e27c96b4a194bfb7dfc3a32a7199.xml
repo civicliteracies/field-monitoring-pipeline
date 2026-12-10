@@ -1,0 +1,80 @@
+<iati-activity last-updated-datetime="2026-09-03T14:33:45Z" xml:lang="en" default-currency="USD">
+    <iati-identifier>US-EIN-941655673-2025-05602-GRA</iati-identifier>
+    <reporting-org ref="US-EIN-941655673" type="60">
+      <narrative>The William and Flora Hewlett Foundation</narrative>
+    </reporting-org>
+    <title>
+      <narrative>for support of in-country advocacy partnerships</narrative>
+    </title>
+    <description>
+      <narrative>Population Action International partners with civil society organizations to strengthen regional and national advocacy in support of legal, policy, and health systems reform for sexual and reproductive health and rights. This grant will support the organization’s ability to implement the Reproductive Health Advocacy Project in Zambia and Malawi.</narrative>
+    </description>
+    <participating-org role="1" type="60" ref="US-EIN-941655673">
+      <narrative>The William and Flora Hewlett Foundation</narrative>
+    </participating-org>
+    <participating-org role="4" ref="US-EIN-520812075">
+      <narrative>Population Action International</narrative>
+    </participating-org>
+    <other-identifier ref="2025-05602-GRA" type="A1" />
+    <activity-status code="2" />
+    <activity-date type="1" iso-date="2025-08-01" />
+    <activity-date type="3" iso-date="2028-08-01" />
+    <contact-info>
+      <organisation>
+        <narrative>Population Action International</narrative>
+      </organisation>
+      <telephone>None</telephone>
+      <website>http://www.populationaction.org</website>
+      <mailing-address>
+        <narrative>None</narrative>
+      </mailing-address>
+    </contact-info>
+    <recipient-region code="298" percentage="100.0">
+      <narrative>International &gt; Africa &gt; Eastern Africa</narrative>
+    </recipient-region>
+    <sector vocabulary="99" percentage="100.0" code="998">
+      <narrative>Gender Equity &amp; Governance</narrative>
+    </sector>
+    <collaboration-type code="3" />
+    <default-flow-type code="30" />
+    <default-finance-type code="110" />
+    <default-aid-type code="C01" />
+    <default-tied-status code="5" />
+    <transaction>
+      <transaction-type code="2" />
+      <transaction-date iso-date="2025-07-16" />
+      <value value-date="2025-07-16">2000000</value>
+      <provider-org ref="US-EIN-941655673">
+        <narrative>The William and Flora Hewlett Foundation</narrative>
+      </provider-org>
+      <receiver-org ref="US-EIN-520812075">
+        <narrative>Population Action International</narrative>
+      </receiver-org>
+      <disbursement-channel code="2" />
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2025-08-04" />
+      <value value-date="2025-08-04">1000000</value>
+      <provider-org ref="US-EIN-941655673">
+        <narrative>The William and Flora Hewlett Foundation</narrative>
+      </provider-org>
+      <receiver-org ref="US-EIN-520812075">
+        <narrative>Population Action International</narrative>
+      </receiver-org>
+      <disbursement-channel code="2" />
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2025-09-15" />
+      <value value-date="2025-09-15">1000000</value>
+      <provider-org ref="US-EIN-941655673">
+        <narrative>The William and Flora Hewlett Foundation</narrative>
+      </provider-org>
+      <receiver-org ref="US-EIN-520812075">
+        <narrative>Population Action International</narrative>
+      </receiver-org>
+      <disbursement-channel code="2" />
+    </transaction>
+  </iati-activity>
+  

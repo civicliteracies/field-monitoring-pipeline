@@ -1,0 +1,1656 @@
+<iati-activity default-currency="EUR" last-updated-datetime="2025-01-21T09:46:39Z" xml:lang="en">
+    <iati-identifier>NL-KVK-41198677-00.0148 - Mozambique</iati-identifier>
+    <reporting-org ref="NL-KVK-41198677" type="21">
+      <narrative>Hivos</narrative>
+    </reporting-org>
+    <title>
+      <narrative>We Lead - Mozambique</narrative>
+    </title>
+    <description type="1">
+      <narrative>We Lead is a daring, far-reaching and innovative programme that will realize long-lasting improvements to the sexual and reproductive health and rights of young women rightsholders in nine countries across three continents. The young women We Lead focuses on are disproportionally affected by discrimination and gender-based violence. Duty-bearers ignore their SRH-R, healthcare workers mistreat them, and adult family members decide about their sexuality and access to SRH-R information and services. They belong to the ones most left behind and hardest to reach: young women and adolescent girls (15-30 years) who self-identify as lesbian, bisexual, trans or intersex (LBTI), live with HIV or disabilities, or are affected by displacement. We call these women rightsholders, because that is what they are: holders of rights. We will pay special attention to young women at the intersection of multiple stigmatised identities, drawing among others on the learnings of inspiring programmes such as Voice and Right Here Right Now. We Lead believes in the right of every individual to decide about her, his or their own body and sexual and reproductive life. We are convinced that having this decision-making power is crucial for a person’s wellbeing, and a basic condition to thrive and find fulfilment in all other areas of life.</narrative>
+    </description>
+    <description type="2">
+      <narrative>1. In June 2023, six Jordanian civil society organisations members of the We Lead Community of Action made a significant impact with its Universal Periodic Review (UPR) submission to the United Nations Human Rights Council Review of Jordan (Fourth Cycle Jan. – Feb. 2024) – 45th Session. The submission focused on promoting women's Sexual and Reproductive Health and Rights (SRHR) and empowering young women as rights holders and advocates for SRHR. The review highlighted disparities in contraceptive use and the lack of age-appropriate SRHR education in schools. Access to services in rural areas and for individuals with disabilities was also limite. The UPR submission emphasized the need for effective legislation and mechanisms to ensure rights-based sexual and reproductive service delivery. The coalition passionately advocated for ending the practice of sterilizing women and girls with disabilities without informed consent, promoting inclusivity and equal access to quality care. 2. On June 26th, 2023, six community journalists in Nairobi, from Ruben Fm, Pamoja Fm, The Voice of Kenya, and Mtaani Radio, collaborated with AFOSI to implement the We Lead program following a capacity-building training aiming to create awareness on matters Sexual Reproductive Health and Rights (SRH-R) which resulted to Voice of Kenya publishing a video of a Right Holder being interviewed about Sexual &amp; Reproductive Health. By leveraging the reach and influence of These radio stations, the program has the potential to disseminate critical SRH-R information to a wide audience, thereby promoting informed decision-making and healthier behaviors within the community. The publication of a video interview by The Voice of Kenya demonstrates the programs ability to engage with local media outlets, facilitating network and coalition building That can strengthen the programs impact and reach even more individuals.3. On August 28, 2023, the Ministry of Health in the Alta Verapaz region signed a commitment agreement with the organization OTRANS-RN. The commitment involves providing quality and warm services in various health care aspects, respecting the identity of Trans individuals and ensuring compliance with the care strategy.  It is crucial to raise awareness about the health strategy to ensure that the services provided are of high quality, warmth, and gender-inclusive. The organization OTRANS-RN, through previous monitoring using its own tools, collected information and prioritized the Alta Verapaz department to continue enhancing the institutional capacities of health centers.</narrative>
+    </description>
+    <description type="3">
+      <narrative>The program puts young women rightsholders in the driver’s seat, connecting them with each other in Communities of Action. In these spaces they share knowledge, experiences and ideas, and learn from one another, while they also develop joint strategies to improve their SRH-R. We accompany and coach them as they work towards achieving the legal and policy changes they have targeted. The program also empowers these young women to participate in movements and develop and lead campaigns to change the perceptions of policy makers and the public on rightsholders’ SRH-R. An innovative participatory grant-making mechanism provides financial support for them to realize their plans and build and strengthen their organizations. Throughout the program there is continuous attention for rightsholders’ safety and security, and for their psychosocial wellbeing.</narrative>
+    </description>
+    <participating-org role="2" type="21" ref="NL-KVK-41198677">
+      <narrative>Hivos Foundation</narrative>
+    </participating-org>
+    <activity-status code="2" />
+    <activity-date type="2" iso-date="2021-01-01" />
+    <activity-date type="3" iso-date="2025-12-31" />
+    <sector percentage="100" code="15170" vocabulary="1">
+      <narrative />
+    </sector>
+    <collaboration-type code="1" />
+    <default-flow-type code="30" />
+    <default-finance-type code="110" />
+    <default-aid-type code="C01" />
+    <default-tied-status code="5" />
+    <related-activity ref="NL-KVK-41198677-00.0148" type="1" />
+    <result type="2" aggregation-status="false">
+      <title>
+        <narrative>Laws and policies for sustainable and inclusive development that are better implemented as a result of CSO engagement </narrative>
+      </title>
+      <indicator measure="1" aggregation-status="false">
+        <title>
+          <narrative># of laws for sustainable and inclusive developmentthat are better implemented as a result of CSO engagement;</narrative>
+        </title>
+        <reference vocabulary="99" code="SCS011" indicator-uri="https://helpdesk-opendata-minbuza.nl/indicator-codelist " />
+        <baseline year="2021" value="0">
+          <comment>
+            <narrative>The laws, regulations, and policies on SRHR in Mozambique are conducive to protecting women, young women, women living with HIV and women with disability. In addition, the country's Constitution, which in its article 35 prohibits discrimination based on gender, Mozambique has made significant strides in protecting women's rights. It is a signatory of the Convention on the Elimination of All Forms of Discrimination against Women (1997) the Maputo Protocol (2015). Also, it has decriminalized abortion (2014), it has adopted a Strategy for Gender Equality (2018), and most recently, it has revoked the ministerial decree which banned pregnant adolescents from attending day classes (December 2018). However, conservative social norms regarding gender roles and sexuality, coupled with the lack of political will to tackle them, have contributed negatively to the fullest implementation of such progressive pieces of legislation and policies. For instance, LBQ women are not included in many women's policies, exposing them to abuse, harassment by private and state actors, and lack adequate SRH services. To exemplify the above, in 2011, the MoH (Ministry of Health) approved the National Policy of Sexual and Reproductive rights, with the intent to provide friendly SRH services to all without stigma and discrimination; however, the reality shows a different story. PWD, PLHIV and LBQ report being discriminated and stigmatized against by health care providers when seeking services.</narrative>
+          </comment>
+        </baseline>
+        <period>
+          <period-start iso-date="2021-01-01" />
+          <period-end iso-date="2024-12-31" />
+          <target value="1">
+            <comment>
+              <narrative>By improving the application of this laws/policies and guidelines , we hope that the rightsholders (young women who identify as LBTI, live with HIV, with disabilities, and are affected by displacement) will be recognized, promoted and better defended, which will contribute to the elimination of all forms of discrimination against them.  This goal will be achieved through three outcomes i)  will by Rightsholders, their organisations and allies - with the support of the consortium partners – design and implement activities to influence laws, policies and guidelines that affect their SRH-R ii) An increasing number of rightsholders participate In policy and decision-making bodies and perceive their participation as meaningful iii) Duty-bearers increasingly develop, support and implement laws, policies and guidelines that acknowledge, respect and protect rightsholders’ SRH-R.</narrative>
+            </comment>
+          </target>
+          <actual value="1">
+            <comment>
+              <narrative />
+            </comment>
+          </actual>
+        </period>
+      </indicator>
+      <indicator measure="1" aggregation-status="false">
+        <title>
+          <narrative># of governmental policies for sustainable and inclusive developmentthat are better implemented as a result of CSO engagement;</narrative>
+        </title>
+        <reference vocabulary="99" code="SCS012" indicator-uri="https://helpdesk-opendata-minbuza.nl/indicator-codelist " />
+        <baseline year="2021" value="0">
+          <comment>
+            <narrative>The laws, regulations, and policies on SRHR in Mozambique are conducive to protecting women, young women, women living with HIV and women with disability. In addition, the country's Constitution, which in its article 35 prohibits discrimination based on gender, Mozambique has made significant strides in protecting women's rights. It is a signatory of the Convention on the Elimination of All Forms of Discrimination against Women (1997) the Maputo Protocol (2015). Also, it has decriminalized abortion (2014), it has adopted a Strategy for Gender Equality (2018), and most recently, it has revoked the ministerial decree which banned pregnant adolescents from attending day classes (December 2018). However, conservative social norms regarding gender roles and sexuality, coupled with the lack of political will to tackle them, have contributed negatively to the fullest implementation of such progressive pieces of legislation and policies. For instance, LBQ women are not included in many women's policies, exposing them to abuse, harassment by private and state actors, and lack adequate SRH services. To exemplify the above, in 2011, the MoH (Ministry of Health) approved the National Policy of Sexual and Reproductive rights, with the intent to provide friendly SRH services to all without stigma and discrimination; however, the reality shows a different story. PWD, PLHIV and LBQ report being discriminated and stigmatized against by health care providers when seeking services.</narrative>
+          </comment>
+        </baseline>
+        <period>
+          <period-start iso-date="2021-01-01" />
+          <period-end iso-date="2024-12-31" />
+          <target value="0">
+            <comment>
+              <narrative>By improving the application of this laws/policies and guidelines , we hope that the rightsholders (young women who identify as LBTI, live with HIV, with disabilities, and are affected by displacement) will be recognized, promoted and better defended, which will contribute to the elimination of all forms of discrimination against them.  This goal will be achieved through three outcomes i)  will by Rightsholders, their organisations and allies - with the support of the consortium partners – design and implement activities to influence laws, policies and guidelines that affect their SRH-R ii) An increasing number of rightsholders participate In policy and decision-making bodies and perceive their participation as meaningful iii) Duty-bearers increasingly develop, support and implement laws, policies and guidelines that acknowledge, respect and protect rightsholders’ SRH-R.</narrative>
+            </comment>
+          </target>
+          <actual value="0">
+            <comment>
+              <narrative />
+            </comment>
+          </actual>
+        </period>
+      </indicator>
+      <indicator measure="1" aggregation-status="false">
+        <title>
+          <narrative># of private sector company policiesfor sustainable and inclusive developmentthat are better implemented as a result of CSO engagement;</narrative>
+        </title>
+        <reference vocabulary="99" code="SCS013" indicator-uri="https://helpdesk-opendata-minbuza.nl/indicator-codelist " />
+        <baseline year="2021" value="0">
+          <comment>
+            <narrative>The laws, regulations, and policies on SRHR in Mozambique are conducive to protecting women, young women, women living with HIV and women with disability. In addition, the country's Constitution, which in its article 35 prohibits discrimination based on gender, Mozambique has made significant strides in protecting women's rights. It is a signatory of the Convention on the Elimination of All Forms of Discrimination against Women (1997) the Maputo Protocol (2015). Also, it has decriminalized abortion (2014), it has adopted a Strategy for Gender Equality (2018), and most recently, it has revoked the ministerial decree which banned pregnant adolescents from attending day classes (December 2018). However, conservative social norms regarding gender roles and sexuality, coupled with the lack of political will to tackle them, have contributed negatively to the fullest implementation of such progressive pieces of legislation and policies. For instance, LBQ women are not included in many women's policies, exposing them to abuse, harassment by private and state actors, and lack adequate SRH services. To exemplify the above, in 2011, the MoH (Ministry of Health) approved the National Policy of Sexual and Reproductive rights, with the intent to provide friendly SRH services to all without stigma and discrimination; however, the reality shows a different story. PWD, PLHIV and LBQ report being discriminated and stigmatized against by health care providers when seeking services.</narrative>
+          </comment>
+        </baseline>
+        <period>
+          <period-start iso-date="2021-01-01" />
+          <period-end iso-date="2024-12-31" />
+          <target value="0">
+            <comment>
+              <narrative>By improving the application of this laws/policies and guidelines , we hope that the rightsholders (young women who identify as LBTI, live with HIV, with disabilities, and are affected by displacement) will be recognized, promoted and better defended, which will contribute to the elimination of all forms of discrimination against them.  This goal will be achieved through three outcomes i)  will by Rightsholders, their organisations and allies - with the support of the consortium partners – design and implement activities to influence laws, policies and guidelines that affect their SRH-R ii) An increasing number of rightsholders participate In policy and decision-making bodies and perceive their participation as meaningful iii) Duty-bearers increasingly develop, support and implement laws, policies and guidelines that acknowledge, respect and protect rightsholders’ SRH-R.</narrative>
+            </comment>
+          </target>
+          <actual value="0">
+            <comment>
+              <narrative />
+            </comment>
+          </actual>
+        </period>
+      </indicator>
+      <indicator measure="1" aggregation-status="false">
+        <title>
+          <narrative># of by-laws for sustainable and inclusive developmentthat are better implemented as a result of CSO engagement;</narrative>
+        </title>
+        <reference vocabulary="99" code="SCS014" indicator-uri="https://helpdesk-opendata-minbuza.nl/indicator-codelist " />
+        <baseline year="2021" value="0">
+          <comment>
+            <narrative>The laws, regulations, and policies on SRHR in Mozambique are conducive to protecting women, young women, women living with HIV and women with disability. In addition, the country's Constitution, which in its article 35 prohibits discrimination based on gender, Mozambique has made significant strides in protecting women's rights. It is a signatory of the Convention on the Elimination of All Forms of Discrimination against Women (1997) the Maputo Protocol (2015). Also, it has decriminalized abortion (2014), it has adopted a Strategy for Gender Equality (2018), and most recently, it has revoked the ministerial decree which banned pregnant adolescents from attending day classes (December 2018). However, conservative social norms regarding gender roles and sexuality, coupled with the lack of political will to tackle them, have contributed negatively to the fullest implementation of such progressive pieces of legislation and policies. For instance, LBQ women are not included in many women's policies, exposing them to abuse, harassment by private and state actors, and lack adequate SRH services. To exemplify the above, in 2011, the MoH (Ministry of Health) approved the National Policy of Sexual and Reproductive rights, with the intent to provide friendly SRH services to all without stigma and discrimination; however, the reality shows a different story. PWD, PLHIV and LBQ report being discriminated and stigmatized against by health care providers when seeking services.</narrative>
+          </comment>
+        </baseline>
+        <period>
+          <period-start iso-date="2021-01-01" />
+          <period-end iso-date="2024-12-31" />
+          <target value="0">
+            <comment>
+              <narrative>By improving the application of this laws/policies and guidelines , we hope that the rightsholders (young women who identify as LBTI, live with HIV, with disabilities, and are affected by displacement) will be recognized, promoted and better defended, which will contribute to the elimination of all forms of discrimination against them.  This goal will be achieved through three outcomes i)  will by Rightsholders, their organisations and allies - with the support of the consortium partners – design and implement activities to influence laws, policies and guidelines that affect their SRH-R ii) An increasing number of rightsholders participate In policy and decision-making bodies and perceive their participation as meaningful iii) Duty-bearers increasingly develop, support and implement laws, policies and guidelines that acknowledge, respect and protect rightsholders’ SRH-R.</narrative>
+            </comment>
+          </target>
+          <actual value="0">
+            <comment>
+              <narrative />
+            </comment>
+          </actual>
+        </period>
+      </indicator>
+      <indicator measure="1" aggregation-status="false">
+        <title>
+          <narrative># of international agreements for sustainable and inclusive developmentthat are better implemented as a result of CSO engagement;</narrative>
+        </title>
+        <reference vocabulary="99" code="SCS015" indicator-uri="https://helpdesk-opendata-minbuza.nl/indicator-codelist " />
+        <baseline year="2021" value="0">
+          <comment>
+            <narrative>The laws, regulations, and policies on SRHR in Mozambique are conducive to protecting women, young women, women living with HIV and women with disability. In addition, the country's Constitution, which in its article 35 prohibits discrimination based on gender, Mozambique has made significant strides in protecting women's rights. It is a signatory of the Convention on the Elimination of All Forms of Discrimination against Women (1997) the Maputo Protocol (2015). Also, it has decriminalized abortion (2014), it has adopted a Strategy for Gender Equality (2018), and most recently, it has revoked the ministerial decree which banned pregnant adolescents from attending day classes (December 2018). However, conservative social norms regarding gender roles and sexuality, coupled with the lack of political will to tackle them, have contributed negatively to the fullest implementation of such progressive pieces of legislation and policies. For instance, LBQ women are not included in many women's policies, exposing them to abuse, harassment by private and state actors, and lack adequate SRH services. To exemplify the above, in 2011, the MoH (Ministry of Health) approved the National Policy of Sexual and Reproductive rights, with the intent to provide friendly SRH services to all without stigma and discrimination; however, the reality shows a different story. PWD, PLHIV and LBQ report being discriminated and stigmatized against by health care providers when seeking services.</narrative>
+          </comment>
+        </baseline>
+        <period>
+          <period-start iso-date="2021-01-01" />
+          <period-end iso-date="2024-12-31" />
+          <target value="0">
+            <comment>
+              <narrative>By improving the application of this laws/policies and guidelines , we hope that the rightsholders (young women who identify as LBTI, live with HIV, with disabilities, and are affected by displacement) will be recognized, promoted and better defended, which will contribute to the elimination of all forms of discrimination against them.  This goal will be achieved through three outcomes i)  will by Rightsholders, their organisations and allies - with the support of the consortium partners – design and implement activities to influence laws, policies and guidelines that affect their SRH-R ii) An increasing number of rightsholders participate In policy and decision-making bodies and perceive their participation as meaningful iii) Duty-bearers increasingly develop, support and implement laws, policies and guidelines that acknowledge, respect and protect rightsholders’ SRH-R.</narrative>
+            </comment>
+          </target>
+          <actual value="0">
+            <comment>
+              <narrative />
+            </comment>
+          </actual>
+        </period>
+      </indicator>
+      <indicator measure="1" aggregation-status="false">
+        <title>
+          <narrative># of laws for sustainable and inclusive developmentthat are better implemented as a result of CSO engagement;</narrative>
+        </title>
+        <reference vocabulary="99" code="SCS015" indicator-uri="https://helpdesk-opendata-minbuza.nl/indicator-codelist " />
+        <baseline year="2021" value="0">
+          <comment>
+            <narrative>The laws, regulations, and policies on SRHR in Mozambique are conducive to protecting women, young women, women living with HIV and women with disability. In addition, the country's Constitution, which in its article 35 prohibits discrimination based on gender, Mozambique has made significant strides in protecting women's rights. It is a signatory of the Convention on the Elimination of All Forms of Discrimination against Women (1997) the Maputo Protocol (2015). Also, it has decriminalized abortion (2014), it has adopted a Strategy for Gender Equality (2018), and most recently, it has revoked the ministerial decree which banned pregnant adolescents from attending day classes (December 2018). However, conservative social norms regarding gender roles and sexuality, coupled with the lack of political will to tackle them, have contributed negatively to the fullest implementation of such progressive pieces of legislation and policies. For instance, LBQ women are not included in many women's policies, exposing them to abuse, harassment by private and state actors, and lack adequate SRH services. To exemplify the above, in 2011, the MoH (Ministry of Health) approved the National Policy of Sexual and Reproductive rights, with the intent to provide friendly SRH services to all without stigma and discrimination; however, the reality shows a different story. PWD, PLHIV and LBQ report being discriminated and stigmatized against by health care providers when seeking services.</narrative>
+          </comment>
+        </baseline>
+        <period>
+          <period-start iso-date="2021-01-01" />
+          <period-end iso-date="2025-12-31" />
+          <target value="1">
+            <comment>
+              <narrative>By 2025, laws, policies, regulations will be fully implemented creating a  safer, convenient, work environment  free of discrimination for the rights holders.  This goal will be achieved through three outcomes i)  will by Rightsholders, their organisations and allies - with the support of the consortium partners – design and implement activities to influence laws, policies and guidelines that affect their SRH-R ii) An increasing number of rightsholders participate In policy and decision-making bodies and perceive their participation as meaningful iii) Duty-bearers increasingly develop, support and implement laws, policies and guidelines that acknowledge, respect and protect rightsholders’ SRH-R. </narrative>
+            </comment>
+          </target>
+          <actual value="0">
+            <comment>
+              <narrative />
+            </comment>
+          </actual>
+        </period>
+      </indicator>
+      <indicator measure="1" aggregation-status="false">
+        <title>
+          <narrative># of international agreements for sustainable and inclusive developmentthat are better implemented as a result of CSO engagement;</narrative>
+        </title>
+        <reference vocabulary="99" code="SCS015" indicator-uri="https://helpdesk-opendata-minbuza.nl/indicator-codelist " />
+        <baseline year="2021" value="0">
+          <comment>
+            <narrative>The laws, regulations, and policies on SRHR in Mozambique are conducive to protecting women, young women, women living with HIV and women with disability. In addition, the country's Constitution, which in its article 35 prohibits discrimination based on gender, Mozambique has made significant strides in protecting women's rights. It is a signatory of the Convention on the Elimination of All Forms of Discrimination against Women (1997) the Maputo Protocol (2015). Also, it has decriminalized abortion (2014), it has adopted a Strategy for Gender Equality (2018), and most recently, it has revoked the ministerial decree which banned pregnant adolescents from attending day classes (December 2018). However, conservative social norms regarding gender roles and sexuality, coupled with the lack of political will to tackle them, have contributed negatively to the fullest implementation of such progressive pieces of legislation and policies. For instance, LBQ women are not included in many women's policies, exposing them to abuse, harassment by private and state actors, and lack adequate SRH services. To exemplify the above, in 2011, the MoH (Ministry of Health) approved the National Policy of Sexual and Reproductive rights, with the intent to provide friendly SRH services to all without stigma and discrimination; however, the reality shows a different story. PWD, PLHIV and LBQ report being discriminated and stigmatized against by health care providers when seeking services.</narrative>
+          </comment>
+        </baseline>
+        <period>
+          <period-start iso-date="2021-01-01" />
+          <period-end iso-date="2025-12-31" />
+          <target value="0">
+            <comment>
+              <narrative>By 2025, laws, policies, regulations will be fully implemented creating a  safer, convenient, work environment  free of discrimination for the rights holders.  This goal will be achieved through three outcomes i)  will by Rightsholders, their organisations and allies - with the support of the consortium partners – design and implement activities to influence laws, policies and guidelines that affect their SRH-R ii) An increasing number of rightsholders participate In policy and decision-making bodies and perceive their participation as meaningful iii) Duty-bearers increasingly develop, support and implement laws, policies and guidelines that acknowledge, respect and protect rightsholders’ SRH-R. </narrative>
+            </comment>
+          </target>
+          <actual value="0">
+            <comment>
+              <narrative />
+            </comment>
+          </actual>
+        </period>
+      </indicator>
+    </result>
+    <result type="2" aggregation-status="false">
+      <title>
+        <narrative>Laws, policies blocked, adopted, improved for sustainable and inclusive development as a result of CSOS engagement </narrative>
+      </title>
+      <indicator measure="1" aggregation-status="false">
+        <title>
+          <narrative># of laws blocked, adopted, improved leading to decrease of barriers to SRHR and HIV/AIDS services</narrative>
+        </title>
+        <reference vocabulary="99" code="SRH015" indicator-uri="https://helpdesk-opendata-minbuza.nl/indicator-codelist " />
+        <baseline year="2021" value="0">
+          <comment>
+            <narrative>The laws, regulations, and policies on SRHR in Mozambique are conducive to protecting women, young women, women living with HIV and women with disability. In addition, the country's Constitution, which in its article 35 prohibits discrimination based on gender, Mozambique has made significant strides in protecting women's rights. It is a signatory of the Convention on the Elimination of All Forms of Discrimination against Women (1997) the Maputo Protocol (2015). Also, it has decriminalized abortion (2014), it has adopted a Strategy for Gender Equality (2018), and most recently, it has revoked the ministerial decree which banned pregnant adolescents from attending day classes (December 2018). However, conservative social norms regarding gender roles and sexuality, coupled with the lack of political will to tackle them, have contributed negatively to the fullest implementation of such progressive pieces of legislation and policies. For instance, LBQ women are not included in many women's policies, exposing them to abuse, harassment by private and state actors, and lack adequate SRH services. To exemplify the above, in 2011, the MoH (Ministry of Health) approved the National Policy of Sexual and Reproductive rights, with the intent to provide friendly SRH services to all without stigma and discrimination; however, the reality shows a different story. PWD, PLHIV and LBQ report being discriminated and stigmatized against by health care providers when seeking services.</narrative>
+          </comment>
+        </baseline>
+        <period>
+          <period-start iso-date="2021-01-01" />
+          <period-end iso-date="2024-12-31" />
+          <target value="1">
+            <comment>
+              <narrative>By 2025, laws, policies, regulations will be fully implemented creating a  safer, convenient, work environment  free of discrimination for the rights holders.  This goal will be achieved through three outcomes i)  will by Rightsholders, their organisations and allies - with the support of the consortium partners – design and implement activities to influence laws, policies and guidelines that affect their SRH-R ii) An increasing number of rightsholders participate In policy and decision-making bodies and perceive their participation as meaningful iii) Duty-bearers increasingly develop, support and implement laws, policies and guidelines that acknowledge, respect and protect rightsholders’ SRH-R. </narrative>
+            </comment>
+          </target>
+          <actual value="1">
+            <comment>
+              <narrative />
+            </comment>
+          </actual>
+        </period>
+      </indicator>
+      <indicator measure="1" aggregation-status="false">
+        <title>
+          <narrative># of governmental policies blocked, adopted, improved leading to decrease of barriers to SRHR and HIV/AIDS services</narrative>
+        </title>
+        <reference vocabulary="99" code="SRH016" indicator-uri="https://helpdesk-opendata-minbuza.nl/indicator-codelist " />
+        <baseline year="2021" value="0">
+          <comment>
+            <narrative>The laws, regulations, and policies on SRHR in Mozambique are conducive to protecting women, young women, women living with HIV and women with disability. In addition, the country's Constitution, which in its article 35 prohibits discrimination based on gender, Mozambique has made significant strides in protecting women's rights. It is a signatory of the Convention on the Elimination of All Forms of Discrimination against Women (1997) the Maputo Protocol (2015). Also, it has decriminalized abortion (2014), it has adopted a Strategy for Gender Equality (2018), and most recently, it has revoked the ministerial decree which banned pregnant adolescents from attending day classes (December 2018). However, conservative social norms regarding gender roles and sexuality, coupled with the lack of political will to tackle them, have contributed negatively to the fullest implementation of such progressive pieces of legislation and policies. For instance, LBQ women are not included in many women's policies, exposing them to abuse, harassment by private and state actors, and lack adequate SRH services. To exemplify the above, in 2011, the MoH (Ministry of Health) approved the National Policy of Sexual and Reproductive rights, with the intent to provide friendly SRH services to all without stigma and discrimination; however, the reality shows a different story. PWD, PLHIV and LBQ report being discriminated and stigmatized against by health care providers when seeking services.</narrative>
+          </comment>
+        </baseline>
+        <period>
+          <period-start iso-date="2021-01-01" />
+          <period-end iso-date="2024-12-31" />
+          <target value="0">
+            <comment>
+              <narrative>By 2025, laws, policies, regulations will be fully implemented creating a  safer, convenient, work environment  free of discrimination for the rights holders.  This goal will be achieved through three outcomes i)  will by Rightsholders, their organisations and allies - with the support of the consortium partners – design and implement activities to influence laws, policies and guidelines that affect their SRH-R ii) An increasing number of rightsholders participate In policy and decision-making bodies and perceive their participation as meaningful iii) Duty-bearers increasingly develop, support and implement laws, policies and guidelines that acknowledge, respect and protect rightsholders’ SRH-R. </narrative>
+            </comment>
+          </target>
+          <actual value="0">
+            <comment>
+              <narrative />
+            </comment>
+          </actual>
+        </period>
+      </indicator>
+      <indicator measure="1" aggregation-status="false">
+        <title>
+          <narrative># of private sector company policies blocked, adopted, improved leading to decrease of barriers to SRHR and HIV/AIDS services</narrative>
+        </title>
+        <reference vocabulary="99" code="SRH017" indicator-uri="https://helpdesk-opendata-minbuza.nl/indicator-codelist " />
+        <baseline year="2021" value="0">
+          <comment>
+            <narrative>The laws, regulations, and policies on SRHR in Mozambique are conducive to protecting women, young women, women living with HIV and women with disability. In addition, the country's Constitution, which in its article 35 prohibits discrimination based on gender, Mozambique has made significant strides in protecting women's rights. It is a signatory of the Convention on the Elimination of All Forms of Discrimination against Women (1997) the Maputo Protocol (2015). Also, it has decriminalized abortion (2014), it has adopted a Strategy for Gender Equality (2018), and most recently, it has revoked the ministerial decree which banned pregnant adolescents from attending day classes (December 2018). However, conservative social norms regarding gender roles and sexuality, coupled with the lack of political will to tackle them, have contributed negatively to the fullest implementation of such progressive pieces of legislation and policies. For instance, LBQ women are not included in many women's policies, exposing them to abuse, harassment by private and state actors, and lack adequate SRH services. To exemplify the above, in 2011, the MoH (Ministry of Health) approved the National Policy of Sexual and Reproductive rights, with the intent to provide friendly SRH services to all without stigma and discrimination; however, the reality shows a different story. PWD, PLHIV and LBQ report being discriminated and stigmatized against by health care providers when seeking services.</narrative>
+          </comment>
+        </baseline>
+        <period>
+          <period-start iso-date="2021-01-01" />
+          <period-end iso-date="2024-12-31" />
+          <target value="0">
+            <comment>
+              <narrative>By 2025, laws, policies, regulations will be fully implemented creating a  safer, convenient, work environment  free of discrimination for the rights holders.  This goal will be achieved through three outcomes i)  will by Rightsholders, their organisations and allies - with the support of the consortium partners – design and implement activities to influence laws, policies and guidelines that affect their SRH-R ii) An increasing number of rightsholders participate In policy and decision-making bodies and perceive their participation as meaningful iii) Duty-bearers increasingly develop, support and implement laws, policies and guidelines that acknowledge, respect and protect rightsholders’ SRH-R. </narrative>
+            </comment>
+          </target>
+          <actual value="0">
+            <comment>
+              <narrative />
+            </comment>
+          </actual>
+        </period>
+      </indicator>
+      <indicator measure="1" aggregation-status="false">
+        <title>
+          <narrative># of by-laws blocked, adopted, improved for leading to decrease of barriers to SRHR and HIV/AIDS services</narrative>
+        </title>
+        <reference vocabulary="99" code="SRH018" indicator-uri="https://helpdesk-opendata-minbuza.nl/indicator-codelist " />
+        <baseline year="2021" value="0">
+          <comment>
+            <narrative>The laws, regulations, and policies on SRHR in Mozambique are conducive to protecting women, young women, women living with HIV and women with disability. In addition, the country's Constitution, which in its article 35 prohibits discrimination based on gender, Mozambique has made significant strides in protecting women's rights. It is a signatory of the Convention on the Elimination of All Forms of Discrimination against Women (1997) the Maputo Protocol (2015). Also, it has decriminalized abortion (2014), it has adopted a Strategy for Gender Equality (2018), and most recently, it has revoked the ministerial decree which banned pregnant adolescents from attending day classes (December 2018). However, conservative social norms regarding gender roles and sexuality, coupled with the lack of political will to tackle them, have contributed negatively to the fullest implementation of such progressive pieces of legislation and policies. For instance, LBQ women are not included in many women's policies, exposing them to abuse, harassment by private and state actors, and lack adequate SRH services. To exemplify the above, in 2011, the MoH (Ministry of Health) approved the National Policy of Sexual and Reproductive rights, with the intent to provide friendly SRH services to all without stigma and discrimination; however, the reality shows a different story. PWD, PLHIV and LBQ report being discriminated and stigmatized against by health care providers when seeking services.</narrative>
+          </comment>
+        </baseline>
+        <period>
+          <period-start iso-date="2021-01-01" />
+          <period-end iso-date="2024-12-31" />
+          <target value="0">
+            <comment>
+              <narrative>By 2025, laws, policies, regulations will be fully implemented creating a  safer, convenient, work environment  free of discrimination for the rights holders.  This goal will be achieved through three outcomes i)  will by Rightsholders, their organisations and allies - with the support of the consortium partners – design and implement activities to influence laws, policies and guidelines that affect their SRH-R ii) An increasing number of rightsholders participate In policy and decision-making bodies and perceive their participation as meaningful iii) Duty-bearers increasingly develop, support and implement laws, policies and guidelines that acknowledge, respect and protect rightsholders’ SRH-R. </narrative>
+            </comment>
+          </target>
+          <actual value="0">
+            <comment>
+              <narrative />
+            </comment>
+          </actual>
+        </period>
+      </indicator>
+      <indicator measure="1" aggregation-status="false">
+        <title>
+          <narrative># of laws blocked, adopted, improved leading to decrease of barriers to SRHR and HIV/AIDS services</narrative>
+        </title>
+        <reference vocabulary="99" code="SRH015" indicator-uri="https://helpdesk-opendata-minbuza.nl/indicator-codelist " />
+        <baseline year="2021" value="0">
+          <comment>
+            <narrative>The laws, regulations, and policies on SRHR in Mozambique are conducive to protecting women, young women, women living with HIV and women with disability. In addition, the country's Constitution, which in its article 35 prohibits discrimination based on gender, Mozambique has made significant strides in protecting women's rights. It is a signatory of the Convention on the Elimination of All Forms of Discrimination against Women (1997) the Maputo Protocol (2015). Also, it has decriminalized abortion (2014), it has adopted a Strategy for Gender Equality (2018), and most recently, it has revoked the ministerial decree which banned pregnant adolescents from attending day classes (December 2018). However, conservative social norms regarding gender roles and sexuality, coupled with the lack of political will to tackle them, have contributed negatively to the fullest implementation of such progressive pieces of legislation and policies. For instance, LBQ women are not included in many women's policies, exposing them to abuse, harassment by private and state actors, and lack adequate SRH services. To exemplify the above, in 2011, the MoH (Ministry of Health) approved the National Policy of Sexual and Reproductive rights, with the intent to provide friendly SRH services to all without stigma and discrimination; however, the reality shows a different story. PWD, PLHIV and LBQ report being discriminated and stigmatized against by health care providers when seeking services.</narrative>
+          </comment>
+        </baseline>
+        <period>
+          <period-start iso-date="2021-01-01" />
+          <period-end iso-date="2025-12-31" />
+          <target value="1">
+            <comment>
+              <narrative>By 2025, laws, policies, regulations will be fully implemented creating a  safer, convenient, work environment  free of discrimination for the rights holders.  This goal will be achieved through three outcomes i)  will by Rightsholders, their organisations and allies - with the support of the consortium partners – design and implement activities to influence laws, policies and guidelines that affect their SRH-R ii) An increasing number of rightsholders participate In policy and decision-making bodies and perceive their participation as meaningful iii) Duty-bearers increasingly develop, support and implement laws, policies and guidelines that acknowledge, respect and protect rightsholders’ SRH-R. </narrative>
+            </comment>
+          </target>
+          <actual value="1">
+            <comment>
+              <narrative />
+            </comment>
+          </actual>
+        </period>
+      </indicator>
+      <indicator measure="1" aggregation-status="false">
+        <title>
+          <narrative># of by-laws blocked, adopted, improved for leading to decrease of barriers to SRHR and HIV/AIDS services</narrative>
+        </title>
+        <reference vocabulary="99" code="SRH015" indicator-uri="https://helpdesk-opendata-minbuza.nl/indicator-codelist " />
+        <baseline year="2021" value="0">
+          <comment>
+            <narrative>The laws, regulations, and policies on SRHR in Mozambique are conducive to protecting women, young women, women living with HIV and women with disability. In addition, the country's Constitution, which in its article 35 prohibits discrimination based on gender, Mozambique has made significant strides in protecting women's rights. It is a signatory of the Convention on the Elimination of All Forms of Discrimination against Women (1997) the Maputo Protocol (2015). Also, it has decriminalized abortion (2014), it has adopted a Strategy for Gender Equality (2018), and most recently, it has revoked the ministerial decree which banned pregnant adolescents from attending day classes (December 2018). However, conservative social norms regarding gender roles and sexuality, coupled with the lack of political will to tackle them, have contributed negatively to the fullest implementation of such progressive pieces of legislation and policies. For instance, LBQ women are not included in many women's policies, exposing them to abuse, harassment by private and state actors, and lack adequate SRH services. To exemplify the above, in 2011, the MoH (Ministry of Health) approved the National Policy of Sexual and Reproductive rights, with the intent to provide friendly SRH services to all without stigma and discrimination; however, the reality shows a different story. PWD, PLHIV and LBQ report being discriminated and stigmatized against by health care providers when seeking services.</narrative>
+          </comment>
+        </baseline>
+        <period>
+          <period-start iso-date="2021-01-01" />
+          <period-end iso-date="2025-12-31" />
+          <target value="0">
+            <comment>
+              <narrative>By 2025, laws, policies, regulations will be fully implemented creating a  safer, convenient, work environment  free of discrimination for the rights holders.  This goal will be achieved through three outcomes i)  will by Rightsholders, their organisations and allies - with the support of the consortium partners – design and implement activities to influence laws, policies and guidelines that affect their SRH-R ii) An increasing number of rightsholders participate In policy and decision-making bodies and perceive their participation as meaningful iii) Duty-bearers increasingly develop, support and implement laws, policies and guidelines that acknowledge, respect and protect rightsholders’ SRH-R. </narrative>
+            </comment>
+          </target>
+          <actual value="0">
+            <comment>
+              <narrative />
+            </comment>
+          </actual>
+        </period>
+      </indicator>
+    </result>
+    <result type="2" aggregation-status="false">
+      <title>
+        <narrative>Laws, policies blocked, adopted, improved for sustainable and inclusive development as a result of CSOS engagement  </narrative>
+      </title>
+      <indicator measure="1" aggregation-status="false">
+        <title>
+          <narrative># of international agreements blocked, adopted, improved leading to decrease of barriers to SRHR and HIV/AIDS services</narrative>
+        </title>
+        <reference vocabulary="99" code="SRH019" indicator-uri="https://helpdesk-opendata-minbuza.nl/indicator-codelist " />
+        <baseline year="2021" value="0">
+          <comment>
+            <narrative>The laws, regulations, and policies on SRHR in Mozambique are conducive to protecting women, young women, women living with HIV and women with disability. In addition, the country's Constitution, which in its article 35 prohibits discrimination based on gender, Mozambique has made significant strides in protecting women's rights. It is a signatory of the Convention on the Elimination of All Forms of Discrimination against Women (1997) the Maputo Protocol (2015). Also, it has decriminalized abortion (2014), it has adopted a Strategy for Gender Equality (2018), and most recently, it has revoked the ministerial decree which banned pregnant adolescents from attending day classes (December 2018). However, conservative social norms regarding gender roles and sexuality, coupled with the lack of political will to tackle them, have contributed negatively to the fullest implementation of such progressive pieces of legislation and policies. For instance, LBQ women are not included in many women's policies, exposing them to abuse, harassment by private and state actors, and lack adequate SRH services. To exemplify the above, in 2011, the MoH (Ministry of Health) approved the National Policy of Sexual and Reproductive rights, with the intent to provide friendly SRH services to all without stigma and discrimination; however, the reality shows a different story. PWD, PLHIV and LBQ report being discriminated and stigmatized against by health care providers when seeking services.</narrative>
+          </comment>
+        </baseline>
+        <period>
+          <period-start iso-date="2021-01-01" />
+          <period-end iso-date="2024-12-31" />
+          <target value="0">
+            <comment>
+              <narrative>By 2025, laws, policies, regulations will be fully implemented creating a  safer, convenient, work environment  free of discrimination for the rights holders.  This goal will be achieved through three outcomes i)  will by Rightsholders, their organisations and allies - with the support of the consortium partners – design and implement activities to influence laws, policies and guidelines that affect their SRH-R ii) An increasing number of rightsholders participate In policy and decision-making bodies and perceive their participation as meaningful iii) Duty-bearers increasingly develop, support and implement laws, policies and guidelines that acknowledge, respect and protect rightsholders’ SRH-R. </narrative>
+            </comment>
+          </target>
+          <actual value="0">
+            <comment>
+              <narrative />
+            </comment>
+          </actual>
+        </period>
+      </indicator>
+    </result>
+    <result type="1" aggregation-status="true">
+      <title>
+        <narrative>Communities, CSOs and advocacy networks with increased lobby &amp; advocacy capacities</narrative>
+      </title>
+      <indicator measure="1" aggregation-status="true">
+        <title>
+          <narrative># of women led CSOs  with increased L&amp;A capacities</narrative>
+        </title>
+        <reference vocabulary="99" code="SRH021" indicator-uri="https://helpdesk-opendata-minbuza.nl/indicator-codelist " />
+        <baseline year="2021" value="0">
+          <comment>
+            <narrative>CoA organizations have the structures, knowledge, capacities and funding that allow them to successfully engage in SRH-R advocacy.</narrative>
+          </comment>
+        </baseline>
+        <period>
+          <period-start iso-date="2021-01-01" />
+          <period-end iso-date="2021-12-31" />
+          <target value="4">
+            <comment>
+              <narrative>CoA organizations have the structures, knowledge, capacities and funding that allow them to successfully engage in SRH-R advocacy.</narrative>
+            </comment>
+          </target>
+          <actual value="0">
+            <comment>
+              <narrative>The COA organization, rights holders and consortium members through mutual capacity strengthening engaged in various Capacity Strengthening initiatives towards improving COA organizations structures, knowledge, capacities and funding to allow them to successfully engage in SRHR advocacy.  Though the COAs and Rights holders are yet to reach that goal, the program is observing and documenting progress through milestones made by the COAs towards the 2025 Goal. 
+
+The COA in Mozambique received capacity strenghthening sessions on:  The Outcome Harvesting training, led by Hivos equipped COAs and Rights holders to better track progress and measure results, LILO Voice sessions by Positive Vibes emphasized the importance of interpersonal influencing, power dynamics, and local advocacy strategies. The insights and results from this workshop are contributing to the development of more effective and impactful advocacy initiatives across CoA organizations, ultimately promoting greater consciousness of power and rights among the communities.  Additionally, The Sing of Freedom training by Positive vibes increase awareness and interest in human rights, ethics, and law, particularly among marginalized populations, as well as to providing an alternative perspective on law and its role in facilitating freedom equipping them with the knowledge and abilities necessary to effectively engage in and influence decision-making processes. By identifying accessible decision-making spaces in their country and learning how to make their presence felt in these spaces
+Advocacy Training, conducted by Femmet and RD, aimed to improve advocacy skills and provide a better understanding of relevant tools and protocols, specifically focusing on the sexual and reproductive health rights (SRHR) of young women. By gaining a deeper understanding of the Maputo Protocol and other regional advocacy tools, as well as collaborating on a joint advocacy plan, participants are now better prepared to address the SRHR needs of their communities and advance their advocacy efforts. The insights and results from this training will contribute to more effective and impactful advocacy initiatives across CoA organizations and Rightsholders, ultimately promoting improved sexual and reproductive health rights for young women in the region.  
+The COAs and Rights holders attended the African Young Women and Girls Festival, led by Femnet in Ghana, aimed to empower young women and girls through various forms of media and creative expression, as well as to promote inclusive Sexual Reproductive Health and Rights (SRHR) in the region, equipping them with crucial skills in creative expression, media engagement, and impact advocacy. The insights and results gained from the festival will enable them to better advocate for inclusive SRHR and challenge gender inequalities in their communities. 
+The Youth Led Research (YLR) training, led by Restless Development enhanced the COA and Rightholdes knowledge and skills in conducting impactful and sustainable youth-led research
+As a result of the capacity strengthening sessions, the COAs developed comprehensive plans and budgets that are aligned strategic alignment and effective resource allocation. The organizations were able to identify key vulnerabilities and risks and are instrumental in developing mitigation strategies to ensure successful interventions that respond to the shifting contexts. Additionally, the project successfully mapped decision making spaces, holders of duties and opportunities for participation, providing better understanding of the context and landscape therefore facilitating effective engagement with the relevant stakeholders</narrative>
+            </comment>
+          </actual>
+        </period>
+      </indicator>
+      <indicator measure="1" aggregation-status="true">
+        <title>
+          <narrative># of women led CSOs  with increased L&amp;A capacities</narrative>
+        </title>
+        <reference vocabulary="99" code="SRH021" indicator-uri="https://helpdesk-opendata-minbuza.nl/indicator-codelist " />
+        <baseline year="2021" value="0">
+          <comment>
+            <narrative>CoA organizations have the structures, knowledge, capacities and funding that allow them to successfully engage in SRH-R advocacy.</narrative>
+          </comment>
+        </baseline>
+        <period>
+          <period-start iso-date="2022-01-01" />
+          <period-end iso-date="2022-12-31" />
+          <target value="4">
+            <comment>
+              <narrative>CoA organizations have the structures, knowledge, capacities and funding that allow them to successfully engage in SRH-R advocacy.</narrative>
+            </comment>
+          </target>
+          <actual value="4">
+            <comment>
+              <narrative>The COA organization, rights holders and consortium members through mutual capacity strengthening engaged in various Capacity Strengthening initiatives towards improving COA organizations structures, knowledge, capacities and funding to allow them to successfully engage in SRHR advocacy.  Though the COAs and Rights holders are yet to reach that goal, the program is observing and documenting progress through milestones made by the COAs towards the 2025 Goal. 
+
+The COA in Mozambique received capacity strenghthening sessions on:  The Outcome Harvesting training, led by Hivos equipped COAs and Rights holders to better track progress and measure results, LILO Voice sessions by Positive Vibes emphasized the importance of interpersonal influencing, power dynamics, and local advocacy strategies. The insights and results from this workshop are contributing to the development of more effective and impactful advocacy initiatives across CoA organizations, ultimately promoting greater consciousness of power and rights among the communities.  Additionally, The Sing of Freedom training by Positive vibes increase awareness and interest in human rights, ethics, and law, particularly among marginalized populations, as well as to providing an alternative perspective on law and its role in facilitating freedom equipping them with the knowledge and abilities necessary to effectively engage in and influence decision-making processes. By identifying accessible decision-making spaces in their country and learning how to make their presence felt in these spaces
+Advocacy Training, conducted by Femmet and RD, aimed to improve advocacy skills and provide a better understanding of relevant tools and protocols, specifically focusing on the sexual and reproductive health rights (SRHR) of young women. By gaining a deeper understanding of the Maputo Protocol and other regional advocacy tools, as well as collaborating on a joint advocacy plan, participants are now better prepared to address the SRHR needs of their communities and advance their advocacy efforts. The insights and results from this training will contribute to more effective and impactful advocacy initiatives across CoA organizations and Rightsholders, ultimately promoting improved sexual and reproductive health rights for young women in the region.  
+The COAs and Rights holders attended the African Young Women and Girls Festival, led by Femnet in Ghana, aimed to empower young women and girls through various forms of media and creative expression, as well as to promote inclusive Sexual Reproductive Health and Rights (SRHR) in the region, equipping them with crucial skills in creative expression, media engagement, and impact advocacy. The insights and results gained from the festival will enable them to better advocate for inclusive SRHR and challenge gender inequalities in their communities. 
+The Youth Led Research (YLR) training, led by Restless Development enhanced the COA and Rightholdes knowledge and skills in conducting impactful and sustainable youth-led research
+As a result of the capacity strengthening sessions, the COAs developed comprehensive plans and budgets that are aligned strategic alignment and effective resource allocation. The organizations were able to identify key vulnerabilities and risks and are instrumental in developing mitigation strategies to ensure successful interventions that respond to the shifting contexts. Additionally, the project successfully mapped decision making spaces, holders of duties and opportunities for participation, providing better understanding of the context and landscape therefore facilitating effective engagement with the relevant stakeholders</narrative>
+            </comment>
+          </actual>
+        </period>
+      </indicator>
+      <indicator measure="1" aggregation-status="true">
+        <title>
+          <narrative># of women led CSOs  with increased L&amp;A capacities</narrative>
+        </title>
+        <reference vocabulary="99" code="SRH021" indicator-uri="https://helpdesk-opendata-minbuza.nl/indicator-codelist " />
+        <baseline year="2021" value="0">
+          <comment>
+            <narrative>CoA organizations have the structures, knowledge, capacities and funding that allow them to successfully engage in SRH-R advocacy.</narrative>
+          </comment>
+        </baseline>
+        <period>
+          <period-start iso-date="2023-01-01" />
+          <period-end iso-date="2023-12-31" />
+          <target value="3">
+            <comment>
+              <narrative>CoA organizations have the structures, knowledge, capacities and funding that allow them to successfully engage in SRH-R advocacy.</narrative>
+            </comment>
+          </target>
+          <actual value="3">
+            <comment>
+              <narrative>Towards the end of 2023, the new Host organization for Mozambique onboard nine new organizations. Capacity strengthening initiatives commenced towards the close therefore it was difficult to harvest observable changes as a result of the strengthened capacity of COAs. In 2024, capacity-strengthening initiatives will continue, however, COAs already started holding joint activities, a good sign that movement building is picking up momentum.</narrative>
+            </comment>
+          </actual>
+        </period>
+      </indicator>
+      <indicator measure="1" aggregation-status="true">
+        <title>
+          <narrative># of youth led CSOs with increased L&amp;A capacities</narrative>
+        </title>
+        <reference vocabulary="99" code="SRH022" indicator-uri="https://helpdesk-opendata-minbuza.nl/indicator-codelist " />
+        <baseline year="2021" value="0">
+          <comment>
+            <narrative>CoA organizations have the structures, knowledge, capacities and funding that allow them to successfully engage in SRH-R advocacy.</narrative>
+          </comment>
+        </baseline>
+        <period>
+          <period-start iso-date="2021-01-01" />
+          <period-end iso-date="2021-12-31" />
+          <target value="6">
+            <comment>
+              <narrative>CoA organizations have the structures, knowledge, capacities and funding that allow them to successfully engage in SRH-R advocacy.</narrative>
+            </comment>
+          </target>
+          <actual value="0">
+            <comment>
+              <narrative>The COA organization, rights holders and consortium members through mutual capacity strengthening engaged in various Capacity Strengthening initiatives towards improving COA organizations structures, knowledge, capacities and funding to allow them to successfully engage in SRHR advocacy.  Though the COAs and Rights holders are yet to reach that goal, the program is observing and documenting progress through milestones made by the COAs towards the 2025 Goal. 
+
+The COA in Mozambique received capacity strenghthening sessions on:  The Outcome Harvesting training, led by Hivos equipped COAs and Rights holders to better track progress and measure results, LILO Voice sessions by Positive Vibes emphasized the importance of interpersonal influencing, power dynamics, and local advocacy strategies. The insights and results from this workshop are contributing to the development of more effective and impactful advocacy initiatives across CoA organizations, ultimately promoting greater consciousness of power and rights among the communities.  Additionally, The Sing of Freedom training by Positive vibes increase awareness and interest in human rights, ethics, and law, particularly among marginalized populations, as well as to providing an alternative perspective on law and its role in facilitating freedom equipping them with the knowledge and abilities necessary to effectively engage in and influence decision-making processes. By identifying accessible decision-making spaces in their country and learning how to make their presence felt in these spaces
+Advocacy Training, conducted by Femmet and RD, aimed to improve advocacy skills and provide a better understanding of relevant tools and protocols, specifically focusing on the sexual and reproductive health rights (SRHR) of young women. By gaining a deeper understanding of the Maputo Protocol and other regional advocacy tools, as well as collaborating on a joint advocacy plan, participants are now better prepared to address the SRHR needs of their communities and advance their advocacy efforts. The insights and results from this training will contribute to more effective and impactful advocacy initiatives across CoA organizations and Rightsholders, ultimately promoting improved sexual and reproductive health rights for young women in the region.  
+The COAs and Rights holders attended the African Young Women and Girls Festival, led by Femnet in Ghana, aimed to empower young women and girls through various forms of media and creative expression, as well as to promote inclusive Sexual Reproductive Health and Rights (SRHR) in the region, equipping them with crucial skills in creative expression, media engagement, and impact advocacy. The insights and results gained from the festival will enable them to better advocate for inclusive SRHR and challenge gender inequalities in their communities. 
+The Youth Led Research (YLR) training, led by Restless Development enhanced the COA and Rightholdes knowledge and skills in conducting impactful and sustainable youth-led research
+As a result of the capacity strengthening sessions, the COAs developed comprehensive plans and budgets that are aligned strategic alignment and effective resource allocation. The organizations were able to identify key vulnerabilities and risks and are instrumental in developing mitigation strategies to ensure successful interventions that respond to the shifting contexts. Additionally, the project successfully mapped decision making spaces, holders of duties and opportunities for participation, providing better understanding of the context and landscape therefore facilitating effective engagement with the relevant stakeholders</narrative>
+            </comment>
+          </actual>
+        </period>
+      </indicator>
+      <indicator measure="1" aggregation-status="true">
+        <title>
+          <narrative># of youth led CSOs with increased L&amp;A capacities</narrative>
+        </title>
+        <reference vocabulary="99" code="SRH022" indicator-uri="https://helpdesk-opendata-minbuza.nl/indicator-codelist " />
+        <baseline year="2021" value="0">
+          <comment>
+            <narrative>CoA organizations have the structures, knowledge, capacities and funding that allow them to successfully engage in SRH-R advocacy.</narrative>
+          </comment>
+        </baseline>
+        <period>
+          <period-start iso-date="2022-01-01" />
+          <period-end iso-date="2022-12-31" />
+          <target value="6">
+            <comment>
+              <narrative>CoA organizations have the structures, knowledge, capacities and funding that allow them to successfully engage in SRH-R advocacy.</narrative>
+            </comment>
+          </target>
+          <actual value="6">
+            <comment>
+              <narrative>The COA organization, rights holders and consortium members through mutual capacity strengthening engaged in various Capacity Strengthening initiatives towards improving COA organizations structures, knowledge, capacities and funding to allow them to successfully engage in SRHR advocacy.  Though the COAs and Rights holders are yet to reach that goal, the program is observing and documenting progress through milestones made by the COAs towards the 2025 Goal. 
+
+The COA in Mozambique received capacity strenghthening sessions on:  The Outcome Harvesting training, led by Hivos equipped COAs and Rights holders to better track progress and measure results, LILO Voice sessions by Positive Vibes emphasized the importance of interpersonal influencing, power dynamics, and local advocacy strategies. The insights and results from this workshop are contributing to the development of more effective and impactful advocacy initiatives across CoA organizations, ultimately promoting greater consciousness of power and rights among the communities.  Additionally, The Sing of Freedom training by Positive vibes increase awareness and interest in human rights, ethics, and law, particularly among marginalized populations, as well as to providing an alternative perspective on law and its role in facilitating freedom equipping them with the knowledge and abilities necessary to effectively engage in and influence decision-making processes. By identifying accessible decision-making spaces in their country and learning how to make their presence felt in these spaces
+Advocacy Training, conducted by Femmet and RD, aimed to improve advocacy skills and provide a better understanding of relevant tools and protocols, specifically focusing on the sexual and reproductive health rights (SRHR) of young women. By gaining a deeper understanding of the Maputo Protocol and other regional advocacy tools, as well as collaborating on a joint advocacy plan, participants are now better prepared to address the SRHR needs of their communities and advance their advocacy efforts. The insights and results from this training will contribute to more effective and impactful advocacy initiatives across CoA organizations and Rightsholders, ultimately promoting improved sexual and reproductive health rights for young women in the region.  
+The COAs and Rights holders attended the African Young Women and Girls Festival, led by Femnet in Ghana, aimed to empower young women and girls through various forms of media and creative expression, as well as to promote inclusive Sexual Reproductive Health and Rights (SRHR) in the region, equipping them with crucial skills in creative expression, media engagement, and impact advocacy. The insights and results gained from the festival will enable them to better advocate for inclusive SRHR and challenge gender inequalities in their communities. 
+The Youth Led Research (YLR) training, led by Restless Development enhanced the COA and Rightholdes knowledge and skills in conducting impactful and sustainable youth-led research
+As a result of the capacity strengthening sessions, the COAs developed comprehensive plans and budgets that are aligned strategic alignment and effective resource allocation. The organizations were able to identify key vulnerabilities and risks and are instrumental in developing mitigation strategies to ensure successful interventions that respond to the shifting contexts. Additionally, the project successfully mapped decision making spaces, holders of duties and opportunities for participation, providing better understanding of the context and landscape therefore facilitating effective engagement with the relevant stakeholders</narrative>
+            </comment>
+          </actual>
+        </period>
+      </indicator>
+      <indicator measure="1" aggregation-status="true">
+        <title>
+          <narrative># of youth led CSOs with increased L&amp;A capacities</narrative>
+        </title>
+        <reference vocabulary="99" code="SRH022" indicator-uri="https://helpdesk-opendata-minbuza.nl/indicator-codelist " />
+        <baseline year="2021" value="0">
+          <comment>
+            <narrative>CoA organizations have the structures, knowledge, capacities and funding that allow them to successfully engage in SRH-R advocacy.</narrative>
+          </comment>
+        </baseline>
+        <period>
+          <period-start iso-date="2023-01-01" />
+          <period-end iso-date="2023-12-31" />
+          <target value="6">
+            <comment>
+              <narrative>CoA organizations have the structures, knowledge, capacities and funding that allow them to successfully engage in SRH-R advocacy.</narrative>
+            </comment>
+          </target>
+          <actual value="2">
+            <comment>
+              <narrative>Towards the end of 2023, the new Host organization for Mozambique onboard nine new organizations. Capacity strengthening initiatives commenced towards the close therefore it was difficult to harvest observable changes as a result of the strengthened capacity of COAs. In 2024, capacity-strengthening initiatives will continue, however, COAs already started holding joint activities, a good sign that movement building is picking up momentum.</narrative>
+            </comment>
+          </actual>
+        </period>
+      </indicator>
+      <indicator measure="1" aggregation-status="true">
+        <title>
+          <narrative># of CSOs (not youth or women led)with increased L&amp;A capacities</narrative>
+        </title>
+        <reference vocabulary="99" code="SRH023" indicator-uri="https://helpdesk-opendata-minbuza.nl/indicator-codelist " />
+        <baseline year="2021" value="0">
+          <comment>
+            <narrative>CoA organizations have the structures, knowledge, capacities and funding that allow them to successfully engage in SRH-R advocacy.</narrative>
+          </comment>
+        </baseline>
+        <period>
+          <period-start iso-date="2021-01-01" />
+          <period-end iso-date="2021-12-31" />
+          <target value="1">
+            <comment>
+              <narrative>CoA organizations have the structures, knowledge, capacities and funding that allow them to successfully engage in SRH-R advocacy.</narrative>
+            </comment>
+          </target>
+          <actual value="0">
+            <comment>
+              <narrative>The COA organization, rights holders and consortium members through mutual capacity strengthening engaged in various Capacity Strengthening initiatives towards improving COA organizations structures, knowledge, capacities and funding to allow them to successfully engage in SRHR advocacy.  Though the COAs and Rights holders are yet to reach that goal, the program is observing and documenting progress through milestones made by the COAs towards the 2025 Goal. 
+
+The COA in Mozambique received capacity strenghthening sessions on:  The Outcome Harvesting training, led by Hivos equipped COAs and Rights holders to better track progress and measure results, LILO Voice sessions by Positive Vibes emphasized the importance of interpersonal influencing, power dynamics, and local advocacy strategies. The insights and results from this workshop are contributing to the development of more effective and impactful advocacy initiatives across CoA organizations, ultimately promoting greater consciousness of power and rights among the communities.  Additionally, The Sing of Freedom training by Positive vibes increase awareness and interest in human rights, ethics, and law, particularly among marginalized populations, as well as to providing an alternative perspective on law and its role in facilitating freedom equipping them with the knowledge and abilities necessary to effectively engage in and influence decision-making processes. By identifying accessible decision-making spaces in their country and learning how to make their presence felt in these spaces
+Advocacy Training, conducted by Femmet and RD, aimed to improve advocacy skills and provide a better understanding of relevant tools and protocols, specifically focusing on the sexual and reproductive health rights (SRHR) of young women. By gaining a deeper understanding of the Maputo Protocol and other regional advocacy tools, as well as collaborating on a joint advocacy plan, participants are now better prepared to address the SRHR needs of their communities and advance their advocacy efforts. The insights and results from this training will contribute to more effective and impactful advocacy initiatives across CoA organizations and Rightsholders, ultimately promoting improved sexual and reproductive health rights for young women in the region.  
+The COAs and Rights holders attended the African Young Women and Girls Festival, led by Femnet in Ghana, aimed to empower young women and girls through various forms of media and creative expression, as well as to promote inclusive Sexual Reproductive Health and Rights (SRHR) in the region, equipping them with crucial skills in creative expression, media engagement, and impact advocacy. The insights and results gained from the festival will enable them to better advocate for inclusive SRHR and challenge gender inequalities in their communities. 
+The Youth Led Research (YLR) training, led by Restless Development enhanced the COA and Rightholdes knowledge and skills in conducting impactful and sustainable youth-led research
+As a result of the capacity strengthening sessions, the COAs developed comprehensive plans and budgets that are aligned strategic alignment and effective resource allocation. The organizations were able to identify key vulnerabilities and risks and are instrumental in developing mitigation strategies to ensure successful interventions that respond to the shifting contexts. Additionally, the project successfully mapped decision making spaces, holders of duties and opportunities for participation, providing better understanding of the context and landscape therefore facilitating effective engagement with the relevant stakeholders</narrative>
+            </comment>
+          </actual>
+        </period>
+      </indicator>
+      <indicator measure="1" aggregation-status="true">
+        <title>
+          <narrative># of CSOs (not youth or women led)with increased L&amp;A capacities</narrative>
+        </title>
+        <reference vocabulary="99" code="SRH023" indicator-uri="https://helpdesk-opendata-minbuza.nl/indicator-codelist " />
+        <baseline year="2021" value="0">
+          <comment>
+            <narrative>CoA organizations have the structures, knowledge, capacities and funding that allow them to successfully engage in SRH-R advocacy.</narrative>
+          </comment>
+        </baseline>
+        <period>
+          <period-start iso-date="2022-01-01" />
+          <period-end iso-date="2022-12-31" />
+          <target value="0">
+            <comment>
+              <narrative>CoA organizations have the structures, knowledge, capacities and funding that allow them to successfully engage in SRH-R advocacy.</narrative>
+            </comment>
+          </target>
+          <actual value="0">
+            <comment>
+              <narrative>The COA organization, rights holders and consortium members through mutual capacity strengthening engaged in various Capacity Strengthening initiatives towards improving COA organizations structures, knowledge, capacities and funding to allow them to successfully engage in SRHR advocacy.  Though the COAs and Rights holders are yet to reach that goal, the program is observing and documenting progress through milestones made by the COAs towards the 2025 Goal. 
+
+The COA in Mozambique received capacity strenghthening sessions on:  The Outcome Harvesting training, led by Hivos equipped COAs and Rights holders to better track progress and measure results, LILO Voice sessions by Positive Vibes emphasized the importance of interpersonal influencing, power dynamics, and local advocacy strategies. The insights and results from this workshop are contributing to the development of more effective and impactful advocacy initiatives across CoA organizations, ultimately promoting greater consciousness of power and rights among the communities.  Additionally, The Sing of Freedom training by Positive vibes increase awareness and interest in human rights, ethics, and law, particularly among marginalized populations, as well as to providing an alternative perspective on law and its role in facilitating freedom equipping them with the knowledge and abilities necessary to effectively engage in and influence decision-making processes. By identifying accessible decision-making spaces in their country and learning how to make their presence felt in these spaces
+Advocacy Training, conducted by Femmet and RD, aimed to improve advocacy skills and provide a better understanding of relevant tools and protocols, specifically focusing on the sexual and reproductive health rights (SRHR) of young women. By gaining a deeper understanding of the Maputo Protocol and other regional advocacy tools, as well as collaborating on a joint advocacy plan, participants are now better prepared to address the SRHR needs of their communities and advance their advocacy efforts. The insights and results from this training will contribute to more effective and impactful advocacy initiatives across CoA organizations and Rightsholders, ultimately promoting improved sexual and reproductive health rights for young women in the region.  
+The COAs and Rights holders attended the African Young Women and Girls Festival, led by Femnet in Ghana, aimed to empower young women and girls through various forms of media and creative expression, as well as to promote inclusive Sexual Reproductive Health and Rights (SRHR) in the region, equipping them with crucial skills in creative expression, media engagement, and impact advocacy. The insights and results gained from the festival will enable them to better advocate for inclusive SRHR and challenge gender inequalities in their communities. 
+The Youth Led Research (YLR) training, led by Restless Development enhanced the COA and Rightholdes knowledge and skills in conducting impactful and sustainable youth-led research
+As a result of the capacity strengthening sessions, the COAs developed comprehensive plans and budgets that are aligned strategic alignment and effective resource allocation. The organizations were able to identify key vulnerabilities and risks and are instrumental in developing mitigation strategies to ensure successful interventions that respond to the shifting contexts. Additionally, the project successfully mapped decision making spaces, holders of duties and opportunities for participation, providing better understanding of the context and landscape therefore facilitating effective engagement with the relevant stakeholders</narrative>
+            </comment>
+          </actual>
+        </period>
+      </indicator>
+      <indicator measure="1" aggregation-status="true">
+        <title>
+          <narrative># of CSOs (not youth or women led)with increased L&amp;A capacities</narrative>
+        </title>
+        <reference vocabulary="99" code="SRH023" indicator-uri="https://helpdesk-opendata-minbuza.nl/indicator-codelist " />
+        <baseline year="2021" value="0">
+          <comment>
+            <narrative>CoA organizations have the structures, knowledge, capacities and funding that allow them to successfully engage in SRH-R advocacy.</narrative>
+          </comment>
+        </baseline>
+        <period>
+          <period-start iso-date="2023-01-01" />
+          <period-end iso-date="2023-12-31" />
+          <target value="0">
+            <comment>
+              <narrative>CoA organizations have the structures, knowledge, capacities and funding that allow them to successfully engage in SRH-R advocacy.</narrative>
+            </comment>
+          </target>
+          <actual value="0">
+            <comment>
+              <narrative>Towards the end of 2023, the new Host organization for Mozambique onboard nine new organizations. Capacity strengthening initiatives commenced towards the close therefore it was difficult to harvest observable changes as a result of the strengthened capacity of COAs. In 2024, capacity-strengthening initiatives will continue, however, COAs already started holding joint activities, a good sign that movement building is picking up momentum.</narrative>
+            </comment>
+          </actual>
+        </period>
+      </indicator>
+      <indicator measure="1" aggregation-status="true">
+        <title>
+          <narrative># of CSOs which are both women and youth led with increased L&amp;A capacities</narrative>
+        </title>
+        <reference vocabulary="99" code="SRH024" indicator-uri="https://helpdesk-opendata-minbuza.nl/indicator-codelist " />
+        <baseline year="2021" value="0">
+          <comment>
+            <narrative>CoA organizations have the structures, knowledge, capacities and funding that allow them to successfully engage in SRH-R advocacy.</narrative>
+          </comment>
+        </baseline>
+        <period>
+          <period-start iso-date="2021-01-01" />
+          <period-end iso-date="2021-12-31" />
+          <target value="0">
+            <comment>
+              <narrative>CoA organizations have the structures, knowledge, capacities and funding that allow them to successfully engage in SRH-R advocacy.</narrative>
+            </comment>
+          </target>
+          <actual value="0">
+            <comment>
+              <narrative>The COA organization, rights holders and consortium members through mutual capacity strengthening engaged in various Capacity Strengthening initiatives towards improving COA organizations structures, knowledge, capacities and funding to allow them to successfully engage in SRHR advocacy.  Though the COAs and Rights holders are yet to reach that goal, the program is observing and documenting progress through milestones made by the COAs towards the 2025 Goal. 
+
+The COA in Mozambique received capacity strenghthening sessions on:  The Outcome Harvesting training, led by Hivos equipped COAs and Rights holders to better track progress and measure results, LILO Voice sessions by Positive Vibes emphasized the importance of interpersonal influencing, power dynamics, and local advocacy strategies. The insights and results from this workshop are contributing to the development of more effective and impactful advocacy initiatives across CoA organizations, ultimately promoting greater consciousness of power and rights among the communities.  Additionally, The Sing of Freedom training by Positive vibes increase awareness and interest in human rights, ethics, and law, particularly among marginalized populations, as well as to providing an alternative perspective on law and its role in facilitating freedom equipping them with the knowledge and abilities necessary to effectively engage in and influence decision-making processes. By identifying accessible decision-making spaces in their country and learning how to make their presence felt in these spaces
+Advocacy Training, conducted by Femmet and RD, aimed to improve advocacy skills and provide a better understanding of relevant tools and protocols, specifically focusing on the sexual and reproductive health rights (SRHR) of young women. By gaining a deeper understanding of the Maputo Protocol and other regional advocacy tools, as well as collaborating on a joint advocacy plan, participants are now better prepared to address the SRHR needs of their communities and advance their advocacy efforts. The insights and results from this training will contribute to more effective and impactful advocacy initiatives across CoA organizations and Rightsholders, ultimately promoting improved sexual and reproductive health rights for young women in the region.  
+The COAs and Rights holders attended the African Young Women and Girls Festival, led by Femnet in Ghana, aimed to empower young women and girls through various forms of media and creative expression, as well as to promote inclusive Sexual Reproductive Health and Rights (SRHR) in the region, equipping them with crucial skills in creative expression, media engagement, and impact advocacy. The insights and results gained from the festival will enable them to better advocate for inclusive SRHR and challenge gender inequalities in their communities. 
+The Youth Led Research (YLR) training, led by Restless Development enhanced the COA and Rightholdes knowledge and skills in conducting impactful and sustainable youth-led research
+As a result of the capacity strengthening sessions, the COAs developed comprehensive plans and budgets that are aligned strategic alignment and effective resource allocation. The organizations were able to identify key vulnerabilities and risks and are instrumental in developing mitigation strategies to ensure successful interventions that respond to the shifting contexts. Additionally, the project successfully mapped decision making spaces, holders of duties and opportunities for participation, providing better understanding of the context and landscape therefore facilitating effective engagement with the relevant stakeholders</narrative>
+            </comment>
+          </actual>
+        </period>
+      </indicator>
+      <indicator measure="1" aggregation-status="true">
+        <title>
+          <narrative># of CSOs which are both women and youth led with increased L&amp;A capacities</narrative>
+        </title>
+        <reference vocabulary="99" code="SRH024" indicator-uri="https://helpdesk-opendata-minbuza.nl/indicator-codelist " />
+        <baseline year="2021" value="0">
+          <comment>
+            <narrative>CoA organizations have the structures, knowledge, capacities and funding that allow them to successfully engage in SRH-R advocacy.</narrative>
+          </comment>
+        </baseline>
+        <period>
+          <period-start iso-date="2022-01-01" />
+          <period-end iso-date="2022-12-31" />
+          <target value="0">
+            <comment>
+              <narrative>CoA organizations have the structures, knowledge, capacities and funding that allow them to successfully engage in SRH-R advocacy.</narrative>
+            </comment>
+          </target>
+          <actual value="0">
+            <comment>
+              <narrative>The COA organization, rights holders and consortium members through mutual capacity strengthening engaged in various Capacity Strengthening initiatives towards improving COA organizations structures, knowledge, capacities and funding to allow them to successfully engage in SRHR advocacy.  Though the COAs and Rights holders are yet to reach that goal, the program is observing and documenting progress through milestones made by the COAs towards the 2025 Goal. 
+
+The COA in Mozambique received capacity strenghthening sessions on:  The Outcome Harvesting training, led by Hivos equipped COAs and Rights holders to better track progress and measure results, LILO Voice sessions by Positive Vibes emphasized the importance of interpersonal influencing, power dynamics, and local advocacy strategies. The insights and results from this workshop are contributing to the development of more effective and impactful advocacy initiatives across CoA organizations, ultimately promoting greater consciousness of power and rights among the communities.  Additionally, The Sing of Freedom training by Positive vibes increase awareness and interest in human rights, ethics, and law, particularly among marginalized populations, as well as to providing an alternative perspective on law and its role in facilitating freedom equipping them with the knowledge and abilities necessary to effectively engage in and influence decision-making processes. By identifying accessible decision-making spaces in their country and learning how to make their presence felt in these spaces
+Advocacy Training, conducted by Femmet and RD, aimed to improve advocacy skills and provide a better understanding of relevant tools and protocols, specifically focusing on the sexual and reproductive health rights (SRHR) of young women. By gaining a deeper understanding of the Maputo Protocol and other regional advocacy tools, as well as collaborating on a joint advocacy plan, participants are now better prepared to address the SRHR needs of their communities and advance their advocacy efforts. The insights and results from this training will contribute to more effective and impactful advocacy initiatives across CoA organizations and Rightsholders, ultimately promoting improved sexual and reproductive health rights for young women in the region.  
+The COAs and Rights holders attended the African Young Women and Girls Festival, led by Femnet in Ghana, aimed to empower young women and girls through various forms of media and creative expression, as well as to promote inclusive Sexual Reproductive Health and Rights (SRHR) in the region, equipping them with crucial skills in creative expression, media engagement, and impact advocacy. The insights and results gained from the festival will enable them to better advocate for inclusive SRHR and challenge gender inequalities in their communities. 
+The Youth Led Research (YLR) training, led by Restless Development enhanced the COA and Rightholdes knowledge and skills in conducting impactful and sustainable youth-led research
+As a result of the capacity strengthening sessions, the COAs developed comprehensive plans and budgets that are aligned strategic alignment and effective resource allocation. The organizations were able to identify key vulnerabilities and risks and are instrumental in developing mitigation strategies to ensure successful interventions that respond to the shifting contexts. Additionally, the project successfully mapped decision making spaces, holders of duties and opportunities for participation, providing better understanding of the context and landscape therefore facilitating effective engagement with the relevant stakeholders</narrative>
+            </comment>
+          </actual>
+        </period>
+      </indicator>
+      <indicator measure="1" aggregation-status="true">
+        <title>
+          <narrative># of CSOs which are both women and youth led with increased L&amp;A capacities</narrative>
+        </title>
+        <reference vocabulary="99" code="SRH024" indicator-uri="https://helpdesk-opendata-minbuza.nl/indicator-codelist " />
+        <baseline year="2021" value="0">
+          <comment>
+            <narrative>CoA organizations have the structures, knowledge, capacities and funding that allow them to successfully engage in SRH-R advocacy.</narrative>
+          </comment>
+        </baseline>
+        <period>
+          <period-start iso-date="2023-01-01" />
+          <period-end iso-date="2023-12-31" />
+          <target value="0">
+            <comment>
+              <narrative>CoA organizations have the structures, knowledge, capacities and funding that allow them to successfully engage in SRH-R advocacy.</narrative>
+            </comment>
+          </target>
+          <actual value="4">
+            <comment>
+              <narrative>Towards the end of 2023, the new Host organization for Mozambique onboard nine new organizations. Capacity strengthening initiatives commenced towards the close therefore it was difficult to harvest observable changes as a result of the strengthened capacity of COAs. In 2024, capacity-strengthening initiatives will continue, however, COAs already started holding joint activities, a good sign that movement building is picking up momentum.</narrative>
+            </comment>
+          </actual>
+        </period>
+      </indicator>
+      <indicator measure="1" aggregation-status="true">
+        <title>
+          <narrative># of communities with increased L&amp;A capacities</narrative>
+        </title>
+        <reference vocabulary="99" code="SRH025" indicator-uri="https://helpdesk-opendata-minbuza.nl/indicator-codelist " />
+        <baseline year="2021" value="0">
+          <comment>
+            <narrative>CoA organizations have the structures, knowledge, capacities and funding that allow them to successfully engage in SRH-R advocacy.</narrative>
+          </comment>
+        </baseline>
+        <period>
+          <period-start iso-date="2021-01-01" />
+          <period-end iso-date="2021-12-31" />
+          <target value="0">
+            <comment>
+              <narrative>CoA organizations have the structures, knowledge, capacities and funding that allow them to successfully engage in SRH-R advocacy.</narrative>
+            </comment>
+          </target>
+          <actual value="0">
+            <comment>
+              <narrative>The COA organization, rights holders and consortium members through mutual capacity strengthening engaged in various Capacity Strengthening initiatives towards improving COA organizations structures, knowledge, capacities and funding to allow them to successfully engage in SRHR advocacy.  Though the COAs and Rights holders are yet to reach that goal, the program is observing and documenting progress through milestones made by the COAs towards the 2025 Goal. 
+
+The COA in Mozambique received capacity strenghthening sessions on:  The Outcome Harvesting training, led by Hivos equipped COAs and Rights holders to better track progress and measure results, LILO Voice sessions by Positive Vibes emphasized the importance of interpersonal influencing, power dynamics, and local advocacy strategies. The insights and results from this workshop are contributing to the development of more effective and impactful advocacy initiatives across CoA organizations, ultimately promoting greater consciousness of power and rights among the communities.  Additionally, The Sing of Freedom training by Positive vibes increase awareness and interest in human rights, ethics, and law, particularly among marginalized populations, as well as to providing an alternative perspective on law and its role in facilitating freedom equipping them with the knowledge and abilities necessary to effectively engage in and influence decision-making processes. By identifying accessible decision-making spaces in their country and learning how to make their presence felt in these spaces
+Advocacy Training, conducted by Femmet and RD, aimed to improve advocacy skills and provide a better understanding of relevant tools and protocols, specifically focusing on the sexual and reproductive health rights (SRHR) of young women. By gaining a deeper understanding of the Maputo Protocol and other regional advocacy tools, as well as collaborating on a joint advocacy plan, participants are now better prepared to address the SRHR needs of their communities and advance their advocacy efforts. The insights and results from this training will contribute to more effective and impactful advocacy initiatives across CoA organizations and Rightsholders, ultimately promoting improved sexual and reproductive health rights for young women in the region.  
+The COAs and Rights holders attended the African Young Women and Girls Festival, led by Femnet in Ghana, aimed to empower young women and girls through various forms of media and creative expression, as well as to promote inclusive Sexual Reproductive Health and Rights (SRHR) in the region, equipping them with crucial skills in creative expression, media engagement, and impact advocacy. The insights and results gained from the festival will enable them to better advocate for inclusive SRHR and challenge gender inequalities in their communities. 
+The Youth Led Research (YLR) training, led by Restless Development enhanced the COA and Rightholdes knowledge and skills in conducting impactful and sustainable youth-led research
+As a result of the capacity strengthening sessions, the COAs developed comprehensive plans and budgets that are aligned strategic alignment and effective resource allocation. The organizations were able to identify key vulnerabilities and risks and are instrumental in developing mitigation strategies to ensure successful interventions that respond to the shifting contexts. Additionally, the project successfully mapped decision making spaces, holders of duties and opportunities for participation, providing better understanding of the context and landscape therefore facilitating effective engagement with the relevant stakeholders</narrative>
+            </comment>
+          </actual>
+        </period>
+      </indicator>
+      <indicator measure="1" aggregation-status="true">
+        <title>
+          <narrative># of communities with increased L&amp;A capacities</narrative>
+        </title>
+        <reference vocabulary="99" code="SRH025" indicator-uri="https://helpdesk-opendata-minbuza.nl/indicator-codelist " />
+        <baseline year="2021" value="0">
+          <comment>
+            <narrative>CoA organizations have the structures, knowledge, capacities and funding that allow them to successfully engage in SRH-R advocacy.</narrative>
+          </comment>
+        </baseline>
+        <period>
+          <period-start iso-date="2022-01-01" />
+          <period-end iso-date="2022-12-31" />
+          <target value="0">
+            <comment>
+              <narrative>CoA organizations have the structures, knowledge, capacities and funding that allow them to successfully engage in SRH-R advocacy.</narrative>
+            </comment>
+          </target>
+          <actual value="0">
+            <comment>
+              <narrative>The COA organization, rights holders and consortium members through mutual capacity strengthening engaged in various Capacity Strengthening initiatives towards improving COA organizations structures, knowledge, capacities and funding to allow them to successfully engage in SRHR advocacy.  Though the COAs and Rights holders are yet to reach that goal, the program is observing and documenting progress through milestones made by the COAs towards the 2025 Goal. 
+
+The COA in Mozambique received capacity strenghthening sessions on:  The Outcome Harvesting training, led by Hivos equipped COAs and Rights holders to better track progress and measure results, LILO Voice sessions by Positive Vibes emphasized the importance of interpersonal influencing, power dynamics, and local advocacy strategies. The insights and results from this workshop are contributing to the development of more effective and impactful advocacy initiatives across CoA organizations, ultimately promoting greater consciousness of power and rights among the communities.  Additionally, The Sing of Freedom training by Positive vibes increase awareness and interest in human rights, ethics, and law, particularly among marginalized populations, as well as to providing an alternative perspective on law and its role in facilitating freedom equipping them with the knowledge and abilities necessary to effectively engage in and influence decision-making processes. By identifying accessible decision-making spaces in their country and learning how to make their presence felt in these spaces
+Advocacy Training, conducted by Femmet and RD, aimed to improve advocacy skills and provide a better understanding of relevant tools and protocols, specifically focusing on the sexual and reproductive health rights (SRHR) of young women. By gaining a deeper understanding of the Maputo Protocol and other regional advocacy tools, as well as collaborating on a joint advocacy plan, participants are now better prepared to address the SRHR needs of their communities and advance their advocacy efforts. The insights and results from this training will contribute to more effective and impactful advocacy initiatives across CoA organizations and Rightsholders, ultimately promoting improved sexual and reproductive health rights for young women in the region.  
+The COAs and Rights holders attended the African Young Women and Girls Festival, led by Femnet in Ghana, aimed to empower young women and girls through various forms of media and creative expression, as well as to promote inclusive Sexual Reproductive Health and Rights (SRHR) in the region, equipping them with crucial skills in creative expression, media engagement, and impact advocacy. The insights and results gained from the festival will enable them to better advocate for inclusive SRHR and challenge gender inequalities in their communities. 
+The Youth Led Research (YLR) training, led by Restless Development enhanced the COA and Rightholdes knowledge and skills in conducting impactful and sustainable youth-led research
+As a result of the capacity strengthening sessions, the COAs developed comprehensive plans and budgets that are aligned strategic alignment and effective resource allocation. The organizations were able to identify key vulnerabilities and risks and are instrumental in developing mitigation strategies to ensure successful interventions that respond to the shifting contexts. Additionally, the project successfully mapped decision making spaces, holders of duties and opportunities for participation, providing better understanding of the context and landscape therefore facilitating effective engagement with the relevant stakeholders</narrative>
+            </comment>
+          </actual>
+        </period>
+      </indicator>
+      <indicator measure="1" aggregation-status="true">
+        <title>
+          <narrative># of communities with increased L&amp;A capacities</narrative>
+        </title>
+        <reference vocabulary="99" code="SRH025" indicator-uri="https://helpdesk-opendata-minbuza.nl/indicator-codelist " />
+        <baseline year="2021" value="0">
+          <comment>
+            <narrative>CoA organizations have the structures, knowledge, capacities and funding that allow them to successfully engage in SRH-R advocacy.</narrative>
+          </comment>
+        </baseline>
+        <period>
+          <period-start iso-date="2023-01-01" />
+          <period-end iso-date="2023-12-31" />
+          <target value="0">
+            <comment>
+              <narrative>CoA organizations have the structures, knowledge, capacities and funding that allow them to successfully engage in SRH-R advocacy.</narrative>
+            </comment>
+          </target>
+          <actual value="0">
+            <comment>
+              <narrative>Towards the end of 2023, the new Host organization for Mozambique onboard nine new organizations. Capacity strengthening initiatives commenced towards the close therefore it was difficult to harvest observable changes as a result of the strengthened capacity of COAs. In 2024, capacity-strengthening initiatives will continue, however, COAs already started holding joint activities, a good sign that movement building is picking up momentum.</narrative>
+            </comment>
+          </actual>
+        </period>
+      </indicator>
+      <indicator measure="1" aggregation-status="true">
+        <title>
+          <narrative># of advocacy networks with increased L&amp;A capacities</narrative>
+        </title>
+        <reference vocabulary="99" code="SRH026" indicator-uri="https://helpdesk-opendata-minbuza.nl/indicator-codelist " />
+        <baseline year="2021" value="0">
+          <comment>
+            <narrative>CoA organizations have the structures, knowledge, capacities and funding that allow them to successfully engage in SRH-R advocacy.</narrative>
+          </comment>
+        </baseline>
+        <period>
+          <period-start iso-date="2021-01-01" />
+          <period-end iso-date="2021-12-31" />
+          <target value="0">
+            <comment>
+              <narrative>CoA organizations have the structures, knowledge, capacities and funding that allow them to successfully engage in SRH-R advocacy.</narrative>
+            </comment>
+          </target>
+          <actual value="0">
+            <comment>
+              <narrative>The COA organization, rights holders and consortium members through mutual capacity strengthening engaged in various Capacity Strengthening initiatives towards improving COA organizations structures, knowledge, capacities and funding to allow them to successfully engage in SRHR advocacy.  Though the COAs and Rights holders are yet to reach that goal, the program is observing and documenting progress through milestones made by the COAs towards the 2025 Goal. 
+
+The COA in Mozambique received capacity strenghthening sessions on:  The Outcome Harvesting training, led by Hivos equipped COAs and Rights holders to better track progress and measure results, LILO Voice sessions by Positive Vibes emphasized the importance of interpersonal influencing, power dynamics, and local advocacy strategies. The insights and results from this workshop are contributing to the development of more effective and impactful advocacy initiatives across CoA organizations, ultimately promoting greater consciousness of power and rights among the communities.  Additionally, The Sing of Freedom training by Positive vibes increase awareness and interest in human rights, ethics, and law, particularly among marginalized populations, as well as to providing an alternative perspective on law and its role in facilitating freedom equipping them with the knowledge and abilities necessary to effectively engage in and influence decision-making processes. By identifying accessible decision-making spaces in their country and learning how to make their presence felt in these spaces
+Advocacy Training, conducted by Femmet and RD, aimed to improve advocacy skills and provide a better understanding of relevant tools and protocols, specifically focusing on the sexual and reproductive health rights (SRHR) of young women. By gaining a deeper understanding of the Maputo Protocol and other regional advocacy tools, as well as collaborating on a joint advocacy plan, participants are now better prepared to address the SRHR needs of their communities and advance their advocacy efforts. The insights and results from this training will contribute to more effective and impactful advocacy initiatives across CoA organizations and Rightsholders, ultimately promoting improved sexual and reproductive health rights for young women in the region.  
+The COAs and Rights holders attended the African Young Women and Girls Festival, led by Femnet in Ghana, aimed to empower young women and girls through various forms of media and creative expression, as well as to promote inclusive Sexual Reproductive Health and Rights (SRHR) in the region, equipping them with crucial skills in creative expression, media engagement, and impact advocacy. The insights and results gained from the festival will enable them to better advocate for inclusive SRHR and challenge gender inequalities in their communities. 
+The Youth Led Research (YLR) training, led by Restless Development enhanced the COA and Rightholdes knowledge and skills in conducting impactful and sustainable youth-led research
+As a result of the capacity strengthening sessions, the COAs developed comprehensive plans and budgets that are aligned strategic alignment and effective resource allocation. The organizations were able to identify key vulnerabilities and risks and are instrumental in developing mitigation strategies to ensure successful interventions that respond to the shifting contexts. Additionally, the project successfully mapped decision making spaces, holders of duties and opportunities for participation, providing better understanding of the context and landscape therefore facilitating effective engagement with the relevant stakeholders</narrative>
+            </comment>
+          </actual>
+        </period>
+      </indicator>
+      <indicator measure="1" aggregation-status="true">
+        <title>
+          <narrative># of advocacy networks with increased L&amp;A capacities</narrative>
+        </title>
+        <reference vocabulary="99" code="SRH026" indicator-uri="https://helpdesk-opendata-minbuza.nl/indicator-codelist " />
+        <baseline year="2021" value="0">
+          <comment>
+            <narrative>CoA organizations have the structures, knowledge, capacities and funding that allow them to successfully engage in SRH-R advocacy.</narrative>
+          </comment>
+        </baseline>
+        <period>
+          <period-start iso-date="2022-01-01" />
+          <period-end iso-date="2022-12-31" />
+          <target value="0">
+            <comment>
+              <narrative>CoA organizations have the structures, knowledge, capacities and funding that allow them to successfully engage in SRH-R advocacy.</narrative>
+            </comment>
+          </target>
+          <actual value="0">
+            <comment>
+              <narrative>The COA organization, rights holders and consortium members through mutual capacity strengthening engaged in various Capacity Strengthening initiatives towards improving COA organizations structures, knowledge, capacities and funding to allow them to successfully engage in SRHR advocacy.  Though the COAs and Rights holders are yet to reach that goal, the program is observing and documenting progress through milestones made by the COAs towards the 2025 Goal. 
+
+The COA in Mozambique received capacity strenghthening sessions on:  The Outcome Harvesting training, led by Hivos equipped COAs and Rights holders to better track progress and measure results, LILO Voice sessions by Positive Vibes emphasized the importance of interpersonal influencing, power dynamics, and local advocacy strategies. The insights and results from this workshop are contributing to the development of more effective and impactful advocacy initiatives across CoA organizations, ultimately promoting greater consciousness of power and rights among the communities.  Additionally, The Sing of Freedom training by Positive vibes increase awareness and interest in human rights, ethics, and law, particularly among marginalized populations, as well as to providing an alternative perspective on law and its role in facilitating freedom equipping them with the knowledge and abilities necessary to effectively engage in and influence decision-making processes. By identifying accessible decision-making spaces in their country and learning how to make their presence felt in these spaces
+Advocacy Training, conducted by Femmet and RD, aimed to improve advocacy skills and provide a better understanding of relevant tools and protocols, specifically focusing on the sexual and reproductive health rights (SRHR) of young women. By gaining a deeper understanding of the Maputo Protocol and other regional advocacy tools, as well as collaborating on a joint advocacy plan, participants are now better prepared to address the SRHR needs of their communities and advance their advocacy efforts. The insights and results from this training will contribute to more effective and impactful advocacy initiatives across CoA organizations and Rightsholders, ultimately promoting improved sexual and reproductive health rights for young women in the region.  
+The COAs and Rights holders attended the African Young Women and Girls Festival, led by Femnet in Ghana, aimed to empower young women and girls through various forms of media and creative expression, as well as to promote inclusive Sexual Reproductive Health and Rights (SRHR) in the region, equipping them with crucial skills in creative expression, media engagement, and impact advocacy. The insights and results gained from the festival will enable them to better advocate for inclusive SRHR and challenge gender inequalities in their communities. 
+The Youth Led Research (YLR) training, led by Restless Development enhanced the COA and Rightholdes knowledge and skills in conducting impactful and sustainable youth-led research
+As a result of the capacity strengthening sessions, the COAs developed comprehensive plans and budgets that are aligned strategic alignment and effective resource allocation. The organizations were able to identify key vulnerabilities and risks and are instrumental in developing mitigation strategies to ensure successful interventions that respond to the shifting contexts. Additionally, the project successfully mapped decision making spaces, holders of duties and opportunities for participation, providing better understanding of the context and landscape therefore facilitating effective engagement with the relevant stakeholders</narrative>
+            </comment>
+          </actual>
+        </period>
+      </indicator>
+      <indicator measure="1" aggregation-status="true">
+        <title>
+          <narrative># of advocacy networks with increased L&amp;A capacities</narrative>
+        </title>
+        <reference vocabulary="99" code="SRH026" indicator-uri="https://helpdesk-opendata-minbuza.nl/indicator-codelist " />
+        <baseline year="2021" value="0">
+          <comment>
+            <narrative>CoA organizations have the structures, knowledge, capacities and funding that allow them to successfully engage in SRH-R advocacy.</narrative>
+          </comment>
+        </baseline>
+        <period>
+          <period-start iso-date="2023-01-01" />
+          <period-end iso-date="2023-12-31" />
+          <target value="0">
+            <comment>
+              <narrative>CoA organizations have the structures, knowledge, capacities and funding that allow them to successfully engage in SRH-R advocacy.</narrative>
+            </comment>
+          </target>
+          <actual value="0">
+            <comment>
+              <narrative>Towards the end of 2023, the new Host organization for Mozambique onboard nine new organizations. Capacity strengthening initiatives commenced towards the close therefore it was difficult to harvest observable changes as a result of the strengthened capacity of COAs. In 2024, capacity-strengthening initiatives will continue, however, COAs already started holding joint activities, a good sign that movement building is picking up momentum.</narrative>
+            </comment>
+          </actual>
+        </period>
+      </indicator>
+      <indicator measure="1" aggregation-status="true">
+        <title>
+          <narrative># of women led CSOs  with increased L&amp;A capacities</narrative>
+        </title>
+        <reference vocabulary="99" code="SRH021" indicator-uri="https://helpdesk-opendata-minbuza.nl/indicator-codelist " />
+        <baseline year="2021" value="0">
+          <comment>
+            <narrative>CoA organizations have the structures, knowledge, capacities and funding that allow them to successfully engage in SRH-R advocacy.</narrative>
+          </comment>
+        </baseline>
+        <period>
+          <period-start iso-date="2024-01-01" />
+          <period-end iso-date="2024-12-31" />
+          <target value="0">
+            <comment>
+              <narrative>CoA organizations have the structures, knowledge, capacities and funding that allow them to successfully engage in SRH-R advocacy.</narrative>
+            </comment>
+          </target>
+          <actual value="0">
+            <comment>
+              <narrative />
+            </comment>
+          </actual>
+        </period>
+      </indicator>
+      <indicator measure="1" aggregation-status="true">
+        <title>
+          <narrative># of youth led CSOs with increased L&amp;A capacities</narrative>
+        </title>
+        <reference vocabulary="99" code="SRH022" indicator-uri="https://helpdesk-opendata-minbuza.nl/indicator-codelist " />
+        <baseline year="2021" value="0">
+          <comment>
+            <narrative>CoA organizations have the structures, knowledge, capacities and funding that allow them to successfully engage in SRH-R advocacy.</narrative>
+          </comment>
+        </baseline>
+        <period>
+          <period-start iso-date="2024-01-01" />
+          <period-end iso-date="2024-12-31" />
+          <target value="1">
+            <comment>
+              <narrative>CoA organizations have the structures, knowledge, capacities and funding that allow them to successfully engage in SRH-R advocacy.</narrative>
+            </comment>
+          </target>
+          <actual value="1">
+            <comment>
+              <narrative />
+            </comment>
+          </actual>
+        </period>
+      </indicator>
+      <indicator measure="1" aggregation-status="true">
+        <title>
+          <narrative># of CSOs (not youth or women led)with increased L&amp;A capacities</narrative>
+        </title>
+        <reference vocabulary="99" code="SRH023" indicator-uri="https://helpdesk-opendata-minbuza.nl/indicator-codelist " />
+        <baseline year="2021" value="0">
+          <comment>
+            <narrative>CoA organizations have the structures, knowledge, capacities and funding that allow them to successfully engage in SRH-R advocacy.</narrative>
+          </comment>
+        </baseline>
+        <period>
+          <period-start iso-date="2024-01-01" />
+          <period-end iso-date="2024-12-31" />
+          <target value="1">
+            <comment>
+              <narrative>CoA organizations have the structures, knowledge, capacities and funding that allow them to successfully engage in SRH-R advocacy.</narrative>
+            </comment>
+          </target>
+          <actual value="1">
+            <comment>
+              <narrative />
+            </comment>
+          </actual>
+        </period>
+      </indicator>
+      <indicator measure="1" aggregation-status="true">
+        <title>
+          <narrative># of CSOs which are both women and youth led with increased L&amp;A capacities</narrative>
+        </title>
+        <reference vocabulary="99" code="SRH024" indicator-uri="https://helpdesk-opendata-minbuza.nl/indicator-codelist " />
+        <baseline year="2021" value="0">
+          <comment>
+            <narrative>CoA organizations have the structures, knowledge, capacities and funding that allow them to successfully engage in SRH-R advocacy.</narrative>
+          </comment>
+        </baseline>
+        <period>
+          <period-start iso-date="2024-01-01" />
+          <period-end iso-date="2024-12-31" />
+          <target value="14">
+            <comment>
+              <narrative>CoA organizations have the structures, knowledge, capacities and funding that allow them to successfully engage in SRH-R advocacy.</narrative>
+            </comment>
+          </target>
+          <actual value="14">
+            <comment>
+              <narrative />
+            </comment>
+          </actual>
+        </period>
+      </indicator>
+      <indicator measure="1" aggregation-status="true">
+        <title>
+          <narrative># of communities with increased L&amp;A capacities</narrative>
+        </title>
+        <reference vocabulary="99" code="SRH025" indicator-uri="https://helpdesk-opendata-minbuza.nl/indicator-codelist " />
+        <baseline year="2021" value="0">
+          <comment>
+            <narrative>CoA organizations have the structures, knowledge, capacities and funding that allow them to successfully engage in SRH-R advocacy.</narrative>
+          </comment>
+        </baseline>
+        <period>
+          <period-start iso-date="2024-01-01" />
+          <period-end iso-date="2024-12-31" />
+          <target value="2">
+            <comment>
+              <narrative>CoA organizations have the structures, knowledge, capacities and funding that allow them to successfully engage in SRH-R advocacy.</narrative>
+            </comment>
+          </target>
+          <actual value="2">
+            <comment>
+              <narrative />
+            </comment>
+          </actual>
+        </period>
+      </indicator>
+      <indicator measure="1" aggregation-status="true">
+        <title>
+          <narrative># of advocacy networks with increased L&amp;A capacities</narrative>
+        </title>
+        <reference vocabulary="99" code="SRH026" indicator-uri="https://helpdesk-opendata-minbuza.nl/indicator-codelist " />
+        <baseline year="2021" value="0">
+          <comment>
+            <narrative>CoA organizations have the structures, knowledge, capacities and funding that allow them to successfully engage in SRH-R advocacy.</narrative>
+          </comment>
+        </baseline>
+        <period>
+          <period-start iso-date="2024-01-01" />
+          <period-end iso-date="2024-12-31" />
+          <target value="4">
+            <comment>
+              <narrative>CoA organizations have the structures, knowledge, capacities and funding that allow them to successfully engage in SRH-R advocacy.</narrative>
+            </comment>
+          </target>
+          <actual value="4">
+            <comment>
+              <narrative />
+            </comment>
+          </actual>
+        </period>
+      </indicator>
+      <indicator measure="1" aggregation-status="true">
+        <title>
+          <narrative># of women led CSOs  with increased L&amp;A capacities</narrative>
+        </title>
+        <reference vocabulary="99" code="SRH026" indicator-uri="https://helpdesk-opendata-minbuza.nl/indicator-codelist " />
+        <baseline year="2021" value="0">
+          <comment>
+            <narrative>CoA organizations have the structures; knowledge, capacities and funding that allow them to successfully engage in SRH-R advocacy.</narrative>
+          </comment>
+        </baseline>
+        <period>
+          <period-start iso-date="2025-01-01" />
+          <period-end iso-date="2025-12-31" />
+          <target value="2">
+            <comment>
+              <narrative>CoA organizations have the structures; knowledge, capacities and funding that allow them to successfully engage in SRH-R advocacy.</narrative>
+            </comment>
+          </target>
+          <actual value="2">
+            <comment>
+              <narrative>In 2025, the Comunity of Action (CoA) in Mozambique, composed of 14 organizations, worked collaboratively throughout the year to implement joint activities, organize the program close-out process, and partner in multiple national and regional initiatives. The CoA members strengthened coordination and collective action, demonstrating increased cohesion and shared ownership of program objectives. In parallel, CoA members and partner civil society organizations (CSOs) initiated the development of a Comprehensive Sexuality Education (CSE) platform, bringing together CoA organizations and other CSOs to advance coordinated advocacy and implementation efforts in this area and to sustain the results obtained so far</narrative>
+            </comment>
+          </actual>
+        </period>
+      </indicator>
+      <indicator measure="1" aggregation-status="true">
+        <title>
+          <narrative># of youth led CSOs with increased L&amp;A capacities</narrative>
+        </title>
+        <reference vocabulary="99" code="SRH026" indicator-uri="https://helpdesk-opendata-minbuza.nl/indicator-codelist " />
+        <baseline year="2021" value="0">
+          <comment>
+            <narrative>CoA organizations have the structures; knowledge, capacities and funding that allow them to successfully engage in SRH-R advocacy.</narrative>
+          </comment>
+        </baseline>
+        <period>
+          <period-start iso-date="2025-01-01" />
+          <period-end iso-date="2025-12-31" />
+          <target value="1">
+            <comment>
+              <narrative>CoA organizations have the structures; knowledge, capacities and funding that allow them to successfully engage in SRH-R advocacy.</narrative>
+            </comment>
+          </target>
+          <actual value="1">
+            <comment>
+              <narrative>In 2025, the Comunity of Action (CoA) in Mozambique, composed of 14 organizations, worked collaboratively throughout the year to implement joint activities, organize the program close-out process, and partner in multiple national and regional initiatives. The CoA members strengthened coordination and collective action, demonstrating increased cohesion and shared ownership of program objectives. In parallel, CoA members and partner civil society organizations (CSOs) initiated the development of a Comprehensive Sexuality Education (CSE) platform, bringing together CoA organizations and other CSOs to advance coordinated advocacy and implementation efforts in this area and to sustain the results obtained so far</narrative>
+            </comment>
+          </actual>
+        </period>
+      </indicator>
+      <indicator measure="1" aggregation-status="true">
+        <title>
+          <narrative># of CSOs (not youth or women led)with increased L&amp;A capacities</narrative>
+        </title>
+        <reference vocabulary="99" code="SRH026" indicator-uri="https://helpdesk-opendata-minbuza.nl/indicator-codelist " />
+        <baseline year="2021" value="0">
+          <comment>
+            <narrative>CoA organizations have the structures; knowledge, capacities and funding that allow them to successfully engage in SRH-R advocacy.</narrative>
+          </comment>
+        </baseline>
+        <period>
+          <period-start iso-date="2025-01-01" />
+          <period-end iso-date="2025-12-31" />
+          <target value="11">
+            <comment>
+              <narrative>CoA organizations have the structures; knowledge, capacities and funding that allow them to successfully engage in SRH-R advocacy.</narrative>
+            </comment>
+          </target>
+          <actual value="11">
+            <comment>
+              <narrative>In 2025, the Comunity of Action (CoA) in Mozambique, composed of 14 organizations, worked collaboratively throughout the year to implement joint activities, organize the program close-out process, and partner in multiple national and regional initiatives. The CoA members strengthened coordination and collective action, demonstrating increased cohesion and shared ownership of program objectives. In parallel, CoA members and partner civil society organizations (CSOs) initiated the development of a Comprehensive Sexuality Education (CSE) platform, bringing together CoA organizations and other CSOs to advance coordinated advocacy and implementation efforts in this area and to sustain the results obtained so far</narrative>
+            </comment>
+          </actual>
+        </period>
+      </indicator>
+      <indicator measure="1" aggregation-status="true">
+        <title>
+          <narrative># of CSOs which are both women and youth led with increased L&amp;A capacities</narrative>
+        </title>
+        <reference vocabulary="99" code="SRH026" indicator-uri="https://helpdesk-opendata-minbuza.nl/indicator-codelist " />
+        <baseline year="2021" value="0">
+          <comment>
+            <narrative>CoA organizations have the structures; knowledge, capacities and funding that allow them to successfully engage in SRH-R advocacy.</narrative>
+          </comment>
+        </baseline>
+        <period>
+          <period-start iso-date="2025-01-01" />
+          <period-end iso-date="2025-12-31" />
+          <target value="0">
+            <comment>
+              <narrative>CoA organizations have the structures; knowledge, capacities and funding that allow them to successfully engage in SRH-R advocacy.</narrative>
+            </comment>
+          </target>
+          <actual value="0">
+            <comment>
+              <narrative>In 2025, the Comunity of Action (CoA) in Mozambique, composed of 14 organizations, worked collaboratively throughout the year to implement joint activities, organize the program close-out process, and partner in multiple national and regional initiatives. The CoA members strengthened coordination and collective action, demonstrating increased cohesion and shared ownership of program objectives. In parallel, CoA members and partner civil society organizations (CSOs) initiated the development of a Comprehensive Sexuality Education (CSE) platform, bringing together CoA organizations and other CSOs to advance coordinated advocacy and implementation efforts in this area and to sustain the results obtained so far</narrative>
+            </comment>
+          </actual>
+        </period>
+      </indicator>
+      <indicator measure="1" aggregation-status="true">
+        <title>
+          <narrative># of communities with increased L&amp;A capacities</narrative>
+        </title>
+        <reference vocabulary="99" code="SRH026" indicator-uri="https://helpdesk-opendata-minbuza.nl/indicator-codelist " />
+        <baseline year="2021" value="0">
+          <comment>
+            <narrative>CoA organizations have the structures; knowledge, capacities and funding that allow them to successfully engage in SRH-R advocacy.</narrative>
+          </comment>
+        </baseline>
+        <period>
+          <period-start iso-date="2025-01-01" />
+          <period-end iso-date="2025-12-31" />
+          <target value="0">
+            <comment>
+              <narrative>CoA organizations have the structures; knowledge, capacities and funding that allow them to successfully engage in SRH-R advocacy.</narrative>
+            </comment>
+          </target>
+          <actual value="0">
+            <comment>
+              <narrative>In 2025, the Comunity of Action (CoA) in Mozambique, composed of 14 organizations, worked collaboratively throughout the year to implement joint activities, organize the program close-out process, and partner in multiple national and regional initiatives. The CoA members strengthened coordination and collective action, demonstrating increased cohesion and shared ownership of program objectives. In parallel, CoA members and partner civil society organizations (CSOs) initiated the development of a Comprehensive Sexuality Education (CSE) platform, bringing together CoA organizations and other CSOs to advance coordinated advocacy and implementation efforts in this area and to sustain the results obtained so far</narrative>
+            </comment>
+          </actual>
+        </period>
+      </indicator>
+      <indicator measure="1" aggregation-status="true">
+        <title>
+          <narrative># of advocacy networks with increased L&amp;A capacities</narrative>
+        </title>
+        <reference vocabulary="99" code="SRH026" indicator-uri="https://helpdesk-opendata-minbuza.nl/indicator-codelist " />
+        <baseline year="2021" value="0">
+          <comment>
+            <narrative>CoA organizations have the structures; knowledge, capacities and funding that allow them to successfully engage in SRH-R advocacy.</narrative>
+          </comment>
+        </baseline>
+        <period>
+          <period-start iso-date="2025-01-01" />
+          <period-end iso-date="2025-12-31" />
+          <target value="0">
+            <comment>
+              <narrative>CoA organizations have the structures; knowledge, capacities and funding that allow them to successfully engage in SRH-R advocacy.</narrative>
+            </comment>
+          </target>
+          <actual value="0">
+            <comment>
+              <narrative>In 2025, the Comunity of Action (CoA) in Mozambique, composed of 14 organizations, worked collaboratively throughout the year to implement joint activities, organize the program close-out process, and partner in multiple national and regional initiatives. The CoA members strengthened coordination and collective action, demonstrating increased cohesion and shared ownership of program objectives. In parallel, CoA members and partner civil society organizations (CSOs) initiated the development of a Comprehensive Sexuality Education (CSE) platform, bringing together CoA organizations and other CSOs to advance coordinated advocacy and implementation efforts in this area and to sustain the results obtained so far</narrative>
+            </comment>
+          </actual>
+        </period>
+      </indicator>
+    </result>
+    <result type="1" aggregation-status="true">
+      <title>
+        <narrative># of CSOs included in POVs programmes</narrative>
+      </title>
+      <indicator measure="1" aggregation-status="true">
+        <title>
+          <narrative># of women led CSOs included in SP programmes </narrative>
+        </title>
+        <reference vocabulary="99" code="SCS061" indicator-uri="https://helpdesk-opendata-minbuza.nl/indicator-codelist " />
+        <baseline year="2021" value="0">
+          <comment>
+            <narrative>CoA organizations have the structures, knowledge, capacities and funding that allow them to successfully engage in SRH-R advocacy.</narrative>
+          </comment>
+        </baseline>
+        <period>
+          <period-start iso-date="2021-01-01" />
+          <period-end iso-date="2021-12-31" />
+          <target value="2">
+            <comment>
+              <narrative>CoA organizations have the structures, knowledge, capacities and funding that allow them to successfully engage in SRH-R advocacy.</narrative>
+            </comment>
+          </target>
+          <actual value="0">
+            <comment>
+              <narrative />
+            </comment>
+          </actual>
+        </period>
+      </indicator>
+      <indicator measure="1" aggregation-status="true">
+        <title>
+          <narrative># of women led CSOs included in SP programmes </narrative>
+        </title>
+        <reference vocabulary="99" code="SCS061" indicator-uri="https://helpdesk-opendata-minbuza.nl/indicator-codelist " />
+        <baseline year="2021" value="0">
+          <comment>
+            <narrative>CoA organizations have the structures, knowledge, capacities and funding that allow them to successfully engage in SRH-R advocacy.</narrative>
+          </comment>
+        </baseline>
+        <period>
+          <period-start iso-date="2022-01-01" />
+          <period-end iso-date="2022-12-31" />
+          <target value="4">
+            <comment>
+              <narrative>CoA organizations have the structures, knowledge, capacities and funding that allow them to successfully engage in SRH-R advocacy.</narrative>
+            </comment>
+          </target>
+          <actual value="4">
+            <comment>
+              <narrative />
+            </comment>
+          </actual>
+        </period>
+      </indicator>
+      <indicator measure="1" aggregation-status="true">
+        <title>
+          <narrative># of women led CSOs included in SP programmes </narrative>
+        </title>
+        <reference vocabulary="99" code="SCS061" indicator-uri="https://helpdesk-opendata-minbuza.nl/indicator-codelist " />
+        <baseline year="2021" value="0">
+          <comment>
+            <narrative>CoA organizations have the structures, knowledge, capacities and funding that allow them to successfully engage in SRH-R advocacy.</narrative>
+          </comment>
+        </baseline>
+        <period>
+          <period-start iso-date="2023-01-01" />
+          <period-end iso-date="2023-12-31" />
+          <target value="4">
+            <comment>
+              <narrative>CoA organizations have the structures, knowledge, capacities and funding that allow them to successfully engage in SRH-R advocacy.</narrative>
+            </comment>
+          </target>
+          <actual value="4">
+            <comment>
+              <narrative>A new Host organization onboarded in Mid 2023. engaged 9 new local organizations. </narrative>
+            </comment>
+          </actual>
+        </period>
+      </indicator>
+      <indicator measure="1" aggregation-status="true">
+        <title>
+          <narrative># of youth led CSOs  included in SP programmes </narrative>
+        </title>
+        <reference vocabulary="99" code="SCS062" indicator-uri="https://helpdesk-opendata-minbuza.nl/indicator-codelist " />
+        <baseline year="2021" value="0">
+          <comment>
+            <narrative>CoA organizations have the structures, knowledge, capacities and funding that allow them to successfully engage in SRH-R advocacy.</narrative>
+          </comment>
+        </baseline>
+        <period>
+          <period-start iso-date="2021-01-01" />
+          <period-end iso-date="2021-12-31" />
+          <target value="6">
+            <comment>
+              <narrative>CoA organizations have the structures, knowledge, capacities and funding that allow them to successfully engage in SRH-R advocacy.</narrative>
+            </comment>
+          </target>
+          <actual value="0">
+            <comment>
+              <narrative />
+            </comment>
+          </actual>
+        </period>
+      </indicator>
+      <indicator measure="1" aggregation-status="true">
+        <title>
+          <narrative># of youth led CSOs  included in SP programmes </narrative>
+        </title>
+        <reference vocabulary="99" code="SCS062" indicator-uri="https://helpdesk-opendata-minbuza.nl/indicator-codelist " />
+        <baseline year="2021" value="0">
+          <comment>
+            <narrative>CoA organizations have the structures, knowledge, capacities and funding that allow them to successfully engage in SRH-R advocacy.</narrative>
+          </comment>
+        </baseline>
+        <period>
+          <period-start iso-date="2022-01-01" />
+          <period-end iso-date="2022-12-31" />
+          <target value="6">
+            <comment>
+              <narrative>CoA organizations have the structures, knowledge, capacities and funding that allow them to successfully engage in SRH-R advocacy.</narrative>
+            </comment>
+          </target>
+          <actual value="6">
+            <comment>
+              <narrative />
+            </comment>
+          </actual>
+        </period>
+      </indicator>
+      <indicator measure="1" aggregation-status="true">
+        <title>
+          <narrative># of youth led CSOs  included in SP programmes </narrative>
+        </title>
+        <reference vocabulary="99" code="SCS062" indicator-uri="https://helpdesk-opendata-minbuza.nl/indicator-codelist " />
+        <baseline year="2021" value="0">
+          <comment>
+            <narrative>CoA organizations have the structures, knowledge, capacities and funding that allow them to successfully engage in SRH-R advocacy.</narrative>
+          </comment>
+        </baseline>
+        <period>
+          <period-start iso-date="2023-01-01" />
+          <period-end iso-date="2023-12-31" />
+          <target value="6">
+            <comment>
+              <narrative>CoA organizations have the structures, knowledge, capacities and funding that allow them to successfully engage in SRH-R advocacy.</narrative>
+            </comment>
+          </target>
+          <actual value="2">
+            <comment>
+              <narrative>A new Host organization onboarded in Mid 2023. engaged 9 new local organizations. </narrative>
+            </comment>
+          </actual>
+        </period>
+      </indicator>
+      <indicator measure="1" aggregation-status="true">
+        <title>
+          <narrative># of CSOs (not youth or women led) included in SP programmes </narrative>
+        </title>
+        <reference vocabulary="99" code="SCS063" indicator-uri="https://helpdesk-opendata-minbuza.nl/indicator-codelist " />
+        <baseline year="2021" value="0">
+          <comment>
+            <narrative>CoA organizations have the structures, knowledge, capacities and funding that allow them to successfully engage in SRH-R advocacy.</narrative>
+          </comment>
+        </baseline>
+        <period>
+          <period-start iso-date="2021-01-01" />
+          <period-end iso-date="2021-12-31" />
+          <target value="1">
+            <comment>
+              <narrative>CoA organizations have the structures, knowledge, capacities and funding that allow them to successfully engage in SRH-R advocacy.</narrative>
+            </comment>
+          </target>
+          <actual value="0">
+            <comment>
+              <narrative />
+            </comment>
+          </actual>
+        </period>
+      </indicator>
+      <indicator measure="1" aggregation-status="true">
+        <title>
+          <narrative># of CSOs (not youth or women led) included in SP programmes </narrative>
+        </title>
+        <reference vocabulary="99" code="SCS063" indicator-uri="https://helpdesk-opendata-minbuza.nl/indicator-codelist " />
+        <baseline year="2021" value="0">
+          <comment>
+            <narrative>CoA organizations have the structures, knowledge, capacities and funding that allow them to successfully engage in SRH-R advocacy.</narrative>
+          </comment>
+        </baseline>
+        <period>
+          <period-start iso-date="2022-01-01" />
+          <period-end iso-date="2022-12-31" />
+          <target value="0">
+            <comment>
+              <narrative>CoA organizations have the structures, knowledge, capacities and funding that allow them to successfully engage in SRH-R advocacy.</narrative>
+            </comment>
+          </target>
+          <actual value="0">
+            <comment>
+              <narrative />
+            </comment>
+          </actual>
+        </period>
+      </indicator>
+      <indicator measure="1" aggregation-status="true">
+        <title>
+          <narrative># of CSOs (not youth or women led) included in SP programmes </narrative>
+        </title>
+        <reference vocabulary="99" code="SCS063" indicator-uri="https://helpdesk-opendata-minbuza.nl/indicator-codelist " />
+        <baseline year="2021" value="0">
+          <comment>
+            <narrative>CoA organizations have the structures, knowledge, capacities and funding that allow them to successfully engage in SRH-R advocacy.</narrative>
+          </comment>
+        </baseline>
+        <period>
+          <period-start iso-date="2023-01-01" />
+          <period-end iso-date="2023-12-31" />
+          <target value="0">
+            <comment>
+              <narrative>CoA organizations have the structures, knowledge, capacities and funding that allow them to successfully engage in SRH-R advocacy.</narrative>
+            </comment>
+          </target>
+          <actual value="1">
+            <comment>
+              <narrative>A new Host organization onboarded in Mid 2023. engaged 9 new local organizations. </narrative>
+            </comment>
+          </actual>
+        </period>
+      </indicator>
+      <indicator measure="1" aggregation-status="true">
+        <title>
+          <narrative># of CSOs which are both women and youth led included in SP programmes </narrative>
+        </title>
+        <reference vocabulary="99" code="SCS064" indicator-uri="https://helpdesk-opendata-minbuza.nl/indicator-codelist " />
+        <baseline year="2021" value="0">
+          <comment>
+            <narrative>CoA organizations have the structures, knowledge, capacities and funding that allow them to successfully engage in SRH-R advocacy.</narrative>
+          </comment>
+        </baseline>
+        <period>
+          <period-start iso-date="2021-01-01" />
+          <period-end iso-date="2021-12-31" />
+          <target value="0">
+            <comment>
+              <narrative>CoA organizations have the structures, knowledge, capacities and funding that allow them to successfully engage in SRH-R advocacy.</narrative>
+            </comment>
+          </target>
+          <actual value="0">
+            <comment>
+              <narrative />
+            </comment>
+          </actual>
+        </period>
+      </indicator>
+      <indicator measure="1" aggregation-status="true">
+        <title>
+          <narrative># of CSOs which are both women and youth led included in SP programmes </narrative>
+        </title>
+        <reference vocabulary="99" code="SCS064" indicator-uri="https://helpdesk-opendata-minbuza.nl/indicator-codelist " />
+        <baseline year="2021" value="0">
+          <comment>
+            <narrative>CoA organizations have the structures, knowledge, capacities and funding that allow them to successfully engage in SRH-R advocacy.</narrative>
+          </comment>
+        </baseline>
+        <period>
+          <period-start iso-date="2022-01-01" />
+          <period-end iso-date="2022-12-31" />
+          <target value="0">
+            <comment>
+              <narrative>CoA organizations have the structures, knowledge, capacities and funding that allow them to successfully engage in SRH-R advocacy.</narrative>
+            </comment>
+          </target>
+          <actual value="0">
+            <comment>
+              <narrative />
+            </comment>
+          </actual>
+        </period>
+      </indicator>
+      <indicator measure="1" aggregation-status="true">
+        <title>
+          <narrative># of CSOs which are both women and youth led included in SP programmes </narrative>
+        </title>
+        <reference vocabulary="99" code="SCS064" indicator-uri="https://helpdesk-opendata-minbuza.nl/indicator-codelist " />
+        <baseline year="2021" value="0">
+          <comment>
+            <narrative>CoA organizations have the structures, knowledge, capacities and funding that allow them to successfully engage in SRH-R advocacy.</narrative>
+          </comment>
+        </baseline>
+        <period>
+          <period-start iso-date="2023-01-01" />
+          <period-end iso-date="2023-12-31" />
+          <target value="0">
+            <comment>
+              <narrative>CoA organizations have the structures, knowledge, capacities and funding that allow them to successfully engage in SRH-R advocacy.</narrative>
+            </comment>
+          </target>
+          <actual value="4">
+            <comment>
+              <narrative>A new Host organization onboarded in Mid 2023. engaged 9 new local organizations. </narrative>
+            </comment>
+          </actual>
+        </period>
+      </indicator>
+      <indicator measure="1" aggregation-status="true">
+        <title>
+          <narrative># of women led CSOs included in SP programmes </narrative>
+        </title>
+        <reference vocabulary="99" code="SCS061" indicator-uri="https://helpdesk-opendata-minbuza.nl/indicator-codelist " />
+        <baseline year="2021" value="0">
+          <comment>
+            <narrative>CoA organizations have the structures, knowledge, capacities and funding that allow them to successfully engage in SRH-R advocacy.</narrative>
+          </comment>
+        </baseline>
+        <period>
+          <period-start iso-date="2024-01-01" />
+          <period-end iso-date="2024-12-31" />
+          <target value="0">
+            <comment>
+              <narrative>CoA organizations have the structures, knowledge, capacities and funding that allow them to successfully engage in SRH-R advocacy.</narrative>
+            </comment>
+          </target>
+          <actual value="0">
+            <comment>
+              <narrative />
+            </comment>
+          </actual>
+        </period>
+      </indicator>
+      <indicator measure="1" aggregation-status="true">
+        <title>
+          <narrative># of youth led CSOs  included in SP programmes </narrative>
+        </title>
+        <reference vocabulary="99" code="SCS062" indicator-uri="https://helpdesk-opendata-minbuza.nl/indicator-codelist " />
+        <baseline year="2021" value="0">
+          <comment>
+            <narrative>CoA organizations have the structures, knowledge, capacities and funding that allow them to successfully engage in SRH-R advocacy.</narrative>
+          </comment>
+        </baseline>
+        <period>
+          <period-start iso-date="2024-01-01" />
+          <period-end iso-date="2024-12-31" />
+          <target value="1">
+            <comment>
+              <narrative>CoA organizations have the structures, knowledge, capacities and funding that allow them to successfully engage in SRH-R advocacy.</narrative>
+            </comment>
+          </target>
+          <actual value="1">
+            <comment>
+              <narrative />
+            </comment>
+          </actual>
+        </period>
+      </indicator>
+      <indicator measure="1" aggregation-status="true">
+        <title>
+          <narrative># of CSOs (not youth or women led) included in SP programmes </narrative>
+        </title>
+        <reference vocabulary="99" code="SCS063" indicator-uri="https://helpdesk-opendata-minbuza.nl/indicator-codelist " />
+        <baseline year="2021" value="0">
+          <comment>
+            <narrative>CoA organizations have the structures, knowledge, capacities and funding that allow them to successfully engage in SRH-R advocacy.</narrative>
+          </comment>
+        </baseline>
+        <period>
+          <period-start iso-date="2024-01-01" />
+          <period-end iso-date="2024-12-31" />
+          <target value="1">
+            <comment>
+              <narrative>CoA organizations have the structures, knowledge, capacities and funding that allow them to successfully engage in SRH-R advocacy.</narrative>
+            </comment>
+          </target>
+          <actual value="1">
+            <comment>
+              <narrative />
+            </comment>
+          </actual>
+        </period>
+      </indicator>
+      <indicator measure="1" aggregation-status="true">
+        <title>
+          <narrative># of CSOs which are both women and youth led included in SP programmes </narrative>
+        </title>
+        <reference vocabulary="99" code="SCS064" indicator-uri="https://helpdesk-opendata-minbuza.nl/indicator-codelist " />
+        <baseline year="2021" value="0">
+          <comment>
+            <narrative>CoA organizations have the structures, knowledge, capacities and funding that allow them to successfully engage in SRH-R advocacy.</narrative>
+          </comment>
+        </baseline>
+        <period>
+          <period-start iso-date="2024-01-01" />
+          <period-end iso-date="2024-12-31" />
+          <target value="14">
+            <comment>
+              <narrative>CoA organizations have the structures, knowledge, capacities and funding that allow them to successfully engage in SRH-R advocacy.</narrative>
+            </comment>
+          </target>
+          <actual value="14">
+            <comment>
+              <narrative />
+            </comment>
+          </actual>
+        </period>
+      </indicator>
+      <indicator measure="1" aggregation-status="true">
+        <title>
+          <narrative># of CSOs which are both women and youth led included in SP programmes </narrative>
+        </title>
+        <reference vocabulary="99" code="SCS064" indicator-uri="https://helpdesk-opendata-minbuza.nl/indicator-codelist " />
+        <baseline year="2021" value="0">
+          <comment>
+            <narrative>CoA organizations have the structures, knowledge, capacities and funding that allow them to successfully engage in SRH-R advocacy.</narrative>
+          </comment>
+        </baseline>
+        <period>
+          <period-start iso-date="2025-01-01" />
+          <period-end iso-date="2025-12-31" />
+          <target value="14">
+            <comment>
+              <narrative>CoA organizations have the structures, knowledge, capacities and funding that allow them to successfully engage in SRH-R advocacy.</narrative>
+            </comment>
+          </target>
+          <actual value="14">
+            <comment>
+              <narrative>In 2025, the Comunity of Action (CoA) in Mozambique, composed of 14 organizations, worked collaboratively throughout the year to implement joint activities, organize the program close-out process, and partner in multiple national and regional initiatives. The CoA members strengthened coordination and collective action, demonstrating increased cohesion and shared ownership of program objectives. In parallel, CoA members and partner civil society organizations (CSOs) initiated the development of a Comprehensive Sexuality Education (CSE) platform, bringing together CoA organizations and other CSOs to advance coordinated advocacy and implementation efforts in this area and to sustain the results obtained so far</narrative>
+            </comment>
+          </actual>
+        </period>
+      </indicator>
+    </result>
+  </iati-activity>
+  

@@ -1,0 +1,195 @@
+<iati-activity last-updated-datetime="2026-09-01T15:01:40Z" xml:lang="en">
+        <iati-identifier>XM-DAC-301-2-110791-001</iati-identifier>
+        <reporting-org type="15" ref="XM-DAC-301-2">
+            <narrative xml:lang="en">International Development Research Centre</narrative>
+            <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            <narrative xml:lang="es">Centro Internacional de Investigaciones para el Desarrollo</narrative>
+        </reporting-org>
+        <title>
+            <narrative xml:lang="en">Youth engagement for a democratic future in Bangladesh</narrative>
+            <narrative xml:lang="fr">Engagement des jeunes pour un avenir démocratique au Bangladesh</narrative>
+        </title>
+        <description type="1">
+            <narrative xml:lang="en">Bangladesh is experiencing a significant political transition, propelled by dynamic youth-led movements.  Bangladeshi youth movements played a critical role in bringing about this transition, driven by profound concerns for their social, economic and political future. However, young people remain largely underrepresented and marginalized within civic and policy spheres. What limited data exists on Bangladeshi youth is fragmented and predominantly focused on urban areas. The data fails to capture their diverse realities, aspirations, states of psychological wellbeing, and the profound inequalities among youth, defined by geography, gender, class and education. This evidence gap, coupled with longstanding social and political barriers, is preventing youth from playing a leadership role in this transition.
+
+This project leverages participatory methods to address evidence gaps and strengthen youth representation during this democratic opportunity in Bangladesh. The research methodology emphasizes participatory, intersectional and community-embedded approaches, positioning youth as co-creators of knowledge. A national youth survey will capture democratic visions and perceptions of youth in Bangladesh, while workshops and collaborative civic platforms will strengthen the capacity of youth groups with regard to research and civic engagement. Upon completion, the project will produce a comprehensive “State of Youth in Bangladesh” report, a robust youth leadership training pipeline and youth-driven civic platforms to strengthen democratic participation of youth from underrepresented groups in Bangladesh. Collectively, these efforts will underpin a policy agenda and plan for civic engagement by youth, to act on their visions for a democratic future in Bangladesh. 
+
+The Power and Participation Research Centre in Bangladesh will lead research on the political participation of youth in Bangladesh. Additional research will integrate a focus on democratic governance and Indigenous Peoples' youth groups in Bangladesh.</narrative>
+            <narrative xml:lang="fr">Le Bangladesh connaît une transition politique importante, propulsée par des mouvements dynamiques dirigés par des jeunes. Les mouvements de jeunesse bangladais ont joué un rôle essentiel dans cette transition, motivés par de profondes préoccupations pour leur avenir social, économique et politique. Cependant, les jeunes demeurent largement sous-représentés et marginalisés dans les sphères civiques et politiques. Les données limitées sur les jeunes bangladais sont fragmentées et principalement axées sur les zones urbaines. Les données ne parviennent pas à saisir leurs diverses réalités, leurs aspirations, leurs états de bien-être psychologique et les profondes inégalités entre les jeunes, définies par la géographie, le genre, la classe et l’éducation. Cette lacune en matière de données probantes, combinée à des obstacles sociaux et politiques de longue date, empêche les jeunes de jouer un rôle de leadership dans cette transition.
+
+Ce projet tire parti de méthodes participatives pour combler les lacunes en matière de données probantes et renforcer la représentation des jeunes pendant cette occasion démocratique au Bangladesh. La méthodologie de recherche met l’accent sur des approches participatives, intersectionnelles et intégrées à la communauté, positionnant les jeunes comme des personnes cocréatrices de connaissances. Un sondage national auprès des jeunes saisira les visions et les perceptions démocratiques des jeunes du Bangladesh, tandis que des ateliers et des plateformes civiques collaboratives renforceront la capacité des groupes de jeunes en matière de recherche et d’engagement civique. Une fois terminé, le projet produira un rapport complet sur l’état de la jeunesse au Bangladesh, une solide filière de formation en leadership pour les jeunes et des plateformes civiques dirigées par les jeunes pour renforcer la participation démocratique des jeunes issus de groupes sous-représentés au Bangladesh. Collectivement, ces efforts sous-tendront un programme politique et un plan d’engagement civique des jeunes, afin d’agir sur leurs visions d’un avenir démocratique au Bangladesh. 
+
+Le Power and Participation Research Centre au Bangladesh dirigera la recherche sur la participation politique des jeunes au Bangladesh. D’autres recherches porteront sur la gouvernance démocratique et les groupes de jeunes des peuples autochtones au Bangladesh.</narrative>
+        </description>
+        <participating-org role="2" type="22">
+            <narrative xml:lang="en">Power and Participation Research Centre</narrative>
+        </participating-org>
+        <participating-org role="3" type="15" ref="XM-DAC-301-2">
+            <narrative xml:lang="en">International Development Research Centre</narrative>
+            <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+        </participating-org>
+        <participating-org role="4" type="22">
+            <narrative xml:lang="en">Power and Participation Research Centre</narrative>
+        </participating-org>
+        <participating-org role="1" type="10" ref="XM-DAC-301-2">
+            <narrative xml:lang="en">Canada. Parliament</narrative>
+            <narrative xml:lang="fr">Canada. Parlement</narrative>
+            <narrative xml:lang="es">Canadá. Parlamento</narrative>
+        </participating-org>
+        <activity-status code="2" />
+        <activity-date iso-date="2025-09-01" type="2" />
+        <activity-date iso-date="2028-09-01" type="3" />
+        <contact-info type="1">
+            <organisation>
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </organisation>
+            <telephone>(+1) 613-236-6163</telephone>
+            <email>info@idrc.ca</email>
+            <website>http://www.idrc.ca</website>
+            <mailing-address>
+                <narrative xml:lang="en">PO Box 8500, Ottawa ON Canada, K1G 3H9</narrative>
+                <narrative xml:lang="fr">CP 8500, Ottawa ON Canada, K1G 3H9</narrative>
+            </mailing-address>
+        </contact-info>
+        <activity-scope code="4" />
+        <recipient-country code="BD" percentage="100" />
+        <sector vocabulary="1" code="15150" percentage="100" />
+        <policy-marker vocabulary="1" code="1" significance="1" />
+        <policy-marker vocabulary="1" code="2" significance="0" />
+        <policy-marker vocabulary="1" code="3" significance="2" />
+        <policy-marker vocabulary="1" code="4" significance="0" />
+        <policy-marker vocabulary="1" code="5" significance="0" />
+        <policy-marker vocabulary="1" code="6" significance="0" />
+        <policy-marker vocabulary="1" code="7" significance="0" />
+        <policy-marker vocabulary="1" code="8" significance="0" />
+        <policy-marker vocabulary="1" code="9" significance="0" />
+        <collaboration-type code="1" />
+        <default-flow-type code="10" />
+        <default-finance-type code="110" />
+        <default-aid-type code="C01" />
+        <default-tied-status code="5" />
+        <budget status="2" type="1">
+            <period-start iso-date="2025-04-01" />
+            <period-end iso-date="2026-03-31" />
+            <value currency="CAD" value-date="2026-03-31">557000.00</value>
+        </budget>
+        <budget status="2" type="2">
+            <period-start iso-date="2026-04-01" />
+            <period-end iso-date="2027-03-31" />
+            <value currency="CAD" value-date="2027-03-31">0.00</value>
+        </budget>
+        <planned-disbursement type="1">
+            <period-start iso-date="2025-04-01" />
+            <period-end iso-date="2026-03-31" />
+            <value currency="CAD" value-date="2025-04-01">137400.00</value>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="22">
+                <narrative xml:lang="en">Power and Participation Research Centre</narrative>
+            </receiver-org>
+        </planned-disbursement>
+        <planned-disbursement type="1">
+            <period-start iso-date="2028-04-01" />
+            <period-end iso-date="2029-03-31" />
+            <value currency="CAD" value-date="2028-04-01">86909.00</value>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="22">
+                <narrative xml:lang="en">Power and Participation Research Centre</narrative>
+            </receiver-org>
+        </planned-disbursement>
+        <planned-disbursement type="1">
+            <period-start iso-date="2027-04-01" />
+            <period-end iso-date="2028-03-31" />
+            <value currency="CAD" value-date="2027-04-01">130859.00</value>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="22">
+                <narrative xml:lang="en">Power and Participation Research Centre</narrative>
+            </receiver-org>
+        </planned-disbursement>
+        <planned-disbursement type="1">
+            <period-start iso-date="2026-04-01" />
+            <period-end iso-date="2027-03-31" />
+            <value currency="CAD" value-date="2026-04-01">201832.00</value>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="22">
+                <narrative xml:lang="en">Power and Participation Research Centre</narrative>
+            </receiver-org>
+        </planned-disbursement>
+        <transaction>
+            <transaction-type code="3" />
+            <transaction-date iso-date="2025-09-30" />
+            <value currency="CAD" value-date="2025-09-30">137400.00</value>
+            <description>
+                <narrative xml:lang="en">Disbursement</narrative>
+                <narrative xml:lang="fr">Décaissement</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="22">
+                <narrative xml:lang="en">Power and Participation Research Centre</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="2" />
+            <transaction-date iso-date="2025-09-30" />
+            <value currency="CAD" value-date="2025-09-30">137400.00</value>
+            <description>
+                <narrative xml:lang="en">Outgoing Commitment</narrative>
+                <narrative xml:lang="fr">Engagement sortant</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="22">
+                <narrative xml:lang="en">Power and Participation Research Centre</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="11" />
+            <transaction-date iso-date="2025-09-30" />
+            <value currency="CAD" value-date="2025-09-30">557000.00</value>
+            <description>
+                <narrative xml:lang="en">Incoming Commitment</narrative>
+                <narrative xml:lang="fr">Engagement entrant</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">Canada. Parliament</narrative>
+                <narrative xml:lang="fr">Canada. Parlement</narrative>
+                <narrative xml:lang="es">Canadá. Parlamento</narrative>
+            </provider-org>
+            <receiver-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <conditions attached="1">
+            <condition type="2">
+                <narrative xml:lang="en">Grant is conditional on completion of specified terms of reference, receipt of specified deliverables</narrative>
+                <narrative xml:lang="fr">La bourse est octroyée à condition de respecter le mandat établi et de livrer les résultats attendus</narrative>
+            </condition>
+            <condition type="3">
+                <narrative xml:lang="en">Grant is conditional on periodic submission of a detailed accounting of expenditure of funds received from IDRC accompanied by estimation of budget for the next reporting period</narrative>
+                <narrative xml:lang="fr">La bourse est octroyée à condition de périodiquement présenter une justification détaillée de l'utilisation des fonds versés par le CRDI ainsi qu'une estimation budgétaire de la période de rapport suivante</narrative>
+            </condition>
+        </conditions>
+    </iati-activity>
+
+    

@@ -1,0 +1,23 @@
+---
+title: "for the Next Einstein Forum Africa SDGs Week"
+descriptions: [{"line": "description; narrative: The African Institute for Mathematical Sciences (AIMS) is Africa\u2019s first and largest network of centers of excellence for innovative postgraduate training in mathematical sciences. The Next Einstein Forum (NEF) is one AIMS\u2019 strategic public engagement initiatives that connects science, society, and policy in Africa to the rest of the world for human development. This grant will support the NEF Africa Sustainable Development Goals (SDGs) Week, which aims to spotlight and celebrate youth-led initiatives and innovations that contribute to advancing the SDGs across Africa. By showcasing youth participation and leadership, this event also aspires to inspire, empower, and amplify the voices of young trailblazers who are driving positive change in their communities and beyond. The event will mobilize the NEF Ambassadors from 15 African countries across all regions (North, South, East, West and Central Africa); the outcomes, lessons learned, and recommendations from the week will be shared at a NEF Ambassador\u2019s session at the UN World Data Forum 2024 in Medellin, Colombia. Given the focus on youth and citizen-led initiatives in data, this grant is a collaboration between Hewlett's Evidence-Informed Policymaking and Inclusive Governance teams.", "type": null, "text": "The African Institute for Mathematical Sciences (AIMS) is Africa\u2019s first and largest network of centers of excellence for innovative postgraduate training in mathematical sciences. The Next Einstein Forum (NEF) is one AIMS\u2019 strategic public engagement initiatives that connects science, society, and policy in Africa to the rest of the world for human development. This grant will support the NEF Africa Sustainable Development Goals (SDGs) Week, which aims to spotlight and celebrate youth-led initiatives and innovations that contribute to advancing the SDGs across Africa. By showcasing youth participation and leadership, this event also aspires to inspire, empower, and amplify the voices of young trailblazers who are driving positive change in their communities and beyond. The event will mobilize the NEF Ambassadors from 15 African countries across all regions (North, South, East, West and Central Africa); the outcomes, lessons learned, and recommendations from the week will be shared at a NEF Ambassador\u2019s session at the UN World Data Forum 2024 in Medellin, Colombia. Given the focus on youth and citizen-led initiatives in data, this grant is a collaboration between Hewlett's Evidence-Informed Policymaking and Inclusive Governance teams."}]
+status: "implementation"
+planned_start:
+  line: "activity-date type=\"1\" iso-date=\"2024-06-20\""
+  date: "2024-06-20"
+actual_start: null
+planned_end:
+  line: "activity-date type=\"3\" iso-date=\"2026-11-30\""
+  date: "2026-11-30"
+actual_end: null
+places: [{"line": "recipient-country code=\"RW\" percentage=\"100.0\"", "kind": "country", "code": "RW", "name": null, "percentage": "100.0"}, {"line": "recipient-region code=\"298\" percentage=\"100.0\"; narrative: International > Africa > Eastern Africa > Rwanda", "kind": "region", "code": "298", "name": "International > Africa > Eastern Africa > Rwanda", "percentage": "100.0"}]
+sectors: [{"line": "sector vocabulary=\"99\" percentage=\"100.0\" code=\"998\"; narrative: Gender Equity & Governance", "vocabulary": "99", "code": "998", "name": "Gender Equity & Governance"}]
+organisations: [{"line": "participating-org role=\"1\" type=\"60\" ref=\"US-EIN-941655673\"; narrative: The William and Flora Hewlett Foundation", "name": "The William and Flora Hewlett Foundation", "reference": "US-EIN-941655673", "roles": ["funding"]}, {"line": "participating-org role=\"4\" ref=\"null\"; narrative: African Institute for Mathematical Sciences", "name": "African Institute for Mathematical Sciences", "reference": null, "roles": ["implementing"]}]
+commitments: [{"line": "transaction; transaction-type code=\"2\"; transaction-date iso-date=\"2024-06-18\"; value value-date=\"2024-06-18\": 300000; provider-org ref=\"US-EIN-941655673\"; narrative: The William and Flora Hewlett Foundation; receiver-org ref=\"null\"; narrative: African Institute for Mathematical Sciences; disbursement-channel code=\"2\"", "kind": "outgoing", "value": "300000", "date": "2024-06-18", "currency": "USD"}]
+budgets: []
+documents: []
+grade: "likely"
+topics: [{"name": "governance", "mark": "secondary"}]
+link: "https://datastore.iatistandard.org/activity/US-EIN-941655673-2024-04011-GRA"
+identifier: "US-EIN-941655673-2024-04011-GRA"
+---

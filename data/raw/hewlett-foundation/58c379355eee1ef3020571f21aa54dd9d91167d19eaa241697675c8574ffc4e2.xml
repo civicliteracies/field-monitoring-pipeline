@@ -1,0 +1,105 @@
+<iati-activity last-updated-datetime="2026-06-09T23:00:30Z" xml:lang="en" default-currency="USD">
+    <iati-identifier>US-EIN-941655673-2023-02023-GRA</iati-identifier>
+    <reporting-org ref="US-EIN-941655673" type="60">
+      <narrative>The William and Flora Hewlett Foundation</narrative>
+    </reporting-org>
+    <title>
+      <narrative>for a project to inform citizens about the quality of public service delivery</narrative>
+    </title>
+    <description>
+      <narrative>The Center for Democratic Development (CDD-Ghana) is a nonpartisan, nongovernmental, not-for-profit research and policy advocacy think tank working to promote democracy, good governance, and inclusive development in Ghana and Africa. With this grant, CDD-Ghana will continue the I Am Aware initiative, which aims to improve the provision of quality public goods and services through an informed, citizen collective action and engagement with local government authorities in Ghana. (Strategy: Inclusive Governance)</narrative>
+    </description>
+    <participating-org role="1" type="60" ref="US-EIN-941655673">
+      <narrative>The William and Flora Hewlett Foundation</narrative>
+    </participating-org>
+    <participating-org role="4" ref="null">
+      <narrative>CDD-Ghana</narrative>
+    </participating-org>
+    <other-identifier ref="2023-02023-GRA" type="A1" />
+    <activity-status code="2" />
+    <activity-date type="1" iso-date="2023-03-31" />
+    <activity-date type="3" iso-date="2026-12-31" />
+    <contact-info>
+      <organisation>
+        <narrative>CDD-Ghana</narrative>
+      </organisation>
+      <telephone>None</telephone>
+      <website>www.cddgh.org</website>
+      <mailing-address>
+        <narrative>None</narrative>
+      </mailing-address>
+    </contact-info>
+    <recipient-country code="GH" percentage="100.0" />
+    <recipient-region code="298" percentage="100.0">
+      <narrative>International &gt; Africa &gt; Western Africa &gt; Ghana</narrative>
+    </recipient-region>
+    <sector vocabulary="99" percentage="100.0" code="998">
+      <narrative>Gender Equity &amp; Governance</narrative>
+    </sector>
+    <collaboration-type code="3" />
+    <default-flow-type code="30" />
+    <default-finance-type code="110" />
+    <default-aid-type code="C01" />
+    <default-tied-status code="5" />
+    <transaction>
+      <transaction-type code="2" />
+      <transaction-date iso-date="2023-02-21" />
+      <value value-date="2023-02-21">950000</value>
+      <provider-org ref="US-EIN-941655673">
+        <narrative>The William and Flora Hewlett Foundation</narrative>
+      </provider-org>
+      <receiver-org ref="null">
+        <narrative>CDD-Ghana</narrative>
+      </receiver-org>
+      <disbursement-channel code="2" />
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2023-05-22" />
+      <value value-date="2023-05-22">299520</value>
+      <provider-org ref="US-EIN-941655673">
+        <narrative>The William and Flora Hewlett Foundation</narrative>
+      </provider-org>
+      <receiver-org ref="null">
+        <narrative>CDD-Ghana</narrative>
+      </receiver-org>
+      <disbursement-channel code="2" />
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2024-06-10" />
+      <value value-date="2024-06-10">228640</value>
+      <provider-org ref="US-EIN-941655673">
+        <narrative>The William and Flora Hewlett Foundation</narrative>
+      </provider-org>
+      <receiver-org ref="null">
+        <narrative>CDD-Ghana</narrative>
+      </receiver-org>
+      <disbursement-channel code="2" />
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2025-06-16" />
+      <value value-date="2025-06-16">300550</value>
+      <provider-org ref="US-EIN-941655673">
+        <narrative>The William and Flora Hewlett Foundation</narrative>
+      </provider-org>
+      <receiver-org ref="null">
+        <narrative>CDD-Ghana</narrative>
+      </receiver-org>
+      <disbursement-channel code="2" />
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2026-06-09" />
+      <value value-date="2026-06-09">121290</value>
+      <provider-org ref="US-EIN-941655673">
+        <narrative>The William and Flora Hewlett Foundation</narrative>
+      </provider-org>
+      <receiver-org ref="null">
+        <narrative>CDD-Ghana</narrative>
+      </receiver-org>
+      <disbursement-channel code="2" />
+    </transaction>
+  </iati-activity>
+  

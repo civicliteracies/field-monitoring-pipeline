@@ -1,0 +1,69 @@
+<iati-activity last-updated-datetime="2026-04-01T12:30:43Z" xml:lang="en" default-currency="USD">
+    <iati-identifier>US-EIN-941655673-2025-05355-GRA</iati-identifier>
+    <reporting-org ref="US-EIN-941655673" type="60">
+      <narrative>The William and Flora Hewlett Foundation</narrative>
+    </reporting-org>
+    <title>
+      <narrative>for organizational strategic planning</narrative>
+    </title>
+    <description>
+      <narrative>Founded in 2016, JGEN Senegal is led by young Senegalese feminists. The association works on gender issues, sexual and reproductive rights, and feminist movement building in Francophone Africa. With this organizational effectiveness grant JGEN will be able to update its 2023-2027 Strategic Plan. (Strategy: Inclusive Governance)</narrative>
+    </description>
+    <participating-org role="1" type="60" ref="US-EIN-941655673">
+      <narrative>The William and Flora Hewlett Foundation</narrative>
+    </participating-org>
+    <participating-org role="4" ref="null">
+      <narrative>JGEN Sénégal</narrative>
+    </participating-org>
+    <other-identifier ref="2025-05355-GRA" type="A1" />
+    <activity-status code="2" />
+    <activity-date type="1" iso-date="2025-03-01" />
+    <activity-date type="3" iso-date="2026-03-01" />
+    <contact-info>
+      <organisation>
+        <narrative>JGEN Sénégal</narrative>
+      </organisation>
+      <telephone>None</telephone>
+      <website>https://jgen.sn</website>
+      <mailing-address>
+        <narrative>None</narrative>
+      </mailing-address>
+    </contact-info>
+    <recipient-country code="SN" percentage="100.0" />
+    <recipient-region code="298" percentage="100.0">
+      <narrative>International &gt; Africa &gt; Western Africa &gt; Senegal</narrative>
+    </recipient-region>
+    <sector vocabulary="99" percentage="100.0" code="998">
+      <narrative>OE</narrative>
+    </sector>
+    <collaboration-type code="3" />
+    <default-flow-type code="30" />
+    <default-finance-type code="110" />
+    <default-aid-type code="C01" />
+    <default-tied-status code="5" />
+    <transaction>
+      <transaction-type code="2" />
+      <transaction-date iso-date="2025-03-31" />
+      <value value-date="2025-03-31">30000</value>
+      <provider-org ref="US-EIN-941655673">
+        <narrative>The William and Flora Hewlett Foundation</narrative>
+      </provider-org>
+      <receiver-org ref="null">
+        <narrative>JGEN Sénégal</narrative>
+      </receiver-org>
+      <disbursement-channel code="2" />
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2025-04-14" />
+      <value value-date="2025-04-14">30000</value>
+      <provider-org ref="US-EIN-941655673">
+        <narrative>The William and Flora Hewlett Foundation</narrative>
+      </provider-org>
+      <receiver-org ref="null">
+        <narrative>JGEN Sénégal</narrative>
+      </receiver-org>
+      <disbursement-channel code="2" />
+    </transaction>
+  </iati-activity>
+  

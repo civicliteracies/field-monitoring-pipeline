@@ -1,0 +1,210 @@
+<iati-activity last-updated-datetime="2026-09-01T15:01:40Z" xml:lang="en">
+        <iati-identifier>XM-DAC-301-2-110339-005</iati-identifier>
+        <reporting-org type="15" ref="XM-DAC-301-2">
+            <narrative xml:lang="en">International Development Research Centre</narrative>
+            <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            <narrative xml:lang="es">Centro Internacional de Investigaciones para el Desarrollo</narrative>
+        </reporting-org>
+        <title>
+            <narrative xml:lang="en">Opening civic spaces through education for marginalized youth: Access to higher education for Rohingya students in Myanmar and Bangladesh</narrative>
+            <narrative xml:lang="fr">Ouvrir des espaces civiques: accès à l’enseignement supérieur pour les étudiantes et étudiants rohingyas au Myanmar et au Bangladesh</narrative>
+        </title>
+        <description type="1">
+            <narrative xml:lang="en">For decades, the Rohingya minority in Myanmar has endured extreme marginalization and persecution. In 1982, the Citizenship Law stripped most Rohingya of their citizenship, leaving them stateless. They have been excluded from Myanmar's official list of 135 ethnic groups, leading to discrimination, especially in access to education. In 2017, a significant attack on the Rohingya resulted in the displacement of over half a million people to southern Bangladesh. The 2021 overthrow of Myanmar's democratically elected government has made it even more challenging for the Rohingya to establish their identity. As their prospects of returning to Myanmar remain uncertain, they seek assistance to amplify their voices within the Myanmar diaspora. Their desire for increased pathways for democratic participation in civil society (in-country and within the diaspora) is paired with a renewed focus on improving access to education, particularly higher education. Despite limited access to education within refugee camps, some Rohingya households have individuals with educational achievements. Online universities have become a lifeline for determined Rohingya youth, offering opportunities to become advocates for their community. 
+
+The Knowledge for Democracy Myanmar (K4DM) initiative, a partnership between IDRC and Global Affairs Canada, aims to empower a new generation of ethnically diverse students and researchers within the Myanmar diaspora and institutions outside the country. The effort utilizes online courses, fellowships and digital research platforms to overcome barriers to education and research. 
+
+This project aims to enhance democratic participation of the Rohingya by helping with the transition from high school to online university education. It aligns with the K4DM initiative’s goal of expanding educational access and civic participation for the Rohingya, using online training to the dispersed and marginalized community, primarily in Bangladesh. It aims to facilitate the journey from high school to university for motivated young Rohingya individuals in refugee camps in Bangladesh. It will focus on improving opportunities of 40 Rohingya students in different locations to graduate from high school and examine higher-education options.</narrative>
+            <narrative xml:lang="fr">Depuis des décennies, la minorité Rohingya au Myanmar subit une marginalisation et une persécution extrêmes. En 1982, la Loi sur la citoyenneté a privé la plupart des Rohingyas de leur citoyenneté, les laissant apatrides. Ils ont été exclus de la liste officielle des 135 groupes ethniques du Myanmar, ce qui entraîne des discriminations, notamment en matière d’accès à l’éducation. En 2017, une importante attaque contre les Rohingyas a entraîné le déplacement de plus d’un demi-million de personnes vers le sud du Bangladesh. En 2021, le renversement du gouvernement démocratiquement élu du Myanmar a rendu encore plus difficile l’établissement de l’identité des Rohingyas. Comme leurs perspectives de retour au Myanmar restent incertaines, ils cherchent à obtenir de l’aide pour faire entendre leur voix au sein de la diaspora du Myanmar. Leur désir d’accroître les possibilités de participation démocratique à la société civile (dans le pays et au sein de la diaspora) s’accompagne d’un regain d’intérêt pour l’amélioration de l’accès à l’éducation, en particulier à l’enseignement supérieur. Les universités en ligne sont devenues une bouée de sauvetage pour les jeunes Rohingyas déterminés, leur offrant la possibilité de devenir des défenseurs de leur communauté. 
+
+L’initiative du savoir au service de la démocratie au Myanmar (K4DM), un partenariat entre le CRDI et Affaires mondiales Canada, vise à donner les moyens d’agir à une nouvelle génération d’étudiantes et étudiants et de chercheures et chercheurs d’origines ethniques diverses au sein de la diaspora du Myanmar et d’institutions à l’extérieur du pays. Cet effort utilise des cours en ligne, des programmes de bourses et des plateformes de recherche numérique pour surmonter les obstacles à l’éducation et à la recherche. 
+
+Ce projet vise à renforcer la participation démocratique des Rohingyas en les aidant à passer de l’école secondaire à l’enseignement universitaire en ligne. Il s’inscrit dans l’objectif de l’initiative K4DM d’élargir l’accès à l’éducation et la participation civique des Rohingyas, en utilisant la formation en ligne pour la communauté dispersée et marginalisée, principalement au Bangladesh. Il vise à faciliter le passage de l’école secondaire à l’université pour les jeunes Rohingyas motivés qui vivent dans les camps de personnes réfugiées au Bangladesh. Il s’agira d’améliorer les chances de 40 étudiantes et étudiants rohingyas dans différentes localités d’obtenir leur diplôme de fin d’études secondaires et d’examiner les possibilités d’enseignement supérieur. </narrative>
+        </description>
+        <participating-org role="3" type="15" ref="XM-DAC-301-2">
+            <narrative xml:lang="en">International Development Research Centre</narrative>
+            <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+        </participating-org>
+        <participating-org role="4" type="21">
+            <narrative xml:lang="en">Parami University, Inc.</narrative>
+        </participating-org>
+        <participating-org role="1" type="10" ref="XM-DAC-301-2">
+            <narrative xml:lang="en">Canada. Parliament</narrative>
+            <narrative xml:lang="fr">Canada. Parlement</narrative>
+            <narrative xml:lang="es">Canadá. Parlamento</narrative>
+        </participating-org>
+        <participating-org role="2" type="21">
+            <narrative xml:lang="en">Parami University, Inc.</narrative>
+        </participating-org>
+        <activity-status code="4" />
+        <activity-date iso-date="2026-03-15" type="2" />
+        <activity-date iso-date="2026-05-15" type="3" />
+        <activity-date iso-date="2026-07-08" type="4" />
+        <contact-info type="1">
+            <organisation>
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </organisation>
+            <telephone>(+1) 613-236-6163</telephone>
+            <email>info@idrc.ca</email>
+            <website>http://www.idrc.ca</website>
+            <mailing-address>
+                <narrative xml:lang="en">PO Box 8500, Ottawa ON Canada, K1G 3H9</narrative>
+                <narrative xml:lang="fr">CP 8500, Ottawa ON Canada, K1G 3H9</narrative>
+            </mailing-address>
+        </contact-info>
+        <activity-scope code="4" />
+        <recipient-country code="MM" percentage="100" />
+        <sector vocabulary="1" code="15110" percentage="100" />
+        <policy-marker vocabulary="1" code="1" significance="0" />
+        <policy-marker vocabulary="1" code="2" significance="0" />
+        <policy-marker vocabulary="1" code="3" significance="2" />
+        <policy-marker vocabulary="1" code="4" significance="0" />
+        <policy-marker vocabulary="1" code="5" significance="0" />
+        <policy-marker vocabulary="1" code="6" significance="0" />
+        <policy-marker vocabulary="1" code="7" significance="0" />
+        <policy-marker vocabulary="1" code="8" significance="0" />
+        <policy-marker vocabulary="1" code="9" significance="0" />
+        <collaboration-type code="1" />
+        <default-flow-type code="10" />
+        <default-finance-type code="110" />
+        <default-aid-type code="C01" />
+        <default-tied-status code="5" />
+        <budget status="2" type="2">
+            <period-start iso-date="2026-04-01" />
+            <period-end iso-date="2027-03-31" />
+            <value currency="CAD" value-date="2027-03-31">0.00</value>
+        </budget>
+        <budget status="2" type="1">
+            <period-start iso-date="2025-04-01" />
+            <period-end iso-date="2026-03-31" />
+            <value currency="CAD" value-date="2026-03-31">13200.00</value>
+        </budget>
+        <planned-disbursement type="1">
+            <period-start iso-date="2025-04-01" />
+            <period-end iso-date="2026-03-31" />
+            <value currency="CAD" value-date="2025-04-01">11880.00</value>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="21">
+                <narrative xml:lang="en">Parami University, Inc.</narrative>
+            </receiver-org>
+        </planned-disbursement>
+        <planned-disbursement type="1">
+            <period-start iso-date="2026-04-01" />
+            <period-end iso-date="2027-03-31" />
+            <value currency="CAD" value-date="2026-04-01">1320.00</value>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="21">
+                <narrative xml:lang="en">Parami University, Inc.</narrative>
+            </receiver-org>
+        </planned-disbursement>
+        <transaction>
+            <transaction-type code="2" />
+            <transaction-date iso-date="2026-03-31" />
+            <value currency="CAD" value-date="2026-03-31">11880.00</value>
+            <description>
+                <narrative xml:lang="en">Outgoing Commitment</narrative>
+                <narrative xml:lang="fr">Engagement sortant</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="21">
+                <narrative xml:lang="en">Parami University, Inc.</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="2" />
+            <transaction-date iso-date="2026-06-30" />
+            <value currency="CAD" value-date="2026-06-30">1320.00</value>
+            <description>
+                <narrative xml:lang="en">Outgoing Commitment</narrative>
+                <narrative xml:lang="fr">Engagement sortant</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="21">
+                <narrative xml:lang="en">Parami University, Inc.</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="11" />
+            <transaction-date iso-date="2026-03-31" />
+            <value currency="CAD" value-date="2026-03-31">13200.00</value>
+            <description>
+                <narrative xml:lang="en">Incoming Commitment</narrative>
+                <narrative xml:lang="fr">Engagement entrant</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">Canada. Parliament</narrative>
+                <narrative xml:lang="fr">Canada. Parlement</narrative>
+                <narrative xml:lang="es">Canadá. Parlamento</narrative>
+            </provider-org>
+            <receiver-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="3" />
+            <transaction-date iso-date="2026-03-31" />
+            <value currency="CAD" value-date="2026-03-31">11880.00</value>
+            <description>
+                <narrative xml:lang="en">Disbursement</narrative>
+                <narrative xml:lang="fr">Décaissement</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="21">
+                <narrative xml:lang="en">Parami University, Inc.</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="3" />
+            <transaction-date iso-date="2026-06-30" />
+            <value currency="CAD" value-date="2026-06-30">1320.00</value>
+            <description>
+                <narrative xml:lang="en">Disbursement</narrative>
+                <narrative xml:lang="fr">Décaissement</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="21">
+                <narrative xml:lang="en">Parami University, Inc.</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <related-activity ref="XM-DAC-301-2-110339-001" type="3" />
+        <related-activity ref="XM-DAC-301-2-110339-003" type="3" />
+        <related-activity ref="XM-DAC-301-2-110339-004" type="3" />
+        <related-activity ref="XM-DAC-301-2-110339-002" type="3" />
+        <conditions attached="1">
+            <condition type="3">
+                <narrative xml:lang="en">Grant is conditional on periodic submission of a detailed accounting of expenditure of funds received from IDRC accompanied by estimation of budget for the next reporting period</narrative>
+                <narrative xml:lang="fr">La bourse est octroyée à condition de périodiquement présenter une justification détaillée de l'utilisation des fonds versés par le CRDI ainsi qu'une estimation budgétaire de la période de rapport suivante</narrative>
+            </condition>
+            <condition type="2">
+                <narrative xml:lang="en">Grant is conditional on completion of specified terms of reference, receipt of specified deliverables</narrative>
+                <narrative xml:lang="fr">La bourse est octroyée à condition de respecter le mandat établi et de livrer les résultats attendus</narrative>
+            </condition>
+        </conditions>
+    </iati-activity>
+
+    

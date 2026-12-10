@@ -1,0 +1,195 @@
+<iati-activity last-updated-datetime="2026-09-01T15:01:40Z" xml:lang="en">
+        <iati-identifier>XM-DAC-301-2-110901-001</iati-identifier>
+        <reporting-org type="15" ref="XM-DAC-301-2">
+            <narrative xml:lang="en">International Development Research Centre</narrative>
+            <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            <narrative xml:lang="es">Centro Internacional de Investigaciones para el Desarrollo</narrative>
+        </reporting-org>
+        <title>
+            <narrative xml:lang="en">HARMONY: Integrated psychosocial wellbeing support to improve access to family planning among migrant women in Thailand</narrative>
+            <narrative xml:lang="fr">HARMONY : Soutien intégré au bien-être psychosocial pour améliorer l’accès à la planification familiale chez les femmes migrantes en Thaïlande</narrative>
+        </title>
+        <description type="1">
+            <narrative xml:lang="en">Migrant women in Thailand, particularly from Myanmar, Cambodia and Laos, face a complex web of intersecting vulnerabilities that hinder their access to quality, rights-based family planning services. Despite national commitments to universal health coverage and the introduction of migrant-inclusive policies, these women often remain excluded from care due to legal, linguistic, geographic and psychosocial barriers. Psychosocial distress — manifesting as stress, anxiety and depression — further reduces women’s motivation and capacity to seek contraceptive services. Structural discrimination, misinformation and the absence of culturally appropriate counseling compound these challenges, perpetuating health inequities. 
+
+This project responds to a clear health service gap by designing an integrated, evidence-based psychosocial wellbeing model tailored to the realities of migrant women’s lives. It will co-develop and evaluate a culturally adapted psychosocial wellbeing intervention model to enhance family planning access among migrant women in Thailand. The study will assess the intervention’s effectiveness, acceptability and scalability in migrant-friendly health facilities. 
+
+Expected outcomes include improved psychosocial wellbeing, increased uptake of family planning services and strengthened capacity of health-care providers to deliver gender-sensitive, integrated care. Key outputs will include a validated intervention model, training tools for providers, policy briefs and evidence to support integration of psychosocial support into Thailand’s sexual and reproductive health and rights strategies.</narrative>
+            <narrative xml:lang="fr">Les femmes migrantes en Thaïlande, en particulier du Myanmar, du Cambodge et du Laos, sont confrontées à un réseau complexe de vulnérabilités qui entravent leur accès à des services de planification familiale de qualité et fondés sur les droits. Malgré les engagements nationaux à l’égard de la couverture sanitaire universelle et de l’introduction de politiques inclusives pour les personnes migrantes, ces femmes demeurent souvent exclues des soins en raison d’obstacles juridiques, linguistiques, géographiques et psychosociaux. La détresse psychosociale, qui se manifeste par le stress, l’anxiété et la dépression, réduit davantage la motivation et la capacité des femmes à rechercher des services contraceptifs. La discrimination structurelle, la désinformation et l’absence de conseils adaptés à la culture aggravent ces défis, perpétuant les inégalités en matière de santé. 
+
+Ce projet répond à une lacune évidente en matière de services de santé en concevant un modèle de bien-être psychosocial intégré et fondé sur des données probantes adapté aux réalités de la vie des femmes migrantes. Il élaborera et évaluera conjointement un modèle d’intervention de bien-être psychosocial adapté à la culture pour améliorer l’accès à la planification familiale chez les femmes migrantes en Thaïlande. L’étude évaluera l’efficacité, l’acceptabilité et l’évolutivité de l’intervention dans les établissements de santé favorables aux personnes migrantes. 
+
+Les résultats attendus comprennent une amélioration du bien-être psychosocial, une utilisation accrue des services de planification familiale et une capacité accrue des prestataires de soins de santé à fournir des soins intégrés et sensibles au genre. Les principaux résultats comprendront un modèle d’intervention validé, des outils de formation pour les prestataires, des notes d’orientation et des données probantes pour soutenir l’intégration du soutien psychosocial dans les stratégies de santé et de droits sexuels et reproductifs de la Thaïlande.</narrative>
+        </description>
+        <participating-org role="2" type="80">
+            <narrative xml:lang="en">Chulalongkorn University</narrative>
+        </participating-org>
+        <participating-org role="3" type="15" ref="XM-DAC-301-2">
+            <narrative xml:lang="en">International Development Research Centre</narrative>
+            <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+        </participating-org>
+        <participating-org role="4" type="80">
+            <narrative xml:lang="en">Chulalongkorn University</narrative>
+        </participating-org>
+        <participating-org role="1" type="10" ref="XM-DAC-301-2">
+            <narrative xml:lang="en">Canada. Parliament</narrative>
+            <narrative xml:lang="fr">Canada. Parlement</narrative>
+            <narrative xml:lang="es">Canadá. Parlamento</narrative>
+        </participating-org>
+        <activity-status code="2" />
+        <activity-date iso-date="2025-12-01" type="2" />
+        <activity-date iso-date="2028-12-01" type="3" />
+        <contact-info type="1">
+            <organisation>
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </organisation>
+            <telephone>(+1) 613-236-6163</telephone>
+            <email>info@idrc.ca</email>
+            <website>http://www.idrc.ca</website>
+            <mailing-address>
+                <narrative xml:lang="en">PO Box 8500, Ottawa ON Canada, K1G 3H9</narrative>
+                <narrative xml:lang="fr">CP 8500, Ottawa ON Canada, K1G 3H9</narrative>
+            </mailing-address>
+        </contact-info>
+        <activity-scope code="4" />
+        <recipient-country code="TH" percentage="100" />
+        <sector vocabulary="1" code="13030" percentage="100" />
+        <policy-marker vocabulary="1" code="1" significance="2" />
+        <policy-marker vocabulary="1" code="2" significance="0" />
+        <policy-marker vocabulary="1" code="3" significance="0" />
+        <policy-marker vocabulary="1" code="4" significance="0" />
+        <policy-marker vocabulary="1" code="5" significance="0" />
+        <policy-marker vocabulary="1" code="6" significance="0" />
+        <policy-marker vocabulary="1" code="7" significance="0" />
+        <policy-marker vocabulary="1" code="8" significance="0" />
+        <policy-marker vocabulary="1" code="9" significance="2" />
+        <collaboration-type code="1" />
+        <default-flow-type code="10" />
+        <default-finance-type code="110" />
+        <default-aid-type code="C01" />
+        <default-tied-status code="5" />
+        <budget status="2" type="2">
+            <period-start iso-date="2026-04-01" />
+            <period-end iso-date="2027-03-31" />
+            <value currency="CAD" value-date="2027-03-31">0.00</value>
+        </budget>
+        <budget status="2" type="1">
+            <period-start iso-date="2025-04-01" />
+            <period-end iso-date="2026-03-31" />
+            <value currency="CAD" value-date="2026-03-31">638900.00</value>
+        </budget>
+        <planned-disbursement type="1">
+            <period-start iso-date="2026-04-01" />
+            <period-end iso-date="2027-03-31" />
+            <value currency="CAD" value-date="2026-04-01">256500.00</value>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="80">
+                <narrative xml:lang="en">Chulalongkorn University</narrative>
+            </receiver-org>
+        </planned-disbursement>
+        <planned-disbursement type="1">
+            <period-start iso-date="2025-04-01" />
+            <period-end iso-date="2026-03-31" />
+            <value currency="CAD" value-date="2025-04-01">69200.00</value>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="80">
+                <narrative xml:lang="en">Chulalongkorn University</narrative>
+            </receiver-org>
+        </planned-disbursement>
+        <planned-disbursement type="1">
+            <period-start iso-date="2028-04-01" />
+            <period-end iso-date="2029-03-31" />
+            <value currency="CAD" value-date="2028-04-01">106972.00</value>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="80">
+                <narrative xml:lang="en">Chulalongkorn University</narrative>
+            </receiver-org>
+        </planned-disbursement>
+        <planned-disbursement type="1">
+            <period-start iso-date="2027-04-01" />
+            <period-end iso-date="2028-03-31" />
+            <value currency="CAD" value-date="2027-04-01">206228.00</value>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="80">
+                <narrative xml:lang="en">Chulalongkorn University</narrative>
+            </receiver-org>
+        </planned-disbursement>
+        <transaction>
+            <transaction-type code="3" />
+            <transaction-date iso-date="2025-12-31" />
+            <value currency="CAD" value-date="2025-12-31">69200.00</value>
+            <description>
+                <narrative xml:lang="en">Disbursement</narrative>
+                <narrative xml:lang="fr">Décaissement</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="80">
+                <narrative xml:lang="en">Chulalongkorn University</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="2" />
+            <transaction-date iso-date="2025-12-31" />
+            <value currency="CAD" value-date="2025-12-31">69200.00</value>
+            <description>
+                <narrative xml:lang="en">Outgoing Commitment</narrative>
+                <narrative xml:lang="fr">Engagement sortant</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="80">
+                <narrative xml:lang="en">Chulalongkorn University</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="11" />
+            <transaction-date iso-date="2025-12-31" />
+            <value currency="CAD" value-date="2025-12-31">638900.00</value>
+            <description>
+                <narrative xml:lang="en">Incoming Commitment</narrative>
+                <narrative xml:lang="fr">Engagement entrant</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">Canada. Parliament</narrative>
+                <narrative xml:lang="fr">Canada. Parlement</narrative>
+                <narrative xml:lang="es">Canadá. Parlamento</narrative>
+            </provider-org>
+            <receiver-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <conditions attached="1">
+            <condition type="2">
+                <narrative xml:lang="en">Grant is conditional on completion of specified terms of reference, receipt of specified deliverables</narrative>
+                <narrative xml:lang="fr">La bourse est octroyée à condition de respecter le mandat établi et de livrer les résultats attendus</narrative>
+            </condition>
+            <condition type="3">
+                <narrative xml:lang="en">Grant is conditional on periodic submission of a detailed accounting of expenditure of funds received from IDRC accompanied by estimation of budget for the next reporting period</narrative>
+                <narrative xml:lang="fr">La bourse est octroyée à condition de périodiquement présenter une justification détaillée de l'utilisation des fonds versés par le CRDI ainsi qu'une estimation budgétaire de la période de rapport suivante</narrative>
+            </condition>
+        </conditions>
+    </iati-activity>
+
+    

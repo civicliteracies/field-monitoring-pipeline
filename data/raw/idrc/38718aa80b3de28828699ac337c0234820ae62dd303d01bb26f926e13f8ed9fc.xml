@@ -1,0 +1,180 @@
+<iati-activity last-updated-datetime="2026-09-01T15:01:40Z" xml:lang="en">
+        <iati-identifier>XM-DAC-301-2-110351-001</iati-identifier>
+        <reporting-org type="15" ref="XM-DAC-301-2">
+            <narrative xml:lang="en">International Development Research Centre</narrative>
+            <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            <narrative xml:lang="es">Centro Internacional de Investigaciones para el Desarrollo</narrative>
+        </reporting-org>
+        <title>
+            <narrative xml:lang="en">Researching Asian information disorder and responses</narrative>
+            <narrative xml:lang="fr">Recherches sur le désordre de l’information en Asie et sur les mesures prises pour y remédier</narrative>
+        </title>
+        <description type="1">
+            <narrative xml:lang="en">With over 2.3 billion internet users, South Asia and Southeast Asia present a complex set of challenges and opportunities for public information. Coordinated inauthentic behaviours and artificial intelligence, the use of social bots and the creation of visual and audio ‘deep fakes’ have all increased the scale and complexity of information integrity in the region. Online disinformation and misinformation campaigns created to mislead, harm or manipulate a person, social group, organization or country have serious social and political consequences, including undermining elections, exacerbating political polarization and deepening social cleavages. Responses to mitigate information disorder are undermined by the lack of effective legal and corporate safeguards, a large and growing population of first-time digital users, decentralized and under-resourced initiatives working to counter disinformation and strengthen digital literacy, and limited understanding of the ever-evolving landscape. 
+
+This project will support creation of a research hub on strengthening information ecosystems to deepen understanding of information disorder and strengthen information integrity approaches in South Asia and Southeast Asia. This hub seeks to improve knowledge of the drivers and impacts of disinformation and to identify areas for policy reform, public action and program investment. It will pursue national or local-level studies that link with comparative research or meta-analysis to inform policy guidance, enhance the impact of ongoing initiatives that respond to disinformation and better anticipate future threats. </narrative>
+            <narrative xml:lang="fr">Avec plus de 2,3 milliards d’internautes, l’Asie du Sud et l’Asie du Sud-Est présentent un ensemble complexe de défis et d’occasions pour l’information publique. La coordination des comportements inauthentiques et de l’intelligence artificielle, l’utilisation de robots sociaux et la création d’hypertrucages visuels et sonores ont toutes augmenté l’ampleur et la complexité de l’intégrité de l’information dans la région. Les campagnes de désinformation et de mésinformation en ligne créées pour induire en erreur, nuire ou manipuler une personne, un groupe social, une organisation ou un pays ont de graves conséquences sociales et politiques, notamment en compromettant les élections, en exacerbant la polarisation politique ainsi qu’en exacerbant les clivages sociaux. Les mesures visant à atténuer le désordre de l’information sont entravées par l’absence de garanties juridiques et de mesure de protection des entreprises efficaces, une population importante et croissante de personnes utilisatrices du numérique novices, des initiatives décentralisées et manquant de ressources pour lutter contre la désinformation et renforcer la culture numérique, ainsi qu’une compréhension limitée d’un paysage en constante évolution. 
+
+Ce projet soutiendra la création d’un pôle de recherche sur le renforcement des écosystèmes d’information afin d’approfondir la compréhension du désordre de l’information et de renforcer les approches en matière d’intégrité de l’information en Asie du Sud et du Sud-Est. Ce pôle vise à améliorer les connaissances portant sur les moteurs et les répercussions de la désinformation et à déterminer les domaines de réforme politique, d’action publique et d’investissement dans les programmes. Il mènera des études à l’échelle nationale ou locale en lien avec des recherches comparatives ou des méta-analyses afin d’éclairer les orientations politiques, de renforcer les répercussions des initiatives en cours qui mettent en œuvre des mesures pour lutter contre la désinformation et de mieux anticiper les menaces futures. </narrative>
+        </description>
+        <participating-org role="3" type="15" ref="XM-DAC-301-2">
+            <narrative xml:lang="en">International Development Research Centre</narrative>
+            <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+        </participating-org>
+        <participating-org role="4" type="23">
+            <narrative xml:lang="en">Asia Foundation</narrative>
+        </participating-org>
+        <participating-org role="1" type="10" ref="XM-DAC-301-2">
+            <narrative xml:lang="en">Canada. Parliament</narrative>
+            <narrative xml:lang="fr">Canada. Parlement</narrative>
+            <narrative xml:lang="es">Canadá. Parlamento</narrative>
+        </participating-org>
+        <participating-org role="2" type="23">
+            <narrative xml:lang="en">Asia Foundation</narrative>
+        </participating-org>
+        <activity-status code="2" />
+        <activity-date iso-date="2024-01-01" type="2" />
+        <activity-date iso-date="2027-01-01" type="3" />
+        <contact-info type="1">
+            <organisation>
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </organisation>
+            <telephone>(+1) 613-236-6163</telephone>
+            <email>info@idrc.ca</email>
+            <website>http://www.idrc.ca</website>
+            <mailing-address>
+                <narrative xml:lang="en">PO Box 8500, Ottawa ON Canada, K1G 3H9</narrative>
+                <narrative xml:lang="fr">CP 8500, Ottawa ON Canada, K1G 3H9</narrative>
+            </mailing-address>
+        </contact-info>
+        <activity-scope code="3" />
+        <recipient-country code="LK" percentage="30" />
+        <recipient-country code="PH" percentage="20" />
+        <recipient-country code="TH" percentage="30" />
+        <recipient-country code="NP" percentage="20" />
+        <sector vocabulary="1" code="15110" percentage="100" />
+        <policy-marker vocabulary="1" code="1" significance="0" />
+        <policy-marker vocabulary="1" code="2" significance="0" />
+        <policy-marker vocabulary="1" code="3" significance="2" />
+        <policy-marker vocabulary="1" code="4" significance="0" />
+        <policy-marker vocabulary="1" code="5" significance="0" />
+        <policy-marker vocabulary="1" code="6" significance="0" />
+        <policy-marker vocabulary="1" code="7" significance="0" />
+        <policy-marker vocabulary="1" code="8" significance="0" />
+        <policy-marker vocabulary="1" code="9" significance="0" />
+        <collaboration-type code="1" />
+        <default-flow-type code="10" />
+        <default-finance-type code="110" />
+        <default-aid-type code="C01" />
+        <default-tied-status code="5" />
+        <budget status="2" type="2">
+            <period-start iso-date="2025-04-01" />
+            <period-end iso-date="2026-03-31" />
+            <value currency="CAD" value-date="2026-03-31">0.00</value>
+        </budget>
+        <budget status="2" type="1">
+            <period-start iso-date="2023-04-01" />
+            <period-end iso-date="2024-03-31" />
+            <value currency="CAD" value-date="2024-03-31">1000000.00</value>
+        </budget>
+        <budget status="2" type="2">
+            <period-start iso-date="2026-04-01" />
+            <period-end iso-date="2027-03-31" />
+            <value currency="CAD" value-date="2027-03-31">0.00</value>
+        </budget>
+        <budget status="2" type="2">
+            <period-start iso-date="2024-04-01" />
+            <period-end iso-date="2025-03-31" />
+            <value currency="CAD" value-date="2025-03-31">0.00</value>
+        </budget>
+        <planned-disbursement type="1">
+            <period-start iso-date="2027-04-01" />
+            <period-end iso-date="2028-03-31" />
+            <value currency="CAD" value-date="2027-04-01">50000.00</value>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="23">
+                <narrative xml:lang="en">Asia Foundation</narrative>
+            </receiver-org>
+        </planned-disbursement>
+        <planned-disbursement type="1">
+            <period-start iso-date="2023-04-01" />
+            <period-end iso-date="2024-03-31" />
+            <value currency="CAD" value-date="2023-04-01">950000.00</value>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="23">
+                <narrative xml:lang="en">Asia Foundation</narrative>
+            </receiver-org>
+        </planned-disbursement>
+        <transaction>
+            <transaction-type code="2" />
+            <transaction-date iso-date="2023-12-31" />
+            <value currency="CAD" value-date="2023-12-31">950000.00</value>
+            <description>
+                <narrative xml:lang="en">Outgoing Commitment</narrative>
+                <narrative xml:lang="fr">Engagement sortant</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="23">
+                <narrative xml:lang="en">Asia Foundation</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="11" />
+            <transaction-date iso-date="2023-12-31" />
+            <value currency="CAD" value-date="2023-12-31">1000000.00</value>
+            <description>
+                <narrative xml:lang="en">Incoming Commitment</narrative>
+                <narrative xml:lang="fr">Engagement entrant</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">Canada. Parliament</narrative>
+                <narrative xml:lang="fr">Canada. Parlement</narrative>
+                <narrative xml:lang="es">Canadá. Parlamento</narrative>
+            </provider-org>
+            <receiver-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="3" />
+            <transaction-date iso-date="2023-12-31" />
+            <value currency="CAD" value-date="2023-12-31">950000.00</value>
+            <description>
+                <narrative xml:lang="en">Disbursement</narrative>
+                <narrative xml:lang="fr">Décaissement</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="23">
+                <narrative xml:lang="en">Asia Foundation</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <conditions attached="1">
+            <condition type="3">
+                <narrative xml:lang="en">Grant is conditional on periodic submission of a detailed accounting of expenditure of funds received from IDRC accompanied by estimation of budget for the next reporting period</narrative>
+                <narrative xml:lang="fr">La bourse est octroyée à condition de périodiquement présenter une justification détaillée de l'utilisation des fonds versés par le CRDI ainsi qu'une estimation budgétaire de la période de rapport suivante</narrative>
+            </condition>
+            <condition type="2">
+                <narrative xml:lang="en">Grant is conditional on completion of specified terms of reference, receipt of specified deliverables</narrative>
+                <narrative xml:lang="fr">La bourse est octroyée à condition de respecter le mandat établi et de livrer les résultats attendus</narrative>
+            </condition>
+        </conditions>
+    </iati-activity>
+
+    

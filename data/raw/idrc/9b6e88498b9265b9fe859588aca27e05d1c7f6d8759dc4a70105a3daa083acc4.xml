@@ -1,0 +1,211 @@
+<iati-activity last-updated-datetime="2026-09-01T15:01:40Z" xml:lang="en">
+        <iati-identifier>XM-DAC-301-2-110789-002</iati-identifier>
+        <reporting-org type="15" ref="XM-DAC-301-2">
+            <narrative xml:lang="en">International Development Research Centre</narrative>
+            <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            <narrative xml:lang="es">Centro Internacional de Investigaciones para el Desarrollo</narrative>
+        </reporting-org>
+        <title>
+            <narrative xml:lang="en">Bridging communities for democracy and peace in South Sudan</narrative>
+            <narrative xml:lang="fr">Relier les communautés pour la démocratie et la paix au Soudan du Sud</narrative>
+        </title>
+        <description type="1">
+            <narrative xml:lang="en">Since gaining independence in 2011, the promise of a new beginning for South Sudan has not delivered peace and stability for ordinary South Sudanese. Two periods of violent conflict have occurred since then, with each ending in peace agreements between the two major political leaders. While important to resolve political power-sharing at the national level, local communities have been sidelined and remain silent on issues of community-level reconciliation. The underlying local and state-level issues that fuel inter-ethnic violence and conflict, such as land disputes, economic exclusion and manipulation of identity differences, remain unaddressed and continue to fuel conflict. Political elites have exploited such grievances and divisions to incite violence, primarily to retain power and control over resources. This recurring pattern continues to erode inclusive governance and national cohesion, ultimately threatening South Sudan’s future. 
+
+Understanding and addressing the dynamics of elite-driven ethnic polarization is essential to building national cohesion and inclusive governance. This project will conduct pioneering research on how communities — including local peace organizations, traditional leaders, women and youth — can more effectively resist manipulation by political elites and foster inter-community solidarity. It will generate actionable evidence on locally grounded strategies, develop practical tools and approaches for their implementation and facilitate collaboration and knowledge exchange between members of the research community. 
+
+By exploring what it takes for communities to align with one another rather than with elite interests, this research will generate innovative, locally grounded pathways for inclusive governance and sustainable peace. It will also empower ordinary South Sudanese to contribute meaningfully to community-level peacebuilding and engage more constructively in national political processes. 
+
+This initiative is part of a broader IDRC-supported research cohort focused on inclusive governance in fragile contexts, which aims to identify scalable, locally grounded strategies to counter divisive politics and foster a shared national identity that is inclusive of all.</narrative>
+            <narrative xml:lang="fr">Depuis l’indépendance en 2011, la promesse d’un nouveau départ pour le Soudan du Sud n’a pas apporté paix ni stabilité aux personnes du Soudan du Sud dites ordinaires. Deux périodes de conflits violents ont eu lieu depuis, chacune se terminant par des accords de paix entre les deux principaux leaders politiques. Bien qu’il soit important de résoudre la répartition du pouvoir politique à l’échelle nationale, les communautés locales ont été mises à l’écart et restent silencieuses sur les questions de réconciliation communautaire. Les enjeux locaux et étatiques sous-jacents qui alimentent la violence et les conflits interethniques, comme les conflits fonciers, l’exclusion économique et la manipulation des différences identitaires, restent non abordés et continuent d’alimenter les conflits. Les élites politiques ont exploité ces griefs et divisions pour inciter à la violence, principalement pour conserver le pouvoir et le contrôle des ressources. Ce schéma récurrent continue d’éroder la gouvernance inclusive et la cohésion nationale, menaçant ultimement l’avenir du Soudan du Sud. 
+
+Comprendre et aborder la dynamique de la polarisation ethnique dirigée par les élites est essentiel pour bâtir la cohésion nationale et une gouvernance inclusive. Ce projet mènera des recherches pionnières sur la manière dont les communautés – y compris les organisations pacifistes locales, les leaders traditionnels, les femmes et les jeunes – peuvent plus efficacement résister à la manipulation des élites politiques et favoriser la solidarité intercommunautaire. Il générera des données probantes exploitables sur des stratégies ancrées localement, élaborera des outils et approches pratiques pour leur mise en œuvre, et facilitera la collaboration ainsi que l’échange de connaissances entre les membres de la communauté de recherche. 
+
+En explorant ce qu’il faut pour que les communautés s’harmonisent entre elles plutôt qu’avec les champs d’intérêt des élites, cette recherche générera des voies innovantes et ancrées localement pour une gouvernance inclusive et une paix durable. Cela permettra également aux personnes du Soudan du Sud dites ordinaires de contribuer de manière importante à la consolidation de la paix à l’échelle communautaire et de se mobiliser de manière plus constructive dans les processus politiques nationaux. 
+
+Cette initiative fait partie d’une cohorte plus vaste de projets de recherche soutenus par le CRDI, axés sur la gouvernance inclusive dans des contextes fragiles, visant à cerner des stratégies qu’il est possible de mettre à l’échelle et ancrées localement pour contrer les politiques clivantes et favoriser une identité nationale commune et inclusive pour tout le monde.</narrative>
+        </description>
+        <participating-org role="3" type="15" ref="XM-DAC-301-2">
+            <narrative xml:lang="en">International Development Research Centre</narrative>
+            <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+        </participating-org>
+        <participating-org role="4" type="22">
+            <narrative xml:lang="en">The Sudd Institute</narrative>
+        </participating-org>
+        <participating-org role="1" type="10" ref="XM-DAC-301-2">
+            <narrative xml:lang="en">Canada. Parliament</narrative>
+            <narrative xml:lang="fr">Canada. Parlement</narrative>
+            <narrative xml:lang="es">Canadá. Parlamento</narrative>
+        </participating-org>
+        <participating-org role="2" type="22">
+            <narrative xml:lang="en">The Sudd Institute</narrative>
+        </participating-org>
+        <activity-status code="4" />
+        <activity-date iso-date="2025-11-01" type="2" />
+        <activity-date iso-date="2028-11-01" type="3" />
+        <activity-date iso-date="2026-06-18" type="4" />
+        <contact-info type="1">
+            <organisation>
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </organisation>
+            <telephone>(+1) 613-236-6163</telephone>
+            <email>info@idrc.ca</email>
+            <website>http://www.idrc.ca</website>
+            <mailing-address>
+                <narrative xml:lang="en">PO Box 8500, Ottawa ON Canada, K1G 3H9</narrative>
+                <narrative xml:lang="fr">CP 8500, Ottawa ON Canada, K1G 3H9</narrative>
+            </mailing-address>
+        </contact-info>
+        <activity-scope code="4" />
+        <recipient-country code="SS" percentage="100" />
+        <sector vocabulary="1" code="15220" percentage="100" />
+        <policy-marker vocabulary="1" code="1" significance="0" />
+        <policy-marker vocabulary="1" code="2" significance="0" />
+        <policy-marker vocabulary="1" code="3" significance="2" />
+        <policy-marker vocabulary="1" code="4" significance="0" />
+        <policy-marker vocabulary="1" code="5" significance="0" />
+        <policy-marker vocabulary="1" code="6" significance="0" />
+        <policy-marker vocabulary="1" code="7" significance="0" />
+        <policy-marker vocabulary="1" code="8" significance="0" />
+        <policy-marker vocabulary="1" code="9" significance="0" />
+        <collaboration-type code="1" />
+        <default-flow-type code="10" />
+        <default-finance-type code="110" />
+        <default-aid-type code="C01" />
+        <default-tied-status code="5" />
+        <budget status="2" type="2">
+            <period-start iso-date="2026-04-01" />
+            <period-end iso-date="2027-03-31" />
+            <value currency="CAD" value-date="2027-03-31">0.00</value>
+        </budget>
+        <budget status="2" type="1">
+            <period-start iso-date="2025-04-01" />
+            <period-end iso-date="2026-03-31" />
+            <value currency="CAD" value-date="2026-03-31">399700.00</value>
+        </budget>
+        <planned-disbursement type="1">
+            <period-start iso-date="2025-04-01" />
+            <period-end iso-date="2026-03-31" />
+            <value currency="CAD" value-date="2025-04-01">23400.00</value>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="22">
+                <narrative xml:lang="en">The Sudd Institute</narrative>
+            </receiver-org>
+        </planned-disbursement>
+        <planned-disbursement type="1">
+            <period-start iso-date="2028-04-01" />
+            <period-end iso-date="2029-03-31" />
+            <value currency="CAD" value-date="2028-04-01">40937.00</value>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="22">
+                <narrative xml:lang="en">The Sudd Institute</narrative>
+            </receiver-org>
+        </planned-disbursement>
+        <transaction>
+            <transaction-type code="2" />
+            <transaction-date iso-date="2025-12-31" />
+            <value currency="CAD" value-date="2025-12-31">23400.00</value>
+            <description>
+                <narrative xml:lang="en">Outgoing Commitment</narrative>
+                <narrative xml:lang="fr">Engagement sortant</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="22">
+                <narrative xml:lang="en">The Sudd Institute</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="2" />
+            <transaction-date iso-date="2026-06-30" />
+            <value currency="CAD" value-date="2026-06-30">40937.00</value>
+            <description>
+                <narrative xml:lang="en">Outgoing Commitment</narrative>
+                <narrative xml:lang="fr">Engagement sortant</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="22">
+                <narrative xml:lang="en">The Sudd Institute</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="11" />
+            <transaction-date iso-date="2025-12-31" />
+            <value currency="CAD" value-date="2025-12-31">399700.00</value>
+            <description>
+                <narrative xml:lang="en">Incoming Commitment</narrative>
+                <narrative xml:lang="fr">Engagement entrant</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">Canada. Parliament</narrative>
+                <narrative xml:lang="fr">Canada. Parlement</narrative>
+                <narrative xml:lang="es">Canadá. Parlamento</narrative>
+            </provider-org>
+            <receiver-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="3" />
+            <transaction-date iso-date="2025-12-31" />
+            <value currency="CAD" value-date="2025-12-31">23400.00</value>
+            <description>
+                <narrative xml:lang="en">Disbursement</narrative>
+                <narrative xml:lang="fr">Décaissement</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="22">
+                <narrative xml:lang="en">The Sudd Institute</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="3" />
+            <transaction-date iso-date="2026-06-30" />
+            <value currency="CAD" value-date="2026-06-30">40937.00</value>
+            <description>
+                <narrative xml:lang="en">Disbursement</narrative>
+                <narrative xml:lang="fr">Décaissement</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="22">
+                <narrative xml:lang="en">The Sudd Institute</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <related-activity ref="XM-DAC-301-2-110789-001" type="3" />
+        <conditions attached="1">
+            <condition type="3">
+                <narrative xml:lang="en">Grant is conditional on periodic submission of a detailed accounting of expenditure of funds received from IDRC accompanied by estimation of budget for the next reporting period</narrative>
+                <narrative xml:lang="fr">La bourse est octroyée à condition de périodiquement présenter une justification détaillée de l'utilisation des fonds versés par le CRDI ainsi qu'une estimation budgétaire de la période de rapport suivante</narrative>
+            </condition>
+            <condition type="2">
+                <narrative xml:lang="en">Grant is conditional on completion of specified terms of reference, receipt of specified deliverables</narrative>
+                <narrative xml:lang="fr">La bourse est octroyée à condition de respecter le mandat établi et de livrer les résultats attendus</narrative>
+            </condition>
+        </conditions>
+    </iati-activity>
+
+    

@@ -1,0 +1,250 @@
+<iati-activity last-updated-datetime="2026-09-01T15:01:40Z" xml:lang="en">
+        <iati-identifier>XM-DAC-301-2-110875-002</iati-identifier>
+        <reporting-org type="15" ref="XM-DAC-301-2">
+            <narrative xml:lang="en">International Development Research Centre</narrative>
+            <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            <narrative xml:lang="es">Centro Internacional de Investigaciones para el Desarrollo</narrative>
+        </reporting-org>
+        <title>
+            <narrative xml:lang="en">Contouring the footprint of regenerative agriculture and agroecology in Africa</narrative>
+            <narrative xml:lang="fr">Définir l’empreinte de l’agriculture régénératrice et de l’agroécologie en Afrique</narrative>
+        </title>
+        <description type="1">
+            <narrative xml:lang="en">The aspirations of African countries to accelerate change toward more climate-resilient, sustainable, inclusive and diverse food production is hindered by, among other things, a gap in understanding of current successful practices. Similarly, there remains a gap in knowledge of how national commitments to scaling up home-grown school feeding programs may serve to create demand and markets for regeneratively produced food. 
+
+This project aims to establish a baseline on regenerative agriculture/agroecology in nine countries in East and Southern Africa: Kenya, Tanzania, Uganda, Rwanda, Ethiopia, Zambia, Angola, Malawi and Burundi. The project will pilot a systematic mapping exercise on the prevalence and stage of regenerative agriculture/agroecology in these countries and the potential to stimulate market growth for regeneratively produced food, including through public procurement for school feeding programs. It will analyze existing policies, map production gaps against healthy diet needs, identify adoption potential and pinpoint market connections. 
+
+Detailed situation analyses in three countries will integrate these findings to develop context-specific scaling pathways. This holistic approach will consider production, nutrition, conservation, climate and economic goals, with an emphasis on gender, youth and disadvantaged groups to ensure just and equitable transitions. The project's outputs will offer policymakers and food system actors insights and adaptable strategies to strengthen regenerative agriculture/agroecology practice adoption, notably supported by public procurement investments.
+
+This initiative is co-funded by IDRC and the Rockefeller Foundation. It is part of IDRC’s Catalyzing Resilient, Inclusive and Sustainable Procurement for School Food initiative, a cohort of projects that aim to catalyze the adoption and scaling-up of regenerative, equitable and inclusive practices in school meal supply systems in Africa, with the ultimate goal of contributing to the agroecological transition of local and national food systems.</narrative>
+            <narrative xml:lang="fr">Les aspirations des pays africains à accélérer le changement vers une production alimentaire plus résiliente face au climat, durable, inclusive et diversifiée sont entravées, entre autres, par un manque de compréhension des pratiques actuelles qui sont couronnées de succès. De même, il subsiste une lacune dans la connaissance de la manière dont les engagements nationaux visant à mettre à l’échelle les programmes d’alimentation scolaire locaux peuvent contribuer à créer une demande et des marchés pour les aliments produits de façon régénérative.
+ 
+Ce projet vise à établir une base de référence sur l’agriculture régénératrice/agroécologie dans neuf pays d’Afrique de l’Est et du Sud : Kenya, Tanzanie, Ouganda, Rwanda, Éthiopie, Zambie, Angola, Malawi et Burundi. Le projet pilotera un exercice de cartographie systématique sur la prévalence et le stade de l’agriculture régénérative/agroécologie dans ces pays ainsi que sur le potentiel de stimuler la croissance du marché des aliments produits de façon régénérative, notamment par l’approvisionnement public pour les programmes d’alimentation scolaire. Cela permettra d’analyser les politiques existantes, de cartographier les écarts de production en fonction des besoins alimentaires sains, de déterminer le potentiel d’adoption et de repérer les liens avec le marché. 
+
+Des analyses détaillées de la situation dans trois pays intégreront ces résultats pour développer des voies de mise à l’échelle propres au contexte. Cette approche holistique prendra en compte la production, la nutrition, la conservation, le climat et les objectifs économiques, en mettant l’accent sur le genre, les jeunes et les groupes défavorisés afin d’assurer des transitions justes et équitables. Les résultats du projet offriront aux décisionnaires politiques et aux parties prenantes du système alimentaire des perspectives et des stratégies adaptables pour renforcer l’adoption des pratiques en agriculture régénérative/agroécologie, notamment soutenues par des investissements dans les marchés publics.
+
+Cette initiative est cofinancée par le CRDI et la Fondation Rockefeller. Ce projet fait partie de la cohorte de projets de l’initiative du CRDI « Catalyser des systèmes d’approvisionnement résilients, inclusifs et durables pour l’alimentation scolaire » qui visent à catalyser l’adoption et la mise à l’échelle de pratiques régénératrices, équitables et inclusives dans les systèmes d’approvisionnement en repas scolaires en Afrique, dans le but de contribuer à la transition agroécologique des systèmes alimentaires locaux et nationaux.</narrative>
+        </description>
+        <participating-org role="2" type="80">
+            <narrative xml:lang="en">International Centre for Research in Agroforestry (a.k.a. World Agroforestry Centre)</narrative>
+        </participating-org>
+        <participating-org role="3" type="15" ref="XM-DAC-301-2">
+            <narrative xml:lang="en">International Development Research Centre</narrative>
+            <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+        </participating-org>
+        <participating-org role="4" type="80">
+            <narrative xml:lang="en">International Centre for Research in Agroforestry (a.k.a. World Agroforestry Centre)</narrative>
+        </participating-org>
+        <participating-org role="1" type="21">
+            <narrative xml:lang="en">Rockefeller Foundation</narrative>
+        </participating-org>
+        <participating-org role="1" type="10" ref="XM-DAC-301-2">
+            <narrative xml:lang="en">Canada. Parliament</narrative>
+            <narrative xml:lang="fr">Canada. Parlement</narrative>
+            <narrative xml:lang="es">Canadá. Parlamento</narrative>
+        </participating-org>
+        <activity-status code="2" />
+        <activity-date iso-date="2025-12-01" type="2" />
+        <activity-date iso-date="2027-06-01" type="3" />
+        <contact-info type="1">
+            <organisation>
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </organisation>
+            <telephone>(+1) 613-236-6163</telephone>
+            <email>info@idrc.ca</email>
+            <website>http://www.idrc.ca</website>
+            <mailing-address>
+                <narrative xml:lang="en">PO Box 8500, Ottawa ON Canada, K1G 3H9</narrative>
+                <narrative xml:lang="fr">CP 8500, Ottawa ON Canada, K1G 3H9</narrative>
+            </mailing-address>
+        </contact-info>
+        <activity-scope code="3" />
+        <recipient-country code="ZM" percentage="11" />
+        <recipient-country code="ET" percentage="11" />
+        <recipient-country code="MW" percentage="11" />
+        <recipient-country code="BI" percentage="12" />
+        <recipient-country code="KE" percentage="11" />
+        <recipient-country code="TZ" percentage="11" />
+        <recipient-country code="AO" percentage="11" />
+        <recipient-country code="UG" percentage="11" />
+        <recipient-country code="RW" percentage="11" />
+        <sector vocabulary="1" code="43071" percentage="100" />
+        <policy-marker vocabulary="1" code="1" significance="0" />
+        <policy-marker vocabulary="1" code="2" significance="0" />
+        <policy-marker vocabulary="1" code="3" significance="0" />
+        <policy-marker vocabulary="1" code="4" significance="0" />
+        <policy-marker vocabulary="1" code="5" significance="0" />
+        <policy-marker vocabulary="1" code="6" significance="0" />
+        <policy-marker vocabulary="1" code="7" significance="0" />
+        <policy-marker vocabulary="1" code="8" significance="0" />
+        <policy-marker vocabulary="1" code="9" significance="0" />
+        <collaboration-type code="1" />
+        <default-flow-type code="10" />
+        <default-finance-type code="110" />
+        <default-aid-type code="C01" />
+        <default-tied-status code="5" />
+        <budget status="2" type="2">
+            <period-start iso-date="2026-04-01" />
+            <period-end iso-date="2027-03-31" />
+            <value currency="CAD" value-date="2027-03-31">0.00</value>
+        </budget>
+        <budget status="2" type="1">
+            <period-start iso-date="2025-04-01" />
+            <period-end iso-date="2026-03-31" />
+            <value currency="CAD" value-date="2026-03-31">624600.00</value>
+        </budget>
+        <planned-disbursement type="1">
+            <period-start iso-date="2025-04-01" />
+            <period-end iso-date="2026-03-31" />
+            <value currency="CAD" value-date="2025-04-01">161400.00</value>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="80">
+                <narrative xml:lang="en">International Centre for Research in Agroforestry (a.k.a. World Agroforestry Centre)</narrative>
+            </receiver-org>
+        </planned-disbursement>
+        <planned-disbursement type="1">
+            <period-start iso-date="2027-04-01" />
+            <period-end iso-date="2028-03-31" />
+            <value currency="CAD" value-date="2027-04-01">137215.00</value>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="80">
+                <narrative xml:lang="en">International Centre for Research in Agroforestry (a.k.a. World Agroforestry Centre)</narrative>
+            </receiver-org>
+        </planned-disbursement>
+        <planned-disbursement type="1">
+            <period-start iso-date="2026-04-01" />
+            <period-end iso-date="2027-03-31" />
+            <value currency="CAD" value-date="2026-04-01">325985.00</value>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="80">
+                <narrative xml:lang="en">International Centre for Research in Agroforestry (a.k.a. World Agroforestry Centre)</narrative>
+            </receiver-org>
+        </planned-disbursement>
+        <transaction>
+            <transaction-type code="3" />
+            <transaction-date iso-date="2025-12-31" />
+            <value currency="CAD" value-date="2025-12-31">161400.00</value>
+            <description>
+                <narrative xml:lang="en">Disbursement</narrative>
+                <narrative xml:lang="fr">Décaissement</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="80">
+                <narrative xml:lang="en">International Centre for Research in Agroforestry (a.k.a. World Agroforestry Centre)</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="3" />
+            <transaction-date iso-date="2026-06-30" />
+            <value currency="CAD" value-date="2026-06-30">220000.00</value>
+            <description>
+                <narrative xml:lang="en">Disbursement</narrative>
+                <narrative xml:lang="fr">Décaissement</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="80">
+                <narrative xml:lang="en">International Centre for Research in Agroforestry (a.k.a. World Agroforestry Centre)</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="2" />
+            <transaction-date iso-date="2025-12-31" />
+            <value currency="CAD" value-date="2025-12-31">161400.00</value>
+            <description>
+                <narrative xml:lang="en">Outgoing Commitment</narrative>
+                <narrative xml:lang="fr">Engagement sortant</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="80">
+                <narrative xml:lang="en">International Centre for Research in Agroforestry (a.k.a. World Agroforestry Centre)</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="2" />
+            <transaction-date iso-date="2026-06-30" />
+            <value currency="CAD" value-date="2026-06-30">220000.00</value>
+            <description>
+                <narrative xml:lang="en">Outgoing Commitment</narrative>
+                <narrative xml:lang="fr">Engagement sortant</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="80">
+                <narrative xml:lang="en">International Centre for Research in Agroforestry (a.k.a. World Agroforestry Centre)</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="11" />
+            <transaction-date iso-date="2025-12-31" />
+            <value currency="CAD" value-date="2025-12-31">315632.67</value>
+            <description>
+                <narrative xml:lang="en">Incoming Commitment</narrative>
+                <narrative xml:lang="fr">Engagement entrant</narrative>
+            </description>
+            <provider-org type="21">
+                <narrative xml:lang="en">Rockefeller Foundation</narrative>
+            </provider-org>
+            <receiver-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="11" />
+            <transaction-date iso-date="2025-12-31" />
+            <value currency="CAD" value-date="2025-12-31">308967.33</value>
+            <description>
+                <narrative xml:lang="en">Incoming Commitment</narrative>
+                <narrative xml:lang="fr">Engagement entrant</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">Canada. Parliament</narrative>
+                <narrative xml:lang="fr">Canada. Parlement</narrative>
+                <narrative xml:lang="es">Canadá. Parlamento</narrative>
+            </provider-org>
+            <receiver-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <related-activity ref="XM-DAC-301-2-110875-001" type="3" />
+        <conditions attached="1">
+            <condition type="2">
+                <narrative xml:lang="en">Grant is conditional on completion of specified terms of reference, receipt of specified deliverables</narrative>
+                <narrative xml:lang="fr">La bourse est octroyée à condition de respecter le mandat établi et de livrer les résultats attendus</narrative>
+            </condition>
+            <condition type="3">
+                <narrative xml:lang="en">Grant is conditional on periodic submission of a detailed accounting of expenditure of funds received from IDRC accompanied by estimation of budget for the next reporting period</narrative>
+                <narrative xml:lang="fr">La bourse est octroyée à condition de périodiquement présenter une justification détaillée de l'utilisation des fonds versés par le CRDI ainsi qu'une estimation budgétaire de la période de rapport suivante</narrative>
+            </condition>
+        </conditions>
+    </iati-activity>
+
+    

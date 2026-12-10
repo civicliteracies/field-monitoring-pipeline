@@ -1,0 +1,22 @@
+<iati-activity last-updated-datetime="2026-04-02T00:25:51+00:00" xml:lang="en" default-currency="EUR" humanitarian="false" hierarchy="1" linked-data-uri="">
+  <iati-identifier>XM-DAC-21033-AC4ALL-April2026</iati-identifier>
+  <reporting-org ref="XM-DAC-21033" secondary-reporter="1" type="21">
+    <narrative xml:lang="en">Transparency International Secretariat</narrative>
+  </reporting-org>
+  <title>
+    <narrative>Anti-Corruption in Mexico (AC4ALL)</narrative>
+  </title>
+  <description type="2">
+    <narrative>AC4ALL aims to redirect anticorruption efforts to reduce inequality through fiscal and budgetary reforms and practices in Mexico, reducing inequality for those most left behind in Mexico, particularly, women, youth and ethnic minorities through fair and transparent redistributive policies and new forms of civic engagement.Recognising that illicit financial flows and transnational elements undermine efforts to promote sustainable development and to reduce inequality, the project includes a series of initiatives at regional and global levels, led by the TI Secretariat, that will complement and support the work carried out domestically by TI Mexico. Value of the contract is EUR 3,666,666.</narrative>
+  </description>
+  <participating-org type="90" role="1">
+    <narrative>European Commission</narrative>
+  </participating-org>
+  <activity-status code="2" />
+  <activity-date type="2" iso-date="2022-03-01" />
+  <activity-date type="3" iso-date="2026-12-31">
+    <narrative>Planned end date has changed form April to December 2026</narrative>
+  </activity-date>
+  <recipient-country code="MX" percentage="100" />
+  <sector code="15113" percentage="100" vocabulary="1" />
+</iati-activity>

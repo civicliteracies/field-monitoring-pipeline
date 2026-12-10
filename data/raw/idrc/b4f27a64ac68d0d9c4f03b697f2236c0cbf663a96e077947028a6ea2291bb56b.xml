@@ -1,0 +1,215 @@
+<iati-activity last-updated-datetime="2026-09-01T15:01:40Z" xml:lang="en">
+        <iati-identifier>XM-DAC-301-2-110905-003</iati-identifier>
+        <reporting-org type="15" ref="XM-DAC-301-2">
+            <narrative xml:lang="en">International Development Research Centre</narrative>
+            <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            <narrative xml:lang="es">Centro Internacional de Investigaciones para el Desarrollo</narrative>
+        </reporting-org>
+        <title>
+            <narrative xml:lang="en">Advancing the strategic positioning priorities of the Democratic and Inclusive Governance program</narrative>
+            <narrative xml:lang="fr">Faire progresser les priorités de positionnement stratégique du programme Gouvernance démocratique et inclusive</narrative>
+        </title>
+        <description type="1">
+            <narrative xml:lang="en">The core objective of IDRC’s Strategy 2030 on knowledge sharing recognizes that there is more the Centre could do in support of the Sustainable Development Goals to share knowledge and encourage uptake by specific, segmented audiences and stakeholders. The research teams that IDRC funds in the Global South play a leading role in positioning their research for use by those who can apply it to advance development outcomes. This reflects IDRC’s belief that to be effective, development solutions must be informed by local perspectives and expertise. 
+
+However, as a funder, IDRC has the responsibility to support the efforts of its grantees to navigate research-into-action processes based on their contextual knowledge and expertise, which represents IDRC’s investment in knowledge translation. IDRC also has the responsibility of bringing greater visibility to the research it supports and demonstrating its relevance with the strategic actors and networks to which IDRC has access, which represents IDRC’s investment in strategic positioning.
+
+This research support project will complement the knowledge-translation efforts of grantees that are already embedded in the research projects funded by IDRC’s Democratic and Inclusive Governance program. It will advance program-led strategic positioning priorities and serve as an added layer of support to increase the influence of the work it funds.</narrative>
+            <narrative xml:lang="fr">Dans sa « Stratégie 2030 », le Centre reconnaît qu’il peut déployer plus d’efforts pour contribuer à l’atteinte des Objectifs de développement durable qui consistent à transmettre les connaissances et à promouvoir leur utilisation par des groupes, des parties prenantes et des populations particuliers et segmentés. Les équipes de recherche financées par le CRDI dans les pays du Sud jouent un rôle de premier plan dans le positionnement de leurs recherches pour celles et ceux qui peuvent l’appliquer à l’avancement des résultats de développement. Cela reflète notre conviction selon laquelle, pour être efficaces, les solutions de développement doivent être éclairées par les perspectives et l’expertise locales. 
+
+Toutefois, en tant que bailleurs de fonds, le CRDI a la responsabilité de soutenir les efforts de ses bénéficiaires de subventions pour naviguer dans les processus de recherche en action en fonction de leurs connaissances et de leur expertise contextuelles, ce qui représente l’investissement du CRDI dans l’application des connaissances. Le Centre a également la responsabilité d’accroître la visibilité de la recherche qu’il soutient et de démontrer sa pertinence auprès des actrices et acteurs ainsi que des réseaux stratégiques auxquels le CRDI a accès, ce qui représente l’investissement du CRDI dans le positionnement stratégique.
+
+Ce projet de soutien à la recherche complétera les efforts d’application des connaissances des bénéficiaires de subventions qui sont déjà intégrés aux projets de recherche financés par le programme Gouvernance démocratique et inclusive du CRDI. Il fera progresser les priorités de positionnement stratégique dirigées par le programme et servira de soutien supplémentaire pour accroître l’influence des travaux qu’il finance.</narrative>
+        </description>
+        <participating-org role="3" type="15" ref="XM-DAC-301-2">
+            <narrative xml:lang="en">International Development Research Centre</narrative>
+            <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+        </participating-org>
+        <participating-org role="4" type="24">
+            <narrative xml:lang="en">Cooperation Canada</narrative>
+            <narrative xml:lang="fr">Coopération Canada</narrative>
+        </participating-org>
+        <participating-org role="1" type="10" ref="XM-DAC-301-2">
+            <narrative xml:lang="en">Canada. Parliament</narrative>
+            <narrative xml:lang="fr">Canada. Parlement</narrative>
+            <narrative xml:lang="es">Canadá. Parlamento</narrative>
+        </participating-org>
+        <participating-org role="2" type="24">
+            <narrative xml:lang="en">Cooperation Canada</narrative>
+            <narrative xml:lang="fr">Coopération Canada</narrative>
+        </participating-org>
+        <activity-status code="2" />
+        <activity-date iso-date="2025-09-01" type="2" />
+        <activity-date iso-date="2026-09-01" type="3" />
+        <contact-info type="1">
+            <organisation>
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </organisation>
+            <telephone>(+1) 613-236-6163</telephone>
+            <email>info@idrc.ca</email>
+            <website>http://www.idrc.ca</website>
+            <mailing-address>
+                <narrative xml:lang="en">PO Box 8500, Ottawa ON Canada, K1G 3H9</narrative>
+                <narrative xml:lang="fr">CP 8500, Ottawa ON Canada, K1G 3H9</narrative>
+            </mailing-address>
+        </contact-info>
+        <activity-scope code="2" />
+        <recipient-region code="389" percentage="100" vocabulary="1" />
+        <sector vocabulary="1" code="43082" percentage="100" />
+        <policy-marker vocabulary="1" code="1" significance="0" />
+        <policy-marker vocabulary="1" code="2" significance="0" />
+        <policy-marker vocabulary="1" code="3" significance="0" />
+        <policy-marker vocabulary="1" code="4" significance="0" />
+        <policy-marker vocabulary="1" code="5" significance="0" />
+        <policy-marker vocabulary="1" code="6" significance="0" />
+        <policy-marker vocabulary="1" code="7" significance="0" />
+        <policy-marker vocabulary="1" code="8" significance="0" />
+        <policy-marker vocabulary="1" code="9" significance="0" />
+        <collaboration-type code="1" />
+        <default-flow-type code="10" />
+        <default-finance-type code="110" />
+        <default-aid-type code="C01" />
+        <default-tied-status code="5" />
+        <budget status="2" type="2">
+            <period-start iso-date="2026-04-01" />
+            <period-end iso-date="2027-03-31" />
+            <value currency="CAD" value-date="2027-03-31">0.00</value>
+        </budget>
+        <budget status="2" type="1">
+            <period-start iso-date="2025-04-01" />
+            <period-end iso-date="2026-03-31" />
+            <value currency="CAD" value-date="2026-03-31">100000.00</value>
+        </budget>
+        <planned-disbursement type="1">
+            <period-start iso-date="2026-04-01" />
+            <period-end iso-date="2027-03-31" />
+            <value currency="CAD" value-date="2026-04-01">7000.00</value>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="24">
+                <narrative xml:lang="en">Cooperation Canada</narrative>
+                <narrative xml:lang="fr">Coopération Canada</narrative>
+            </receiver-org>
+        </planned-disbursement>
+        <planned-disbursement type="1">
+            <period-start iso-date="2025-04-01" />
+            <period-end iso-date="2026-03-31" />
+            <value currency="CAD" value-date="2025-04-01">93000.00</value>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="24">
+                <narrative xml:lang="en">Cooperation Canada</narrative>
+                <narrative xml:lang="fr">Coopération Canada</narrative>
+            </receiver-org>
+        </planned-disbursement>
+        <transaction>
+            <transaction-type code="2" />
+            <transaction-date iso-date="2026-06-30" />
+            <value currency="CAD" value-date="2026-06-30">17600.00</value>
+            <description>
+                <narrative xml:lang="en">Outgoing Commitment</narrative>
+                <narrative xml:lang="fr">Engagement sortant</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="24">
+                <narrative xml:lang="en">Cooperation Canada</narrative>
+                <narrative xml:lang="fr">Coopération Canada</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="2" />
+            <transaction-date iso-date="2025-09-30" />
+            <value currency="CAD" value-date="2025-09-30">75400.00</value>
+            <description>
+                <narrative xml:lang="en">Outgoing Commitment</narrative>
+                <narrative xml:lang="fr">Engagement sortant</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="24">
+                <narrative xml:lang="en">Cooperation Canada</narrative>
+                <narrative xml:lang="fr">Coopération Canada</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="11" />
+            <transaction-date iso-date="2025-09-30" />
+            <value currency="CAD" value-date="2025-09-30">100000.00</value>
+            <description>
+                <narrative xml:lang="en">Incoming Commitment</narrative>
+                <narrative xml:lang="fr">Engagement entrant</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">Canada. Parliament</narrative>
+                <narrative xml:lang="fr">Canada. Parlement</narrative>
+                <narrative xml:lang="es">Canadá. Parlamento</narrative>
+            </provider-org>
+            <receiver-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="3" />
+            <transaction-date iso-date="2026-06-30" />
+            <value currency="CAD" value-date="2026-06-30">17600.00</value>
+            <description>
+                <narrative xml:lang="en">Disbursement</narrative>
+                <narrative xml:lang="fr">Décaissement</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="24">
+                <narrative xml:lang="en">Cooperation Canada</narrative>
+                <narrative xml:lang="fr">Coopération Canada</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="3" />
+            <transaction-date iso-date="2025-09-30" />
+            <value currency="CAD" value-date="2025-09-30">75400.00</value>
+            <description>
+                <narrative xml:lang="en">Disbursement</narrative>
+                <narrative xml:lang="fr">Décaissement</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="24">
+                <narrative xml:lang="en">Cooperation Canada</narrative>
+                <narrative xml:lang="fr">Coopération Canada</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <related-activity ref="XM-DAC-301-2-110905-001" type="3" />
+        <related-activity ref="XM-DAC-301-2-110905-002" type="3" />
+        <conditions attached="1">
+            <condition type="3">
+                <narrative xml:lang="en">Grant is conditional on periodic submission of a detailed accounting of expenditure of funds received from IDRC accompanied by estimation of budget for the next reporting period</narrative>
+                <narrative xml:lang="fr">La bourse est octroyée à condition de périodiquement présenter une justification détaillée de l'utilisation des fonds versés par le CRDI ainsi qu'une estimation budgétaire de la période de rapport suivante</narrative>
+            </condition>
+            <condition type="2">
+                <narrative xml:lang="en">Grant is conditional on completion of specified terms of reference, receipt of specified deliverables</narrative>
+                <narrative xml:lang="fr">La bourse est octroyée à condition de respecter le mandat établi et de livrer les résultats attendus</narrative>
+            </condition>
+        </conditions>
+    </iati-activity>
+
+    

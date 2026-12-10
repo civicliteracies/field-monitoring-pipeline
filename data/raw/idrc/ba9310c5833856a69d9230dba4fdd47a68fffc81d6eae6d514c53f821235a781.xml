@@ -1,0 +1,104 @@
+<iati-activity last-updated-datetime="2026-09-01T15:01:40Z" xml:lang="en">
+        <iati-identifier>XM-DAC-301-2-110644-001</iati-identifier>
+        <reporting-org type="15" ref="XM-DAC-301-2">
+            <narrative xml:lang="en">International Development Research Centre</narrative>
+            <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            <narrative xml:lang="es">Centro Internacional de Investigaciones para el Desarrollo</narrative>
+        </reporting-org>
+        <title>
+            <narrative xml:lang="en">Nature-conscious adaptation: Synthesis of approaches that integrate biodiversity into climate adaptation</narrative>
+            <narrative xml:lang="fr">Adaptation consciente de la nature : Synthèse des approches intégrant la biodiversité dans l’adaptation climatique</narrative>
+        </title>
+        <description type="1">
+            <narrative xml:lang="en">Drawing on experiences from current programming, this project will expand a common focus on nature-based solutions, which centre on a specific set of climate adaptation practices. By integrating biodiversity, equity and climate adaptation into a single framework, it will introduce a broader way of thinking about climate adaptation, focusing on how healthy and diverse natural systems can help reduce climate risks.
+
+The project is embedded in an initiative that focuses on equitable climate adaptation pathways for coastal communities, integrating marine science with geospatial and social research. This will strengthen the project outcomes, helping to enhance understanding of biodiversity as a core benefit to adaptation. The project will also synthesize and share findings on this theme from other climate adaptation and resilience projects. 
+
+This project is funded under Climate Adaptation and Resilience, a United Kingdom-Canada flagship research program designed to enable socially inclusive, evidence-based climate adaptation and resilience in the Global South, with a strong focus on Africa and the Asia-Pacific region.</narrative>
+            <narrative xml:lang="fr">S’appuyant sur les expériences des programmes en cours, ce projet élargira l’accent commun mis sur les solutions fondées sur la nature, lesquelles reposent sur un ensemble particulier de pratiques d’adaptation climatique. En intégrant la biodiversité, l’équité et l’adaptation climatique dans un cadre unique, il introduira une approche élargie de l’adaptation, axée sur la manière dont des systèmes naturels sains et diversifiés peuvent contribuer à réduire les risques climatiques.
+
+Le projet s’inscrit dans une initiative axée sur des trajectoires d’adaptation climatique équitables pour les communautés côtières, intégrant les sciences marines à la recherche géospatiale et sociale. Cette intégration renforcera les résultats du projet et améliorera la compréhension de la biodiversité comme avantage essentiel de l’adaptation. Le projet synthétisera également les résultats d’autres projets d’adaptation aux changements climatiques et de résilience portant sur ce thème et les diffusera. 
+
+Ce projet est financé dans le cadre d’Adaptation aux changements climatiques et résilience, un programme phare de recherche canado-britannique visant à favoriser une adaptation climatique et une résilience socialement inclusives et fondées sur des données probantes dans les pays du Sud, avec un accent particulier sur l’Afrique et la région Asie‑Pacifique.</narrative>
+        </description>
+        <participating-org role="2" type="80" ref="XI-GRID-grid.7836.a">
+            <narrative xml:lang="en">University of Cape Town</narrative>
+        </participating-org>
+        <participating-org role="3" type="15" ref="XM-DAC-301-2">
+            <narrative xml:lang="en">International Development Research Centre</narrative>
+            <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+        </participating-org>
+        <participating-org role="4" type="80" ref="XI-GRID-grid.7836.a">
+            <narrative xml:lang="en">University of Cape Town</narrative>
+        </participating-org>
+        <participating-org role="1" type="10" ref="GB-GOV-1" activity-id="GB-GOV-1-300126">
+            <narrative xml:lang="en">Great Britain. Foreign, Commonwealth &amp; Development Office</narrative>
+        </participating-org>
+        <participating-org role="1" type="10" ref="XM-DAC-301-2">
+            <narrative xml:lang="en">Canada. Parliament</narrative>
+            <narrative xml:lang="fr">Canada. Parlement</narrative>
+            <narrative xml:lang="es">Canadá. Parlamento</narrative>
+        </participating-org>
+        <activity-status code="2" />
+        <activity-date iso-date="2026-05-01" type="2" />
+        <activity-date iso-date="2026-11-01" type="3" />
+        <contact-info type="1">
+            <organisation>
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </organisation>
+            <telephone>(+1) 613-236-6163</telephone>
+            <email>info@idrc.ca</email>
+            <website>http://www.idrc.ca</website>
+            <mailing-address>
+                <narrative xml:lang="en">PO Box 8500, Ottawa ON Canada, K1G 3H9</narrative>
+                <narrative xml:lang="fr">CP 8500, Ottawa ON Canada, K1G 3H9</narrative>
+            </mailing-address>
+        </contact-info>
+        <activity-scope code="4" />
+        <recipient-country code="ZA" percentage="100" />
+        <sector vocabulary="1" code="41010" percentage="100" />
+        <policy-marker vocabulary="1" code="1" significance="1" />
+        <policy-marker vocabulary="1" code="2" significance="2" />
+        <policy-marker vocabulary="1" code="3" significance="0" />
+        <policy-marker vocabulary="1" code="4" significance="0" />
+        <policy-marker vocabulary="1" code="5" significance="2" />
+        <policy-marker vocabulary="1" code="6" significance="0" />
+        <policy-marker vocabulary="1" code="7" significance="2" />
+        <policy-marker vocabulary="1" code="8" significance="0" />
+        <policy-marker vocabulary="1" code="9" significance="0" />
+        <collaboration-type code="1" />
+        <default-flow-type code="10" />
+        <default-finance-type code="110" />
+        <default-aid-type code="C01" />
+        <default-tied-status code="5" />
+        <budget status="2" type="1">
+            <period-start iso-date="2026-04-01" />
+            <period-end iso-date="2027-03-31" />
+            <value currency="CAD" value-date="2027-03-31">76000.00</value>
+        </budget>
+        <planned-disbursement type="1">
+            <period-start iso-date="2026-04-01" />
+            <period-end iso-date="2027-03-31" />
+            <value currency="CAD" value-date="2026-04-01">76000.00</value>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="80" ref="XI-GRID-grid.7836.a">
+                <narrative xml:lang="en">University of Cape Town</narrative>
+            </receiver-org>
+        </planned-disbursement>
+        <conditions attached="1">
+            <condition type="2">
+                <narrative xml:lang="en">Grant is conditional on completion of specified terms of reference, receipt of specified deliverables</narrative>
+                <narrative xml:lang="fr">La bourse est octroyée à condition de respecter le mandat établi et de livrer les résultats attendus</narrative>
+            </condition>
+            <condition type="3">
+                <narrative xml:lang="en">Grant is conditional on periodic submission of a detailed accounting of expenditure of funds received from IDRC accompanied by estimation of budget for the next reporting period</narrative>
+                <narrative xml:lang="fr">La bourse est octroyée à condition de périodiquement présenter une justification détaillée de l'utilisation des fonds versés par le CRDI ainsi qu'une estimation budgétaire de la période de rapport suivante</narrative>
+            </condition>
+        </conditions>
+    </iati-activity>
+
+    

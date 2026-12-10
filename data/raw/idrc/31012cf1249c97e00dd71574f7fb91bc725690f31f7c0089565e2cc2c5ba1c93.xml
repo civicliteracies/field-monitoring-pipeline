@@ -1,0 +1,164 @@
+<iati-activity last-updated-datetime="2025-09-09T21:03:11Z" xml:lang="en">
+        <iati-identifier>XM-DAC-301-2-109487-002</iati-identifier>
+        <reporting-org type="15" ref="XM-DAC-301-2">
+            <narrative xml:lang="en">International Development Research Centre</narrative>
+            <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            <narrative xml:lang="es">Centro Internacional de Investigaciones para el Desarrollo</narrative>
+        </reporting-org>
+        <title>
+            <narrative xml:lang="en">Economies beyond emergencies: assessing impacts of COVID-19 policy responses on informal workers in India, Kenya, and Uganda</narrative>
+            <narrative xml:lang="fr">Économies au-delà des urgences : évaluation des répercussions des réponses politiques à la COVID-19 sur les travailleurs informels</narrative>
+        </title>
+        <description type="1">
+            <narrative xml:lang="en">The COVID-19 pandemic has wrought a global socio-economic crisis, with profound implications for the wellbeing of individuals, households, and communities. It has further deepened existing social inequalities and heightened risks for gender-based violence and violation of sexual and reproductive health and rights among marginalized groups. The disruption in livelihoods and protective networks has undermined the bargaining power of women, exposing them to higher risk of abuse and exploitation in domestic and public spaces and in the workplace. This further sets the stage for the increased occurrence of harmful traditional practices that are anchored in gender norms, such as female genital mutilation, early and forced child marriages, and child labour. 
+
+This project will undertake research to inform gender-responsive, accountable, and democratic policies and strategies that ensure vulnerable populations affected by COVID-19, such as female workers in informal urban economies, can recover and rebuild their lives and livelihoods. Research in three urban settings in India, Kenya, and Uganda will generate data on the impact of the COVID-19 response on women workers in the informal economy. This will provide an understanding of how gender norms, pathways to economic empowerment, and the gendered impacts of violence and access to essential health services can inform policy that is responsive to the specific needs of women workers in these informal economies. 
+
+</narrative>
+            <narrative xml:lang="fr">La pandémie de COVID-19 a provoqué une crise socio-économique mondiale, avec de profondes répercussions sur le bien-être des personnes, des ménages et des communautés. Elle a encore aggravé les inégalités sociales existantes et augmenté les risques de violence sexospécifique et de violation de la santé et des droits sexuels et reproductifs au sein des groupes marginalisés. La perturbation des moyens de subsistance et des réseaux de protection a sapé le pouvoir de négociation des femmes, les exposant à un risque accru d’abus et d’exploitation dans les espaces domestiques et publics et sur le lieu de travail. Cela ouvre la voie à une augmentation des pratiques traditionnelles néfastes ancrées dans les normes sexospécifiques, telles que les mutilations génitales féminines, les mariages précoces et forcés d’enfants et le travail des enfants. 
+
+Ce projet entreprendra des recherches afin d’éclairer les politiques et les stratégies sexospécifiques, responsables et démocratiques qui garantissent que les populations vulnérables touchées par la COVID-19, telles que les travailleuses dans des économies urbaines informelles, peuvent se rétablir et reconstruire leur vie et leurs moyens de subsistance. Des recherches menées dans trois zones urbaines en Inde, au Kenya et en Ouganda permettront de générer des données sur les répercussions de la réponse à la COVID-19 sur les travailleuses dans l’économie informelle. Cela permettra de comprendre comment les normes sexospécifiques, les voies d’autonomisation économique et les répercussions sexospécifiques de la violence et de l’accès aux services de santé essentiels peuvent éclairer une politique qui réponde aux besoins précis des travailleuses au sein de ces économies informelles. 
+</narrative>
+        </description>
+        <participating-org role="2" type="15" ref="XM-DAC-301-2">
+            <narrative xml:lang="en">International Development Research Centre</narrative>
+            <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            <narrative xml:lang="es">Centro Internacional de Investigaciones para el Desarrollo</narrative>
+        </participating-org>
+        <participating-org role="3" type="15" ref="XM-DAC-301-2">
+            <narrative xml:lang="en">International Development Research Centre</narrative>
+            <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+        </participating-org>
+        <participating-org role="4" type="15" ref="XM-DAC-301-2">
+            <narrative xml:lang="en">International Development Research Centre</narrative>
+            <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            <narrative xml:lang="es">Centro Internacional de Investigaciones para el Desarrollo</narrative>
+        </participating-org>
+        <participating-org role="1" type="10" ref="XM-DAC-301-2">
+            <narrative xml:lang="en">Canada. Parliament</narrative>
+            <narrative xml:lang="fr">Canada. Parlement</narrative>
+            <narrative xml:lang="es">Canadá. Parlamento</narrative>
+        </participating-org>
+        <activity-status code="4" />
+        <activity-date iso-date="2023-10-19" type="2" />
+        <activity-date iso-date="2024-09-19" type="3" />
+        <activity-date iso-date="2025-02-14" type="4" />
+        <contact-info type="1">
+            <organisation>
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </organisation>
+            <telephone>(+1) 613-236-6163</telephone>
+            <email>info@idrc.ca</email>
+            <website>http://www.idrc.ca</website>
+            <mailing-address>
+                <narrative xml:lang="en">PO Box 8500, Ottawa ON Canada, K1G 3H9</narrative>
+                <narrative xml:lang="fr">CP 8500, Ottawa ON Canada, K1G 3H9</narrative>
+            </mailing-address>
+        </contact-info>
+        <activity-scope code="1" />
+        <recipient-region code="998" percentage="100" vocabulary="1" />
+        <sector vocabulary="1" code="16020" percentage="100" />
+        <policy-marker vocabulary="1" code="1" significance="2" />
+        <policy-marker vocabulary="1" code="2" significance="0" />
+        <policy-marker vocabulary="1" code="3" significance="0" />
+        <policy-marker vocabulary="1" code="4" significance="0" />
+        <policy-marker vocabulary="1" code="5" significance="0" />
+        <policy-marker vocabulary="1" code="6" significance="0" />
+        <policy-marker vocabulary="1" code="7" significance="0" />
+        <policy-marker vocabulary="1" code="8" significance="0" />
+        <policy-marker vocabulary="1" code="9" significance="1" />
+        <collaboration-type code="1" />
+        <default-flow-type code="10" />
+        <default-finance-type code="110" />
+        <default-aid-type code="D02" />
+        <default-tied-status code="5" />
+        <budget status="2" type="1">
+            <period-start iso-date="2023-04-01" />
+            <period-end iso-date="2024-03-31" />
+            <value currency="CAD" value-date="2024-03-31">14358.00</value>
+        </budget>
+        <budget status="2" type="2">
+            <period-start iso-date="2024-04-01" />
+            <period-end iso-date="2025-03-31" />
+            <value currency="CAD" value-date="2025-03-31">0.00</value>
+        </budget>
+        <transaction>
+            <transaction-type code="11" />
+            <transaction-date iso-date="2024-03-31" />
+            <value currency="CAD" value-date="2024-03-31">-24300.00</value>
+            <description>
+                <narrative xml:lang="en">Incoming Commitment</narrative>
+                <narrative xml:lang="fr">Engagement entrant</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">Canada. Parliament</narrative>
+                <narrative xml:lang="fr">Canada. Parlement</narrative>
+                <narrative xml:lang="es">Canadá. Parlamento</narrative>
+            </provider-org>
+            <receiver-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="11" />
+            <transaction-date iso-date="2023-12-31" />
+            <value currency="CAD" value-date="2023-12-31">38658.00</value>
+            <description>
+                <narrative xml:lang="en">Incoming Commitment</narrative>
+                <narrative xml:lang="fr">Engagement entrant</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">Canada. Parliament</narrative>
+                <narrative xml:lang="fr">Canada. Parlement</narrative>
+                <narrative xml:lang="es">Canadá. Parlamento</narrative>
+            </provider-org>
+            <receiver-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="4" />
+            <transaction-date iso-date="2024-03-31" />
+            <value currency="CAD" value-date="2024-03-31">5000.00</value>
+            <description>
+                <narrative xml:lang="en">Fees, and Other Non-Travel Expenses</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="90">
+                <narrative xml:lang="en">Various Suppliers</narrative>
+                <narrative xml:lang="fr">Divers fournisseurs</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="4" />
+            <transaction-date iso-date="2023-12-31" />
+            <value currency="CAD" value-date="2023-12-31">5000.00</value>
+            <description>
+                <narrative xml:lang="en">Fees, and Other Non-Travel Expenses</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="90">
+                <narrative xml:lang="en">Various Suppliers</narrative>
+                <narrative xml:lang="fr">Divers fournisseurs</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <related-activity ref="XM-DAC-301-2-109487-001" type="3" />
+        <related-activity ref="XM-DAC-301-2-109487-004" type="3" />
+        <related-activity ref="XM-DAC-301-2-109487-003" type="3" />
+        <conditions attached="0" />
+    </iati-activity>
+
+    

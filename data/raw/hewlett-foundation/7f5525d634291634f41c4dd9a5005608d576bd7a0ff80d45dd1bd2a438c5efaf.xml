@@ -1,0 +1,68 @@
+<iati-activity last-updated-datetime="2026-08-18T21:53:28Z" xml:lang="en" default-currency="USD">
+    <iati-identifier>US-EIN-941655673-2026-07356-GRA</iati-identifier>
+    <reporting-org ref="US-EIN-941655673" type="60">
+      <narrative>The William and Flora Hewlett Foundation</narrative>
+    </reporting-org>
+    <title>
+      <narrative>for work on strategic partnerships and mergers for civil society</narrative>
+    </title>
+    <description>
+      <narrative>Civic Strength Partners (CSP) is a collaboration between Accountability Lab, Development Gateway: An IREX Venture, and Digital Public, to provide structured, values-aligned organizational development accompaniment that helps organizations navigate transitions while protecting their mission, knowledge, and long-term impact.</narrative>
+    </description>
+    <participating-org role="1" type="60" ref="US-EIN-941655673">
+      <narrative>The William and Flora Hewlett Foundation</narrative>
+    </participating-org>
+    <participating-org role="4" ref="US-EIN-454613016">
+      <narrative>Accountability Lab</narrative>
+    </participating-org>
+    <other-identifier ref="2026-07356-GRA" type="A1" />
+    <activity-status code="2" />
+    <activity-date type="1" iso-date="2026-07-14" />
+    <activity-date type="3" iso-date="2028-07-14" />
+    <contact-info>
+      <organisation>
+        <narrative>Accountability Lab</narrative>
+      </organisation>
+      <telephone>None</telephone>
+      <website>https://accountabilitylab.org/</website>
+      <mailing-address>
+        <narrative>None</narrative>
+      </mailing-address>
+    </contact-info>
+    <recipient-region code="998" percentage="100.0">
+      <narrative>International</narrative>
+    </recipient-region>
+    <sector vocabulary="99" percentage="100.0" code="998">
+      <narrative>OE</narrative>
+    </sector>
+    <collaboration-type code="3" />
+    <default-flow-type code="30" />
+    <default-finance-type code="110" />
+    <default-aid-type code="B03" />
+    <default-tied-status code="5" />
+    <transaction>
+      <transaction-type code="2" />
+      <transaction-date iso-date="2026-07-18" />
+      <value value-date="2026-07-18">1000000</value>
+      <provider-org ref="US-EIN-941655673">
+        <narrative>The William and Flora Hewlett Foundation</narrative>
+      </provider-org>
+      <receiver-org ref="US-EIN-454613016">
+        <narrative>Accountability Lab</narrative>
+      </receiver-org>
+      <disbursement-channel code="2" />
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2026-08-03" />
+      <value value-date="2026-08-03">1000000</value>
+      <provider-org ref="US-EIN-941655673">
+        <narrative>The William and Flora Hewlett Foundation</narrative>
+      </provider-org>
+      <receiver-org ref="US-EIN-454613016">
+        <narrative>Accountability Lab</narrative>
+      </receiver-org>
+      <disbursement-channel code="2" />
+    </transaction>
+  </iati-activity>
+  

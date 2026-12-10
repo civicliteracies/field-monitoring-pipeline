@@ -1,0 +1,127 @@
+<iati-activity last-updated-datetime="2019-10-14T11:28:05+00:00" xml:lang="en" default-currency="JOD" humanitarian="0" hierarchy="1" linked-data-uri="">
+    <iati-identifier>US-EIN-22-3087809-DSH-4000000930Q2</iati-identifier>
+    <reporting-org type="21" ref="US-EIN-22-3087809" secondary-reporter="0">
+      <narrative xml:lang="en">International Research and Exchange Board</narrative>
+    </reporting-org>
+    <title>
+      <narrative xml:lang="en">Esma'ni Program Quarterly Report -April-June 2018</narrative>
+    </title>
+    <description type="1">
+      <narrative xml:lang="en">Esm3ni ampliﬁes youth voice and agency, strengthens community media, builds critical thinking skills while producing and disseminating positive alternative narratives and youth-led media content. In a whole-of-community approach, the project engages community leaders, building the capacity of educators, local government institutions, and civil society to engage and to act as positive mentors to youth-led media projects. By building students’ media production skills and providing them with practical media experience, the program increases youth job-readiness and opens new employment opportunities. Esm3ni is funded by the ministry of foriegn affairs of the Netherlands. IREX will implement the program in partnership with a public university and a national NGO.</narrative>
+    </description>
+    <participating-org ref="XM-DAC-7" type="10" role="1" activity-id="DSH-4000000930">
+      <narrative xml:lang="en">Netherlands - Ministry of Foreign Affairs</narrative>
+    </participating-org>
+    <activity-status code="2" />
+    <activity-date type="2" iso-date="2017-12-01">
+      <narrative xml:lang="en">Actual start</narrative>
+    </activity-date>
+    <contact-info type="2">
+      <organisation>
+        <narrative xml:lang="en">IREX</narrative>
+      </organisation>
+      <department>
+        <narrative xml:lang="en">Management</narrative>
+      </department>
+      <person-name>
+        <narrative xml:lang="en">Suha Najjar</narrative>
+      </person-name>
+      <job-title>
+        <narrative xml:lang="en">Program manager</narrative>
+      </job-title>
+      <telephone>+962665560127</telephone>
+      <email>snajjar@irex.org</email>
+      <website>https://www.irex.org/</website>
+      <mailing-address>
+        <narrative xml:lang="en">AL HAJAR AL ASWAD BLDG-Oﬃce 304 125 MECCA ST. AMMAN, JORDAN</narrative>
+      </mailing-address>
+    </contact-info>
+    <recipient-country code="JO" percentage="100">
+      <narrative xml:lang="en">Esma'ni program is targeting young jordanians aged between 18-24. Mainly residing in Irbid city. But will also target young people from middle region such as Amman, Zarqa, Salt and Sabahb</narrative>
+    </recipient-country>
+    <sector code="11120" percentage="30" vocabulary="1" vocabulary-uri="http://iatistandard.org/201/codelists/SectorCategory/#sectorcategory">
+      <narrative xml:lang="en">ESM3NI builds the capacities of a state university (Yarmouk university), by provisioning of highly needed equipment and building capacities of young volunteers (aged between 18-24). In addition, this quarter Esma'ni established a partnership with Jordanian civil society organization the Jordan Hashemite Fund for Human Development (JOHUD).</narrative>
+    </sector>
+    <sector code="15153" percentage="30" vocabulary="1" vocabulary-uri="http://iatistandard.org/201/codelists/SectorCategory/#sectorcategory">
+      <narrative xml:lang="en">ESM3NI also aims at building capacities of Youth to be more conscientious consumers of information and creators of vibrant information</narrative>
+    </sector>
+    <sector code="11231" percentage="40" vocabulary="1" vocabulary-uri="http://iatistandard.org/201/codelists/SectorCategory/#sectorcategory">
+      <narrative>ESM3NI's overall objective is : Jordanian youth are more empowered &amp; resilient to propaganda</narrative>
+    </sector>
+    <budget type="1" status="2">
+      <period-start iso-date="2017-12-01" />
+      <period-end iso-date="2018-11-30" />
+      <value currency="EUR" value-date="2018-07-16">317000</value>
+    </budget>
+    <document-link url="https://aidstream.s3.us-west-2.amazonaws.com/documents/ESM3NI-QR--April--June-2018-20180716090716.pdf" format="application/pdf">
+      <title>
+        <narrative xml:lang="en">Detaild report covering the period of April 1 to June 30 , 2018.</narrative>
+      </title>
+      <category code="A08" />
+      <language code="en" />
+      <document-date iso-date="2018-07-20" />
+    </document-link>
+    <result type="1" aggregation-status="1">
+      <title>
+        <narrative xml:lang="en">Partnership with a civil organization</narrative>
+      </title>
+      <description>
+        <narrative xml:lang="en">Established partnership between Irex and the Jordanian Hashemite fund, aiming at founding a functional advisory board to support youth in their radio program production</narrative>
+      </description>
+      <indicator measure="1" ascending="1">
+        <title>
+          <narrative>Signing a memorandum of understanding</narrative>
+        </title>
+      </indicator>
+    </result>
+    <result type="2" aggregation-status="1">
+      <title>
+        <narrative xml:lang="en">No. of Youth participants in training program</narrative>
+      </title>
+      <description>
+        <narrative>Youth participating in four thematic trainnings, including active citizenship, critical thinking, citizenship media literacy and radio production (first part)</narrative>
+      </description>
+      <indicator measure="1" ascending="1">
+        <title>
+          <narrative xml:lang="en">Number of young people participating in Esma'ni training programs</narrative>
+        </title>
+        <reference vocabulary="99" code="11120" indicator-uri="http://iatistandard.org/201/codelists/SectorCategory/#sectorcategory" />
+        <period>
+          <period-start iso-date="2018-04-01" />
+          <period-end iso-date="2018-06-30" />
+          <target value="20" />
+          <actual value="23">
+            <dimension name="Female" value="15" />
+            <dimension name="Male" value="8" />
+          </actual>
+        </period>
+      </indicator>
+    </result>
+    <result type="3" aggregation-status="1">
+      <title>
+        <narrative xml:lang="en">Increase in knowledge - Youth participants</narrative>
+      </title>
+      <description>
+        <narrative xml:lang="en">% of improvement in knowledge- Youth participants</narrative>
+      </description>
+      <indicator measure="2" ascending="1">
+        <title>
+          <narrative xml:lang="en">Pre &amp; post questionnaires</narrative>
+        </title>
+        <reference vocabulary="99" code="111231" indicator-uri="http://iatistandard.org/201/codelists/SectorCategory/#sectorcategory" />
+        <baseline year="2018" value="0" />
+        <period>
+          <period-start iso-date="2018-04-01" />
+          <period-end iso-date="2018-06-30" />
+          <target value="60" />
+          <actual value="113">
+            <dimension name="Active citizenship" value="102" />
+            <dimension name="Critical thinking" value="73" />
+            <dimension name="Citizenship media literacy" value="163" />
+          </actual>
+        </period>
+      </indicator>
+    </result>
+  </iati-activity>
+
+  

@@ -1,0 +1,126 @@
+<iati-activity last-updated-datetime="2020-07-29T05:25:30+00:00" xml:lang="en" default-currency="JOD" humanitarian="0" hierarchy="1" linked-data-uri="">
+    <iati-identifier>US-EIN-22-3087809-Q3-4000002865</iati-identifier>
+    <reporting-org type="21" ref="US-EIN-22-3087809" secondary-reporter="0">
+      <narrative xml:lang="en">International Research and Exchange Board</narrative>
+    </reporting-org>
+    <title>
+      <narrative xml:lang="en">Tafakkar- Quarter 3</narrative>
+    </title>
+    <description type="1">
+      <narrative xml:lang="en">Tafakkar, which means ‘Think’ in Arabic, builds on the success and incorporates lessons learned from the pilot Esma’ni (‘Listen to Me’) programme. Youth beneficiaries from underserved areas in Ma’an and Karak will participate in Tafakkar and develop skills through the comprehensive, experiential training programme. After the capacity-building component, participants will be assisted and mentored to implement online and offline media and community initiatives that will strengthen their sense of belonging and agency, pride in their heritage, and 21st century skills and ability to engage positively for the betterment of their communities. The training consists of modules in active citizenship, critical thinking, media and information literacy or ‘Learn to Discern’ (L2D), and ideation design. The programme will hold small-group ideation workshops where participants identify and develop their project ideas. The training programme will culminate in a ‘Souq Al Afkar’ (Ideas Marketplace), an event to showcase participants’ plans for their media and cultural heritage projects. Tafakkar will then support production of media projects and implementation of community initiatives over a period of three months.</narrative>
+    </description>
+    <participating-org ref="XM-DAC-7" type="10" role="1" activity-id="4000002865">
+      <narrative xml:lang="en">Netherlands - Ministry of Foreign Affairs</narrative>
+    </participating-org>
+    <activity-status code="2" />
+    <activity-date type="2" iso-date="2019-08-25" />
+    <contact-info type="2">
+      <organisation>
+        <narrative xml:lang="en">IREX</narrative>
+      </organisation>
+      <person-name>
+        <narrative xml:lang="en">Omar Qawasmeh</narrative>
+      </person-name>
+      <job-title>
+        <narrative xml:lang="en">Programme Manager</narrative>
+      </job-title>
+      <email>oqawasmeh@irex.org</email>
+      <website>https://www.irex.org/</website>
+    </contact-info>
+    <recipient-country code="JO" percentage="100" />
+    <sector code="43081" percentage="40" vocabulary="1">
+      <narrative xml:lang="en">Tafakkar will train 12 facilitators (six from each governorate) in a Training of Trainers, and 100 youth from underserved areas in Southern Jordan in critical thinking, active citizenship, design thinking. Both the TOT and youth trainings will be assessed through pre/post and retrospective questionnaires.</narrative>
+    </sector>
+    <sector code="11231" percentage="30" vocabulary="1">
+      <narrative xml:lang="en">100 youth will participate in the training, and will receive training in critical information consumption skills, active citizenship and design thinking skills, they will also increase their awareness and appreciation of local heritage. Ten youth led community initiatives will be implemented during Tafakkar.</narrative>
+    </sector>
+    <sector code="15153" percentage="30" vocabulary="1">
+      <narrative xml:lang="en">Tafakkar builds capacities of youth participants to enable them to be more conscientious consumers of information and creators of vibrant information. In total ten media products will be produced and disseminated by the end of the programme.</narrative>
+    </sector>
+    <budget type="1" status="2">
+      <period-start iso-date="2019-07-01" />
+      <period-end iso-date="2020-06-01" />
+      <value currency="EUR" value-date="2019-08-14">343495</value>
+    </budget>
+    <document-link url="https://aidstream.s3.us-west-2.amazonaws.com/documents/4000002865-Tafakkar-QR3-Open-Source-20200428100424.pdf" format="application/pdf">
+      <title>
+        <narrative xml:lang="en">Tafakkar- Quarter 3 report</narrative>
+      </title>
+      <category code="A08" />
+      <language code="en" />
+      <document-date iso-date="2020-04-28" />
+    </document-link>
+    <result type="2" aggregation-status="1">
+      <title>
+        <narrative xml:lang="en">% increase in critical information consumption skills for cohort 1</narrative>
+      </title>
+      <description>
+        <narrative xml:lang="en">A comparisson between pre and post questionnaires for the youth to calculate a % increase in critical information consumption skills for cohort 1.</narrative>
+      </description>
+      <indicator measure="2" ascending="1" aggregation-status="1">
+        <title>
+          <narrative xml:lang="en">% increase in critical information consumption skills</narrative>
+        </title>
+        <description>
+          <narrative xml:lang="en">% increase in critical information consumption skills between pre and post questionnaires and also using retrospective questions.</narrative>
+        </description>
+        <reference vocabulary="99" code="11231" indicator-uri="http://iatistandard.org/201/codelists/SectorCategory/#sectorcategory" />
+        <baseline year="2019" iso-date="2019-08-25" value="0" />
+        <period>
+          <period-start iso-date="2020-01-01" />
+          <period-end iso-date="2020-03-31" />
+          <target value="60%" />
+          <actual value="64%" />
+        </period>
+      </indicator>
+    </result>
+    <result type="2" aggregation-status="1">
+      <title>
+        <narrative xml:lang="en">% of participants who report having acquired positive media habits in consumption of information and social media interactions in cohort 1</narrative>
+      </title>
+      <indicator measure="2" ascending="1" aggregation-status="1">
+        <title>
+          <narrative xml:lang="en">% of participants who report having acquired positive media habits in consumption of information and social media interactions</narrative>
+        </title>
+        <reference vocabulary="99" code="11231" indicator-uri="http://iatistandard.org/201/codelists/SectorCategory/#sectorcategory" />
+        <baseline year="2019" iso-date="2019-08-25" value="0" />
+        <period>
+          <period-start iso-date="2020-01-01" />
+          <period-end iso-date="2020-03-31" />
+          <target value="80%" />
+          <actual value="92%">
+            <comment>
+              <narrative xml:lang="en">92% of participants in the first cohort reported having acquired positive media habits in consumption of information and social media interactions following the training.</narrative>
+            </comment>
+          </actual>
+        </period>
+      </indicator>
+    </result>
+    <result type="1" aggregation-status="1">
+      <title>
+        <narrative xml:lang="en">Number of youth trained on Active Citizenship, Critical Thinking, Learn to Discern and Design Thinking in cohort 1</narrative>
+      </title>
+      <description>
+        <narrative xml:lang="en">Youth recieved training in 4 modules of the curriculum over a period of 10 days. Youth trained in Karak and Maan governorates.</narrative>
+      </description>
+      <indicator measure="1" ascending="1" aggregation-status="1">
+        <title>
+          <narrative xml:lang="en">Number of youth trained</narrative>
+        </title>
+        <reference vocabulary="99" code="43081" indicator-uri="http://iatistandard.org/201/codelists/SectorCategory/#sectorcategory" />
+        <baseline year="2019" iso-date="2019-08-25" value="0" />
+        <period>
+          <period-start iso-date="2020-01-01" />
+          <period-end iso-date="2020-03-31" />
+          <target value="50" />
+          <actual value="51">
+            <comment>
+              <narrative xml:lang="en">51 youth were trained in cohort 1, this program has a second cohort that will start in July 2020.</narrative>
+            </comment>
+          </actual>
+        </period>
+      </indicator>
+    </result>
+  </iati-activity>
+
+  

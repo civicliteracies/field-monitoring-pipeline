@@ -1,0 +1,67 @@
+<iati-activity default-currency="USD" xml:lang="en">
+    <iati-identifier>US-EIN-82-3941326-1788</iati-identifier>
+    <reporting-org ref="US-EIN-82-3941326" type="60">
+      <narrative>Luminate Foundation</narrative>
+    </reporting-org>
+    <title>
+      <narrative>EDRi 2023 Exit Grant - Decolonising program for the digital rights field in Europe</narrative>
+    </title>
+    <description>
+      <narrative>To challenge the structural causes of oppression in order to work towards a digital rights field in which all groups in society have their voices heard and which works to protect the digital rights of all.</narrative>
+    </description>
+    <participating-org ref="US-EIN-82-3941326" role="1" type="60">
+      <narrative>Luminate Foundation</narrative>
+    </participating-org>
+    <participating-org role="4">
+      <narrative>European Digital Rights</narrative>
+    </participating-org>
+    <activity-status code="2" />
+    <activity-date iso-date="2023-01-01" type="2" />
+    <activity-date iso-date="2024-12-31" type="3" />
+    <contact-info type="1">
+      <organisation>
+        <narrative>Luminate Foundation</narrative>
+      </organisation>
+      <person-name>
+        <narrative>Luminate Funding Operations</narrative>
+      </person-name>
+      <email>iati@luminategroup.com</email>
+      <website>https://luminategroup.com/</website>
+      <mailing-address>
+        <narrative>1200 17th ST NW, STE 501, Washington, DC, United States</narrative>
+      </mailing-address>
+    </contact-info>
+    <activity-scope code="2" />
+    <recipient-region code="89" percentage="100" />
+    <sector code="151" vocabulary="2" />
+    <collaboration-type code="1" />
+    <default-flow-type code="10" />
+    <default-finance-type code="110" />
+    <default-aid-type code="C01" />
+    <default-tied-status code="5" />
+    <transaction>
+      <transaction-type code="2" />
+      <transaction-date iso-date="2023-01-01" />
+      <value value-date="2023-01-01">225000</value>
+      <provider-org ref="US-EIN-82-3941326">
+        <narrative>Luminate Foundation</narrative>
+      </provider-org>
+      <receiver-org>
+        <narrative>European Digital Rights</narrative>
+      </receiver-org>
+      <disbursement-channel code="2" />
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2023-01-06" />
+      <value value-date="2023-01-06">225000</value>
+      <provider-org ref="US-EIN-82-3941326">
+        <narrative>Luminate Foundation</narrative>
+      </provider-org>
+      <receiver-org>
+        <narrative>European Digital Rights (EDRi)</narrative>
+      </receiver-org>
+      <disbursement-channel code="2" />
+    </transaction>
+  </iati-activity>
+  

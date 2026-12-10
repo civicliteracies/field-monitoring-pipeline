@@ -1,0 +1,92 @@
+<iati-activity last-updated-datetime="2026-11-19T15:37:36Z" xml:lang="en" default-currency="USD">
+    <iati-identifier>US-EIN-941655673-2023-02152-GRA</iati-identifier>
+    <reporting-org ref="US-EIN-941655673" type="60">
+      <narrative>The William and Flora Hewlett Foundation</narrative>
+    </reporting-org>
+    <title>
+      <narrative>for research and outreach on water sector accountability to improve governance and service delivery</narrative>
+    </title>
+    <description>
+      <narrative>The Partnership for African Social and Governance Research (PASGR) is an independent, pan-African nonprofit organization that works to build a vibrant social sciences community and enhance excellence and use of public policy research in Africa. Through this grant, PASGR will further generate and provide African policy actors with quality social science research that addresses accountability for water as a governance issue. PASGR will continue to create a safe space for stakeholders in the sector to engage and jointly find solutions to accountability challenges in four countries: Ethiopia, Kenya, Tanzania, and Zambia.</narrative>
+    </description>
+    <participating-org role="1" type="60" ref="US-EIN-941655673">
+      <narrative>The William and Flora Hewlett Foundation</narrative>
+    </participating-org>
+    <participating-org role="4" ref="US-EIN-900698745">
+      <narrative>Partnership for African Social and Governance Research</narrative>
+    </participating-org>
+    <other-identifier ref="2023-02152-GRA" type="A1" />
+    <activity-status code="2" />
+    <activity-date type="1" iso-date="2023-09-01" />
+    <activity-date type="3" iso-date="2026-09-01" />
+    <contact-info>
+      <organisation>
+        <narrative>Partnership for African Social and Governance Research</narrative>
+      </organisation>
+      <telephone>None</telephone>
+      <website>http://www.pasgr.org/</website>
+      <mailing-address>
+        <narrative>None</narrative>
+      </mailing-address>
+    </contact-info>
+    <recipient-region code="298" percentage="100.0">
+      <narrative>International &gt; Africa &gt; Eastern Africa</narrative>
+    </recipient-region>
+    <sector vocabulary="99" percentage="100.0" code="998">
+      <narrative>Gender Equity &amp; Governance</narrative>
+    </sector>
+    <collaboration-type code="3" />
+    <default-flow-type code="30" />
+    <default-finance-type code="110" />
+    <default-aid-type code="B03" />
+    <default-tied-status code="5" />
+    <transaction>
+      <transaction-type code="2" />
+      <transaction-date iso-date="2023-07-10" />
+      <value value-date="2023-07-10">1500000</value>
+      <provider-org ref="US-EIN-941655673">
+        <narrative>The William and Flora Hewlett Foundation</narrative>
+      </provider-org>
+      <receiver-org ref="US-EIN-900698745">
+        <narrative>Partnership for African Social and Governance Research</narrative>
+      </receiver-org>
+      <disbursement-channel code="2" />
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2023-08-28" />
+      <value value-date="2023-08-28">440000</value>
+      <provider-org ref="US-EIN-941655673">
+        <narrative>The William and Flora Hewlett Foundation</narrative>
+      </provider-org>
+      <receiver-org ref="US-EIN-900698745">
+        <narrative>Partnership for African Social and Governance Research</narrative>
+      </receiver-org>
+      <disbursement-channel code="2" />
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2024-11-18" />
+      <value value-date="2024-11-18">510000</value>
+      <provider-org ref="US-EIN-941655673">
+        <narrative>The William and Flora Hewlett Foundation</narrative>
+      </provider-org>
+      <receiver-org ref="US-EIN-900698745">
+        <narrative>Partnership for African Social and Governance Research</narrative>
+      </receiver-org>
+      <disbursement-channel code="2" />
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2025-10-06" />
+      <value value-date="2025-10-06">550000</value>
+      <provider-org ref="US-EIN-941655673">
+        <narrative>The William and Flora Hewlett Foundation</narrative>
+      </provider-org>
+      <receiver-org ref="US-EIN-900698745">
+        <narrative>Partnership for African Social and Governance Research</narrative>
+      </receiver-org>
+      <disbursement-channel code="2" />
+    </transaction>
+  </iati-activity>
+  

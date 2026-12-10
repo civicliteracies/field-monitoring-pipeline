@@ -1,0 +1,218 @@
+<iati-activity last-updated-datetime="2026-09-01T15:01:40Z" xml:lang="en">
+        <iati-identifier>XM-DAC-301-2-110650-001</iati-identifier>
+        <reporting-org type="15" ref="XM-DAC-301-2">
+            <narrative xml:lang="en">International Development Research Centre</narrative>
+            <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            <narrative xml:lang="es">Centro Internacional de Investigaciones para el Desarrollo</narrative>
+        </reporting-org>
+        <title>
+            <narrative xml:lang="en">New tools and data on funding flows to better position research institutions in the Global South</narrative>
+            <narrative xml:lang="fr">Nouveaux outils et données sur les flux de financement pour mieux positionner la recherche dans les pays du Sud</narrative>
+        </title>
+        <description type="1">
+            <narrative xml:lang="en">At the heart of the work of science granting councils in the Global South is directing research funds towards pressing national and regional policy objectives. This includes advocating for more government funding, leveraging resources through partnerships and navigating a complex landscape of donors and multilateral agencies that can fund research in the Global South. This is at the core of their ability to increase their autonomy and to strengthen national science systems by demonstrating that their investments achieve value for money, target underserved topics and populations, and reflect strategic decisions on priorities. Enhanced capacity in this regard can improve visibility and policy influence at the national and regional levels, but research funding and performing organizations face a perennial lack of data and difficulties in demonstrating the importance of their work within a global context.
+
+This project thus aims to improve transparency in the distribution of research funding in the world, with a focus on global inequalities. Through an analysis of funding flows and the development of a new tool to track funding, the project will identify inequalities and opportunities for more appropriate and fairer allocation, highlighting patterns that perpetuate the exclusion of Global South institutions from international science. The approach combines qualitative interviews on policy needs with quantitative analysis and policy events with key actors, along with the development of infographics that will illustrate the distribution of funds and their beneficiaries. Participation and collaboration of a network of institutions from different regions in the project will ensure that various regional voices are integrated into the research, maximizing the impact of the results. The project’s findings are expected to influence science funding policies, promoting more inclusive and equitable approaches to funding. This will ultimately enable Global South institutions to close the gaps in global knowledge production.</narrative>
+            <narrative xml:lang="fr">L’orientation des fonds de recherche vers des objectifs politiques nationaux et régionaux urgents est au cœur du travail des conseils subventionnaires de la recherche scientifique dans les pays du Sud. Il s’agit notamment de plaider en faveur d’un financement accru de la part des gouvernements, de mobiliser des ressources au moyen de partenariats et de s’orienter dans un paysage complexe de bailleurs de fonds et d’agences multilatérales susceptibles de financer la recherche dans les pays du Sud. Cela est au cœur de leur capacité à accroître leur autonomie et à renforcer les systèmes scientifiques nationaux en démontrant que leurs investissements sont rentables, qu’ils ciblent des sujets et des populations mal desservis et qu’ils reflètent des décisions stratégiques portant sur les priorités. Le renforcement des capacités à cet égard peut améliorer la visibilité et l’influence politique à l’échelle nationale et régionale, mais les organismes de financement et d’exécution de la recherche sont confrontés à un manque permanent de données et à des difficultés pour démontrer l’importance de leur travail dans un contexte mondial.
+
+Ce projet vise donc à améliorer la transparence dans la distribution des fonds de recherche dans le monde, tout en mettant l’accent sur les inégalités mondiales. Grâce à une analyse des flux de financement et au développement d’un nouvel outil de suivi des financements, le projet sera en mesure de déterminer les inégalités et les possibilités d’une allocation plus appropriée et plus équitable, en mettant en évidence les schémas qui perpétuent l’exclusion des établissements et institutions des pays du Sud de la science internationale. L’approche arrime des entretiens qualitatifs sur les besoins politiques avec une analyse quantitative et des événements politiques avec des parties prenantes clés, ainsi que le développement d’infographies qui illustreront la distribution des fonds et leurs bénéficiaires. La participation et la collaboration d’un réseau d’établissements et d’institutions de différentes régions au projet garantiront l’intégration des différentes voix régionales dans la recherche, maximisant ainsi les répercussions inhérentes aux résultats. Les résultats du projet devraient influencer les politiques de financement de la science, en faisant la promotion d’approches de financement plus inclusives et équitables. Cela permettra en fin de compte aux établissements et institutions des pays du Sud de combler les lacunes dans la production de connaissances à l’échelle mondiale.</narrative>
+        </description>
+        <participating-org role="2" type="40">
+            <narrative xml:lang="es">Consejo Latinoamericano de Ciencias Sociales</narrative>
+        </participating-org>
+        <participating-org role="3" type="15" ref="XM-DAC-301-2">
+            <narrative xml:lang="en">International Development Research Centre</narrative>
+            <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+        </participating-org>
+        <participating-org role="4" type="40">
+            <narrative xml:lang="es">Consejo Latinoamericano de Ciencias Sociales</narrative>
+        </participating-org>
+        <participating-org role="1" type="10" ref="XM-DAC-301-2">
+            <narrative xml:lang="en">Canada. Parliament</narrative>
+            <narrative xml:lang="fr">Canada. Parlement</narrative>
+            <narrative xml:lang="es">Canadá. Parlamento</narrative>
+        </participating-org>
+        <activity-status code="2" />
+        <activity-date iso-date="2024-11-01" type="2" />
+        <activity-date iso-date="2026-05-01" type="3" />
+        <contact-info type="1">
+            <organisation>
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </organisation>
+            <telephone>(+1) 613-236-6163</telephone>
+            <email>info@idrc.ca</email>
+            <website>http://www.idrc.ca</website>
+            <mailing-address>
+                <narrative xml:lang="en">PO Box 8500, Ottawa ON Canada, K1G 3H9</narrative>
+                <narrative xml:lang="fr">CP 8500, Ottawa ON Canada, K1G 3H9</narrative>
+            </mailing-address>
+        </contact-info>
+        <activity-scope code="1" />
+        <recipient-region code="998" percentage="100" vocabulary="1" />
+        <sector vocabulary="1" code="43082" percentage="100" />
+        <policy-marker vocabulary="1" code="1" significance="0" />
+        <policy-marker vocabulary="1" code="2" significance="0" />
+        <policy-marker vocabulary="1" code="3" significance="0" />
+        <policy-marker vocabulary="1" code="4" significance="0" />
+        <policy-marker vocabulary="1" code="5" significance="0" />
+        <policy-marker vocabulary="1" code="6" significance="0" />
+        <policy-marker vocabulary="1" code="7" significance="0" />
+        <policy-marker vocabulary="1" code="8" significance="0" />
+        <policy-marker vocabulary="1" code="9" significance="0" />
+        <collaboration-type code="1" />
+        <default-flow-type code="10" />
+        <default-finance-type code="110" />
+        <default-aid-type code="C01" />
+        <default-tied-status code="5" />
+        <budget status="2" type="1">
+            <period-start iso-date="2024-04-01" />
+            <period-end iso-date="2025-03-31" />
+            <value currency="CAD" value-date="2025-03-31">311000.00</value>
+        </budget>
+        <budget status="2" type="2">
+            <period-start iso-date="2026-04-01" />
+            <period-end iso-date="2027-03-31" />
+            <value currency="CAD" value-date="2027-03-31">0.00</value>
+        </budget>
+        <budget status="2" type="2">
+            <period-start iso-date="2025-04-01" />
+            <period-end iso-date="2026-03-31" />
+            <value currency="CAD" value-date="2026-03-31">0.00</value>
+        </budget>
+        <planned-disbursement type="1">
+            <period-start iso-date="2024-04-01" />
+            <period-end iso-date="2025-03-31" />
+            <value currency="CAD" value-date="2024-04-01">100000.00</value>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="40">
+                <narrative xml:lang="es">Consejo Latinoamericano de Ciencias Sociales</narrative>
+            </receiver-org>
+        </planned-disbursement>
+        <planned-disbursement type="1">
+            <period-start iso-date="2025-04-01" />
+            <period-end iso-date="2026-03-31" />
+            <value currency="CAD" value-date="2025-04-01">195450.00</value>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="40">
+                <narrative xml:lang="es">Consejo Latinoamericano de Ciencias Sociales</narrative>
+            </receiver-org>
+        </planned-disbursement>
+        <planned-disbursement type="1">
+            <period-start iso-date="2026-04-01" />
+            <period-end iso-date="2027-03-31" />
+            <value currency="CAD" value-date="2026-04-01">4709.00</value>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="40">
+                <narrative xml:lang="es">Consejo Latinoamericano de Ciencias Sociales</narrative>
+            </receiver-org>
+        </planned-disbursement>
+        <transaction>
+            <transaction-type code="3" />
+            <transaction-date iso-date="2024-12-31" />
+            <value currency="CAD" value-date="2024-12-31">100000.00</value>
+            <description>
+                <narrative xml:lang="en">Disbursement</narrative>
+                <narrative xml:lang="fr">Décaissement</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="40">
+                <narrative xml:lang="es">Consejo Latinoamericano de Ciencias Sociales</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="3" />
+            <transaction-date iso-date="2025-09-30" />
+            <value currency="CAD" value-date="2025-09-30">195450.00</value>
+            <description>
+                <narrative xml:lang="en">Disbursement</narrative>
+                <narrative xml:lang="fr">Décaissement</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="40">
+                <narrative xml:lang="es">Consejo Latinoamericano de Ciencias Sociales</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="2" />
+            <transaction-date iso-date="2024-12-31" />
+            <value currency="CAD" value-date="2024-12-31">100000.00</value>
+            <description>
+                <narrative xml:lang="en">Outgoing Commitment</narrative>
+                <narrative xml:lang="fr">Engagement sortant</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="40">
+                <narrative xml:lang="es">Consejo Latinoamericano de Ciencias Sociales</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="2" />
+            <transaction-date iso-date="2025-09-30" />
+            <value currency="CAD" value-date="2025-09-30">195450.00</value>
+            <description>
+                <narrative xml:lang="en">Outgoing Commitment</narrative>
+                <narrative xml:lang="fr">Engagement sortant</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="40">
+                <narrative xml:lang="es">Consejo Latinoamericano de Ciencias Sociales</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="11" />
+            <transaction-date iso-date="2024-12-31" />
+            <value currency="CAD" value-date="2024-12-31">311000.00</value>
+            <description>
+                <narrative xml:lang="en">Incoming Commitment</narrative>
+                <narrative xml:lang="fr">Engagement entrant</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">Canada. Parliament</narrative>
+                <narrative xml:lang="fr">Canada. Parlement</narrative>
+                <narrative xml:lang="es">Canadá. Parlamento</narrative>
+            </provider-org>
+            <receiver-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <conditions attached="1">
+            <condition type="2">
+                <narrative xml:lang="en">Grant is conditional on completion of specified terms of reference, receipt of specified deliverables</narrative>
+                <narrative xml:lang="fr">La bourse est octroyée à condition de respecter le mandat établi et de livrer les résultats attendus</narrative>
+            </condition>
+            <condition type="3">
+                <narrative xml:lang="en">Grant is conditional on periodic submission of a detailed accounting of expenditure of funds received from IDRC accompanied by estimation of budget for the next reporting period</narrative>
+                <narrative xml:lang="fr">La bourse est octroyée à condition de périodiquement présenter une justification détaillée de l'utilisation des fonds versés par le CRDI ainsi qu'une estimation budgétaire de la période de rapport suivante</narrative>
+            </condition>
+        </conditions>
+    </iati-activity>
+
+    

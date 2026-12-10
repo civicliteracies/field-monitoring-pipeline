@@ -1,0 +1,67 @@
+<iati-activity default-currency="USD" xml:lang="en">
+    <iati-identifier>US-EIN-82-3941326-1646</iati-identifier>
+    <reporting-org ref="US-EIN-82-3941326" type="60">
+      <narrative>Luminate Foundation</narrative>
+    </reporting-org>
+    <title>
+      <narrative>Open Government Partnership 2022 Exit Grant</narrative>
+    </title>
+    <description>
+      <narrative>To support OGP, launched in 2011 to provide an international platform for domestic reformers committed to making their governments more open, accountable, and responsive to citizens.</narrative>
+    </description>
+    <participating-org ref="US-EIN-82-3941326" role="1" type="60">
+      <narrative>Luminate Foundation</narrative>
+    </participating-org>
+    <participating-org role="4">
+      <narrative>Open Government Partnership Secretariat</narrative>
+    </participating-org>
+    <activity-status code="2" />
+    <activity-date iso-date="2022-05-30" type="2" />
+    <activity-date iso-date="2024-12-31" type="3" />
+    <contact-info type="1">
+      <organisation>
+        <narrative>Luminate Foundation</narrative>
+      </organisation>
+      <person-name>
+        <narrative>Luminate Funding Operations</narrative>
+      </person-name>
+      <email>iati@luminategroup.com</email>
+      <website>https://luminategroup.com/</website>
+      <mailing-address>
+        <narrative>1200 17th ST NW, STE 501, Washington, DC, United States</narrative>
+      </mailing-address>
+    </contact-info>
+    <activity-scope code="1" />
+    <recipient-region code="998" percentage="100" />
+    <sector code="151" vocabulary="2" />
+    <collaboration-type code="1" />
+    <default-flow-type code="10" />
+    <default-finance-type code="110" />
+    <default-aid-type code="B01" />
+    <default-tied-status code="5" />
+    <transaction>
+      <transaction-type code="2" />
+      <transaction-date iso-date="2022-05-30" />
+      <value value-date="2022-05-30">1000000</value>
+      <provider-org ref="US-EIN-82-3941326">
+        <narrative>Luminate Foundation</narrative>
+      </provider-org>
+      <receiver-org>
+        <narrative>Open Government Partnership Secretariat</narrative>
+      </receiver-org>
+      <disbursement-channel code="2" />
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2022-06-10" />
+      <value value-date="2022-06-10">350000</value>
+      <provider-org ref="US-EIN-82-3941326">
+        <narrative>Luminate Foundation</narrative>
+      </provider-org>
+      <receiver-org>
+        <narrative>Open Government Partnership (OGP)</narrative>
+      </receiver-org>
+      <disbursement-channel code="2" />
+    </transaction>
+  </iati-activity>
+  

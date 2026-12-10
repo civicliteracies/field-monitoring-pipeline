@@ -1,0 +1,128 @@
+<iati-activity last-updated-datetime="2025-09-09T21:03:11Z" xml:lang="en">
+        <iati-identifier>XM-DAC-301-2-110304-001</iati-identifier>
+        <reporting-org type="15" ref="XM-DAC-301-2">
+            <narrative xml:lang="en">International Development Research Centre</narrative>
+            <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            <narrative xml:lang="es">Centro Internacional de Investigaciones para el Desarrollo</narrative>
+        </reporting-org>
+        <title>
+            <narrative xml:lang="en">Understanding knowledge production processes on and by Indigenous peoples’ issues and rights in Eastern and Southern Africa: gaps and opportunities</narrative>
+            <narrative xml:lang="fr">Comprendre les processus de production de connaissances sur et par les questions des peuples autochtones en Afrique orientale et australe : lacunes et</narrative>
+        </title>
+        <description type="1">
+            <narrative xml:lang="en">The protection of the rights of Indigenous peoples and groups remains one of the goals of the international community. The 2007 United Nations Declaration on the Rights of Indigenous Peoples (UNDRIP) provides a comprehensive framework on the rights of Indigenous people. In Africa, the rights of Indigenous peoples are enshrined in the African Charter on Human and Peoples' Rights. Despite the stipulation of Indigenous peoples’ issues and rights in international and national legal and policy frameworks, there has been slow progress towards recognition and realization of those rights. 
+
+Additionally, there have been continued debates over the concept of indigeneity in the research realm, including how it should be ascribed. While debates on the scholarship of Indigenous peoples’ rights and issues are relatively advanced in regions such as Oceania and the Americas, the subject remains an emerging field in Africa where progress towards the recognition of scholarship on Indigenous rights, knowledge and experiences has been relatively slow.
+
+It is against this background that this project seeks to unpack knowledge-production processes on the issues affecting Indigenous peoples, including matters regarding the protection and promotion of their rights. Using an intersectional and gender-responsive analysis, the project will identify existing opportunities and scalable lessons on how to promote a decolonial approach to the study of Indigenous peoples' rights. Additionally, remaining gaps will be identified to inform action around knowledge-production processes that include Indigenous rights and issues. The project will identify existing networks of communities, scholars, research organizations, civil society organizations, private sector organizations and other research partners working on Indigenous issues. Evidence from the scoping exercise will be shared internally and externally to stimulate conversations on how to decolonize knowledge-production systems with an emphasis on meaningfully engaging Indigenous peoples and communities.</narrative>
+            <narrative xml:lang="fr">La protection des droits des peuples et groupes autochtones reste l'un des objectifs de la communauté internationale. La déclaration des Nations Unies sur les droits des peuples autochtones de 2007 fournit un cadre complet sur les droits des peuples autochtones. En Afrique, les droits des peuples autochtones sont inscrits dans la Charte africaine des droits de la personne et des peuples. Bien que les questions et les droits des peuples autochtones soient stipulés dans les cadres juridiques et politiques nationaux et internationaux, les progrès vers la reconnaissance et la réalisation de ces droits sont lents. 
+
+Par ailleurs, le concept d'indigénéité n'a cessé de faire l'objet de débats dans le domaine de la recherche, notamment en ce qui concerne la manière dont il devrait être attribué. Alors que les débats sur la recherche des droits et des problèmes des peuples autochtones sont relativement avancés dans des régions comme l'Océanie et les Amériques, le sujet reste un domaine émergent en Afrique où les progrès vers la reconnaissance de la recherche sur les droits, les connaissances et les expériences des peuples autochtones ont été relativement lents.
+
+C'est dans ce contexte que ce projet cherche à analyser les processus de production de connaissances sur les questions qui touchent les peuples autochtones, dont les questions relatives à la protection et à la promotion de leurs droits. À l'aide d'une analyse intersectionnelle et sexospécifique, le projet relèvera les possibilités existantes et les leçons adaptables sur la manière de promouvoir une approche décoloniale de l'étude des droits des peuples autochtones. En outre, les lacunes restantes seront relevées afin d'éclairer l'action concernant les processus de production de connaissances qui incluent les droits et les questions autochtones. Le projet déterminera les réseaux existants de communautés, d'universitaires, d'organismes de recherche, d'organisations de la société civile, d'organisations du secteur privé et d'autres partenaires de recherche travaillant sur les questions autochtones. Les résultats de l'exercice de cadrage seront échangés en interne et en externe afin de stimuler les conversations sur la manière de décoloniser les systèmes de production de connaissances, en mettant l'accent sur l'engagement significatif des peuples et des communautés autochtones.
+</narrative>
+        </description>
+        <participating-org role="2" type="24">
+            <narrative xml:lang="en">Recipient(s) to be Determined -- Holding Tank</narrative>
+            <narrative xml:lang="fr">Bénéficiaire(s) non spécifié(s) -- Réservoir</narrative>
+        </participating-org>
+        <participating-org role="3" type="15" ref="XM-DAC-301-2">
+            <narrative xml:lang="en">International Development Research Centre</narrative>
+            <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+        </participating-org>
+        <participating-org role="4" type="24">
+            <narrative xml:lang="en">Recipient(s) to be Determined -- Holding Tank</narrative>
+            <narrative xml:lang="fr">Bénéficiaire(s) non spécifié(s) -- Réservoir</narrative>
+        </participating-org>
+        <participating-org role="1" type="10" ref="XM-DAC-301-2">
+            <narrative xml:lang="en">Canada. Parliament</narrative>
+            <narrative xml:lang="fr">Canada. Parlement</narrative>
+            <narrative xml:lang="es">Canadá. Parlamento</narrative>
+        </participating-org>
+        <activity-status code="4" />
+        <activity-date iso-date="2023-11-01" type="2" />
+        <activity-date iso-date="2024-11-01" type="3" />
+        <activity-date iso-date="2025-02-20" type="4" />
+        <contact-info type="1">
+            <organisation>
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </organisation>
+            <telephone>(+1) 613-236-6163</telephone>
+            <email>info@idrc.ca</email>
+            <website>http://www.idrc.ca</website>
+            <mailing-address>
+                <narrative xml:lang="en">PO Box 8500, Ottawa ON Canada, K1G 3H9</narrative>
+                <narrative xml:lang="fr">CP 8500, Ottawa ON Canada, K1G 3H9</narrative>
+            </mailing-address>
+        </contact-info>
+        <activity-scope code="2" />
+        <recipient-region code="289" percentage="100" vocabulary="1" />
+        <sector vocabulary="1" code="43082" percentage="100" />
+        <policy-marker vocabulary="1" code="1" significance="1" />
+        <policy-marker vocabulary="1" code="2" significance="0" />
+        <policy-marker vocabulary="1" code="3" significance="0" />
+        <policy-marker vocabulary="1" code="4" significance="0" />
+        <policy-marker vocabulary="1" code="5" significance="0" />
+        <policy-marker vocabulary="1" code="6" significance="0" />
+        <policy-marker vocabulary="1" code="7" significance="0" />
+        <policy-marker vocabulary="1" code="8" significance="0" />
+        <policy-marker vocabulary="1" code="9" significance="0" />
+        <collaboration-type code="1" />
+        <default-flow-type code="10" />
+        <default-finance-type code="110" />
+        <default-aid-type code="C01" />
+        <default-tied-status code="5" />
+        <budget status="2" type="2">
+            <period-start iso-date="2024-04-01" />
+            <period-end iso-date="2025-03-31" />
+            <value currency="CAD" value-date="2025-03-31">-30000.00</value>
+        </budget>
+        <budget status="2" type="1">
+            <period-start iso-date="2023-04-01" />
+            <period-end iso-date="2024-03-31" />
+            <value currency="CAD" value-date="2024-03-31">30000.00</value>
+        </budget>
+        <transaction>
+            <transaction-type code="11" />
+            <transaction-date iso-date="2023-12-31" />
+            <value currency="CAD" value-date="2023-12-31">30000.00</value>
+            <description>
+                <narrative xml:lang="en">Incoming Commitment</narrative>
+                <narrative xml:lang="fr">Engagement entrant</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">Canada. Parliament</narrative>
+                <narrative xml:lang="fr">Canada. Parlement</narrative>
+                <narrative xml:lang="es">Canadá. Parlamento</narrative>
+            </provider-org>
+            <receiver-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="11" />
+            <transaction-date iso-date="2024-12-31" />
+            <value currency="CAD" value-date="2024-12-31">-30000.00</value>
+            <description>
+                <narrative xml:lang="en">Incoming Commitment</narrative>
+                <narrative xml:lang="fr">Engagement entrant</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">Canada. Parliament</narrative>
+                <narrative xml:lang="fr">Canada. Parlement</narrative>
+                <narrative xml:lang="es">Canadá. Parlamento</narrative>
+            </provider-org>
+            <receiver-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <related-activity ref="XM-DAC-301-2-110304-002" type="3" />
+        <conditions attached="0" />
+    </iati-activity>
+
+    

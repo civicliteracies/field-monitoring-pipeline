@@ -1,0 +1,222 @@
+<iati-activity last-updated-datetime="2026-09-01T15:01:40Z" xml:lang="en">
+        <iati-identifier>XM-DAC-301-2-110765-001</iati-identifier>
+        <reporting-org type="15" ref="XM-DAC-301-2">
+            <narrative xml:lang="en">International Development Research Centre</narrative>
+            <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            <narrative xml:lang="es">Centro Internacional de Investigaciones para el Desarrollo</narrative>
+        </reporting-org>
+        <title>
+            <narrative xml:lang="en">West and Central Africa Regional Learning Hub for the Women’s Voice and Leadership Learning Partnership</narrative>
+            <narrative xml:lang="fr">Pôle d’apprentissage régional pour l’Afrique de l’Ouest et l’Afrique centrale pour le Partenariat d’apprentissage Voix et leadership des femmes</narrative>
+        </title>
+        <description type="1">
+            <narrative xml:lang="en">This project is part of the Women’s Voice and Leadership (WVL) Learning Partnership, a five-year initiative with Global Affairs Canada to enhance the efforts and impacts of more than 2,200 women’s rights organizations, LGBTQI+ groups and feminist movements.
+
+The WVL West and Central Africa Learning Hub is anchored in a vision of resilient, transformative and well-connected feminist movements across the region where women’s rights organizations and LGBTQI+ groups have the resources, solidarity and supportive ecosystems necessary to sustain systemic change. There are five projects participating in this project. The hub will seek to strengthen shared learning, deepen collaboration, document locally led strategies and support more effective advocacy. It will document lessons from the experiences of WVL partners in contexts affected by conflict, backlash or shrinking civic space and make this knowledge widely accessible through multilingual and user-friendly tools, including simplified guides, storytelling, training materials and peer-learning modules.
+
+Learning will take place through two in-person regional gatherings, online exchanges, thematic circles, small grants to renewed WVL partners, community-led research and peer-support networks. Mentorship opportunities will connect experienced feminist leaders with emerging leaders within the WVL community, focusing on strategic accompaniment and navigating complex organizational and movement challenges. The hub will also facilitate connections with policymakers and regional decision-makers to strengthen advocacy efforts that advance gender equality. The anticipated outcome is a more connected, confident and resilient feminist ecosystem in West and Central Africa able to learn collectively, use evidence for advocacy and influence change.</narrative>
+            <narrative xml:lang="fr">Ce projet fait partie du Partenariat d’apprentissage Voix et leadership des femmes, une initiative quinquennale avec Affaires mondiales Canada pour renforcer les efforts et les impacts de plus de 2 200 organisations de défense des droits des femmes, groupes 2ELGBTQI+ et mouvements féministes.
+
+Le Pôle d’apprentissage pour l’Afrique de l’Ouest et l’Afrique centrale de Voix et leadership des femmes s’appuie sur une vision de mouvements féministes résilients, transformateurs et bien connectés dans la région, où les organisations de défense des droits des femmes et les groupes 2ELGBTQI+ disposent des ressources, de la solidarité et des écosystèmes de soutien nécessaires pour entretenir un changement systémique. Cinq projets participent à ce projet. Le pôle cherchera à renforcer l’apprentissage partagé, approfondir la collaboration, documenter les stratégies menées localement et soutenir une défense des intérêts plus efficace. Il documentera les leçons tirées des expériences des partenaires de Voix et leadership des femmes dans des contextes touchés par des conflits, des réactions ou un espace civique réduit, et rendra ces connaissances largement accessibles grâce à des outils multilingues et conviviaux, incluant des guides simplifiés, des récits, des supports de formation et des modules d’apprentissage par les homologues.
+
+L’apprentissage s’effectuera au cours de deux rencontres régionales en personne, d’échanges en ligne, de cercles thématiques, de petites subventions accordées à des partenaires renouvelés de Voix et leadership des femmes, de la recherche communautaire et des réseaux de soutien par les homologues. Les occasions de mentorat mettront en relation des leaders féministes expérimentées avec des leaders émergents au sein de la communauté de Voix et leadership des femmes, en mettant l’accent sur l’accompagnement stratégique et la gestion des défis organisationnels et de mouvements complexes. Le pôle facilitera également les liens avec les responsables politiques et les décisionnaires de la région afin de renforcer les efforts de défense des intérêts qui favorisent l’égalité des genres. Le résultat attendu est un écosystème féministe plus connecté, confiant et résilient en Afrique de l’Ouest et centrale, capable d’apprendre collectivement, d’utiliser les données probantes pour la défense des intérêts et d’influer sur le changement.</narrative>
+        </description>
+        <participating-org role="3" type="15" ref="XM-DAC-301-2">
+            <narrative xml:lang="en">International Development Research Centre</narrative>
+            <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+        </participating-org>
+        <participating-org role="4" type="23">
+            <narrative xml:lang="en">Make Every WOman Count Guinea</narrative>
+        </participating-org>
+        <participating-org role="1" type="10" ref="XM-DAC-301-2">
+            <narrative xml:lang="en">Canada. Parliament</narrative>
+            <narrative xml:lang="fr">Canada. Parlement</narrative>
+            <narrative xml:lang="es">Canadá. Parlamento</narrative>
+        </participating-org>
+        <participating-org role="1" type="11" ref="CA-3">
+            <narrative xml:lang="en">Canada. Global Affairs Canada</narrative>
+            <narrative xml:lang="fr">Canada. Affaires mondiales Canada</narrative>
+        </participating-org>
+        <participating-org role="2" type="23">
+            <narrative xml:lang="en">Make Every Woman Count</narrative>
+        </participating-org>
+        <activity-status code="2" />
+        <activity-date iso-date="2026-04-01" type="2" />
+        <activity-date iso-date="2029-10-01" type="3" />
+        <contact-info type="1">
+            <organisation>
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </organisation>
+            <telephone>(+1) 613-236-6163</telephone>
+            <email>info@idrc.ca</email>
+            <website>http://www.idrc.ca</website>
+            <mailing-address>
+                <narrative xml:lang="en">PO Box 8500, Ottawa ON Canada, K1G 3H9</narrative>
+                <narrative xml:lang="fr">CP 8500, Ottawa ON Canada, K1G 3H9</narrative>
+            </mailing-address>
+        </contact-info>
+        <activity-scope code="3" />
+        <recipient-country code="BJ" percentage="20" />
+        <recipient-country code="SN" percentage="20" />
+        <recipient-country code="GH" percentage="20" />
+        <recipient-country code="NG" percentage="20" />
+        <recipient-country code="GN" percentage="0" />
+        <recipient-country code="CD" percentage="20" />
+        <sector vocabulary="1" code="15170" percentage="100" />
+        <policy-marker vocabulary="1" code="1" significance="2" />
+        <policy-marker vocabulary="1" code="2" significance="0" />
+        <policy-marker vocabulary="1" code="3" significance="1" />
+        <policy-marker vocabulary="1" code="4" significance="0" />
+        <policy-marker vocabulary="1" code="5" significance="0" />
+        <policy-marker vocabulary="1" code="6" significance="0" />
+        <policy-marker vocabulary="1" code="7" significance="0" />
+        <policy-marker vocabulary="1" code="8" significance="0" />
+        <policy-marker vocabulary="1" code="9" significance="0" />
+        <collaboration-type code="1" />
+        <default-flow-type code="10" />
+        <default-finance-type code="110" />
+        <default-aid-type code="C01" />
+        <default-tied-status code="5" />
+        <budget status="2" type="1">
+            <period-start iso-date="2025-04-01" />
+            <period-end iso-date="2026-03-31" />
+            <value currency="CAD" value-date="2026-03-31">600000.00</value>
+        </budget>
+        <budget status="2" type="2">
+            <period-start iso-date="2026-04-01" />
+            <period-end iso-date="2027-03-31" />
+            <value currency="CAD" value-date="2027-03-31">0.00</value>
+        </budget>
+        <planned-disbursement type="1">
+            <period-start iso-date="2026-04-01" />
+            <period-end iso-date="2027-03-31" />
+            <value currency="CAD" value-date="2026-04-01">198700.00</value>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="23">
+                <narrative xml:lang="en">Make Every WOman Count Guinea</narrative>
+            </receiver-org>
+        </planned-disbursement>
+        <planned-disbursement type="1">
+            <period-start iso-date="2028-04-01" />
+            <period-end iso-date="2029-03-31" />
+            <value currency="CAD" value-date="2028-04-01">139400.00</value>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="23">
+                <narrative xml:lang="en">Make Every WOman Count Guinea</narrative>
+            </receiver-org>
+        </planned-disbursement>
+        <planned-disbursement type="1">
+            <period-start iso-date="2029-04-01" />
+            <period-end iso-date="2030-03-31" />
+            <value currency="CAD" value-date="2029-04-01">79700.00</value>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="23">
+                <narrative xml:lang="en">Make Every WOman Count Guinea</narrative>
+            </receiver-org>
+        </planned-disbursement>
+        <planned-disbursement type="1">
+            <period-start iso-date="2027-04-01" />
+            <period-end iso-date="2028-03-31" />
+            <value currency="CAD" value-date="2027-04-01">182200.00</value>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="23">
+                <narrative xml:lang="en">Make Every WOman Count Guinea</narrative>
+            </receiver-org>
+        </planned-disbursement>
+        <transaction>
+            <transaction-type code="2" />
+            <transaction-date iso-date="2026-03-31" />
+            <value currency="CAD" value-date="2026-03-31">70200.00</value>
+            <description>
+                <narrative xml:lang="en">Outgoing Commitment</narrative>
+                <narrative xml:lang="fr">Engagement sortant</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="23">
+                <narrative xml:lang="en">Make Every WOman Count Guinea</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="11" />
+            <transaction-date iso-date="2026-03-31" />
+            <value currency="CAD" value-date="2026-03-31">54545.40</value>
+            <description>
+                <narrative xml:lang="en">Incoming Commitment</narrative>
+                <narrative xml:lang="fr">Engagement entrant</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">Canada. Parliament</narrative>
+                <narrative xml:lang="fr">Canada. Parlement</narrative>
+                <narrative xml:lang="es">Canadá. Parlamento</narrative>
+            </provider-org>
+            <receiver-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="11" />
+            <transaction-date iso-date="2026-03-31" />
+            <value currency="CAD" value-date="2026-03-31">545454.60</value>
+            <description>
+                <narrative xml:lang="en">Incoming Commitment</narrative>
+                <narrative xml:lang="fr">Engagement entrant</narrative>
+            </description>
+            <provider-org type="11" ref="CA-3">
+                <narrative xml:lang="en">Canada. Global Affairs Canada</narrative>
+                <narrative xml:lang="fr">Canada. Affaires mondiales Canada</narrative>
+            </provider-org>
+            <receiver-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="3" />
+            <transaction-date iso-date="2026-03-31" />
+            <value currency="CAD" value-date="2026-03-31">70200.00</value>
+            <description>
+                <narrative xml:lang="en">Disbursement</narrative>
+                <narrative xml:lang="fr">Décaissement</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="23">
+                <narrative xml:lang="en">Make Every WOman Count Guinea</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <conditions attached="1">
+            <condition type="3">
+                <narrative xml:lang="en">Grant is conditional on periodic submission of a detailed accounting of expenditure of funds received from IDRC accompanied by estimation of budget for the next reporting period</narrative>
+                <narrative xml:lang="fr">La bourse est octroyée à condition de périodiquement présenter une justification détaillée de l'utilisation des fonds versés par le CRDI ainsi qu'une estimation budgétaire de la période de rapport suivante</narrative>
+            </condition>
+            <condition type="2">
+                <narrative xml:lang="en">Grant is conditional on completion of specified terms of reference, receipt of specified deliverables</narrative>
+                <narrative xml:lang="fr">La bourse est octroyée à condition de respecter le mandat établi et de livrer les résultats attendus</narrative>
+            </condition>
+        </conditions>
+    </iati-activity>
+
+    

@@ -1,0 +1,267 @@
+<iati-activity last-updated-datetime="2019-10-14T11:28:48+00:00" xml:lang="en" default-currency="JOD" humanitarian="0" hierarchy="1" linked-data-uri="">
+    <iati-identifier>US-EIN-22-3087809-Esma'niQ4</iati-identifier>
+    <reporting-org type="21" ref="US-EIN-22-3087809" secondary-reporter="0">
+      <narrative xml:lang="en">International Research and Exchange Board</narrative>
+    </reporting-org>
+    <title>
+      <narrative xml:lang="en">Esma'ni Program Quarterly Report/October-December 2018</narrative>
+    </title>
+    <description type="1">
+      <narrative xml:lang="en">Esm3ni ampliﬁes youth voice and agency, strengthens community media, builds critical thinking skills while producing and disseminating positive alternative narratives and youth-led media content. In a whole-of-community approach, the project engages community leaders, building the capacity of educators, local government institutions, and civil society to engage and to act as positive mentors to youth-led media projects. By building students’ media production skills and providing them with practical media experience, the program increases youth job-readiness and opens new employment opportunities. Esm3ni is funded by the ministry of foriegn affairs of the Netherlands. IREX will implement the program in partnership with a public university and a national NGO.</narrative>
+    </description>
+    <participating-org ref="XM-DAC-7" type="10" role="1" activity-id="DSH-4000000930">
+      <narrative xml:lang="en">Netherlands - Ministry of Foreign Affairs</narrative>
+    </participating-org>
+    <activity-status code="2" />
+    <activity-date type="2" iso-date="2017-12-01">
+      <narrative xml:lang="en">Actual start</narrative>
+    </activity-date>
+    <contact-info type="2">
+      <organisation>
+        <narrative xml:lang="en">IREX</narrative>
+      </organisation>
+      <department>
+        <narrative xml:lang="en">Management</narrative>
+      </department>
+      <person-name>
+        <narrative xml:lang="en">Suha Najjar</narrative>
+      </person-name>
+      <job-title>
+        <narrative xml:lang="en">Program manager</narrative>
+      </job-title>
+      <telephone>+962665560127</telephone>
+      <email>snajjar@irex.org</email>
+      <website>https://www.irex.org/</website>
+      <mailing-address>
+        <narrative xml:lang="en">AL HAJAR AL ASWAD BLDG-Oﬃce 304 125 MECCA ST. AMMAN, JORDAN</narrative>
+      </mailing-address>
+    </contact-info>
+    <recipient-country code="JO" percentage="100">
+      <narrative xml:lang="en">Esma'ni program is targeting young jordanians aged between 18-24. Mainly residing in Irbid city. But will also target young people from middle region such as Amman, Zarqa, Salt and Sabahb</narrative>
+    </recipient-country>
+    <sector code="11120" percentage="20" vocabulary="1" vocabulary-uri="http://iatistandard.org/201/codelists/SectorCategory/#sectorcategory">
+      <narrative xml:lang="en">ESM3NI builds the capacities of a state university (Yarmouk university), by provisioning of highly needed equipment, building capacities of young volunteers (aged between 18-24), and trainning of faculty members on facilitation skills using Esma'ni curricula.</narrative>
+    </sector>
+    <sector code="15153" percentage="60" vocabulary="1" vocabulary-uri="http://iatistandard.org/201/codelists/SectorCategory/#sectorcategory">
+      <narrative xml:lang="en">ESM3NI builds capacities of Youth to be more conscientious consumers of information and creators of vibrant information. This quarter youth were able to produce 5 radio programs, 6 episodes each. Programs tackle violent extremism through highlighting its pull &amp; push factors.</narrative>
+    </sector>
+    <sector code="11231" percentage="20" vocabulary="1" vocabulary-uri="http://iatistandard.org/201/codelists/SectorCategory/#sectorcategory">
+      <narrative xml:lang="en">ESM3NI's overall objective is : Jordanian youth are more empowered &amp; resilient to propaganda. Youth engaged in discussions realted to their own community issues, that motivated them to deal with diversity in a more positive manner.In addition, this quarter Esma'ni established a partnership with Jordanian civil society organization the Jordan Hashemite Fund for Human Development (JOHUD).</narrative>
+    </sector>
+    <budget type="1" status="2">
+      <period-start iso-date="2017-12-01" />
+      <period-end iso-date="2018-11-30" />
+      <value currency="EUR" value-date="2018-12-31">3330000</value>
+    </budget>
+    <result type="3" aggregation-status="1">
+      <title>
+        <narrative xml:lang="en">Increase in participants radio production skills</narrative>
+      </title>
+      <description>
+        <narrative xml:lang="en">Increase of skill proficiency of Esma'ni youth radio productions skills: presentation, content research, technical editing and mastering.</narrative>
+      </description>
+      <indicator measure="2" ascending="1">
+        <title>
+          <narrative xml:lang="en">% of increase in radio production skills proficiency</narrative>
+        </title>
+        <description>
+          <narrative xml:lang="en">based on pre &amp; post evaluation</narrative>
+        </description>
+        <reference vocabulary="99" code="15153" indicator-uri="http://iatistandard.org/201/codelists/SectorCategory/#sectorcategory" />
+        <baseline year="2018" value="0" />
+        <period>
+          <period-start iso-date="2018-10-01" />
+          <period-end iso-date="2019-01-01" />
+          <target value="60">
+            <location ref="JO" />
+          </target>
+          <actual value="67.6">
+            <location ref="JO" />
+            <comment>
+              <narrative xml:lang="en">Over the three cohorts of students, the average increase in radio production skills from pre and post training evaluation was 67.6%</narrative>
+            </comment>
+          </actual>
+        </period>
+      </indicator>
+    </result>
+    <result type="3" aggregation-status="1">
+      <title>
+        <narrative xml:lang="en">Increase in participants knowledge in Active Citizenship</narrative>
+      </title>
+      <description>
+        <narrative xml:lang="en">Youth participants gained knowledge in Active Citizenship through the Esma'ni training.</narrative>
+      </description>
+      <indicator measure="2" ascending="1">
+        <title>
+          <narrative xml:lang="en">% change in youth knowledge from pre and post training evaluations</narrative>
+        </title>
+        <reference vocabulary="99" code="15153" indicator-uri="http://iatistandard.org/201/codelists/SectorCategory/#sectorcategory" />
+        <baseline year="2018" value="0" />
+        <period>
+          <period-start iso-date="2018-10-01" />
+          <period-end iso-date="2019-01-01" />
+          <target value="60" />
+          <actual value="66.5">
+            <comment>
+              <narrative xml:lang="en">Average percentage increase of participants knowledge of Active Citizenship from the three cohorts of Esma'ni youth.</narrative>
+            </comment>
+          </actual>
+        </period>
+      </indicator>
+    </result>
+    <result type="3" aggregation-status="1">
+      <title>
+        <narrative xml:lang="en">Increase in participants knowledge of Citizen Media Literacy</narrative>
+      </title>
+      <description>
+        <narrative xml:lang="en">Youth participants gained knowledge in Citizen Media Literacy through the Esma'ni training program.</narrative>
+      </description>
+      <indicator measure="2" ascending="1">
+        <title>
+          <narrative xml:lang="en">Percentage of youth knowledge increase based on pre and post training evaluation</narrative>
+        </title>
+        <reference vocabulary="99" code="15153" indicator-uri="http://iatistandard.org/201/codelists/SectorCategory/#sectorcategory" />
+        <baseline year="2018" value="0" />
+        <period>
+          <period-start iso-date="2018-10-01" />
+          <period-end iso-date="2019-01-01" />
+          <target value="60" />
+          <actual value="123.2">
+            <comment>
+              <narrative xml:lang="en">Average percentage increase amoungst the three cohorts of participants in Citizen Media Literacy</narrative>
+            </comment>
+          </actual>
+        </period>
+      </indicator>
+    </result>
+    <result type="9" aggregation-status="1">
+      <title>
+        <narrative xml:lang="en">Esma'ni programs evaluation and comparison with the baseline results</narrative>
+      </title>
+      <description>
+        <narrative xml:lang="en">To assess the quality of the programs produced by the Esma'ni students, IREX engaged 15 members of Yarmouk FM Listeners Club and trained them on IREX’s Media Content Analysis Tool (MCAT), which they used during the previous quarter to assess the current programs on Yarmouk FM. This quarter the Listeners Club used MCAT to assess four programs produced by the Esma'ni youth.</narrative>
+      </description>
+      <indicator measure="3" ascending="1">
+        <title>
+          <narrative xml:lang="en">Yarmouk FM Programs content quality baseline comparison with programs produced by Esma'ni</narrative>
+        </title>
+        <description>
+          <narrative xml:lang="en">assessed in terms of: relevance, objectivity, creativity, accuracy and technical proficiency.with 5 points for each, the average score is out of 25.</narrative>
+        </description>
+        <reference vocabulary="99" code="15153" indicator-uri="http://iatistandard.org/201/codelists/SectorCategory/#sectorcategory" />
+        <baseline year="2018" value="12.46">
+          <comment>
+            <narrative xml:lang="en">The average of four of the Esma'ni programs assessed is 16.70 out of 25, which is higher than the baseline of the current Yarmouk FM programs which was 12.46.</narrative>
+          </comment>
+        </baseline>
+        <period>
+          <period-start iso-date="2018-10-01" />
+          <period-end iso-date="2019-01-01" />
+          <target value="13.71">
+            <comment>
+              <narrative xml:lang="en">The target was to achieve a 10% increase from the baseline result</narrative>
+            </comment>
+          </target>
+          <actual value="16.70">
+            <location ref="JO" />
+            <dimension name="Yarmouk FM Media content baseline" value="12.46" />
+            <dimension name="Average of four Esma'ni programs" value="16.70" />
+            <comment>
+              <narrative xml:lang="en">The percentage increase in the MCAT results between the baseline and the Esma'ni programs was 34.03%.</narrative>
+            </comment>
+          </actual>
+        </period>
+      </indicator>
+    </result>
+    <result type="3" aggregation-status="1">
+      <title>
+        <narrative xml:lang="en">Increase in participants knowledge of Critical Thinking</narrative>
+      </title>
+      <description>
+        <narrative xml:lang="en">Youth participants gained training in Critical Thinking through the Esma'ni training.</narrative>
+      </description>
+      <indicator measure="2" ascending="1">
+        <title>
+          <narrative xml:lang="en">% change of youth knowledge from pre and post training evaluations</narrative>
+        </title>
+        <reference vocabulary="99" code="15153" indicator-uri="http://iatistandard.org/201/codelists/SectorCategory/#sectorcategory" />
+        <baseline year="2018" value="0" />
+        <period>
+          <period-start iso-date="2018-10-01" />
+          <period-end iso-date="2019-01-01" />
+          <target value="60" />
+          <actual value="61.9">
+            <comment>
+              <narrative xml:lang="en">Average percentage increase of student knowledge in Critical Thinking from the three cohorts of participants</narrative>
+            </comment>
+          </actual>
+        </period>
+      </indicator>
+    </result>
+    <result type="1" aggregation-status="1">
+      <title>
+        <narrative xml:lang="en">Number of youth participating in Esma'ni training</narrative>
+      </title>
+      <description>
+        <narrative>Youth participation in the following trainings: Active Citizenship, Citizen Media Literacy, Critical Thinking and Radio Production.</narrative>
+      </description>
+      <indicator measure="1" ascending="1">
+        <title>
+          <narrative xml:lang="en">No. of participants</narrative>
+        </title>
+        <description>
+          <narrative xml:lang="en">Young participants attending Esma'ni training</narrative>
+        </description>
+        <reference vocabulary="99" code="15153" indicator-uri="http://iatistandard.org/201/codelists/SectorCategory/#sectorcategory" />
+        <baseline year="2018" value="20" />
+        <period>
+          <period-start iso-date="2018-10-01" />
+          <period-end iso-date="2019-01-01" />
+          <target value="40">
+            <location ref="JO" />
+          </target>
+          <actual value="78">
+            <comment>
+              <narrative>A total of 78 participants have taken part in the Esma'ni training so far. The first cohort had 25 students, the second had 20 students and the third had 53 students.</narrative>
+            </comment>
+          </actual>
+        </period>
+      </indicator>
+    </result>
+    <result type="2">
+      <title>
+        <narrative xml:lang="en">Radio programs Produced</narrative>
+      </title>
+      <description>
+        <narrative xml:lang="en">Youth led- radio programs, tackling violent extremisim pull and push factors</narrative>
+      </description>
+      <indicator measure="1" ascending="1">
+        <title>
+          <narrative xml:lang="en">Programs produced</narrative>
+        </title>
+        <description>
+          <narrative xml:lang="en">Radio programs produced by no. of episodes for each program</narrative>
+        </description>
+        <reference vocabulary="99" code="15153" indicator-uri="http://iatistandard.org/201/codelists/SectorCategory/#sectorcategory" />
+        <baseline year="2018" value="5">
+          <comment>
+            <narrative xml:lang="en">Five programs produced six episodes each. The name of the programs: - Walk a Mile in my Shoes - Think before you Judge - Pink Panther - Blue and Pink - Back from the Dark</narrative>
+          </comment>
+        </baseline>
+        <period>
+          <period-start iso-date="2018-10-01" />
+          <period-end iso-date="2019-01-01" />
+          <target value="24">
+            <location ref="JO" />
+          </target>
+          <actual value="30">
+            <comment>
+              <narrative>30 episodes were produced. Five programs with six episodes each.</narrative>
+            </comment>
+          </actual>
+        </period>
+      </indicator>
+    </result>
+  </iati-activity>
+
+  

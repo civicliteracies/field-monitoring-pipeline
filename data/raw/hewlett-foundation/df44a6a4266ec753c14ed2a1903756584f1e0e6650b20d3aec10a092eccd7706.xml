@@ -1,0 +1,71 @@
+<iati-activity last-updated-datetime="2026-07-20T20:43:33Z" xml:lang="en" default-currency="USD">
+    <iati-identifier>US-EIN-941655673-2025-05359-GRA</iati-identifier>
+    <reporting-org ref="US-EIN-941655673" type="60">
+      <narrative>The William and Flora Hewlett Foundation</narrative>
+    </reporting-org>
+    <title>
+      <narrative>for general operating support</narrative>
+    </title>
+    <description>
+      <narrative>As a longstanding member of Africa’s women's rights movement, Forum for Women in Democracy fosters inclusive governance in Uganda that is women-centered, transformative, and accountable.</narrative>
+    </description>
+    <participating-org role="1" type="60" ref="US-EIN-941655673">
+      <narrative>The William and Flora Hewlett Foundation</narrative>
+    </participating-org>
+    <participating-org role="4" ref="null">
+      <narrative>Forum for Women in Democracy</narrative>
+    </participating-org>
+    <other-identifier ref="2025-05359-GRA" type="A1" />
+    <activity-status code="2" />
+    <activity-date type="1" iso-date="2025-07-14" />
+    <activity-date type="3" iso-date="2028-07-14" />
+    <contact-info>
+      <organisation>
+        <narrative>Forum for Women in Democracy</narrative>
+      </organisation>
+      <telephone>None</telephone>
+      <website>https://www.fowode.org/</website>
+      <mailing-address>
+        <narrative>None</narrative>
+      </mailing-address>
+    </contact-info>
+    <recipient-region code="298" percentage="100.0">
+      <narrative>International &gt; Africa &gt; Eastern Africa</narrative>
+    </recipient-region>
+    <sector vocabulary="99" percentage="33.333333333333333333" code="998">
+      <narrative>Gender Equity &amp; Governance</narrative>
+    </sector>
+    <sector vocabulary="99" percentage="66.666666666666666667" code="998">
+      <narrative>Gender Equity &amp; Governance</narrative>
+    </sector>
+    <collaboration-type code="3" />
+    <default-flow-type code="30" />
+    <default-finance-type code="110" />
+    <default-aid-type code="B01" />
+    <default-tied-status code="5" />
+    <transaction>
+      <transaction-type code="2" />
+      <transaction-date iso-date="2025-07-16" />
+      <value value-date="2025-07-16">1200000</value>
+      <provider-org ref="US-EIN-941655673">
+        <narrative>The William and Flora Hewlett Foundation</narrative>
+      </provider-org>
+      <receiver-org ref="null">
+        <narrative>Forum for Women in Democracy</narrative>
+      </receiver-org>
+      <disbursement-channel code="2" />
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2025-08-04" />
+      <value value-date="2025-08-04">1200000</value>
+      <provider-org ref="US-EIN-941655673">
+        <narrative>The William and Flora Hewlett Foundation</narrative>
+      </provider-org>
+      <receiver-org ref="null">
+        <narrative>Forum for Women in Democracy</narrative>
+      </receiver-org>
+      <disbursement-channel code="2" />
+    </transaction>
+  </iati-activity>
+  

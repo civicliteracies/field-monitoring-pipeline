@@ -1,0 +1,92 @@
+<iati-activity last-updated-datetime="2026-10-21T10:00:10Z" xml:lang="en" default-currency="USD">
+    <iati-identifier>US-EIN-941655673-2023-02028-GRA</iati-identifier>
+    <reporting-org ref="US-EIN-941655673" type="60">
+      <narrative>The William and Flora Hewlett Foundation</narrative>
+    </reporting-org>
+    <title>
+      <narrative>for geospatial impact evaluations and engagement with key evidence stakeholders in Africa</narrative>
+    </title>
+    <description>
+      <narrative>Housed at the College of William &amp; Mary's Global Research Institute, AidData connects decision makers and researchers who have a shared interest in working together using granular data and innovative tools to solve pressing problems, precisely target resources, and use rigorous evidence to measure the impacts — intended and unintended — of policies and investments. Building on previous support to AidData in both geospatial research and African institutional engagement, this grant aims to dramatically expand AidData's partnerships with African organizations, especially around two key themes: advancing gender-transformative policy research and strengthening the use of geospatial evaluation tools for climate-sensitive agricultural programming. By partnering with a set of four Africa-based groups with distinct areas of engagement, AidData’s goal is to help inject critical evidence into major policy debates around gender-transformative initiatives in both East and West Africa (targeting both rural and urban settings), and to empower agriculture researchers across the continent to apply geospatial and remote sensing approaches to overcome limitations in surveys and other types of traditional data. In addition, this work has strong relevance to other parts of the Gender Equity &amp; Governance and the Environment programs, and thus offers a chance for Evidence-Informed Policymaking to bolster complementarity across programs. (Strategy: Evidence-Informed Policymaking)</narrative>
+    </description>
+    <participating-org role="1" type="60" ref="US-EIN-941655673">
+      <narrative>The William and Flora Hewlett Foundation</narrative>
+    </participating-org>
+    <participating-org role="4" ref="US-EIN-546001718">
+      <narrative>William &amp; Mary</narrative>
+    </participating-org>
+    <other-identifier ref="2023-02028-GRA" type="A1" />
+    <activity-status code="2" />
+    <activity-date type="1" iso-date="2023-03-20" />
+    <activity-date type="3" iso-date="2027-01-20" />
+    <contact-info>
+      <organisation>
+        <narrative>William &amp; Mary</narrative>
+      </organisation>
+      <telephone>None</telephone>
+      <website>https://www.wm.edu/</website>
+      <mailing-address>
+        <narrative>None</narrative>
+      </mailing-address>
+    </contact-info>
+    <recipient-region code="298" percentage="100.0">
+      <narrative>International &gt; Africa</narrative>
+    </recipient-region>
+    <sector vocabulary="99" percentage="100.0" code="998">
+      <narrative>Gender Equity &amp; Governance</narrative>
+    </sector>
+    <collaboration-type code="3" />
+    <default-flow-type code="30" />
+    <default-finance-type code="110" />
+    <default-aid-type code="B03" />
+    <default-tied-status code="5" />
+    <transaction>
+      <transaction-type code="2" />
+      <transaction-date iso-date="2023-03-20" />
+      <value value-date="2023-03-20">1200000</value>
+      <provider-org ref="US-EIN-941655673">
+        <narrative>The William and Flora Hewlett Foundation</narrative>
+      </provider-org>
+      <receiver-org ref="US-EIN-546001718">
+        <narrative>William &amp; Mary</narrative>
+      </receiver-org>
+      <disbursement-channel code="2" />
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2023-04-10" />
+      <value value-date="2023-04-10">390000</value>
+      <provider-org ref="US-EIN-941655673">
+        <narrative>The William and Flora Hewlett Foundation</narrative>
+      </provider-org>
+      <receiver-org ref="US-EIN-546001718">
+        <narrative>William &amp; Mary</narrative>
+      </receiver-org>
+      <disbursement-channel code="2" />
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2024-04-22" />
+      <value value-date="2024-04-22">430000</value>
+      <provider-org ref="US-EIN-941655673">
+        <narrative>The William and Flora Hewlett Foundation</narrative>
+      </provider-org>
+      <receiver-org ref="US-EIN-546001718">
+        <narrative>William &amp; Mary</narrative>
+      </receiver-org>
+      <disbursement-channel code="2" />
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2025-04-28" />
+      <value value-date="2025-04-28">380000</value>
+      <provider-org ref="US-EIN-941655673">
+        <narrative>The William and Flora Hewlett Foundation</narrative>
+      </provider-org>
+      <receiver-org ref="US-EIN-546001718">
+        <narrative>William &amp; Mary</narrative>
+      </receiver-org>
+      <disbursement-channel code="2" />
+    </transaction>
+  </iati-activity>
+  

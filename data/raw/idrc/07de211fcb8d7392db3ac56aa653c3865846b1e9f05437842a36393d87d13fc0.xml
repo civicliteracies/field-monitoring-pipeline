@@ -1,0 +1,228 @@
+<iati-activity last-updated-datetime="2026-09-01T15:01:40Z" xml:lang="en">
+        <iati-identifier>XM-DAC-301-2-110822-002</iati-identifier>
+        <reporting-org type="15" ref="XM-DAC-301-2">
+            <narrative xml:lang="en">International Development Research Centre</narrative>
+            <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            <narrative xml:lang="es">Centro Internacional de Investigaciones para el Desarrollo</narrative>
+        </reporting-org>
+        <title>
+            <narrative xml:lang="en">Cross-cutting support for the Catalyzing Resilient, Inclusive and Sustainable Procurement for School Food initiative</narrative>
+            <narrative xml:lang="fr">Soutien transversal à l’initiative d’approvisionnement scolaire résilient, inclusif et durable</narrative>
+        </title>
+        <description type="1">
+            <narrative xml:lang="en">School feeding is the largest public food procurement system in Africa, reaching more than 82 million children in 45 countries. Yet many school meals rely on imported, low-quality ingredients, while nutritious food produced locally does not reach children. At the same time, African farmers are increasingly adopting sustainable and climate-resilient practices but lack markets and incentives to sustain this agroecological transition. Women and other disadvantaged groups continue to face barriers that limit their participation and benefits in food systems. Public procurement has the potential to be redesigned to create multiple benefits for consumers, producers and the actors in between, linking school meal programs with inclusive and sustainable local food systems. 
+
+The Catalyzing Resilient, Inclusive and Sustainable Procurement Systems for School Food (CRISP) initiative responds to this challenge by aiming to strengthen the evidence base for how school meal programs can source more effectively from local farmers, while also promoting resilience, inclusion and sustainability in local food procurement systems. 
+
+This project will provide cross-cutting assistance to ensure that the initiative generates high-quality, policy-relevant knowledge. It will help the initiative better integrate gender equality and inclusion into research and practice; facilitate knowledge sharing and communication so that findings are accessible to decision-makers; foster peer learning and collaboration across countries; and strengthen monitoring, evaluation and learning to validate outcomes and guide adaptation.
+
+Together, these contributions will help advance the overall objectives of CRISP, including to promote healthier and more sustainable school meals for students, greater income and decision-making power for local food system actors, especially women and youth, and the mainstreaming of regenerative, equitable practices in procurement systems from production to catering.</narrative>
+            <narrative xml:lang="fr">L’alimentation scolaire est le plus grand système d’approvisionnement alimentaire public en Afrique, atteignant plus de 82 millions d’enfants dans 45 pays. Pourtant, de nombreux repas scolaires dépendent d’ingrédients importés de mauvaise qualité, tandis que les aliments nutritifs produits localement ne parviennent pas aux enfants. Parallèlement, les agricultrices et agriculteurs africains adoptent de plus en plus des pratiques durables et résilientes face au climat, mais manquent de marchés et d’incitatifs pour soutenir cette transition agroécologique. Les femmes et d’autres groupes défavorisés continuent de se heurter à des obstacles qui limitent leur participation et leurs avantages dans le système alimentaire. Les marchés publics ont le potentiel d’être repensés afin de créer de multiples avantages pour les consommatrices et consommateurs, les productrices et producteurs ainsi que pour les parties prenantes intermédiaires, en reliant les programmes de repas scolaires à des systèmes alimentaires locaux à la fois inclusifs et durables. 
+
+L’initiative Catalyser des systèmes d’approvisionnement résilients, inclusifs et durables pour l’alimentation scolaire (CRISP) répond à ce défi en visant à renforcer la base de données probantes sur la façon dont les programmes de repas scolaires peuvent s’approvisionner plus efficacement auprès des agricultrices et agriculteurs locaux, tout en favorisant la résilience, l’inclusion et la durabilité dans les systèmes d’approvisionnement alimentaire locaux. 
+
+Ce projet offrira une assistance transversale pour s’assurer que l’initiative génère des connaissances de haute qualité et pertinentes pour les politiques. Il aidera l’initiative à mieux intégrer l’égalité entre les sexes et l’inclusion dans la recherche et la pratique, facilitera le partage des connaissances et la communication afin que les décisionnaires aient accès aux résultats, favorisera l’apprentissage par les pairs et la collaboration entre les pays, et renforcera le suivi, l’évaluation et l’apprentissage pour valider les résultats et orienter l’adaptation.
+
+Ensemble, ces contributions aideront à faire progresser les objectifs globaux du CRISP, notamment en favorisant des repas scolaires plus sains et plus durables pour les élèves, un meilleur revenu et un pouvoir décisionnel accru pour les parties prenantes du système alimentaire local, en particulier les femmes et les jeunes, ainsi que l’intégration de pratiques équitables et régénérateurs dans les systèmes d’approvisionnement, de la production à la restauration.</narrative>
+        </description>
+        <participating-org role="2" type="80">
+            <narrative xml:lang="en">International Centre for Research in Agroforestry (a.k.a. World Agroforestry Centre)</narrative>
+        </participating-org>
+        <participating-org role="3" type="15" ref="XM-DAC-301-2">
+            <narrative xml:lang="en">International Development Research Centre</narrative>
+            <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+        </participating-org>
+        <participating-org role="4" type="80">
+            <narrative xml:lang="en">International Centre for Research in Agroforestry (a.k.a. World Agroforestry Centre)</narrative>
+        </participating-org>
+        <participating-org role="1" type="10" ref="XM-DAC-301-2">
+            <narrative xml:lang="en">Canada. Parliament</narrative>
+            <narrative xml:lang="fr">Canada. Parlement</narrative>
+            <narrative xml:lang="es">Canadá. Parlamento</narrative>
+        </participating-org>
+        <activity-status code="2" />
+        <activity-date iso-date="2026-04-01" type="2" />
+        <activity-date iso-date="2030-02-01" type="3" />
+        <contact-info type="1">
+            <organisation>
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </organisation>
+            <telephone>(+1) 613-236-6163</telephone>
+            <email>info@idrc.ca</email>
+            <website>http://www.idrc.ca</website>
+            <mailing-address>
+                <narrative xml:lang="en">PO Box 8500, Ottawa ON Canada, K1G 3H9</narrative>
+                <narrative xml:lang="fr">CP 8500, Ottawa ON Canada, K1G 3H9</narrative>
+            </mailing-address>
+        </contact-info>
+        <activity-scope code="3" />
+        <recipient-country code="TG" percentage="6" />
+        <recipient-country code="TZ" percentage="6" />
+        <recipient-country code="RW" percentage="4" />
+        <recipient-country code="UG" percentage="6" />
+        <recipient-country code="TN" percentage="6" />
+        <recipient-country code="ET" percentage="6" />
+        <recipient-country code="DZ" percentage="6" />
+        <recipient-country code="BF" percentage="6" />
+        <recipient-country code="MW" percentage="6" />
+        <recipient-country code="MA" percentage="6" />
+        <recipient-country code="SN" percentage="6" />
+        <recipient-country code="BI" percentage="6" />
+        <recipient-country code="ZM" percentage="6" />
+        <recipient-country code="CI" percentage="6" />
+        <recipient-country code="BJ" percentage="6" />
+        <recipient-country code="KE" percentage="6" />
+        <recipient-country code="AO" percentage="6" />
+        <sector vocabulary="1" code="43082" percentage="100" />
+        <policy-marker vocabulary="1" code="1" significance="2" />
+        <policy-marker vocabulary="1" code="2" significance="1" />
+        <policy-marker vocabulary="1" code="3" significance="0" />
+        <policy-marker vocabulary="1" code="4" significance="0" />
+        <policy-marker vocabulary="1" code="5" significance="0" />
+        <policy-marker vocabulary="1" code="6" significance="0" />
+        <policy-marker vocabulary="1" code="7" significance="1" />
+        <policy-marker vocabulary="1" code="8" significance="0" />
+        <policy-marker vocabulary="1" code="9" significance="0" />
+        <collaboration-type code="1" />
+        <default-flow-type code="10" />
+        <default-finance-type code="110" />
+        <default-aid-type code="C01" />
+        <default-tied-status code="5" />
+        <budget status="2" type="2">
+            <period-start iso-date="2025-04-01" />
+            <period-end iso-date="2026-03-31" />
+            <value currency="CAD" value-date="2026-03-31">0.00</value>
+        </budget>
+        <budget status="2" type="1">
+            <period-start iso-date="2026-04-01" />
+            <period-end iso-date="2027-03-31" />
+            <value currency="CAD" value-date="2027-03-31">296000.00</value>
+        </budget>
+        <planned-disbursement type="1">
+            <period-start iso-date="2028-04-01" />
+            <period-end iso-date="2029-03-31" />
+            <value currency="CAD" value-date="2028-04-01">9350.00</value>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="80">
+                <narrative xml:lang="en">International Centre for Research in Agroforestry (a.k.a. World Agroforestry Centre)</narrative>
+            </receiver-org>
+        </planned-disbursement>
+        <planned-disbursement type="1">
+            <period-start iso-date="2029-04-01" />
+            <period-end iso-date="2030-03-31" />
+            <value currency="CAD" value-date="2029-04-01">9350.00</value>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="80">
+                <narrative xml:lang="en">International Centre for Research in Agroforestry (a.k.a. World Agroforestry Centre)</narrative>
+            </receiver-org>
+        </planned-disbursement>
+        <planned-disbursement type="1">
+            <period-start iso-date="2026-04-01" />
+            <period-end iso-date="2027-03-31" />
+            <value currency="CAD" value-date="2026-04-01">241400.00</value>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="80">
+                <narrative xml:lang="en">International Centre for Research in Agroforestry (a.k.a. World Agroforestry Centre)</narrative>
+            </receiver-org>
+        </planned-disbursement>
+        <planned-disbursement type="1">
+            <period-start iso-date="2027-04-01" />
+            <period-end iso-date="2028-03-31" />
+            <value currency="CAD" value-date="2027-04-01">21100.00</value>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="80">
+                <narrative xml:lang="en">International Centre for Research in Agroforestry (a.k.a. World Agroforestry Centre)</narrative>
+            </receiver-org>
+        </planned-disbursement>
+        <planned-disbursement type="1">
+            <period-start iso-date="2030-04-01" />
+            <period-end iso-date="2031-03-31" />
+            <value currency="CAD" value-date="2030-04-01">14800.00</value>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="80">
+                <narrative xml:lang="en">International Centre for Research in Agroforestry (a.k.a. World Agroforestry Centre)</narrative>
+            </receiver-org>
+        </planned-disbursement>
+        <transaction>
+            <transaction-type code="3" />
+            <transaction-date iso-date="2026-06-30" />
+            <value currency="CAD" value-date="2026-06-30">37500.00</value>
+            <description>
+                <narrative xml:lang="en">Disbursement</narrative>
+                <narrative xml:lang="fr">Décaissement</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="80">
+                <narrative xml:lang="en">International Centre for Research in Agroforestry (a.k.a. World Agroforestry Centre)</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="2" />
+            <transaction-date iso-date="2026-06-30" />
+            <value currency="CAD" value-date="2026-06-30">37500.00</value>
+            <description>
+                <narrative xml:lang="en">Outgoing Commitment</narrative>
+                <narrative xml:lang="fr">Engagement sortant</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="80">
+                <narrative xml:lang="en">International Centre for Research in Agroforestry (a.k.a. World Agroforestry Centre)</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="11" />
+            <transaction-date iso-date="2026-06-30" />
+            <value currency="CAD" value-date="2026-06-30">296000.00</value>
+            <description>
+                <narrative xml:lang="en">Incoming Commitment</narrative>
+                <narrative xml:lang="fr">Engagement entrant</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">Canada. Parliament</narrative>
+                <narrative xml:lang="fr">Canada. Parlement</narrative>
+                <narrative xml:lang="es">Canadá. Parlamento</narrative>
+            </provider-org>
+            <receiver-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <related-activity ref="XM-DAC-301-2-110822-001" type="3" />
+        <conditions attached="1">
+            <condition type="2">
+                <narrative xml:lang="en">Grant is conditional on completion of specified terms of reference, receipt of specified deliverables</narrative>
+                <narrative xml:lang="fr">La bourse est octroyée à condition de respecter le mandat établi et de livrer les résultats attendus</narrative>
+            </condition>
+            <condition type="3">
+                <narrative xml:lang="en">Grant is conditional on periodic submission of a detailed accounting of expenditure of funds received from IDRC accompanied by estimation of budget for the next reporting period</narrative>
+                <narrative xml:lang="fr">La bourse est octroyée à condition de périodiquement présenter une justification détaillée de l'utilisation des fonds versés par le CRDI ainsi qu'une estimation budgétaire de la période de rapport suivante</narrative>
+            </condition>
+        </conditions>
+    </iati-activity>
+
+    

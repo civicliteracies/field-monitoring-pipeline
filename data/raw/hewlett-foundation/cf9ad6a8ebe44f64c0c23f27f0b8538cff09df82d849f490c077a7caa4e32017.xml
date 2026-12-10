@@ -1,0 +1,75 @@
+<iati-activity last-updated-datetime="2026-09-04T19:27:05Z" xml:lang="en" default-currency="USD">
+    <iati-identifier>US-EIN-941655673-2024-04240-GRA</iati-identifier>
+    <reporting-org ref="US-EIN-941655673" type="60">
+      <narrative>The William and Flora Hewlett Foundation</narrative>
+    </reporting-org>
+    <title>
+      <narrative>for general operating support</narrative>
+    </title>
+    <description>
+      <narrative>The Christchurch Call Foundation supports a global, multistakeholder community of 56 governments, 19 online service providers, 13 partner organizations, and more than 50 civil society organizations acting together to eliminate terrorist and violent extremist content online through the 25 commitments in the Christchurch Call. The Christchurch Call Foundation will provide enhanced support capabilities to the Christchurch Call community in its next phase of effort, focused on adapting successful interventions to new technologies and preventing radicalization. In this new phase, the Call's model will enable its multistakeholder community to tackle information integrity, youth radicalization, artificial intelligence governance, and offline radicalization as it relates to the elimination of terrorist and violent extremist content online. This grant provides general operating support to stand up and launch the Christchurch Call Foundation as a new, independent entity.</narrative>
+    </description>
+    <participating-org role="1" type="60" ref="US-EIN-941655673">
+      <narrative>The William and Flora Hewlett Foundation</narrative>
+    </participating-org>
+    <participating-org role="4" ref="null">
+      <narrative>Christchurch Call Foundation</narrative>
+    </participating-org>
+    <other-identifier ref="2024-04240-GRA" type="A1" />
+    <activity-status code="2" />
+    <activity-date type="1" iso-date="2024-08-01" />
+    <activity-date type="3" iso-date="2026-08-01" />
+    <contact-info>
+      <organisation>
+        <narrative>Christchurch Call Foundation</narrative>
+      </organisation>
+      <telephone>None</telephone>
+      <website>https://www.christchurchcall.com/</website>
+      <mailing-address>
+        <narrative>None</narrative>
+      </mailing-address>
+    </contact-info>
+    <recipient-country code="NZ" percentage="100.0" />
+    <recipient-region code="889" percentage="100.0">
+      <narrative>International &gt; Oceania &gt; Australia &amp;  New Zealand &gt; New Zealand</narrative>
+    </recipient-region>
+    <sector vocabulary="99" percentage="25.0" code="998">
+      <narrative>Gender Equity &amp; Governance</narrative>
+    </sector>
+    <sector vocabulary="99" percentage="25.0" code="430">
+      <narrative>Special Projects</narrative>
+    </sector>
+    <sector vocabulary="99" percentage="50.0" code="998">
+      <narrative>U.S. Democracy</narrative>
+    </sector>
+    <collaboration-type code="3" />
+    <default-flow-type code="30" />
+    <default-finance-type code="110" />
+    <default-aid-type code="B01" />
+    <default-tied-status code="5" />
+    <transaction>
+      <transaction-type code="2" />
+      <transaction-date iso-date="2024-09-06" />
+      <value value-date="2024-09-06">1000000</value>
+      <provider-org ref="US-EIN-941655673">
+        <narrative>The William and Flora Hewlett Foundation</narrative>
+      </provider-org>
+      <receiver-org ref="null">
+        <narrative>Christchurch Call Foundation</narrative>
+      </receiver-org>
+      <disbursement-channel code="2" />
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2024-09-23" />
+      <value value-date="2024-09-23">1000000</value>
+      <provider-org ref="US-EIN-941655673">
+        <narrative>The William and Flora Hewlett Foundation</narrative>
+      </provider-org>
+      <receiver-org ref="null">
+        <narrative>Christchurch Call Foundation</narrative>
+      </receiver-org>
+      <disbursement-channel code="2" />
+    </transaction>
+  </iati-activity>
+  

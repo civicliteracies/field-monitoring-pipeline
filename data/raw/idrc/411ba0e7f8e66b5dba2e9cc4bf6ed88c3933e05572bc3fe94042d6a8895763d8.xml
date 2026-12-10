@@ -1,0 +1,237 @@
+<iati-activity last-updated-datetime="2026-08-28T17:28:29Z" xml:lang="en">
+        <iati-identifier>XM-DAC-301-2-109775-002</iati-identifier>
+        <reporting-org type="15" ref="XM-DAC-301-2">
+            <narrative xml:lang="en">International Development Research Centre</narrative>
+            <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            <narrative xml:lang="es">Centro Internacional de Investigaciones para el Desarrollo</narrative>
+        </reporting-org>
+        <title>
+            <narrative xml:lang="en">ASEAN green recovery through equity and empowerment (AGREE)</narrative>
+            <narrative xml:lang="fr">La relance verte de l’ANASE par l’équité et l’autonomisation (AGREE)</narrative>
+        </title>
+        <description type="1">
+            <narrative xml:lang="en">With roughly 55 million smallholder farms in the Southeast Asian region, the agriculture sector has immense potential to reduce poverty, tackle gender inequalities and meet the climate challenge. The region hosts 15% of the world’s tropical forests and yet is a deforestation hotspot, mostly due to plantations. In addition, up to 23% of greenhouse gas emissions come from agriculture, forestry and land use. Nevertheless, there is immense potential for land and forests to be preserved and to serve as carbon sinks if appropriate action is taken. 
+
+In response to the urgent climate crisis and the challenges that the pandemic has created, including in agricultural supply chains, and for the many women and enterprises working within them, the Association of Southeast Asian Nations (ASEAN) has adopted the ASEAN Comprehensive Recovery Framework and Implementation Plan, which sets out the intention to promote decent rural livelihoods and green jobs. While promoting inclusion, the plan does not adequately reflect the needs and experiences of women farmers, their vulnerability to the impacts of climate change or their capacity to lead the transition to climate-smart, low-carbon agricultural production.
+
+This project will impact a wide range of value-chain actors and demonstrate how the recovery implementation plan can be gender- and climate-responsive. To gain buy-in and action from the private sector, researchers will generate evidence and test solutions in partnership with enterprises to create the business case for advancing women’s economic empowerment and climate-smart agriculture in select agricultural value chains. It will also inform policymakers on the ‘how’ of transitioning to inclusive and low-carbon economies, including through incentives and public procurement, diverse financing schemes and policies that will align with nationally determined contributions for the reduction of greenhouse gases under the Paris Agreement. 
+
+Finally, women farmers and cooperatives will gain knowledge and skills in enterprise growth, market access, conservation and climate-smart practices. Public, private and civil society actors will be trained in integrating gender and climate considerations into recovery plans and recognizing women as agents in responding to the climate crisis.
+</narrative>
+            <narrative xml:lang="fr">Comptant environ 55 millions de petites exploitations agricoles dans la région de l’Asie du Sud-Est, le secteur agricole présente un immense potentiel pour réduire la pauvreté, lutter contre les inégalités entre les sexes et relever le défi climatique. La région abrite 15 % des forêts tropicales du monde et est pourtant un point chaud de la déforestation. En outre, jusqu’à 23 % des émissions de gaz à effet de serre proviennent de l’agriculture, de la sylviculture et de l’utilisation des sols. Néanmoins, il existe un immense potentiel pour que les terres et les forêts soient préservées et servent de puits de carbone si des mesures appropriées sont prises. 
+
+En réponse à l’urgence de la crise climatique et aux défis que la pandémie a créés, notamment dans les chaînes d’approvisionnement agricoles, et pour les nombreuses femmes et entreprises qui y travaillent, l’ANASE (Association des nations de l’Asie du Sud-Est) a adopté le Cadre de redressement global et plan de mise en œuvre de l’ANASE, qui expose l’intention de promouvoir des moyens de subsistance décents en milieu rural ainsi que des emplois verts. Bien qu’il favorise l’inclusion, le plan ne tient pas suffisamment compte des besoins et des expériences des agricultrices, de leur vulnérabilité aux effets des changements climatiques ou de leur capacité à mener la transition vers une production agricole intelligente sur le plan climatique et à faibles émissions de carbone.
+
+Ce projet aura un impact sur un large éventail d’acteurs de la chaîne de valeur agricole et démontrera comment le plan de mise en œuvre de l’ANASE pour la reprise post-COVID-19 peut être sensible aux sexospécificités et aux questions liées au climat. Afin d’obtenir l’adhésion et l’action du secteur privé, les chercheurs produiront des données probantes et feront l’essai de solutions en partenariat avec des entreprises afin de créer un dossier de décision pour faire progresser l’autonomisation économique des femmes et l’agriculture climato-intelligente dans certaines chaînes de valeur agricoles. Le projet orientera les décideurs politiques sur la « façon » d’effectuer la transition vers des économies inclusives et à faibles émissions de carbone.
+
+Les acteurs du secteur public, du secteur privé et de la société civile seront formés à l’intégration des considérations liées au genre et au climat dans les plans de relance, ainsi qu’à la reconnaissance des femmes en tant qu’agents de la réponse à la crise climatique.
+</narrative>
+        </description>
+        <participating-org role="2" type="23">
+            <narrative xml:lang="en">Grow Asia Philippines, Inc.</narrative>
+        </participating-org>
+        <participating-org role="4" type="23">
+            <narrative xml:lang="en">Grow Asia Philippines, Inc.</narrative>
+        </participating-org>
+        <participating-org role="1" type="10" ref="XM-DAC-301-2">
+            <narrative xml:lang="en">Canada. Parliament</narrative>
+            <narrative xml:lang="fr">Canada. Parlement</narrative>
+            <narrative xml:lang="es">Canadá. Parlamento</narrative>
+        </participating-org>
+        <participating-org role="3" type="15" ref="XM-DAC-301-2">
+            <narrative xml:lang="en">International Development Research Centre</narrative>
+            <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+        </participating-org>
+        <activity-status code="4" />
+        <activity-date iso-date="2023-04-30" type="2" />
+        <activity-date iso-date="2024-09-30" type="3" />
+        <activity-date iso-date="2025-05-28" type="4" />
+        <contact-info type="1">
+            <organisation>
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </organisation>
+            <telephone>(+1) 613-236-6163</telephone>
+            <email>info@idrc.ca</email>
+            <website>http://www.idrc.ca</website>
+            <mailing-address>
+                <narrative xml:lang="en">PO Box 8500, Ottawa ON Canada, K1G 3H9</narrative>
+                <narrative xml:lang="fr">CP 8500, Ottawa ON Canada, K1G 3H9</narrative>
+            </mailing-address>
+        </contact-info>
+        <activity-scope code="3" />
+        <recipient-country code="KH" percentage="35" />
+        <recipient-country code="VN" percentage="30" />
+        <recipient-country code="PH" percentage="35" />
+        <sector vocabulary="1" code="25030" percentage="100" />
+        <policy-marker vocabulary="1" code="1" significance="2" />
+        <policy-marker vocabulary="1" code="2" significance="1" />
+        <policy-marker vocabulary="1" code="3" significance="0" />
+        <policy-marker vocabulary="1" code="4" significance="0" />
+        <policy-marker vocabulary="1" code="5" significance="0" />
+        <policy-marker vocabulary="1" code="6" significance="1" />
+        <policy-marker vocabulary="1" code="7" significance="1" />
+        <policy-marker vocabulary="1" code="8" significance="0" />
+        <policy-marker vocabulary="1" code="9" significance="0" />
+        <collaboration-type code="1" />
+        <default-flow-type code="10" />
+        <default-finance-type code="110" />
+        <default-aid-type code="C01" />
+        <default-tied-status code="5" />
+        <budget status="2" type="2">
+            <period-start iso-date="2025-04-01" />
+            <period-end iso-date="2026-03-31" />
+            <value currency="CAD" value-date="2026-03-31">0.00</value>
+        </budget>
+        <budget status="2" type="2">
+            <period-start iso-date="2024-04-01" />
+            <period-end iso-date="2025-03-31" />
+            <value currency="CAD" value-date="2025-03-31">0.00</value>
+        </budget>
+        <budget status="2" type="1">
+            <period-start iso-date="2023-04-01" />
+            <period-end iso-date="2024-03-31" />
+            <value currency="CAD" value-date="2024-03-31">502700.00</value>
+        </budget>
+        <planned-disbursement type="1">
+            <period-start iso-date="2024-04-01" />
+            <period-end iso-date="2025-03-31" />
+            <value currency="CAD" value-date="2024-04-01">272134.00</value>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="23">
+                <narrative xml:lang="en">Grow Asia Philippines, Inc.</narrative>
+            </receiver-org>
+        </planned-disbursement>
+        <planned-disbursement type="1">
+            <period-start iso-date="2023-04-01" />
+            <period-end iso-date="2024-03-31" />
+            <value currency="CAD" value-date="2023-04-01">226215.00</value>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="23">
+                <narrative xml:lang="en">Grow Asia Philippines, Inc.</narrative>
+            </receiver-org>
+        </planned-disbursement>
+        <transaction>
+            <transaction-type code="3" />
+            <transaction-date iso-date="2025-03-31" />
+            <value currency="CAD" value-date="2025-03-31">272134.00</value>
+            <description>
+                <narrative xml:lang="en">Disbursement</narrative>
+                <narrative xml:lang="fr">Décaissement</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="23">
+                <narrative xml:lang="en">Grow Asia Philippines, Inc.</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="3" />
+            <transaction-date iso-date="2024-03-31" />
+            <value currency="CAD" value-date="2024-03-31">226215.00</value>
+            <description>
+                <narrative xml:lang="en">Disbursement</narrative>
+                <narrative xml:lang="fr">Décaissement</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="23">
+                <narrative xml:lang="en">Grow Asia Philippines, Inc.</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="2" />
+            <transaction-date iso-date="2025-03-31" />
+            <value currency="CAD" value-date="2025-03-31">272134.00</value>
+            <description>
+                <narrative xml:lang="en">Outgoing Commitment</narrative>
+                <narrative xml:lang="fr">Engagement sortant</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="23">
+                <narrative xml:lang="en">Grow Asia Philippines, Inc.</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="2" />
+            <transaction-date iso-date="2024-09-30" />
+            <value currency="CAD" value-date="2024-09-30">4351.00</value>
+            <description>
+                <narrative xml:lang="en">Outgoing Commitment</narrative>
+                <narrative xml:lang="fr">Engagement sortant</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="23">
+                <narrative xml:lang="en">Grow Asia Philippines, Inc.</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="2" />
+            <transaction-date iso-date="2024-03-31" />
+            <value currency="CAD" value-date="2024-03-31">226215.00</value>
+            <description>
+                <narrative xml:lang="en">Outgoing Commitment</narrative>
+                <narrative xml:lang="fr">Engagement sortant</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="23">
+                <narrative xml:lang="en">Grow Asia Philippines, Inc.</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="11" />
+            <transaction-date iso-date="2024-03-31" />
+            <value currency="CAD" value-date="2024-03-31">502700.00</value>
+            <description>
+                <narrative xml:lang="en">Incoming Commitment</narrative>
+                <narrative xml:lang="fr">Engagement entrant</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">Canada. Parliament</narrative>
+                <narrative xml:lang="fr">Canada. Parlement</narrative>
+                <narrative xml:lang="es">Canadá. Parlamento</narrative>
+            </provider-org>
+            <receiver-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <related-activity ref="XM-DAC-301-2-109775-001" type="3" />
+        <conditions attached="1">
+            <condition type="2">
+                <narrative xml:lang="en">Grant is conditional on completion of specified terms of reference, receipt of specified deliverables</narrative>
+                <narrative xml:lang="fr">La bourse est octroyée à condition de respecter le mandat établi et de livrer les résultats attendus</narrative>
+            </condition>
+            <condition type="3">
+                <narrative xml:lang="en">Grant is conditional on periodic submission of a detailed accounting of expenditure of funds received from IDRC accompanied by estimation of budget for the next reporting period</narrative>
+                <narrative xml:lang="fr">La bourse est octroyée à condition de périodiquement présenter une justification détaillée de l'utilisation des fonds versés par le CRDI ainsi qu'une estimation budgétaire de la période de rapport suivante</narrative>
+            </condition>
+        </conditions>
+    </iati-activity>
+
+    

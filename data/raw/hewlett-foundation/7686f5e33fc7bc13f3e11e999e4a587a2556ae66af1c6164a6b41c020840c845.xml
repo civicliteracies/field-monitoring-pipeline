@@ -1,0 +1,69 @@
+<iati-activity last-updated-datetime="2026-08-20T21:31:41Z" xml:lang="en" default-currency="USD">
+    <iati-identifier>US-EIN-941655673-2026-05100-GRA</iati-identifier>
+    <reporting-org ref="US-EIN-941655673" type="60">
+      <narrative>The William and Flora Hewlett Foundation</narrative>
+    </reporting-org>
+    <title>
+      <narrative>for Future Active Communities for Engagement (FACE)</narrative>
+    </title>
+    <description>
+      <narrative>WELL is a Senegalese civil society organization combating poverty through providing functional literacy, strengthening social and civic participation, and promoting financial empowerment. Through this grant, WELL will strengthen community participation, civic engagement, and economic self-reliance in over 50 villages in Senegal.</narrative>
+    </description>
+    <participating-org role="1" type="60" ref="US-EIN-941655673">
+      <narrative>The William and Flora Hewlett Foundation</narrative>
+    </participating-org>
+    <participating-org role="4" ref="null">
+      <narrative>WELL</narrative>
+    </participating-org>
+    <other-identifier ref="2026-05100-GRA" type="A1" />
+    <activity-status code="2" />
+    <activity-date type="1" iso-date="2026-01-05" />
+    <activity-date type="3" iso-date="2027-07-05" />
+    <contact-info>
+      <organisation>
+        <narrative>WELL</narrative>
+      </organisation>
+      <telephone>None</telephone>
+      <website />
+      <mailing-address>
+        <narrative>None</narrative>
+      </mailing-address>
+    </contact-info>
+    <recipient-country code="SN" percentage="100.0" />
+    <recipient-region code="298" percentage="100.0">
+      <narrative>International &gt; Africa &gt; Western Africa &gt; Senegal</narrative>
+    </recipient-region>
+    <sector vocabulary="99" percentage="100.0" code="998">
+      <narrative>Gender Equity &amp; Governance</narrative>
+    </sector>
+    <collaboration-type code="3" />
+    <default-flow-type code="30" />
+    <default-finance-type code="110" />
+    <default-aid-type code="C01" />
+    <default-tied-status code="5" />
+    <transaction>
+      <transaction-type code="2" />
+      <transaction-date iso-date="2026-01-06" />
+      <value value-date="2026-01-06">950000</value>
+      <provider-org ref="US-EIN-941655673">
+        <narrative>The William and Flora Hewlett Foundation</narrative>
+      </provider-org>
+      <receiver-org ref="null">
+        <narrative>WELL</narrative>
+      </receiver-org>
+      <disbursement-channel code="2" />
+    </transaction>
+    <transaction>
+      <transaction-type code="3" />
+      <transaction-date iso-date="2026-01-20" />
+      <value value-date="2026-01-20">950000</value>
+      <provider-org ref="US-EIN-941655673">
+        <narrative>The William and Flora Hewlett Foundation</narrative>
+      </provider-org>
+      <receiver-org ref="null">
+        <narrative>WELL</narrative>
+      </receiver-org>
+      <disbursement-channel code="2" />
+    </transaction>
+  </iati-activity>
+  

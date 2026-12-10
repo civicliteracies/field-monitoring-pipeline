@@ -1,0 +1,112 @@
+<iati-activity last-updated-datetime="2026-09-01T15:01:40Z" xml:lang="en">
+        <iati-identifier>XM-DAC-301-2-110685-001</iati-identifier>
+        <reporting-org type="15" ref="XM-DAC-301-2">
+            <narrative xml:lang="en">International Development Research Centre</narrative>
+            <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            <narrative xml:lang="es">Centro Internacional de Investigaciones para el Desarrollo</narrative>
+        </reporting-org>
+        <title>
+            <narrative xml:lang="en">Strengthening the links between Latin America and the Caribbean and Africa: A multidimensional analysis of interregional relations</narrative>
+            <narrative xml:lang="fr">Renforcer les liens entre la région Amérique latine et Caraïbes et l'Afrique : une analyse multidimensionnelle des relations interrégionales</narrative>
+        </title>
+        <description type="1">
+            <narrative xml:lang="en">Africa and Latin America and the Caribbean are two regions that share a common history influenced by cultural, socio-economic and trade-related expressions inherited from colonialism, slavery and regional and domestic ethnic-based tensions. They also face similar challenges, including poverty, inequality and the need for structural transformation. Despite their geographical distance, the two regions have maintained various forms of coordination and articulation over the years, ranging from political solidarity and cultural exchange to economic cooperation and social movements.
+
+The relations between Africa and Latin America have the potential to continue growing and deepening in the future, as the two regions face common opportunities and challenges to advancing their development agendas in the global context. This is being observed in the most recent collaboration around the G20 and renovated efforts to expand the agenda and diversity of countries integrated into the BRICs group, looking at the diversification of their economic partners, the strengthening of their regional integration and the enhancement of their cultural diversity. Some of the challenges addressed in these groups include the mitigation of the effects of climate change, the reduction of poverty and inequality, and the consolidation of democracy, human rights and the rule of law. To seize these opportunities and overcome these challenges, the two regions are moving towards enhancing their coordination and articulation, based on the principles of mutual respect, solidarity and cooperation.
+
+This exploratory research will perform a comprehensive analysis of the interregional interactions between Latin America and the Caribbean and Africa, aiming to pinpoint and assess potential areas for further interregional cooperation.</narrative>
+            <narrative xml:lang="fr">L'Afrique et la région Amérique latine et Caraïbes sont deux régions qui partagent une histoire commune influencée par des expressions culturelles, socioéconomiques et commerciales héritées du colonialisme, de l'esclavage et des tensions ethniques régionales et nationales. Elles sont également confrontées à des défis similaires, notamment la pauvreté, les inégalités et la nécessité d'une transformation structurelle. Malgré leur distance géographique, les deux régions ont maintenu diverses formes de coordination et d'articulation au fil des ans, allant de la solidarité politique et des échanges culturels à la coopération économique et aux mouvements sociaux.
+
+Les relations entre l'Afrique et l'Amérique latine vont potentiellement continuer à croître et à s'approfondir, car les deux régions font face à des possibilités et à des défis communs pour faire progresser leurs programmes de développement dans le contexte mondial. C'est ce que l'on observe dans la collaboration la plus récente autour du G20 et dans les efforts renouvelés visant à élargir le programme et la diversité des pays intégrés au groupe des BRICS. Il s'agit de la diversification de leurs partenaires économiques, du renforcement de leur intégration régionale et de la mise en valeur de leur diversité culturelle. Parmi les défis abordés par ces groupes, mentionnons l'atténuation des effets des changements climatiques, la réduction de la pauvreté et des inégalités, ainsi que la consolidation de la démocratie, des droits humains et de la primauté de la loi. Pour saisir ces occasions et surmonter ces défis, les deux régions s'orientent vers le renforcement de leur coordination et de leur articulation, en s'appuyant sur les principes de respect mutuel, de solidarité et de coopération.
+
+Cette recherche exploratoire comprendra une analyse exhaustive des interactions interrégionales entre la région Amérique latine et Caraïbes et l'Afrique, dans le but de cerner et d'évaluer les domaines potentiels de coopération interrégionale.</narrative>
+        </description>
+        <participating-org role="3" type="15" ref="XM-DAC-301-2">
+            <narrative xml:lang="en">International Development Research Centre</narrative>
+            <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+        </participating-org>
+        <participating-org role="1" type="10" ref="XM-DAC-301-2">
+            <narrative xml:lang="en">Canada. Parliament</narrative>
+            <narrative xml:lang="fr">Canada. Parlement</narrative>
+            <narrative xml:lang="es">Canadá. Parlamento</narrative>
+        </participating-org>
+        <activity-status code="2" />
+        <activity-date iso-date="2025-01-06" type="2" />
+        <activity-date iso-date="2026-07-06" type="3" />
+        <contact-info type="1">
+            <organisation>
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </organisation>
+            <telephone>(+1) 613-236-6163</telephone>
+            <email>info@idrc.ca</email>
+            <website>http://www.idrc.ca</website>
+            <mailing-address>
+                <narrative xml:lang="en">PO Box 8500, Ottawa ON Canada, K1G 3H9</narrative>
+                <narrative xml:lang="fr">CP 8500, Ottawa ON Canada, K1G 3H9</narrative>
+            </mailing-address>
+        </contact-info>
+        <activity-scope code="1" />
+        <recipient-region code="998" percentage="100" vocabulary="1" />
+        <sector vocabulary="1" code="43082" percentage="100" />
+        <policy-marker vocabulary="1" code="1" significance="1" />
+        <policy-marker vocabulary="1" code="2" significance="1" />
+        <policy-marker vocabulary="1" code="3" significance="1" />
+        <policy-marker vocabulary="1" code="4" significance="1" />
+        <policy-marker vocabulary="1" code="5" significance="0" />
+        <policy-marker vocabulary="1" code="6" significance="1" />
+        <policy-marker vocabulary="1" code="7" significance="1" />
+        <policy-marker vocabulary="1" code="8" significance="0" />
+        <policy-marker vocabulary="1" code="9" significance="0" />
+        <collaboration-type code="1" />
+        <default-flow-type code="10" />
+        <default-finance-type code="110" />
+        <default-aid-type code="C01" />
+        <default-tied-status code="5" />
+        <budget status="2" type="2">
+            <period-start iso-date="2025-04-01" />
+            <period-end iso-date="2026-03-31" />
+            <value currency="CAD" value-date="2026-03-31">0.00</value>
+        </budget>
+        <budget status="2" type="1">
+            <period-start iso-date="2024-04-01" />
+            <period-end iso-date="2025-03-31" />
+            <value currency="CAD" value-date="2025-03-31">70000.00</value>
+        </budget>
+        <budget status="2" type="2">
+            <period-start iso-date="2026-04-01" />
+            <period-end iso-date="2027-03-31" />
+            <value currency="CAD" value-date="2027-03-31">0.00</value>
+        </budget>
+        <transaction>
+            <transaction-type code="11" />
+            <transaction-date iso-date="2025-03-31" />
+            <value currency="CAD" value-date="2025-03-31">70000.00</value>
+            <description>
+                <narrative xml:lang="en">Incoming Commitment</narrative>
+                <narrative xml:lang="fr">Engagement entrant</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">Canada. Parliament</narrative>
+                <narrative xml:lang="fr">Canada. Parlement</narrative>
+                <narrative xml:lang="es">Canadá. Parlamento</narrative>
+            </provider-org>
+            <receiver-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <conditions attached="1">
+            <condition type="3">
+                <narrative xml:lang="en">Grant is conditional on periodic submission of a detailed accounting of expenditure of funds received from IDRC accompanied by estimation of budget for the next reporting period</narrative>
+                <narrative xml:lang="fr">La bourse est octroyée à condition de périodiquement présenter une justification détaillée de l'utilisation des fonds versés par le CRDI ainsi qu'une estimation budgétaire de la période de rapport suivante</narrative>
+            </condition>
+            <condition type="2">
+                <narrative xml:lang="en">Grant is conditional on completion of specified terms of reference, receipt of specified deliverables</narrative>
+                <narrative xml:lang="fr">La bourse est octroyée à condition de respecter le mandat établi et de livrer les résultats attendus</narrative>
+            </condition>
+        </conditions>
+    </iati-activity>
+
+    

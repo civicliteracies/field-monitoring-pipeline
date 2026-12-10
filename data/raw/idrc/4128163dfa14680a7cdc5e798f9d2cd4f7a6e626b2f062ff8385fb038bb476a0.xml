@@ -1,0 +1,243 @@
+<iati-activity last-updated-datetime="2026-09-01T15:01:40Z" xml:lang="en">
+        <iati-identifier>XM-DAC-301-2-110482-001</iati-identifier>
+        <reporting-org type="15" ref="XM-DAC-301-2">
+            <narrative xml:lang="en">International Development Research Centre</narrative>
+            <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            <narrative xml:lang="es">Centro Internacional de Investigaciones para el Desarrollo</narrative>
+        </reporting-org>
+        <title>
+            <narrative xml:lang="en">Mapping and countering gendered disinformation campaigns in Eastern and Southern Africa</narrative>
+            <narrative xml:lang="fr">Cartographier et contrer les campagnes de désinformation basée sur le genre en Afrique orientale et australe</narrative>
+        </title>
+        <description type="1">
+            <narrative xml:lang="en">Globally, the world has embraced the promising impact of digital and online technologies, acknowledging how these technologies have played a huge role towards enhancing access to information, strengthening democracy and protecting human rights. Nonetheless, the same digital technologies have also been mired by concerns of the ethics of their usage, particularly the expanding trends and patterns of disinformation, which risk eroding peoples’ trust in democratic processes and institutions. Increasingly, disinformation has become gendered, with women bearing a disproportionate impact of this challenge. Women in politics have been identified as one such group that is gravely targeted by the many faces of information disorder.    
+
+This project will undertake a comparative analysis to examine the drivers, actors and impacts of gendered disinformation campaigns, focusing on Kenya, Namibia and Zimbabwe. The project will outline the diverse political landscapes in which gendered disinformation campaigns occur in addition to highlighting the responses. This will inform the development of tailored policy and advocacy responses.  
+
+Using policy dialogues and debates, public outreach and community engagement, researchers will engage with policymakers, including electoral management bodies, communication authorities, media regulatory authorities, human rights and gender commissions, legislative institutions and political parties, as well as national and regional parliaments. Policy engagement strategies will seek to strengthen media oversight and protect and promote online freedoms while addressing the gendered impact of increasing digital freedoms. 
+Other initiatives include both in-person and online training and capacity building activities focusing on cyber education, media literacy and information integrity, which will be key towards developing a critical mass of informed citizens, with skills and knowledge to prevent and respond to gendered disinformation.
+ 
+Emerging knowledge products include policy briefs, journal articles, research reports, training manuals and how-to guides, which will be used for the teaching of masterclasses on information integrity.</narrative>
+            <narrative xml:lang="fr">À l'échelle mondiale, le monde a adopté les répercussions prometteuses des technologies numériques et en ligne, reconnaissant comment ces technologies ont joué un rôle énorme dans l'amélioration de l'accès à l'information, le renforcement de la démocratie et la protection des droits humains. Néanmoins, les mêmes technologies numériques ont également été embourbées par des préoccupations quant à l'éthique de leur utilisation, en particulier les tendances et les modèles croissants de désinformation, qui risquent d'éroder la confiance des peuples dans les processus et les institutions démocratiques. De plus en plus, la désinformation est devenue sexospécifique, les femmes supportant un impact disproportionné de ce défi. Les femmes en politique ont été désignées comme l'un de ces groupes qui est gravement ciblé par les nombreux visages du désordre de l'information. 
+
+Ce projet entreprendra une analyse comparative pour examiner les moteurs, les acteurs et les répercussions des campagnes de désinformation sexospécifiques, en mettant l'accent sur le Kenya, la Namibie et le Zimbabwe. Le projet décrira les divers paysages politiques dans lesquels se déroulent des campagnes de désinformation sexospécifiques en plus de mettre en évidence les réponses. Cela éclairera l'élaboration de politiques et de réponses de plaidoyer adaptées. 
+
+Grâce à des dialogues et des débats sur les politiques, à la sensibilisation du public et à l'engagement communautaire, les chercheurs collaboreront avec les décideurs, y compris les organismes de gestion électorale, les autorités de communication, les autorités de réglementation des médias, les commissions des droits humains et de l'égalité des sexes, les institutions législatives et les partis politiques, ainsi que les parlements nationaux et régionaux. Les stratégies de participation aux politiques viseront à renforcer la surveillance des médias et à protéger et promouvoir les libertés en ligne tout en s'attaquant aux répercussions sexospécifiques de l'augmentation des libertés numériques. 
+
+D'autres initiatives comprennent des activités de formation en personne et en ligne, et de renforcement des capacités axées sur la cyberéducation, l'éducation aux médias et l'intégrité de l'information, qui seront essentielles au développement d'une masse critique de citoyennes et de citoyens informés, ayant des compétences et des connaissances pour prévenir la désinformation sexospécifique et y répondre. 
+
+Les nouveaux produits de connaissances comprennent des notes de synthèse de politiques, des articles de revues, des rapports de recherche, des manuels de formation et des guides pratiques, qui seront utilisés pour l'enseignement de classes de maître sur l'intégrité de l'information.</narrative>
+        </description>
+        <participating-org role="2" type="80">
+            <narrative xml:lang="en">University of Johannesburg</narrative>
+        </participating-org>
+        <participating-org role="3" type="15" ref="XM-DAC-301-2">
+            <narrative xml:lang="en">International Development Research Centre</narrative>
+            <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+        </participating-org>
+        <participating-org role="4" type="80">
+            <narrative xml:lang="en">University of Johannesburg</narrative>
+        </participating-org>
+        <participating-org role="1" type="10" ref="XM-DAC-301-2">
+            <narrative xml:lang="en">Canada. Parliament</narrative>
+            <narrative xml:lang="fr">Canada. Parlement</narrative>
+            <narrative xml:lang="es">Canadá. Parlamento</narrative>
+        </participating-org>
+        <activity-status code="2" />
+        <activity-date iso-date="2025-01-01" type="2" />
+        <activity-date iso-date="2028-01-01" type="3" />
+        <contact-info type="1">
+            <organisation>
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </organisation>
+            <telephone>(+1) 613-236-6163</telephone>
+            <email>info@idrc.ca</email>
+            <website>http://www.idrc.ca</website>
+            <mailing-address>
+                <narrative xml:lang="en">PO Box 8500, Ottawa ON Canada, K1G 3H9</narrative>
+                <narrative xml:lang="fr">CP 8500, Ottawa ON Canada, K1G 3H9</narrative>
+            </mailing-address>
+        </contact-info>
+        <activity-scope code="3" />
+        <recipient-country code="KE" percentage="35" />
+        <recipient-country code="ZW" percentage="35" />
+        <recipient-country code="NA" percentage="30" />
+        <sector vocabulary="1" code="15150" percentage="100" />
+        <policy-marker vocabulary="1" code="1" significance="2" />
+        <policy-marker vocabulary="1" code="2" significance="0" />
+        <policy-marker vocabulary="1" code="3" significance="2" />
+        <policy-marker vocabulary="1" code="4" significance="0" />
+        <policy-marker vocabulary="1" code="5" significance="0" />
+        <policy-marker vocabulary="1" code="6" significance="0" />
+        <policy-marker vocabulary="1" code="7" significance="0" />
+        <policy-marker vocabulary="1" code="8" significance="0" />
+        <policy-marker vocabulary="1" code="9" significance="0" />
+        <collaboration-type code="1" />
+        <default-flow-type code="10" />
+        <default-finance-type code="110" />
+        <default-aid-type code="C01" />
+        <default-tied-status code="5" />
+        <budget status="2" type="2">
+            <period-start iso-date="2026-04-01" />
+            <period-end iso-date="2027-03-31" />
+            <value currency="CAD" value-date="2027-03-31">0.00</value>
+        </budget>
+        <budget status="2" type="1">
+            <period-start iso-date="2024-04-01" />
+            <period-end iso-date="2025-03-31" />
+            <value currency="CAD" value-date="2025-03-31">800900.00</value>
+        </budget>
+        <budget status="2" type="2">
+            <period-start iso-date="2025-04-01" />
+            <period-end iso-date="2026-03-31" />
+            <value currency="CAD" value-date="2026-03-31">0.00</value>
+        </budget>
+        <planned-disbursement type="1">
+            <period-start iso-date="2028-04-01" />
+            <period-end iso-date="2029-03-31" />
+            <value currency="CAD" value-date="2028-04-01">40045.00</value>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="80">
+                <narrative xml:lang="en">University of Johannesburg</narrative>
+            </receiver-org>
+        </planned-disbursement>
+        <planned-disbursement type="1">
+            <period-start iso-date="2026-04-01" />
+            <period-end iso-date="2027-03-31" />
+            <value currency="CAD" value-date="2026-04-01">421955.00</value>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="80">
+                <narrative xml:lang="en">University of Johannesburg</narrative>
+            </receiver-org>
+        </planned-disbursement>
+        <planned-disbursement type="1">
+            <period-start iso-date="2024-04-01" />
+            <period-end iso-date="2025-03-31" />
+            <value currency="CAD" value-date="2024-04-01">114200.00</value>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="80">
+                <narrative xml:lang="en">University of Johannesburg</narrative>
+            </receiver-org>
+        </planned-disbursement>
+        <planned-disbursement type="1">
+            <period-start iso-date="2025-04-01" />
+            <period-end iso-date="2026-03-31" />
+            <value currency="CAD" value-date="2025-04-01">224700.00</value>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="80">
+                <narrative xml:lang="en">University of Johannesburg</narrative>
+            </receiver-org>
+        </planned-disbursement>
+        <transaction>
+            <transaction-type code="3" />
+            <transaction-date iso-date="2025-03-31" />
+            <value currency="CAD" value-date="2025-03-31">114200.00</value>
+            <description>
+                <narrative xml:lang="en">Disbursement</narrative>
+                <narrative xml:lang="fr">Décaissement</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="80">
+                <narrative xml:lang="en">University of Johannesburg</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="3" />
+            <transaction-date iso-date="2026-06-30" />
+            <value currency="CAD" value-date="2026-06-30">224700.00</value>
+            <description>
+                <narrative xml:lang="en">Disbursement</narrative>
+                <narrative xml:lang="fr">Décaissement</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="80">
+                <narrative xml:lang="en">University of Johannesburg</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="2" />
+            <transaction-date iso-date="2025-03-31" />
+            <value currency="CAD" value-date="2025-03-31">114200.00</value>
+            <description>
+                <narrative xml:lang="en">Outgoing Commitment</narrative>
+                <narrative xml:lang="fr">Engagement sortant</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="80">
+                <narrative xml:lang="en">University of Johannesburg</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="2" />
+            <transaction-date iso-date="2026-06-30" />
+            <value currency="CAD" value-date="2026-06-30">224700.00</value>
+            <description>
+                <narrative xml:lang="en">Outgoing Commitment</narrative>
+                <narrative xml:lang="fr">Engagement sortant</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </provider-org>
+            <receiver-org type="80">
+                <narrative xml:lang="en">University of Johannesburg</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <transaction>
+            <transaction-type code="11" />
+            <transaction-date iso-date="2025-03-31" />
+            <value currency="CAD" value-date="2025-03-31">800900.00</value>
+            <description>
+                <narrative xml:lang="en">Incoming Commitment</narrative>
+                <narrative xml:lang="fr">Engagement entrant</narrative>
+            </description>
+            <provider-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">Canada. Parliament</narrative>
+                <narrative xml:lang="fr">Canada. Parlement</narrative>
+                <narrative xml:lang="es">Canadá. Parlamento</narrative>
+            </provider-org>
+            <receiver-org type="15" ref="XM-DAC-301-2">
+                <narrative xml:lang="en">International Development Research Centre</narrative>
+                <narrative xml:lang="fr">Centre de recherches pour le développement international</narrative>
+            </receiver-org>
+            <disbursement-channel code="2" />
+        </transaction>
+        <conditions attached="1">
+            <condition type="2">
+                <narrative xml:lang="en">Grant is conditional on completion of specified terms of reference, receipt of specified deliverables</narrative>
+                <narrative xml:lang="fr">La bourse est octroyée à condition de respecter le mandat établi et de livrer les résultats attendus</narrative>
+            </condition>
+            <condition type="3">
+                <narrative xml:lang="en">Grant is conditional on periodic submission of a detailed accounting of expenditure of funds received from IDRC accompanied by estimation of budget for the next reporting period</narrative>
+                <narrative xml:lang="fr">La bourse est octroyée à condition de périodiquement présenter une justification détaillée de l'utilisation des fonds versés par le CRDI ainsi qu'une estimation budgétaire de la période de rapport suivante</narrative>
+            </condition>
+        </conditions>
+    </iati-activity>
+
+    
