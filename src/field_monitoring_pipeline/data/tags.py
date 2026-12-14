@@ -43,6 +43,8 @@ from field_monitoring_pipeline.data.phrases import Phrase, form
 from field_monitoring_pipeline.data.settings import TopicList
 
 NEAR = 10
+# The same distance as the reasons and the help write it.
+NEAR_IN_WORDS = "ten"
 
 
 @dataclass(frozen=True)
@@ -57,7 +59,7 @@ def no_title_match(parts: Parts) -> str:
 
 
 def not_near(parts: Parts) -> str:
-    return f"in the {parts.body}, no two different phrases that are not weak within ten words of each other"
+    return f"in the {parts.body}, no two different phrases that are not weak within {NEAR_IN_WORDS} words of each other"
 
 
 @dataclass(frozen=True)

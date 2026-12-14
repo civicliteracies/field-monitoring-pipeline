@@ -14,8 +14,8 @@ import xml.etree.ElementTree as ET  # noqa: S405
 from typing import get_args
 
 from field_monitoring_pipeline.data.fetch import code
-from field_monitoring_pipeline.data.models import NOT_STATED, Call, Mark, Report
-from field_monitoring_pipeline.presentation.write import STAYS_OPEN, day, report_facts
+from field_monitoring_pipeline.data.models import Call, Mark, Report
+from field_monitoring_pipeline.presentation.write import call_facts, published, report_facts, stated
 
 TITLE = "Fieldbook"
 DESCRIPTION = "Funding calls and reports Fieldbook has found, one entry per card"
@@ -35,20 +35,22 @@ def address(path: str) -> str:
 
 
 def _title(call: Call) -> str:
-    deadline = call.deadline.date
-    closes = STAYS_OPEN if deadline is None else f"closes {day(deadline)}"
+    # The deadline as the card gives it: its day, or that the call stays open.
+    shown = call_facts(call)["deadline"].value
+    closes = shown if call.deadline.date is None else f"closes {shown}"
     return f"{call.title} ({closes})"
 
 
 def _report_title(report: Report) -> str:
-    published = f"published: {NOT_STATED}" if report.published is None else f"published {day(report.published)}"
-    return f"{report.title} ({published})"
+    day = published(report)
+    told = f"published: {stated(day)}" if day is None else f"published {day}"
+    return f"{report.title} ({told})"
 
 
 def _summary(report: Report) -> str:
     facts = report_facts(report)
     told = (facts[name] for name in SUMMARY)
-    return " ".join(f"{fact.label}: {NOT_STATED if fact.value is None else fact.value.rstrip('.')}." for fact in told)
+    return " ".join(f"{fact.label}: {stated(fact.value).rstrip('.')}." for fact in told)
 
 
 def _categories(record: Call | Report) -> list[tuple[str, str]]:

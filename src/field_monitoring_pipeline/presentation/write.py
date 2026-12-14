@@ -8,8 +8,9 @@ the day it was posted. For an event, the page's sentence sits under each of its 
 type and how it is held. A sentence or a funder's name not found has a warning under it, naming where it
 was searched: the call, the report, the event's page, or, for a report or an event found in a document
 already held, that document. An empty field says "not stated". The link and the model and instructions that
-read the item come last. Each fact of a call and of a report, with its label, its sentence and its warning, and
-the day a report was published, are made here once, and the feed and the dashboard take them from here.
+read the item come last. Each fact of a call and of a report, with its label, its sentence and its warning, what
+an empty field says, and the day a report was published, are made here once, and the feed and the dashboard take
+them from here.
 """
 
 import datetime as dt
@@ -32,6 +33,7 @@ from field_monitoring_pipeline.data.record import record_text
 CALL = "call"
 NAME_WARNING = f"This name was not found in the {CALL}."
 STAYS_OPEN = "stays open"
+PUBLISHED = "Published"
 
 
 @dataclass(frozen=True)
@@ -115,8 +117,13 @@ def report_facts(report: Report) -> dict[str, Fact]:
     return {name: _quoted(label(reports.NAMES[name]), fact, noun) for name, fact in values.items()}
 
 
+def stated(value: str | None) -> str:
+    # A fact's value as a card and the feed write it: an empty field says "not stated".
+    return NOT_STATED if value is None else value
+
+
 def _lines(fact: Fact) -> list[str]:
-    head = f"{fact.label}: {NOT_STATED if fact.value is None else fact.value}"
+    head = f"{fact.label}: {stated(fact.value)}"
     quote = [] if fact.quote is None else [f"> {fact.quote}"]
     return [head, *quote, *([] if fact.warning is None else [fact.warning])]
 
@@ -163,7 +170,7 @@ def published(report: Report) -> str | None:
 
 
 def report_card(report: Report) -> str:
-    head = (Fact("Type", report.type), Fact("Published", published(report)))
+    head = (Fact("Type", report.type), Fact(PUBLISHED, published(report)))
     return _card(report, [f"# {report.title}", *_paragraphs((*head, *report_facts(report).values()))])
 
 

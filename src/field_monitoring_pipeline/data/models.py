@@ -70,7 +70,8 @@ NOT_STATED = "not stated"
 class Quoted(BaseModel):
     model_config = ConfigDict(extra="forbid", frozen=True)
 
-    value: str
+    # A value given is never empty: a fact the source does not give has no value at all.
+    value: Annotated[str, Field(min_length=1)]
     quote: str
     found: bool
 
@@ -101,7 +102,7 @@ class Topic(BaseModel):
 class Named(BaseModel):
     model_config = ConfigDict(extra="forbid", frozen=True)
 
-    name: str
+    name: Annotated[str, Field(min_length=1)]
     found: bool
 
 
@@ -166,6 +167,10 @@ class Period(BaseModel):
     found: bool
 
 
+# Every instructions word a strategy's record has been written with, kept as the report words are.
+type StrategyInstructions = Literal["strategies-v1", "strategies-held-v1"]
+
+
 class Strategy(BaseModel):
     model_config = ConfigDict(extra="forbid", frozen=True)
 
@@ -184,7 +189,7 @@ class Strategy(BaseModel):
     link: str
     identifier: str
     model: str
-    instructions: str
+    instructions: StrategyInstructions
 
 
 def _stated(text: str) -> str:
@@ -288,6 +293,10 @@ class IatiProject(Activity):
     identifier: str
 
 
+# Every instructions word a found project's record has been written with, kept as the report words are.
+type ProjectInstructions = Literal["projects-held-v1"]
+
+
 class FoundProject(BaseModel):
     model_config = ConfigDict(extra="forbid", frozen=True)
 
@@ -301,7 +310,7 @@ class FoundProject(BaseModel):
     link: str
     identifier: str
     model: str
-    instructions: str
+    instructions: ProjectInstructions
 
 
 type Project = IatiProject | FoundProject

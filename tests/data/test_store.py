@@ -13,10 +13,10 @@ from field_monitoring_pipeline.data.models import Kind, Paged, Quoted, Report, T
 from field_monitoring_pipeline.data.record import read_card, record_block
 from field_monitoring_pipeline.data.store import (
     COLUMNS,
+    LOG,
     Downloaded,
     FileType,
     Saved,
-    card_day,
     card_name,
     carded,
     cards,
@@ -32,10 +32,11 @@ from field_monitoring_pipeline.data.store import (
     store_reading,
     store_run,
     stored,
+    stored_as,
     unread,
 )
 from field_monitoring_pipeline.presentation.publish import address
-from tests.samples import FETCHED, IDENTIFIER, NO_MATCH, SOURCE, STAMP, log
+from tests.samples import FETCHED, IDENTIFIER, LINK, NO_MATCH, SOURCE, STAMP, STATUS, log
 
 PAGE = b"<html>caf\xe9\r\n\x00</html>"
 RECORD: JSON = {"summary": "Tourism “for all”", "metadata": {"identifier": [IDENTIFIER]}, "weight": 1.5}
@@ -71,7 +72,7 @@ def test_the_row_is_written_last_and_a_cut_call_is_stored_again(tmp_path: Path) 
     with pytest.raises(OSError):
         store(tmp_path, "calls", SOURCE, CALL, PAGE, FETCHED)
     assert page.read_bytes() == PAGE
-    assert not (tmp_path / "raw" / "log.csv").exists()
+    assert not (tmp_path / LOG).exists()
     record.rmdir()
     record.write_bytes(b"cut short")
     page.write_bytes(b"cut short")
@@ -167,9 +168,9 @@ def test_a_report_s_download_is_named_by_the_kind_its_first_bytes_show(
     link = "https://example.org/report.doc"
     store(tmp_path, "reports", "links", Fetched(link, link, link, NO_RECORD), content, FETCHED)
     assert [path.name for path in (tmp_path / "raw" / "links").iterdir()] == [f"{code(link)}.{kind}"]
-    assert stored(tmp_path, "reports", Saved("links", link, link, link, FETCHED.date())) == Downloaded(
-        kind, content, None
-    )
+    saved_item = Saved("links", link, link, link, FETCHED.date())
+    assert stored(tmp_path, "reports", saved_item) == Downloaded(kind, content, None)
+    assert stored_as(tmp_path, "reports", saved_item) == kind
 
 
 @pytest.mark.parametrize(
@@ -182,19 +183,13 @@ def test_a_saved_item_is_never_one_of_another_kind_and_its_file_is_in_its_own_fo
     others = [other for other in get_args(Kind.__value__) if other != kind]
     assert [(saved(tmp_path, other), unread(tmp_path, other)) for other in others] == [([], [])] * len(others)
     assert saved(tmp_path, kind) == [SAVED]
-    assert log(tmp_path)[1][6] == word
+    assert log(tmp_path)[1][STATUS] == word
     store_card(tmp_path, kind, SAVED, item_key(SAVED), "one")
     assert carded(tmp_path, kind)(item_key(SAVED))
     assert not any(carded(tmp_path, other)(item_key(SAVED)) for other in others)
     assert [path for path, _ in cards(tmp_path, kind)] == [
         f"{kind}/{card_name(SAVED.day, SAVED.title, item_key(SAVED))}"
     ]
-
-
-def test_a_card_s_day_is_the_day_its_name_was_written_with(tmp_path: Path) -> None:
-    store_card(tmp_path, "calls", SAVED, item_key(SAVED), "one")
-    [(path, _)] = cards(tmp_path, "calls")
-    assert card_day(path) == SAVED.day
 
 
 def test_a_report_s_record_written_on_a_card_is_read_back_the_same() -> None:
@@ -226,12 +221,12 @@ def test_the_log_has_one_header_and_no_windows_line_ending(tmp_path: Path) -> No
     rows = log(tmp_path)
     assert len(rows) == 3
     assert rows[0] == ["code", "source", "identifier", "title", "link", "fetched", "status", "reason"]
-    assert b"\r" not in (tmp_path / "raw" / "log.csv").read_bytes()
+    assert b"\r" not in (tmp_path / LOG).read_bytes()
 
 
 def test_an_empty_log_gets_its_header(tmp_path: Path) -> None:
-    (tmp_path / "raw").mkdir()
-    (tmp_path / "raw" / "log.csv").write_bytes(b"")
+    (tmp_path / LOG).parent.mkdir()
+    (tmp_path / LOG).write_bytes(b"")
     store(tmp_path, "calls", SOURCE, CALL, PAGE, FETCHED)
     assert log(tmp_path)[0] == list(COLUMNS)
 
@@ -292,8 +287,8 @@ def test_each_row_is_read_back_by_its_columns_as_it_was_written(tmp_path: Path) 
     ids=["a row one cell short", "two columns swapped"],
 )
 def test_a_log_that_does_not_hold_its_columns_on_every_row_is_refused(tmp_path: Path, text: str) -> None:
-    (tmp_path / "raw").mkdir()
-    (tmp_path / "raw" / "log.csv").write_text(text, encoding="utf-8", newline="")
+    (tmp_path / LOG).parent.mkdir()
+    (tmp_path / LOG).write_text(text, encoding="utf-8", newline="")
     with pytest.raises(ValueError, match="does not hold the columns code, source, identifier, title, link"):
         rows(tmp_path)
 
@@ -378,6 +373,8 @@ def test_a_report_is_stored_by_the_form_of_its_record_beside_its_page(tmp_path: 
             f"{code(link)}.{form}.json",
         }
         assert stored(tmp_path, "reports", saved_item) == Posted(form, post)
+        # Its page is kept beside its record, and the record says how it came.
+        assert stored_as(tmp_path, "reports", saved_item) == form
 
 
 def test_the_reading_s_row_names_the_call_and_what_the_reading_met(tmp_path: Path) -> None:
@@ -406,6 +403,20 @@ def test_a_saved_call_is_unread_until_it_has_a_card_or_a_set_aside_row(tmp_path:
     assert unread(tmp_path, "calls") == [first]
 
 
+@pytest.mark.parametrize("status", get_args(Finished.__value__))
+def test_a_row_that_ends_an_address_reads_each_copy_of_its_kind_and_a_set_aside_only_its_own(
+    tmp_path: Path, status: Finished
+) -> None:
+    store(tmp_path, "calls", SOURCE, CALL, PAGE, FETCHED)
+    store(tmp_path, "calls", "other", CALL, PAGE, FETCHED)
+    store(tmp_path, "reports", "links", CALL, PAGE, FETCHED)
+    store_reading(tmp_path, SAVED, FETCHED, status, NO_MATCH)
+    report = Saved("links", IDENTIFIER, SAVED.title, SAVED.link, SAVED.day)
+    # Each source names its own topics, so a set aside leaves the other source's copy unread.
+    other = [Saved("other", IDENTIFIER, SAVED.title, SAVED.link, SAVED.day)] if status == "set aside" else []
+    assert (unread(tmp_path, "calls"), unread(tmp_path, "reports")) == (other, [report])
+
+
 def test_an_answer_row_holds_its_word_and_the_answer_whole(tmp_path: Path) -> None:
     answer = 'First, the call funds "news media", in Europe.\r\nThen,\ralone:\n\nfieldbook --type grant\n'
     store_answer(tmp_path, SAVED, FETCHED, "first answer", answer)
@@ -420,5 +431,24 @@ def test_an_item_with_no_title_is_named_by_its_address_in_its_rows(tmp_path: Pat
     untitled = Fetched(link, link, None, NO_RECORD)
     store_failure(tmp_path, "links", untitled, FETCHED, "httpx2.ConnectError: no connection")
     store(tmp_path, "reports", "links", untitled, b"%PDF-1.7", FETCHED)
-    assert [row[3] for row in log(tmp_path)[1:]] == [link, link]
+    assert [row[LINK] for row in log(tmp_path)[1:]] == [link, link]
     assert saved(tmp_path, "reports") == [Saved("links", link, link, link, FETCHED.date())]
+
+
+def test_a_call_s_copy_is_read_as_the_source_s_record_when_one_is_kept_and_else_as_its_page(tmp_path: Path) -> None:
+    store(tmp_path, "calls", SOURCE, CALL, PAGE, FETCHED)
+    link = "https://eiti.org/call-for-proposals/example-consultancy"
+    store(tmp_path, "calls", "eiti", Fetched(link, link, "An example study", NO_RECORD), PAGE, FETCHED)
+    page = Saved("eiti", link, "An example study", link, FETCHED.date())
+    assert (stored_as(tmp_path, "calls", SAVED), stored_as(tmp_path, "calls", page)) == ("record", "html")
+
+
+def test_a_saved_item_with_no_copy_or_two_kinds_of_copy_is_refused_with_what_was_found(tmp_path: Path) -> None:
+    link = "https://example.org/report.pdf"
+    item = Saved("links", link, link, link, FETCHED.date())
+    with pytest.raises(ValueError, match=f"^{link} has 0 copies in links, not one: none$"):
+        stored_as(tmp_path, "reports", item)
+    store(tmp_path, "reports", "links", Fetched(link, link, link, NO_RECORD), b"%PDF-1.7", FETCHED)
+    (tmp_path / "raw" / "links" / f"{code(link)}.html").write_bytes(PAGE)
+    with pytest.raises(ValueError, match=f"^{link} has 2 copies in links, not one: html, pdf$"):
+        stored(tmp_path, "reports", item)

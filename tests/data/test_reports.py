@@ -391,6 +391,6 @@ def test_the_report_instructions_write_only_flags_the_code_offers_and_their_exam
 
 def test_a_report_s_facts_are_one_list_its_reading_and_its_record_share() -> None:
     # Every named fact is a value with its sentence; the record adds the type and what our code gives.
-    assert set(FACTS) == set(NAMES)
+    assert set(FACTS) == {name for name, field in Report.model_fields.items() if field.annotation == Quoted | None}
     ours = {"title", "published", "topics", "link", "identifier", "model", "instructions"}
     assert set(Report.model_fields) == {*NAMES, "type"} | ours

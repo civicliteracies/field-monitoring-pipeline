@@ -199,7 +199,7 @@ run by hand, and quarterly reports.
       The words that say where a sentence was searched and not found, the call, the report, the
       event's page or the document an item was found in, are written once for every kind, and each
       reader and each card takes them from there.
-- [ ] **36. `test(reports): refuse every request no reports test scripted`**
+- [x] **36. `test(reports): refuse every request no reports test scripted`**
       Every reports test uses a stand-in that refuses a request no test scripted, as the tests say
       it does; one test's stand-in answers every request today.
 - [ ] **37. `refactor(events): read the log once in an events run`**

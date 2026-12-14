@@ -20,16 +20,18 @@ failed, or, for an event, ended, no date stated, or its edition carded now or be
 project, no date stated. A document already held, read once more for a later kind, has the same rows, each
 naming that kind: its answers, then read or failed; an item found in it has its document's identifier, the
 kind and its order, and its own rows, as an item does. It also has a row for each source, which says how the
-run ended for it, and a row for each card that could not be read back, which was left out of the feed and of
-the dashboard page; the row's word names only the feed. Every row's
-reason for an error is written by one function, the error's type first and each note on its own line. What a
-step produced is written before the row that says the step is done. The feed, built from the cards, sits
-beside them and is written again on every run that reaches its end; the dashboard page, built from the cards
-and the log, is written in a folder beside the data folder, never under it, and is not kept. A card's day is
-read back from its file name. An item counts as stored once it has its kind's saved row, and as read once it
-has its card or record, or a set aside row; an event also once it has an ended, no date stated, edition
-carded or edition already carded row, and a funded project once it has a no date stated row. Each kind's
-words, and how the run counts them, are in `layout.py`.
+run ended for it, a row for each card that could not be read back, which was left out of the feed and of
+the dashboard page (the row's word names only the feed), and, on every run that builds the page and finds a
+report whose format cannot be told from the copy its text was read from, a row for it, written from its card.
+A call's copy is read as the source's record of it when one is kept, else as its page, and a report's as its
+post when it has one. Every row's reason for an error is written by one function, the error's type first and
+each note on its own line. What a step produced is written before the row that says the step is done. The feed,
+built from the cards, sits beside them and is written again on every run that reaches its end; the dashboard
+page, built from the cards and the log, is written in a folder beside the data folder, never under it, and is
+not kept. An item counts as stored once it has its kind's saved row, and as read once it has its card or
+record, or a set aside row for its own source's copy; an event also once any copy of it has an ended, no date
+stated, edition carded or edition already carded row, and a funded project once any copy of it has a no date
+stated row. Each kind's words, and how the run counts them, are in `layout.py`.
 """
 
 import csv
@@ -42,11 +44,11 @@ import zipfile
 from collections.abc import Callable
 from dataclasses import dataclass
 from pathlib import Path, PurePosixPath
-from typing import Literal, NewType, TypedDict, cast, get_args, overload
+from typing import Literal, NewType, TypedDict, TypeIs, cast, get_args, overload
 
 from field_monitoring_pipeline.data.fetch import JSON, Fetched, Form, NoRecord, Posted, code
 from field_monitoring_pipeline.data.layout import Finished, SavedWord, Written, layout
-from field_monitoring_pipeline.data.models import Document, Kind, Paged
+from field_monitoring_pipeline.data.models import Document, Held, Kind, Paged, Report
 
 FORMS: tuple[Form, ...] = get_args(Form.__value__)
 
@@ -80,11 +82,15 @@ type NoText = Literal["no text"]
 type RequestWord = AnswerWord | TurnedAway | NoText
 type Outcome = Literal["successful", "failed", "nothing new"]
 type LeftOut = Literal["left out of the feed"]
+# A report whose format cannot be told from the copy its text was read from.
+type NoFormat = Literal["no format stated"]
 type HeldWord = Literal["read", "failed"]
+# The words a held document's status is written with: a request's, or the reading's own.
+type HeldStatusWord = RequestWord | HeldWord
 # A held document's status: its word and the kind it was read for, written as "<word> for <kind>" by held_status alone.
 HeldStatus = NewType("HeldStatus", str)
 # Every status a row is written with.
-type LogStatus = Status | Reading | RequestWord | Outcome | LeftOut | HeldStatus
+type LogStatus = Status | Reading | RequestWord | Outcome | LeftOut | NoFormat | HeldStatus
 
 
 @dataclass(frozen=True)
@@ -105,6 +111,11 @@ LINKED = "iati.json"
 # document nor a workbook stays a packed file.
 type FileType = Literal["html", "pdf", "docx", "xlsx", "doc", "zip"]
 FILE_TYPES: tuple[FileType, ...] = get_args(FileType.__value__)
+# The source's record of a call, which its reading reads in place of its page.
+type CallRecord = Literal["record"]
+# How a saved document's copy is kept, as its reading reads it: a call's record or a report's post when one is kept,
+# else its page or file as downloaded. IATI's record beside a report a project links is not its copy.
+type Copy = Form | FileType | CallRecord
 
 
 @dataclass(frozen=True)
@@ -160,6 +171,11 @@ def edition_key(address: str, start: dt.date) -> CardKey:
     return card_key(f"{address}#{start.isoformat()}")
 
 
+def edition(page: Saved, start: dt.date) -> Saved:
+    # The edition a one-event page shows, as an item of its own under its key.
+    return Saved(page.source, edition_key(page.link, start), page.title, page.link, page.day)
+
+
 def _raw(data: Path) -> Path:
     return data / "raw"
 
@@ -186,7 +202,7 @@ def rows(data: Path) -> list[LogRow]:
     return [cast("LogRow", dict(zip(COLUMNS, line, strict=True))) for line in lines]
 
 
-def saved(data: Path, kind: Kind) -> list[Saved]:
+def saved_in(logged: list[LogRow], kind: Kind) -> list[Saved]:
     word = layout(kind).saved
     return [
         Saved(
@@ -196,9 +212,13 @@ def saved(data: Path, kind: Kind) -> list[Saved]:
             row["link"],
             dt.datetime.fromisoformat(row["fetched"]).date(),
         )
-        for row in rows(data)
+        for row in logged
         if row["status"] == word
     ]
+
+
+def saved(data: Path, kind: Kind) -> list[Saved]:
+    return saved_in(rows(data), kind)
 
 
 def already(data: Path, kind: Kind) -> set[tuple[str, str]]:
@@ -207,13 +227,15 @@ def already(data: Path, kind: Kind) -> set[tuple[str, str]]:
 
 
 def unread(data: Path, kind: Kind) -> list[Saved]:
-    # Saved, with no file of its own and no row that says it was read with none written, both under its card key,
-    # in a fixed order.
-    finished = {card_key(row["identifier"]) for row in rows(data) if row["status"] in get_args(Finished.__value__)}
-    has = carded(data, kind)
+    # Saved, with no file under its card key and no row that ends it, in a fixed order. A set aside row ends only its
+    # own source's copy; any other ending row ends every copy of the address, once its source saved it as the kind.
+    logged, has, done = rows(data), carded(data, kind), get_args(Finished.__value__)
+    ends = {(row["source"], row["identifier"], row["status"] == "set aside") for row in logged if row["status"] in done}
+    mine = saved_in(logged, kind)
+    finished = {item_key(item) for item in mine if (item.source, item.identifier, False) in ends}
+    left = (item for item in mine if (item.source, item.identifier, True) not in ends and not has(item_key(item)))
     return sorted(
-        (item for item in saved(data, kind) if item_key(item) not in finished and not has(item_key(item))),
-        key=lambda item: (item.source, item.identifier),
+        (item for item in left if item_key(item) not in finished), key=lambda item: (item.source, item.identifier)
     )
 
 
@@ -247,9 +269,9 @@ def _logged(link: str, fetched: dt.datetime, status: LogStatus, reason: str, sou
 def _add_item_row(
     data: Path,
     source: str,
-    item: Fetched | Saved,
+    item: Fetched | Saved | Report,
     fetched: dt.datetime,
-    status: Status | Reading | RequestWord | HeldStatus,
+    status: Status | Reading | RequestWord | NoFormat | HeldStatus,
     reason: str,
 ) -> None:
     # An item its file could not title is named by its address.
@@ -308,6 +330,32 @@ def store_run(data: Path, source: str, link: str, fetched: dt.datetime, outcome:
 
 
 @overload
+def stored_as(data: Path, kind: Literal["calls"], item: Saved) -> CallRecord | FileType: ...
+@overload
+def stored_as(data: Path, kind: Literal["reports", "strategies"], item: Saved) -> Form | FileType: ...
+@overload
+def stored_as(data: Path, kind: Held, item: Saved) -> Copy: ...
+def stored_as(data: Path, kind: Held, item: Saved) -> Copy:
+    # How a saved document's copy is kept, as its reading reads it: a call's as the source's record of it, or its
+    # page; a report's or a strategy's as a post by the form it came in, or a download by the kind of file its first
+    # bytes showed. No copy, or two kinds of one, is refused, naming what was found.
+    folder, name = _raw(data) / item.source, code(item.identifier)
+    records: tuple[tuple[Copy, str], ...] = (
+        (("record", "json"),) if kind == "calls" else tuple((form, f"{form}.json") for form in FORMS)
+    )
+    found: list[Copy] = [copy for copy, suffix in records if (folder / f"{name}.{suffix}").exists()]
+    found = found or [copy for copy in FILE_TYPES if (folder / f"{name}.{copy}").exists()]
+    if len(found) != 1:
+        message = f"{item.identifier} has {len(found)} copies in {item.source}, not one: {', '.join(found) or 'none'}"
+        raise ValueError(message)
+    return found[0]
+
+
+def _posted(kept: Form | FileType) -> TypeIs[Form]:
+    return kept in FORMS
+
+
+@overload
 def stored(data: Path, kind: Literal["calls"], item: Saved) -> JSON | bytes: ...
 @overload
 def stored(data: Path, kind: Literal["reports", "strategies"], item: Saved) -> Posted | Downloaded: ...
@@ -320,15 +368,14 @@ def stored(data: Path, kind: Kind, item: Saved) -> JSON | Posted | Downloaded | 
     name = code(item.identifier)
     match kind:
         case "calls":
-            record = folder / f"{name}.json"
-            return json.loads(record.read_bytes()) if record.exists() else (folder / f"{name}.html").read_bytes()
+            if stored_as(data, kind, item) == "record":
+                return json.loads((folder / f"{name}.json").read_bytes())
+            return (folder / f"{name}.html").read_bytes()
         # A strategy comes by the reports' routes, so its stored copy has a report's forms.
         case "reports" | "strategies":
-            for form in FORMS:
-                if (record := folder / f"{name}.{form}.json").exists():
-                    return Posted(form, json.loads(record.read_bytes()))
-            found: list[FileType] = [kept for kept in FILE_TYPES if (folder / f"{name}.{kept}").exists()]
-            [kept] = found
+            kept = stored_as(data, kind, item)
+            if _posted(kept):
+                return Posted(kept, json.loads((folder / f"{name}.{kept}.json").read_bytes()))
             record = folder / f"{name}.{LINKED}"
             linked = Document.model_validate_json(record.read_bytes()) if record.exists() else None
             return Downloaded(kept, (folder / f"{name}.{kept}").read_bytes(), linked)
@@ -362,11 +409,6 @@ def store_card(data: Path, kind: Kind, item: Saved, key: CardKey, card: str) -> 
     (folder / card_name(item.day, item.title, key)).write_bytes(card.encode("utf-8"))
 
 
-def card_day(path: str) -> dt.date:
-    # The day card_name wrote at the start of a card's file name.
-    return dt.date.fromisoformat(PurePosixPath(path).name[:10])
-
-
 def cards(data: Path, kind: Kind) -> list[tuple[str, str]]:
     return [
         (path.relative_to(data).as_posix(), path.read_bytes().decode("utf-8"))
@@ -397,7 +439,7 @@ def store_answer(data: Path, item: Saved, fetched: dt.datetime, word: RequestWor
     _add_item_row(data, item.source, item, fetched, word, answer)
 
 
-def held_status(word: RequestWord | HeldWord, kind: Kind) -> HeldStatus:
+def held_status(word: HeldStatusWord, kind: Kind) -> HeldStatus:
     return HeldStatus(f"{word} for {kind}")
 
 
@@ -411,9 +453,10 @@ def store_held(data: Path, kind: Kind, document: Saved, fetched: dt.datetime, wo
     _add_item_row(data, document.source, document, fetched, held_status(word, kind), reason)
 
 
-def held_read(data: Path, kind: Kind) -> set[tuple[str, str]]:
+def held_read(data: Path, kind: Kind) -> set[str]:
+    # The identifiers of the documents read for the kind, whichever source saved the copy that was read.
     read = held_status("read", kind)
-    return {(row["source"], row["identifier"]) for row in rows(data) if row["status"] == read}
+    return {row["identifier"] for row in rows(data) if row["status"] == read}
 
 
 def earlier(data: Path, kind: Kind) -> dict[tuple[str, str], tuple[str, ...]]:
@@ -436,9 +479,19 @@ def earlier(data: Path, kind: Kind) -> dict[tuple[str, str], tuple[str, ...]]:
     return {document: tuple(each) for document, each in answers.items()}
 
 
+def found_mark(kind: Kind) -> str:
+    # What stands between a held document's identifier and the order of an item of the kind found in it.
+    return f"#{kind}-"
+
+
 def found_item(document: Saved, kind: Kind, order: int, title: str, day: dt.date) -> Saved:
     # An item found in a held document has no saved row; its identifier carries its document's.
-    return Saved(document.source, f"{document.identifier}#{kind}-{order}", title, document.link, day)
+    return Saved(document.source, f"{document.identifier}{found_mark(kind)}{order}", title, document.link, day)
+
+
+def store_no_format(data: Path, report: Report, fetched: dt.datetime, reason: str) -> None:
+    # A report whose format cannot be told from its copy is shown with its format not stated; its card names no source.
+    _add_item_row(data, "", report, fetched, "no format stated", reason)
 
 
 def ended(data: Path) -> set[str]:

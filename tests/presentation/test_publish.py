@@ -5,6 +5,7 @@ import pytest
 
 from field_monitoring_pipeline.data.fetch import code
 from field_monitoring_pipeline.data.models import Call, Report, Topic
+from field_monitoring_pipeline.presentation import write
 from field_monitoring_pipeline.presentation.publish import feed
 from tests.samples import AI, CALL, CIVIC_TECH, JOURNALISM, REPORT
 
@@ -136,6 +137,25 @@ def test_a_report_entry_in_full(report: Report, title: str, summary: str) -> Non
         f'      <guid isPermaLink="false">{code(REPORT.identifier)}</guid>\n'
         "    </item>\n"
     ) in feed([], [(REPORT_PATH, report)])
+
+
+def test_the_feed_says_a_day_and_an_empty_field_in_the_words_the_cards_are_written_in(
+    monkeypatch: pytest.MonkeyPatch,
+) -> None:
+    # The feed takes a day's form and the words for an empty field from the code that writes the cards.
+    def day(date: dt.date) -> str:
+        return f"day {date.isoformat()}"
+
+    monkeypatch.setattr(write, "day", day)
+    monkeypatch.setattr(write, "NOT_STATED", "not given")
+    unstated = REPORT.model_copy(update={"published": None, "audience": None})
+    text = feed([(PATH, CALL)], [(REPORT_PATH, REPORT), (REPORT_PATH, unstated)])
+    assert [entry.findtext("title") for entry in items(text)] == [
+        f"{TITLE} (closes day 2027-09-23)",
+        f"{REPORT.title} (published day 2026-09-08)",
+        f"{REPORT.title} (published: not given)",
+    ]
+    assert items(text)[2].findtext("description") == SUMMARY.replace("smallholder farmers", "not given")
 
 
 def test_calls_come_before_reports_and_the_same_cards_give_the_same_bytes() -> None:

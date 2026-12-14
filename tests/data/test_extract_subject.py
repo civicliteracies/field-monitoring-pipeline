@@ -34,5 +34,6 @@ def test_a_record_without_a_call_title_stops_the_check() -> None:
 def test_an_eiti_page_is_checked_on_its_list_s_title_alone_and_keeps_its_source_s_topic() -> None:
     given = subject(EITI_CALL, OFFER)
     assert given == Subject(title=EITI_CALL.title, other_titles=(), body="", parts=CALL_PARTS)
-    listed = TOPICS.model_copy(update={"topics": {**TOPICS.topics, "extractives-eiti": TopicEntry(mark="primary")}})
+    eiti = TopicEntry(shown="Extractives (EITI)", mark="primary")
+    listed = TOPICS.model_copy(update={"topics": {**TOPICS.topics, "extractives-eiti": eiti}})
     assert check(listed, given, ("extractives-eiti",)) == Kept(topics=EXTRACTIVES)

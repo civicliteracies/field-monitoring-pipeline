@@ -1,12 +1,15 @@
 """Define the typed shapes of the two lists the run reads: the topic list and the watch list.
 
-The topic list gives each topic its mark and the words that also count for it, and four lists the
-topic check reads: the weak words, the names that cancel a match, the words of other sectors and the
-names not matched as phrases; and three it reads for funded projects only: the general words, the
-starts of the sector codes of CLI's field and the codes whose names it leaves out. Each of the seven is
-required. It refuses any other mark and any key it does not know, a weak or general word that is not one
-of its phrases and a name not matched that is not a topic's name, however the list is made. Its phrases are
-each topic's name and words, without the names not matched, each with its topic and whether it is weak.
+The topic list gives each topic, under its name, the words the page shows it by, its mark, the words that also
+count for it, and the examples and note the page's help gives it; and four lists the topic check reads: the weak
+words, the names that cancel a match, the words of other sectors and the names not matched as phrases; and three it
+reads for funded projects only: the general words, the starts of the sector codes of CLI's field and the codes
+whose names it leaves out. Each of the seven is required, and so are the words each topic is shown by, which are
+never only spaces. It refuses
+any other mark and any key it does not know, a weak or general word that is not one of its phrases, an example
+that is not one of its own topic's other phrases or is given twice, and a name not matched that is not a topic's
+name, however the list is made. Its phrases are each topic's name and words, without the names not matched, each
+with its topic and whether it is weak. A topic's name is its key in the list, the one a card keeps.
 
 The watch list maps each source's id to its entry: its name, its address, its route, the kind of item its
 route serves and the topics it names; a funder's entry has no address and no topics, since IATI lists every
@@ -36,8 +39,14 @@ from field_monitoring_pipeline.data.phrases import Phrase, form
 class TopicEntry(BaseModel):
     model_config = ConfigDict(extra="forbid", frozen=True)
 
+    # The words the page shows the topic by, never only spaces; its name is its key in the list.
+    shown: Annotated[str, Field(pattern=r"\S")]
     mark: Mark
     words: tuple[str, ...] = ()
+    # A few of its other phrases, which the page's help names as examples after its name, and what the help says
+    # before its rule.
+    examples: tuple[str, ...] = ()
+    note: str = ""
 
 
 class TopicList(BaseModel):
@@ -54,12 +63,16 @@ class TopicList(BaseModel):
     codes_not_named: tuple[str, ...]
     topics: Mapping[str, TopicEntry]
 
+    def named(self, name: str) -> tuple[str, ...]:
+        # A topic's name as one of its phrases: none for a name not matched.
+        return () if name in self.names_not_matched else (name,)
+
     def phrases(self) -> tuple[Phrase, ...]:
         weak = {form(word) for word in self.weak_words}
         return tuple(
             Phrase(text=phrase, topic=name, weak=form(phrase) in weak)
             for name, entry in self.topics.items()
-            for phrase in (entry.words if name in self.names_not_matched else (name, *entry.words))
+            for phrase in (*self.named(name), *entry.words)
         )
 
     @model_validator(mode="after")
@@ -69,6 +82,19 @@ class TopicList(BaseModel):
             raise ValueError(f"the topic list's weak words that are not phrases of the list: {', '.join(unknown)}")
         if unknown := sorted(word for word in self.general_words if form(word) not in known):
             raise ValueError(f"the topic list's general words that are not phrases of the list: {', '.join(unknown)}")
+        # An example is one of its topic's words, given once, and not its name when that is one of its phrases,
+        # which the help then names beside them.
+        if unknown := sorted(
+            f"{name}: {example}"
+            for name, entry in self.topics.items()
+            for at, example in enumerate(entry.examples)
+            if form(example) not in {form(word) for word in entry.words}
+            or form(example) in {form(given) for given in (*self.named(name), *entry.examples[:at])}
+        ):
+            raise ValueError(
+                f"the topic list's examples that are not other phrases of their own topic, or given twice: "
+                f"{', '.join(unknown)}"
+            )
         if unknown := sorted(set(self.names_not_matched) - set(self.topics)):
             raise ValueError(f"the topic list's names not matched that are not topics' names: {', '.join(unknown)}")
         return self

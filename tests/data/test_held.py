@@ -8,12 +8,14 @@ import datetime as dt
 import json
 from dataclasses import replace
 from pathlib import Path
+from typing import get_args
 
 import httpx2
 import pytest
 
+from field_monitoring_pipeline.data.copies import found_at
 from field_monitoring_pipeline.data.extract import held_text
-from field_monitoring_pipeline.data.models import Quoted, Report, Topic
+from field_monitoring_pipeline.data.models import Kind, Quoted, Report, Topic
 from field_monitoring_pipeline.data.reading import AGAIN_LINES, END, Found, read
 from field_monitoring_pipeline.data.reports import HELD, prepare_held
 from field_monitoring_pipeline.data.store import (
@@ -38,6 +40,7 @@ from tests.samples import (
     NONE,
     NOTHING_READ,
     OFFER,
+    STATUS,
     STUDY_TITLE,
     VIEWS,
     found_line,
@@ -52,7 +55,8 @@ UNREAD_2 = (
     "line 2: type: Input should be 'project results report', 'evaluation', 'annual report' or 'research or case study'"
 )
 NOT_FOUND = f"organisation: this sentence was not found in the document it was found in: {INVENTED}"
-DOCUMENT = Saved("eiti", VIEWS, "A call", VIEWS, dt.date(2026, 9, 27))
+# Its link is not its identifier, as for a page named by its address and the code of its words.
+DOCUMENT = Saved("eiti", f"{VIEWS}#as-saved", "A call", VIEWS, dt.date(2026, 9, 27))
 FOUND = (Topic(name="extractives-eiti", mark="primary"),)
 FETCHED = dt.datetime(2026, 11, 30, 20, 17, tzinfo=dt.UTC)
 
@@ -262,7 +266,9 @@ def test_a_stopped_reading_s_two_answers_stand_in_place_of_both_requests() -> No
 def test_a_found_item_s_record_is_made_once_it_has_its_topics_and_names_its_document() -> None:
     [found], _, _ = held(FOUND_STUDY)
     saved = found_item(DOCUMENT, "reports", 1, found.subject.title, dt.date(2026, 11, 30))
-    assert saved.identifier == f"{VIEWS}#reports-1"
+    assert saved.identifier == f"{DOCUMENT.identifier}#reports-1"
+    # Its identifier leads back to the document it was found in.
+    assert found_at(saved.identifier, "reports") == (DOCUMENT.identifier, 1)
     record = found.record(saved, FOUND)
     assert record.topics == FOUND
     assert (record.title, record.type, record.instructions, record.published) == (STUDY_TITLE, "evaluation", HELD, None)
@@ -277,8 +283,8 @@ def test_a_held_document_s_rows_name_the_kind_and_its_own_rows_are_never_taken_f
     assert earlier(tmp_path, "reports").get((DOCUMENT.source, DOCUMENT.identifier), ()) == ("one", "two")
     assert held_read(tmp_path, "reports") == set()
     store_held(tmp_path, "reports", DOCUMENT, FETCHED, "read", "1 found")
-    assert held_read(tmp_path, "reports") == {(DOCUMENT.source, DOCUMENT.identifier)}
-    statuses = [row[6] for row in log(tmp_path)[1:]]
+    assert held_read(tmp_path, "reports") == {DOCUMENT.identifier}
+    statuses = [row[STATUS] for row in log(tmp_path)[1:]]
     assert statuses == ["first answer", "first answer for reports", "second answer for reports", "read for reports"]
 
 
@@ -306,7 +312,7 @@ def test_a_held_document_s_turned_away_and_no_text_rows_name_the_kind_and_are_ne
     store_held_answer(tmp_path, "reports", DOCUMENT, FETCHED, "no text", "the reply held no choice")
     store_held_answer(tmp_path, "reports", DOCUMENT, FETCHED, "second answer", "two")
     assert earlier(tmp_path, "reports").get((DOCUMENT.source, DOCUMENT.identifier), ()) == ("one", "two")
-    statuses = [row[6] for row in log(tmp_path)[1:]]
+    statuses = [row[STATUS] for row in log(tmp_path)[1:]]
     assert statuses[1:3] == ["turned away for reports", "no text for reports"]
 
 
@@ -316,3 +322,14 @@ def test_a_failed_reading_leaves_no_answer_for_the_next_run(tmp_path: Path) -> N
     assert earlier(tmp_path, "reports").get((DOCUMENT.source, DOCUMENT.identifier), ()) == ()
     store_held_answer(tmp_path, "reports", DOCUMENT, FETCHED, "first answer", "again")
     assert earlier(tmp_path, "reports").get((DOCUMENT.source, DOCUMENT.identifier), ()) == ("again",)
+
+
+@pytest.mark.parametrize("kind", get_args(Kind.__value__))
+@pytest.mark.parametrize("document", [VIEWS, f"{VIEWS}#section", f"{VIEWS}#reports-one", f"{VIEWS}#reports-3"])
+def test_a_found_item_s_identifier_leads_back_to_its_document_and_its_order_and_one_with_no_order_is_refused(
+    document: str, kind: Kind
+) -> None:
+    item = found_item(replace(DOCUMENT, identifier=document), kind, 12, "A title", FETCHED.date())
+    assert found_at(item.identifier, kind) == (document, 12)
+    with pytest.raises(ValueError, match="names no document it was found in$"):
+        found_at(f"{VIEWS}#{kind}-", kind)

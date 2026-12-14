@@ -281,6 +281,14 @@ def test_a_record_the_template_refuses_is_sent_back_and_noted_short() -> None:
     assert notes == [*(f"first answer: {problem}" for problem in problems), FUNDER]
 
 
+def test_an_empty_value_is_sent_back_since_a_fact_not_given_has_no_value_at_all() -> None:
+    problems = ["summary.value: String should have at least 1 character"]
+    line = f'fieldbook --type "grant" --summary "" --summary-quote "{GUIDE}"'
+    _, notes, asked = reading(line, REPLY)
+    assert asked[1][-1]["content"] == "\n".join([AGAIN, *problems])
+    assert notes == [*(f"first answer: {problem}" for problem in problems), FUNDER]
+
+
 def test_an_answer_unusable_twice_raises_naming_both_answers_problems() -> None:
     seen: list[httpx2.Request] = []
     with model("I could not decide.", LINE + "\n" + LINE, seen=seen) as client, pytest.raises(ValueError) as caught:

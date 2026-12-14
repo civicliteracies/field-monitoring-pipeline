@@ -19,7 +19,6 @@ from field_monitoring_pipeline.data.fetch import NO_RECORD, Fetched
 from field_monitoring_pipeline.data.reading import ADDRESS
 from field_monitoring_pipeline.data.settings import WatchList
 from field_monitoring_pipeline.data.store import store
-from field_monitoring_pipeline.data.tags import read_topic_list
 from tests.samples import (
     FETCHED,
     KEY,
@@ -29,9 +28,11 @@ from tests.samples import (
     Unscripted,
     binary,
     empty,
+    judged_list,
     model_answer,
     opens_with,
     pdf,
+    scripted,
 )
 
 RECORDED = Path(__file__).parent / "replies" / "iati"
@@ -73,7 +74,7 @@ def recorded() -> dict[str, tuple[str, iati.FilesRead]]:
     # copy of the funder entries kept beside them.
     with (RECORDED / "funders.toml").open("rb") as source:
         funders = WatchList.model_validate(tomllib.load(source)).funders()
-    phrases = tuple(phrase.text for phrase in read_topic_list(TOPICS, ()).phrases())
+    phrases = tuple(phrase.text for phrase in judged_list(TOPICS).phrases())
     names = {path.name: path.read_bytes() for path in RECORDED.glob("*.xml")}
     answers = {iati.FILES: httpx2.Response(200, content=(RECORDED / "files.json").read_bytes())}
     answers |= {
@@ -208,6 +209,8 @@ OWN_REPORT = (
 def answer(content: str) -> str:
     # The model's scripted answer, by the instructions the request opens with and the text it holds.
     if content.startswith("You read one report"):
+        # The report a project links, and the report held from the start.
+        scripted(content, RESULTS_TEXT, TRAINED)
         return OWN_REPORT
     if opens_with(content, projects.HELD):
         if GRANT in content:

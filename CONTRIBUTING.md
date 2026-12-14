@@ -16,7 +16,7 @@ mise run setup
 
 `mise run setup` does two things:
 
-1. `uv sync` — creates `.venv` and installs both the project's runtime dependencies and its `dev` dependency group (ruff, basedpyright, pytest, commitizen).
+1. `uv sync` — creates `.venv` and installs both the project's runtime dependencies and its `dev` dependency group (ruff, basedpyright, pytest, commitizen, and Node, which the tests use to run the dashboard page's script).
 2. `uvx pre-commit install` — wires up the git hooks described below.
 
 Without mise you can still install the project, but the pre-push hook will fail, because it runs `mise run verify`. To install by hand:
@@ -44,7 +44,7 @@ mise.toml        # task runner: setup, check, verify, lint, format, typecheck, t
 Everything lives in one `pyproject.toml`:
 
 * **`[project.dependencies]`** — runtime dependencies. Add with `uv add <package>`.
-* **`[dependency-groups.dev]`** — tools only developers need (ruff, basedpyright, pytest, commitizen), never shipped. Add with `uv add --dev <package>`.
+* **`[dependency-groups.dev]`** — tools only developers need (ruff, basedpyright, pytest, commitizen, Node), never shipped. Add with `uv add --dev <package>`.
 * **`[tool.basedpyright]`**, **`[tool.ruff]`**, **`[tool.pytest.ini_options]`** — each tool's config lives next to the dependency that needs it, instead of a separate `ruff.toml` / `pytest.ini`.
 
 `uv.lock` is the source of truth for exact versions; it's regenerated automatically whenever you `uv add`/`uv remove` or run `uv sync`, and should always be committed alongside a `pyproject.toml` change.

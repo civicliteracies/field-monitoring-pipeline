@@ -22,12 +22,16 @@ from field_monitoring_pipeline.data.record import read_card
 from field_monitoring_pipeline.data.store import cards, saved, store_project
 from tests.samples import (
     FETCHED,
+    FROM,
+    ITEM,
     KEY,
+    STATUS,
     files,
     kept,
     log,
     pdf,
     rows_from,
+    rows_stored,
 )
 from tests.samples_projects import (
     ANSWERS,
@@ -67,8 +71,8 @@ def data(tmp_path: Path) -> Path:
     return held_three(tmp_path / "data")
 
 
-# The first row a projects run writes: the log's rows before it are the documents stored for these tests.
-FIRST_ROW = 4
+# The first row a projects run writes: the log's rows before it are its header and the documents stored for these tests.
+FIRST_ROW = rows_stored(held_three)
 
 
 def error(status: str, url: str) -> str:
@@ -233,6 +237,60 @@ def test_a_failed_iati_list_gives_each_funder_its_failed_row_and_the_saved_proje
     assert f"IATI's list of files: {failed}\n" in capsys.readouterr().out
 
 
+def two_funders(data: Path, lists: tuple[Path, Path], first: str) -> list[tuple[str, str]]:
+    # One project two funders' files gave, each funder's copy stored, the first one as given; then a run with IATI's
+    # list failed reads the saved copies. The rows about the project, each by its copy's source and its status.
+    for source, copy in (("example-funder", first), ("other-funder", KEPT_PROJECT)):
+        store_project(data, source, Fetched(KEPT, iati.link(KEPT), "A grant", NO_RECORD), copy, FETCHED)
+    with service([], [], {**ANSWERS, iati.FILES: httpx2.Response(500)}) as client:
+        run("projects", data, *lists, client, FETCHED, KEY)
+    return [(row[FROM], row[STATUS]) for row in log(data) if row[ITEM] == KEPT]
+
+
+def test_a_project_two_funders_gave_is_read_once(
+    data: Path, lists: tuple[Path, Path], capsys: pytest.CaptureFixture[str]
+) -> None:
+    assert two_funders(data, lists, KEPT_PROJECT) == [
+        ("example-funder", "project saved"),
+        ("other-funder", "project saved"),
+        ("example-funder", "record written"),
+    ]
+    # The copy skipped is not counted.
+    assert "Read: 1 project, 1 record written, 0 set aside, 0 no date stated, 0 failed\n" in capsys.readouterr().out
+
+
+def test_a_project_two_funders_gave_is_read_from_the_second_copy_when_the_first_cannot_be_read(
+    data: Path, lists: tuple[Path, Path], capsys: pytest.CaptureFixture[str]
+) -> None:
+    # The first funder's copy gives a budget that is not a number.
+    unreadable = KEPT_PROJECT.replace(
+        "</iati-activity>", '<budget><value currency="USD">a</value></budget></iati-activity>'
+    )
+    assert two_funders(data, lists, unreadable) == [
+        ("example-funder", "project saved"),
+        ("other-funder", "project saved"),
+        ("example-funder", "failed"),
+        ("other-funder", "record written"),
+    ]
+    assert "Read: 2 projects, 1 record written, 0 set aside, 0 no date stated, 1 failed\n" in capsys.readouterr().out
+
+
+def test_a_project_two_funders_gave_is_read_from_the_second_copy_when_the_first_is_set_aside(
+    data: Path, lists: tuple[Path, Path], capsys: pytest.CaptureFixture[str]
+) -> None:
+    # The first funder's copy holds no phrase of the topic list: a title of roads and no description.
+    roads = KEPT_PROJECT.replace("Data journalism for county budgets", "Roads for the example country").replace(
+        f'<description type="1"><narrative>{BUDGETS}</narrative></description>', ""
+    )
+    assert two_funders(data, lists, roads) == [
+        ("example-funder", "project saved"),
+        ("other-funder", "project saved"),
+        ("example-funder", "set aside"),
+        ("other-funder", "record written"),
+    ]
+    assert "Read: 2 projects, 1 record written, 1 set aside, 0 no date stated, 0 failed\n" in capsys.readouterr().out
+
+
 def test_a_copy_changed_to_one_that_cannot_be_read_fails_its_project_and_the_next_project_s_reports_are_read(
     data: Path, lists: tuple[Path, Path], capsys: pytest.CaptureFixture[str]
 ) -> None:
@@ -270,7 +328,7 @@ def test_a_copy_changed_to_one_that_cannot_be_read_fails_its_project_and_the_nex
 
 
 def run_rows_of(data: Path, identifier: str) -> list[str]:
-    return [row[6] for row in log(data) if row[2] == identifier]
+    return [row[STATUS] for row in log(data) if row[ITEM] == identifier]
 
 
 def test_a_linked_report_larger_than_github_keeps_fails_naming_its_size_and_no_file_is_written(

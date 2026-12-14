@@ -51,11 +51,12 @@ runs, `.github/workflows/reports.yml`, `.github/workflows/strategies.yml`,
 ### BUG-002: every day produced a commit, even when nothing had changed
 
 **Severity:** medium. **Class:** correctness of the record. **Status:** fixed in earlier work; the
-rule it produced is carried here, with five changes: a run adds a row to the log for each source
+rule it produced is carried here, with six changes: a run adds a row to the log for each source
 it finishes; each time a saved item is read it gets a row for each answer the model gave, if any,
 with a `turned away` row for each request turned away for too many requests and a `no text` row for
 each reply with no text, then a row for the outcome; a card the feed cannot read back gets a row on
-every run until it is fixed; an item the topic check sets aside gets one `set aside` row, once; and a
+every run until it is fixed; a report whose format cannot be told gets a `no format stated` row on every
+calls run; an item the topic check sets aside gets one `set aside` row, once; and a
 document read once more for a later kind gets its answers and one `read for` row naming that kind,
 once.
 
@@ -71,7 +72,8 @@ it was collected, and the run was changed to commit only when something had chan
 **Prevention.** Nothing stored is ever rewritten, and an item already saved is not stored again. The
 feed is rebuilt on every calls run, and comes out the same when no card was added. A run adds rows to
 the log only for the items it tried, checked or read, one row for each source, saying how the run ended
-for it, and one row for each card the feed could not read back. So a run with nothing new, nothing
+for it, and one row for each card the feed could not read back, and on a calls run one for each report whose
+format cannot be told. So a run with nothing new, nothing
 failing and nothing left to read adds that one row for each source and changes nothing else.
 
 **Technical detail.** The rule lands with change 5, which stores a call only when the log has no
@@ -83,7 +85,8 @@ it gets a row for each answer the model gave, if any, with a `turned away` or `n
 request turned away for too many requests or a reply with no text, then a row for the outcome, until
 its card is written, and none after. A call the topic check sets aside gets one `set aside` row, and
 none after. This build also writes a row for each source a run finishes, so every finished run adds
-to the log, and a row for each card the feed could not read back. The reports run keeps the same
+to the log, and a row for each card the feed could not read back, and on a calls run a `no format stated` row for each
+report whose format cannot be told. The reports run keeps the same
 rule: a report is stored only when the log has no `report saved` row for it, and a call is read for
 reports only until it has its `read for reports` row. The strategies run keeps it too: a strategy is
 stored only when the log has no `strategy saved` row for it, and a call or a report is read for

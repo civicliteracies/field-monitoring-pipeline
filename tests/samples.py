@@ -3,19 +3,23 @@
 import csv
 import datetime as dt
 import json
+import tempfile
 import tomllib
 from collections.abc import Callable
+from contextlib import AbstractContextManager
 from pathlib import Path, PurePosixPath
 from typing import Any
 
 import httpx2
 
+from field_monitoring_pipeline.data.copies import found_at
 from field_monitoring_pipeline.data.extract import CALL_PARTS, INSTRUCTIONS, build, prepare
 from field_monitoring_pipeline.data.fetch import code
 from field_monitoring_pipeline.data.models import Call, Kind, Period, Quoted, Report, Strategy, Topic
 from field_monitoring_pipeline.data.reading import ADDRESS, Found, Prepared, Usable, read
 from field_monitoring_pipeline.data.settings import TopicList
 from field_monitoring_pipeline.data.store import COLUMNS, RequestWord, Saved, cards
+from field_monitoring_pipeline.data.store import LOG as LOG_PATH
 from field_monitoring_pipeline.data.tags import Kept, SetAside, check, no_title_match, not_near, read_topic_list
 
 ROOT = Path(__file__).parent.parent
@@ -37,7 +41,7 @@ NO_MATCH = f"{no_title_match(CALL_PARTS)}; {NOT_NEAR}"
 
 
 def log(data: Path) -> list[list[str]]:
-    with (data / "raw" / "log.csv").open(encoding="utf-8", newline="") as file:
+    with (data / LOG_PATH).open(encoding="utf-8", newline="") as file:
         return list(csv.reader(file))
 
 
@@ -54,26 +58,43 @@ TOPIC_LIST = (
     LISTS
     + """
 [topics.AI-and-civic]
+shown = "AI and civic life"
 mark = "primary"
 words = ["artificial intelligence", "AI"]
+examples = ["AI"]
 
 [topics.data-journalism]
+shown = "Data journalism"
 mark = "secondary"
 words = ["journalism", "data journalism", "investigative", "investigative journalism"]
 
 [topics.civic-tech]
+shown = "Civic tech"
 mark = "primary"
 
 [topics.civic-space]
+shown = "Civic space"
 mark = "secondary"
 words = ["civil society organisations", "democratic", "democracy"]
 
 [topics.governance]
+shown = "Governance"
 mark = "secondary"
 words = ["good governance"]
 """
 )
 TOPICS = TopicList.model_validate(tomllib.loads(TOPIC_LIST))
+
+
+def judged_list(path: Path) -> TopicList:
+    # A copy of the topic list kept with what was judged against it holds only what the check read that day. The
+    # words the page shows a topic by came later and are no part of the check, so here each topic is shown by its name.
+    listed = tomllib.loads(path.read_text(encoding="utf-8"))
+    for name, entry in listed["topics"].items():
+        entry["shown"] = name
+    return TopicList.model_validate(listed)
+
+
 AI = Topic(name="AI-and-civic", mark="primary")
 JOURNALISM = Topic(name="data-journalism", mark="secondary")
 CIVIC_TECH = Topic(name="civic-tech", mark="primary")
@@ -146,18 +167,20 @@ topics = ["extractives-eiti"]
 """
 EITI_RUN = ["", "eiti", "", "", "https://eiti.org/consultancy-opportunities", STAMP]
 # The topic EITI's entry names, added to the test topic list for each run that reads EITI.
-EITI_TOPICS = TOPIC_LIST + '\n[topics.extractives-eiti]\nmark = "primary"\n'
+EITI_TOPICS = TOPIC_LIST + '\n[topics.extractives-eiti]\nshown = "Extractives (EITI)"\nmark = "primary"\n'
 
 
 def eiti(listing: bytes) -> Callable[[httpx2.Request], httpx2.Response | None]:
+    # EITI's list page as given and the pages of its two current calls; any other request is left to the portal.
+    offer = (REPLIES / "eiti_offer.html").read_bytes()
+    pages = {"https://eiti.org/consultancy-opportunities": listing, VIEWS: offer, STUDY: offer}
+
     def special(request: httpx2.Request) -> httpx2.Response | None:
         if str(request.url) == ADDRESS and b"Budget: not stated" in request.read():
             return model_answer(EITI_REPLY)
-        if request.url.host != "eiti.org":
-            return None
-        if request.url.path == "/consultancy-opportunities":
-            return httpx2.Response(200, content=listing)
-        return httpx2.Response(200, content=(REPLIES / "eiti_offer.html").read_bytes())
+        if request.method == "GET" and str(request.url) in pages:
+            return httpx2.Response(200, content=pages[str(request.url)])
+        return None
 
     return special
 
@@ -177,12 +200,16 @@ words = ["democracy", '"civil society"', "digital"]
 PAGES = "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/"
 HERITAGE = PAGES + IDENTIFIER
 ROW = [code(IDENTIFIER), SOURCE, IDENTIFIER, "Future-proofing sustainable cultural tourism", HERITAGE, STAMP]
-CODE, STATUS, REASON = COLUMNS.index("code"), COLUMNS.index("status"), COLUMNS.index("reason")
+# The place of each column a test reads a log row by: its code, its source, its item's identifier, its link, its
+# status and its reason.
+CODE, FROM, ITEM, LINK, STATUS, REASON = (
+    COLUMNS.index(name) for name in ("code", "source", "identifier", "link", "status", "reason")
+)
 SEARCH = f"{URL}&text=democracy&pageSize=100&pageNumber=1"
 RUN = ["", SOURCE, "", "", URL]
 
 NEXT_DAY = "2026-09-28T06:00:00+00:00"
-LOG = "raw/log.csv"
+LOG = LOG_PATH.as_posix()
 SERVER_ERROR = (
     f"httpx2.HTTPStatusError: Server error '500 Internal Server Error' for url '{SEARCH}'\n"
     "For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500"
@@ -195,6 +222,8 @@ STORED = json.loads((REPLIES / "stored_call.json").read_bytes())["metadata"]
 OWN = STORED["identifier"][0] + " "
 
 type Answer = Callable[[httpx2.Request], httpx2.Response | None]
+# The fixture that counts one data folder's reads while its block runs.
+type Reads = Callable[[Path], AbstractContextManager[dict[str, int]]]
 
 
 def reply(request: httpx2.Request) -> dict[str, Any]:
@@ -217,6 +246,12 @@ class Unscripted(BaseException):
     pass
 
 
+def scripted(content: str, *texts: str) -> None:
+    # A stand-in model answers only a request that holds a text its test scripted; any other fails the test.
+    if not any(text in content for text in texts):
+        raise Unscripted(f"a model request holding none of {texts}")
+
+
 SEARCH_ADDRESS = httpx2.URL(URL).copy_with(query=None)
 # The address of every call the scripted searches give.
 CALL_PAGES = frozenset(
@@ -230,6 +265,8 @@ def portal(special: Answer | None = None) -> httpx2.Client:
     # Answers only what is scripted: the calls reading at the model, the scripted searches, and the scripted calls'
     # pages; any other request is refused.
     def handler(request: httpx2.Request) -> httpx2.Response:
+        # The model's key goes to the model alone, whatever answers the request.
+        assert ("Authorization" in request.headers) == (str(request.url) == ADDRESS)
         if special is not None and (answer := special(request)) is not None:
             return answer
         if str(request.url) == ADDRESS:
@@ -240,8 +277,6 @@ def portal(special: Answer | None = None) -> httpx2.Client:
             if not opens_with(json.loads(request.read())["messages"][0]["content"], INSTRUCTIONS):
                 raise Unscripted("a model request with other instructions than the calls reading's")
             return model_answer(REPLY)
-        # The model's key goes to the model alone.
-        assert "Authorization" not in request.headers
         searched = (request.url.params.get("text"), request.url.params.get("pageNumber"))
         if request.method == "POST" and request.url.copy_with(query=None) == SEARCH_ADDRESS and searched in SEARCHES:
             return httpx2.Response(200, json=reply(request))
@@ -270,12 +305,12 @@ def files(data: Path) -> dict[str, bytes]:
     return {path.relative_to(data).as_posix(): path.read_bytes() for path in data.rglob("*") if path.is_file()}
 
 
-def found_record[R](reading: Prepared[list[Found[R]]], reply: str, item: Saved, topic_list: Path) -> R:
+def found_record[R](reading: Prepared[list[Found[R]]], reply: str, item: Saved, kind: Kind, topic_list: Path) -> R:
     # A found item's own record, made by its kind's reader from the answer and checked on the topic list, as a run
     # makes it before it writes the item's file; the item's order picks its line.
     answer = reading.use(reply)
     assert isinstance(answer, Usable)
-    found = next(each for each in answer.record if item.identifier.endswith(f"-{each.order}"))
+    found = next(each for each in answer.record if found_at(item.identifier, kind)[1] == each.order)
     match check(read_topic_list(topic_list, ()), found.subject, ()):
         case Kept(topics=topics):
             return found.record(item, topics)
@@ -293,9 +328,16 @@ def kept(data: Path) -> dict[str, bytes]:
     return {name: content for name, content in files(data).items() if name != LOG}
 
 
+def rows_stored(store_documents: Callable[[Path], object]) -> int:
+    # How many rows the log holds, its header among them, once a test's documents are stored in an empty folder.
+    with tempfile.TemporaryDirectory() as folder:
+        store_documents(Path(folder))
+        return len(log(Path(folder)))
+
+
 def rows_from(data: Path, start: int) -> list[tuple[str, str, str]]:
     # The log's rows from the given one on, each by its identifier, its status and its reason.
-    return [(row[2], row[6], row[7]) for row in log(data)[start:]]
+    return [(row[ITEM], row[STATUS], row[REASON]) for row in log(data)[start:]]
 
 
 def binary(content: bytes) -> bytes:

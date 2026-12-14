@@ -11,10 +11,11 @@ were new and how many failed. Then reads the topic list, which stops the run if 
 one of its rules, and reads the kind's own saved items by the loops in `loops.py`. A calls run then builds the
 feed from every call card and report card it can read back, and the dashboard page from the same cards and the
 log, in the folder `site` beside the data folder; a card it cannot read back is left out of both and written in
-the log with the reason. A reports run then reads each call already held, once, for the reports it names, and a
-strategies run each call and each report already held, once, for the strategies it names. An events run
-fetches a page that shows one event at a time on every run, and saves it again only when its words change; it
-then reads each call, report and strategy already held, once, for the events it names. A projects run reads
+the log with the reason, and a report whose format cannot be told from the copy its text was read from is shown
+with its format not stated and written in the log with the reason, on every calls run that meets it. A
+reports run then reads each call already held, once, for the reports it names, and a strategies run each call and
+each report already held, once, for the strategies it names. An events run fetches a page that shows one event
+at a time on every run, and saves it again only when its words change; it then reads each call, report and strategy already held, once, for the events it names. A projects run reads
 the topic list first, since its phrases choose the projects taken, then IATI's list of open files; a list that
 cannot be had is each funder's failed run, and the run goes on to the projects already saved and the documents
 already held. For each funder it stores the projects it takes that are not yet saved and writes the funder's
@@ -46,6 +47,7 @@ from typing import Literal, get_args, overload
 import httpx2
 
 from field_monitoring_pipeline.data import events, extract, iati, projects, reports, strategies
+from field_monitoring_pipeline.data.copies import read_from
 from field_monitoring_pipeline.data.fetch import (
     DOWNLOAD_FAILURES,
     NO_RECORD,
@@ -60,6 +62,8 @@ from field_monitoring_pipeline.data.models import Activity, Call, Kind, Paged, R
 from field_monitoring_pipeline.data.record import read_card, record_text
 from field_monitoring_pipeline.data.settings import EventPage, IatiFunder, Route, TopicList, WatchList
 from field_monitoring_pipeline.data.store import (
+    CardKey,
+    Copy,
     Outcome,
     Saved,
     already,
@@ -75,6 +79,7 @@ from field_monitoring_pipeline.data.store import (
     store_feed,
     store_left_out,
     store_linked,
+    store_no_format,
     store_page,
     store_project,
     store_reading,
@@ -89,6 +94,7 @@ from field_monitoring_pipeline.loops import (
     print_read,
     read_held_documents,
     read_own,
+    unread_now,
     writes,
 )
 from field_monitoring_pipeline.presentation.dashboard import page
@@ -137,21 +143,41 @@ def _readable(
     return readable
 
 
-def _publish(data: Path, fetched: dt.datetime) -> int:
+def _kept(
+    data: Path, reported: list[tuple[str, Report]], fetched: dt.datetime
+) -> tuple[dict[str, Copy | None], list[str]]:
+    # How the copy each report was read from is kept, for every report. A report whose format cannot be told from it
+    # has none: it is shown with its format not stated, and written in the log with the reason, on every run.
+    copy = read_from(data)
+    kept: dict[str, Copy | None] = {}
+    unstated: list[str] = []
+    for _, report in reported:
+        try:
+            kept[report.identifier] = copy(report)
+        except ValueError as error:
+            kept[report.identifier] = None
+            reason = f"not stated: a format; {error}"
+            store_no_format(data, report, fetched, reason)
+            unstated.append(f"{report.identifier}: {reason}")
+    return kept, unstated
+
+
+def _publish(data: Path, fetched: dt.datetime, listed: TopicList) -> int:
     failures: list[str] = []
     calls = _readable(data, "calls", fetched, failures)
     reported = _readable(data, "reports", fetched, failures)
     store_feed(data, feed(calls, reported))
     print(f"Feed: {len(calls) + len(reported)} cards, {len(failures)} left out")
+    kept, unstated = _kept(data, reported, fetched)
     # The log's rows are read after this run's rows are written, so the page shows them. The site folder sits beside
     # the data folder, never under it, even when the data folder is the current one.
     logged = rows(data)
     site = data.resolve().parent / SITE
-    store_page(site, page(calls, reported, logged))
+    store_page(site, page(calls, reported, logged, kept, listed))
     called, reports_shown = counted(len(calls), "call", "calls"), counted(len(reported), "report", "reports")
     print(f"Page: {called}, {reports_shown}, {counted(len(logged), 'log row', 'log rows')}")
-    for failure in failures:
-        print(failure)
+    for line in [*failures, *unstated]:
+        print(line)
     return len(failures)
 
 
@@ -268,12 +294,14 @@ def _linked_reports(
 
 def _copied(data: Path, listed: TopicList, names: Mapping[str, str], fetched: dt.datetime) -> int:
     # Each saved project not yet read: its record copied by our code, checked, then its record written or set aside.
-    items = unread(data, "projects")
+    read_now: set[CardKey] = set()
+    tried = 0
     words = layout("projects")
     aside = 0
     ends: Counter[Written | Finished] = Counter()
     failures: list[str] = []
-    for item in items:
+    for item in unread_now(unread(data, "projects"), read_now):
+        tried += 1
         try:
             record = iati.activity(stored(data, "projects", item))
         except ValueError as error:
@@ -285,6 +313,7 @@ def _copied(data: Path, listed: TopicList, names: Mapping[str, str], fetched: dt
             case SetAside(reason=reason):
                 store_reading(data, item, fetched, "set aside", reason)
                 aside += 1
+                continue
             case Kept() if (reason := iati.undated(record, fetched.date())) is not None:
                 store_reading(data, item, fetched, "no date stated", reason)
                 ends["no date stated"] += 1
@@ -293,7 +322,8 @@ def _copied(data: Path, listed: TopicList, names: Mapping[str, str], fetched: dt
                 store_card(data, "projects", item, item_key(item), record_text(made))
                 store_reading(data, item, fetched, words.written, "; ".join(projects.notes(made, listed, names)))
                 ends[words.written] += 1
-    return print_read("projects", len(items), ends, aside, failures)
+        read_now.add(item_key(item))
+    return print_read("projects", tried, ends, aside, failures)
 
 
 def run(
@@ -366,7 +396,7 @@ def _collected(
             checked = check_first(listed, own, extract.subject, extract.prepare)
             load = functools.partial(stored, data, "calls")
             failed += read_own(data, kind, client, fetched, key, load, checked, writes(data, kind, fetched, card))
-            failed += _publish(data, fetched)
+            failed += _publish(data, fetched, listed)
         case "reports":
             checked = check_first(listed, own, reports.subject, reports.prepare)
             load = functools.partial(stored, data, "reports")
