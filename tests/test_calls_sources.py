@@ -12,6 +12,8 @@ from tests.samples import (
     EITI_RUN,
     EITI_TOPICS,
     FETCHED,
+    FROM,
+    ITEM,
     KEY,
     LOG,
     NO_CONNECTION,
@@ -19,6 +21,7 @@ from tests.samples import (
     REPLIES,
     RUN,
     SEARCH,
+    SEARCH_ADDRESS,
     SERVER_ERROR,
     SOURCE,
     STAMP,
@@ -115,7 +118,7 @@ def test_after_a_failed_search_the_next_source_is_searched_and_the_saved_calls_a
         "Feed: 4 cards, 0 left out\n"
         f"Page: 4 calls, 0 reports, {len(log(data)) - 1} log rows\n"
     )
-    assert [(row[1], row[STATUS]) for row in log(data)[1:] if not row[CODE]] == [
+    assert [(row[FROM], row[STATUS]) for row in log(data)[1:] if not row[CODE]] == [
         ("broken", "failed"),
         (SOURCE, "successful"),
     ]
@@ -125,8 +128,13 @@ def test_after_a_failed_search_the_next_source_is_searched_and_the_saved_calls_a
 def test_a_second_source_whose_reply_lacks_a_field_stops_the_run_after_the_first_source_s_row(
     tmp_path: Path, watch_list: Path, topic_list: Path
 ) -> None:
+    second = SEARCH_ADDRESS.copy_with(host="example.org")
+
     def no_results(request: httpx2.Request) -> httpx2.Response | None:
-        return httpx2.Response(200, json={"totalResults": 0}) if request.url.host == "example.org" else None
+        # The second source's search alone, answered with no list of results.
+        if request.method == "POST" and request.url.copy_with(query=None) == second:
+            return httpx2.Response(200, json={"totalResults": 0})
+        return None
 
     watch_list.write_text(
         WATCH_LIST + WATCH_LIST.replace(SOURCE, "second").replace("api.tech.ec.europa.eu", "example.org"),
@@ -135,7 +143,7 @@ def test_a_second_source_whose_reply_lacks_a_field_stops_the_run_after_the_first
     data = tmp_path / "data"
     with portal(no_results) as client, pytest.raises(KeyError, match="results"):
         run("calls", data, watch_list, topic_list, client, FETCHED, KEY)
-    assert [(row[1], row[STATUS]) for row in log(data)[1:] if not row[CODE]] == [(SOURCE, "successful")]
+    assert [(row[FROM], row[STATUS]) for row in log(data)[1:] if not row[CODE]] == [(SOURCE, "successful")]
     assert "feed.xml" not in files(data)
     assert not (tmp_path / SITE).exists()
 
@@ -153,7 +161,7 @@ def test_eiti_s_link_that_cannot_be_read_fails_only_its_call(
     with portal(eiti(broken)) as client:
         assert run("calls", data, watch_list, topic_list, client, FETCHED, KEY) == 1
     [failed] = [row for row in log(data) if row[CODE] and row[STATUS] == "failed"]
-    assert failed[2] == STUDY + "\n"
+    assert failed[ITEM] == STUDY + "\n"
     assert failed[REASON].startswith("httpx2.InvalidURL: ")
     assert [*EITI_RUN, "failed", "2 calls, 1 new, 1 failed"] in log(data)
 
@@ -185,7 +193,7 @@ def test_eiti_s_list_refused_is_eiti_s_failed_run_with_its_status(
     data = tmp_path / "data"
     with portal(refused) as client:
         assert run("calls", data, watch_list, topic_list, client, FETCHED, KEY) == 1
-    [row] = [row for row in log(data) if row[1] == "eiti"]
+    [row] = [row for row in log(data) if row[FROM] == "eiti"]
     assert row[:REASON] == [*EITI_RUN, "failed"]
     assert row[REASON].startswith("httpx2.HTTPStatusError: Client error '403 Forbidden'")
     assert len([row for row in log(data) if row[STATUS] == "card written"]) == 4
@@ -223,4 +231,4 @@ def test_a_calls_run_never_asks_a_report_source_and_writes_no_row_for_it(
     with portal(watching) as client:
         assert run("calls", data, watch_list, topic_list, client, FETCHED, KEY) == 0
     assert "example.org" not in seen
-    assert all(row[1] != "reports" for row in log(data)[1:])
+    assert all(row[FROM] != "reports" for row in log(data)[1:])

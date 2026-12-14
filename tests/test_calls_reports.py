@@ -17,6 +17,7 @@ import pytest
 from field_monitoring_pipeline.calls import SITE as SITE_FOLDER
 from field_monitoring_pipeline.calls import run
 from field_monitoring_pipeline.data import extract, reports
+from field_monitoring_pipeline.data.copies import found_at
 from field_monitoring_pipeline.data.fetch import NO_RECORD, Fetched
 from field_monitoring_pipeline.data.reading import ADDRESS
 from field_monitoring_pipeline.data.record import read_card
@@ -49,25 +50,26 @@ from tests.samples import (
     NONE,
     NOTHING_READ,
     OFFER,
-    REPLIES,
     TOPIC_LIST,
     VIEWS,
     WATCH_LIST,
     Unscripted,
     card_codes,
-    files,
     found_record,
     kept,
     log,
     model_answer,
     opens_with,
-    pdf,
     rows_from,
+    rows_stored,
+    scripted,
     stored,
 )
 
 SITE = "https://example.org/"
 EXAMPLE, TRUST = VIEWS, "https://eiti.org/call-for-proposals/trust"
+# The second call's link is not its identifier, so a report found in it shows which of the two it carries.
+TRUST_LINK = "https://eiti.org/call-for-proposals/trust/overview"
 EU_CALL = EU.identifier
 JOURNALISM_PAGE, ROADS_PAGE = SITE + "reports/journalism", SITE + "reports/roads"
 TRAINED = "The Example Trust trained 40 reporters in data journalism."
@@ -112,7 +114,7 @@ FOUND_SET_ASIDE = "no phrase of the topic list in the title; in the quoted sente
 def answer(content: str) -> str:
     # The model's scripted answer, by the instructions the request opens with and the text it holds.
     if content.startswith("You read one report"):
-        assert TRAINED in content
+        scripted(content, TRAINED)
         return OWN_REPORT
     assert opens_with(content, reports.HELD)
     if "Example 2027 EITI Validation" in content:
@@ -158,25 +160,33 @@ def lists(tmp_path: Path) -> tuple[Path, Path]:
     return watch_list, topic_list
 
 
+# Three calls already held: an EITI page naming two reports, a page naming one, and an EU record naming none.
+HELD_CALLS = (
+    ("eiti", Fetched(EXAMPLE, EXAMPLE, "A call for views", NO_RECORD), OFFER),
+    ("eiti", Fetched(TRUST, TRUST_LINK, "A second call", NO_RECORD), f"<html><p>{PUBLISHED}</p></html>".encode()),
+    ("eu", Fetched(EU_CALL, SITE + "eu", "A grant", stored()), b"<html></html>"),
+)
+
+
+def held(folder: Path) -> Path:
+    for source, call, page in HELD_CALLS:
+        store(folder, "calls", source, call, page, FETCHED)
+    return folder
+
+
 @pytest.fixture
 def data(tmp_path: Path) -> Path:
-    # Three calls already held: an EITI page naming two reports, a page naming one, and an EU record naming none.
-    folder = tmp_path / "data"
-    store(folder, "calls", "eiti", Fetched(EXAMPLE, EXAMPLE, "A call for views", NO_RECORD), OFFER, FETCHED)
-    page = f"<html><body><p>{PUBLISHED}</p></body></html>".encode()
-    store(folder, "calls", "eiti", Fetched(TRUST, TRUST, "A second call", NO_RECORD), page, FETCHED)
-    store(folder, "calls", "eu", Fetched(EU_CALL, SITE + "eu", "A grant", stored()), b"<html></html>", FETCHED)
-    return folder
+    return held(tmp_path / "data")
 
 
 def own_card(item: Saved, topic_list: Path) -> str:
     # A report found in the held EITI call, its card made from the call's answer as a run makes it.
     reading = reports.prepare_held(extract.held_text(OFFER), ())
-    return report_card(found_record(reading, f"{FOUND_STUDY}\n{FOUND_ACCOUNTS}", item, topic_list))
+    return report_card(found_record(reading, f"{FOUND_STUDY}\n{FOUND_ACCOUNTS}", item, "reports", topic_list))
 
 
-# The first row a reports run writes: the log's rows before it are the calls stored for these tests.
-FIRST_ROW = 4
+# The first row a reports run writes: the log's rows before it are its header and the calls stored for these tests.
+FIRST_ROW = rows_stored(held)
 
 
 def test_a_reports_run_reads_its_own_reports_and_each_held_call_once(
@@ -214,10 +224,11 @@ def test_a_reports_run_reads_its_own_reports_and_each_held_call_once(
         "Held documents: 3 read, 2 cards written, 0 failed\n"
     )
     made = [read_card("reports", text) for _, text in cards(data, "reports")]
-    assert sorted((report.identifier, report.instructions) for report in made) == [
-        (f"{EXAMPLE}#reports-1", "reports-held-v1"),
-        (f"{TRUST}#reports-1", "reports-held-v1"),
-        (JOURNALISM_PAGE, "reports-v1"),
+    # A found report carries its document's link, which is not always the document's identifier.
+    assert sorted((report.identifier, report.link, report.instructions) for report in made) == [
+        (f"{EXAMPLE}#reports-1", EXAMPLE, "reports-held-v1"),
+        (f"{TRUST}#reports-1", TRUST_LINK, "reports-held-v1"),
+        (JOURNALISM_PAGE, JOURNALISM_PAGE, "reports-v1"),
     ]
     assert all(JOURNALISM in report.topics for report in made)
     assert not (data / "calls").exists()
@@ -234,14 +245,15 @@ def test_a_reports_run_reads_its_own_reports_and_each_held_call_once(
     shown, watch_list = tmp_path / "shown", tmp_path / "reports only.toml"
     shutil.copytree(data / "reports", shown / "reports")
     watch_list.write_text(REPORTS, encoding="utf-8")
-    capsys.readouterr()
     with service([]) as client:
         assert run("calls", shown, watch_list, lists[1], client, FETCHED, KEY) == 0
-    # A card that cannot be read back is left out of both, and named.
-    assert capsys.readouterr().out == (
-        "Read: 0 calls, 0 cards written, 0 set aside, 0 failed\nFeed: 3 cards, 0 left out\n"
-        "Page: 0 calls, 3 reports, 0 log rows\n"
-    )
+    # No copy is stored beside the cards: each report is named in the log with the document its text was read from.
+    found = (f"{EXAMPLE}#reports-1", f"{TRUST}#reports-1")
+    read = {JOURNALISM_PAGE: JOURNALISM_PAGE} | {report: found_at(report, "reports")[0] for report in found}
+    assert set(rows_from(shown, 1)) == {
+        (report, "no format stated", f"not stated: a format; no copy of {document} is saved")
+        for report, document in read.items()
+    }
     page = (tmp_path / SITE_FOLDER / PAGE).read_text(encoding="utf-8")
     # The two held reports open the document they were found in; the own report opens itself.
     assert (page.count("Open the document it was found in"), page.count("Open the report")) == (2, 1)
@@ -271,9 +283,7 @@ def test_a_reply_with_no_text_twice_fails_a_report_s_reading_and_the_reports_run
     with httpx2.Client(transport=httpx2.MockTransport(handler)) as client:
         # The own report's reading and the three held documents' readings fail.
         assert run("reports", data, *lists, client, FETCHED, KEY) == 4
-    own = [
-        row for row in rows_from(data, FIRST_ROW) if row[0] == JOURNALISM_PAGE and not row[1].endswith(" for reports")
-    ]
+    own = [row for row in rows_from(data, FIRST_ROW) if row[0] == JOURNALISM_PAGE]
     assert own[-3:-1] == [
         (JOURNALISM_PAGE, "no text", "the reply's message held no text"),
         (JOURNALISM_PAGE, "second answer", ""),
@@ -386,113 +396,3 @@ def test_a_held_page_with_two_dates_is_still_read_for_reports(tmp_path: Path, li
         (f"{TRUST}#reports-1", "card written"),
         (TRUST, "read for reports"),
     ]
-
-
-STORIES = "https://data.org/wp-json/wp/v2/story"
-TRAINING = SITE + "files/training.pdf"
-WIDER = f"""
-[source.data-org-stories]
-name = "data.org stories"
-url = "{STORIES}"
-how = "report-wordpress"
-kind = "reports"
-since = 2024-08-05
-
-[source.field-files]
-name = "Example files"
-url = "{SITE}files"
-how = "report-links"
-kind = "reports"
-links = [{{ url = "{TRAINING}" }}]
-"""
-
-
-def test_a_reports_run_reads_a_wordpress_source_and_a_pdf_and_asks_only_the_source_again(tmp_path: Path) -> None:
-    watch_list, topic_list, data = tmp_path / "sources.toml", tmp_path / "tags.toml", tmp_path / "data"
-    watch_list.write_text(WATCH_LIST + WIDER, encoding="utf-8")
-    topic_list.write_text(TOPIC_LIST, encoding="utf-8")
-    asked: list[str] = []
-    fetched: list[httpx2.URL] = []
-
-    def handler(request: httpx2.Request) -> httpx2.Response:
-        if str(request.url) == ADDRESS:
-            assert request.headers["Authorization"] == f"Bearer {KEY}"
-            asked.append(json.loads(request.read())["messages"][0]["content"])
-            return model_answer(OWN_REPORT)
-        fetched.append(request.url)
-        if request.url.path == "/wp-json/wp/v2/story":
-            # data.org's recorded answer, three stories over two pages, with the page count WordPress sends.
-            content = (REPLIES / f"wordpress_stories_page_{request.url.params['page']}.json").read_bytes()
-            return httpx2.Response(200, content=content, headers={"X-WP-TotalPages": "2"})
-        if str(request.url) == TRAINING:
-            return httpx2.Response(200, content=pdf(TRAINED, WORKED, title="Data journalism training"))
-        # Each story's own page, which is stored beside its record.
-        assert request.url.path.startswith("/stories/")
-        return httpx2.Response(200, content=b"<html><body>A story.</body></html>")
-
-    with httpx2.Client(transport=httpx2.MockTransport(handler)) as client:
-        assert run("reports", data, watch_list, topic_list, client, FETCHED, KEY) == 0
-        # Both pages of the WordPress answer, each story's page, then the one file.
-        assert [url.path for url in fetched] == [
-            "/wp-json/wp/v2/story",
-            "/wp-json/wp/v2/story",
-            "/stories/ark-solves/",
-            "/stories/khushi-baby/",
-            "/stories/artpark/",
-            "/files/training.pdf",
-        ]
-        assert [
-            (row[1], row[2]) for row in rows_from(data, 1) if row[1] in ("successful", "failed", "nothing new")
-        ] == [
-            ("successful", "3 reports, 3 new, 0 failed"),
-            ("successful", "1 report, 1 new, 0 failed"),
-        ]
-        # The tests' topic list holds none of the three stories; the PDF is titled by its file and read by its pages.
-        assert [row[1] for row in rows_from(data, 1) if row[1] in ("set aside", "first answer", "card written")] == [
-            "set aside",
-            "set aside",
-            "set aside",
-            "first answer",
-            "card written",
-        ]
-        assert len(asked) == 1
-        assert asked[0].count(f"Title: Data journalism training\n{TRAINED}") == 1
-        [(_, text)] = cards(data, "reports")
-        made = read_card("reports", text)
-        assert (made.title, made.identifier, made.published) == ("Data journalism training", TRAINING, None)
-        names = sorted(
-            name.rsplit(".", 2)[-2] + "." + name.rsplit(".", 1)[-1] for name in files(data) if "/raw/" in "/" + name
-        )
-        assert sum(name.endswith("wordpress.json") for name in names) == 3
-        assert sum(name.endswith(".pdf") for name in names) == 1
-        # Run again: the source is asked again, both pages; no page, no file and no reading a second time.
-        before, held = len(log(data)), kept(data)
-        fetched.clear()
-        assert run("reports", data, watch_list, topic_list, client, FETCHED, KEY) == 0
-    assert [url.path for url in fetched] == ["/wp-json/wp/v2/story", "/wp-json/wp/v2/story"]
-    assert rows_from(data, before) == [
-        ("", "nothing new", "3 reports, 0 new, 0 failed"),
-        ("", "nothing new", "1 report, 0 new, 0 failed"),
-    ]
-    assert (len(asked), kept(data)) == (1, held)
-
-
-def test_a_list_page_with_a_link_that_cannot_be_read_is_the_source_s_failed_run(tmp_path: Path) -> None:
-    watch_list, topic_list, data = tmp_path / "sources.toml", tmp_path / "tags.toml", tmp_path / "data"
-    listing = f"""
-[source.field-list]
-name = "Example list"
-url = "{SITE}reports/"
-how = "report-page"
-kind = "reports"
-path = "/reports/"
-"""
-    watch_list.write_text(WATCH_LIST + listing + REPORTS, encoding="utf-8")
-    topic_list.write_text(TOPIC_LIST, encoding="utf-8")
-    pages = PAGES | {SITE + "reports/": b'<html><a href="http://example.org:port/reports/a">A report</a></html>'}
-    with service([], pages=pages) as client:
-        # The list's source fails, and the next source is still searched and read.
-        assert run("reports", data, watch_list, topic_list, client, FETCHED, KEY) == 1
-    first = rows_from(data, 1)[0]
-    assert (first[1], first[2].split(":")[0]) == ("failed", "httpx2.InvalidURL")
-    assert (JOURNALISM_PAGE, "card written", "; ".join(OWN_NOTES)) in rows_from(data, 1)

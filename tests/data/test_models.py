@@ -15,6 +15,7 @@ from field_monitoring_pipeline.data.models import (
     Deadline,
     Description,
     Document,
+    Event,
     FoundProject,
     IatiProject,
     Named,
@@ -115,6 +116,17 @@ FOUND_PROJECT: dict[str, Any] = {
     "model": "gemini-3.5-flash-lite",
     "instructions": "projects-held-v1",
 }
+EVENT: dict[str, Any] = {
+    "title": "Open Data Week",
+    "type": "conference",
+    **dict.fromkeys(("attendance", "end", "place", "organiser", "registration", "proposal", "summary")),
+    "start": OPENING,
+    "topics": [TOPIC],
+    "link": LINK,
+    "identifier": LINK,
+    "model": "gemini-3.5-flash-lite",
+    "instructions": "events-v1",
+}
 KNOWN: list[tuple[type[BaseModel], dict[str, Any]]] = [
     (Quoted, {"value": "v", "quote": "q", "found": True}),
     (Opening, OPENING),
@@ -129,6 +141,7 @@ KNOWN: list[tuple[type[BaseModel], dict[str, Any]]] = [
     (Activity, ACTIVITY),
     (IatiProject, ACTIVITY | {"grade": "sure", "topics": [TOPIC], "link": LINK, "identifier": "XM-1-0001"}),
     (FoundProject, FOUND_PROJECT),
+    (Event, EVENT),
 ]
 
 
@@ -209,6 +222,17 @@ def test_a_checked_value_without_its_mark_is_refused(
     unmarked = {name: value for name, value in known.items() if name != "found"}
     with pytest.raises(ValidationError, match="found"):
         shape.model_validate(unmarked | mark)
+
+
+def test_a_value_or_a_name_given_is_never_empty() -> None:
+    # A fact the source does not give has no value at all, so an empty value means nothing anywhere.
+    quoted = {"value": "x", "quote": "A sentence.", "found": True}
+    assert Quoted.model_validate(quoted).value == "x"
+    with pytest.raises(ValidationError, match="value"):
+        Quoted.model_validate(quoted | {"value": ""})
+    assert Named.model_validate({"name": "x", "found": True}).name == "x"
+    with pytest.raises(ValidationError, match="name"):
+        Named.model_validate({"name": "", "found": True})
 
 
 @pytest.mark.parametrize("opening", [OPENING, None])

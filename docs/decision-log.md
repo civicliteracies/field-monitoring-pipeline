@@ -339,7 +339,8 @@ service turned away for too many requests and each reply with no text, and for e
 aside, card written, record written or failed, or, for an event that gets no card or a funded project that
 gets no record, why. A call, a report or a strategy read once more for a later kind has its own rows, each
 naming the kind, and so does each item found in it. It also has a row for each source, saying how the run
-ended for it, and a row for each card left out of the feed. No server, no database engine, no committed
+ended for it, a row for each card left out of the feed, and on every calls run a row for each report whose
+format cannot be told. No server, no database engine, no committed
 index. The cards and the records are derived from the stored files and kept beside them, because a reading
 costs a request to the model and may not come out the same twice; a funded project's record from IATI costs
 no request, and is kept for the quarterly map to read. The answer each card was made from (the second answer
@@ -516,10 +517,14 @@ reason. A card the run cannot read back is left out of the page as it is left ou
 **Rationale.** The page is built from the cards and the log, so keeping it would keep a second copy of
 what the `data` branch already holds. Built at each run, it is never older than the last run. Each
 fact, with its label, its sentence and its warning, comes from the code that writes the cards, so the
-page and the card say the same words. The Python code decides every word, label, order and group the page
-shows, and the page's script only draws what it is given, so each word has one place and the project
-needs no second language's tests; a test reads the script and fails when it uses a name the data does
-not hold. What it gives up: an older version of the page is not kept, and a run that stops before its end
+page and the card say the same words. The Python code decides every word, label, number, order and group
+the page shows, and the choices each filter offers, so each word has one place; a test reads the script
+and fails when it uses a name the data does not hold. Because the page holds no date of the build, the
+script decides what depends on the reader's own day: a call's state, the days to its deadline, the
+deadline filter's counts, and whether a report is new and how long ago it was published. That logic runs
+in a test: the page's script is run with Node, pinned exactly in the development tools (it was already
+locked as a part of the type checker), on a fixed day, against a small stand-in for the page's elements
+written in the test. No browser and no other package is needed. What it gives up: an older version of the page is not kept, and a run that stops before its end
 leaves the last published page in place. Strategies, funded projects and events are not on it.
 
 A report card keeps the instructions word it was written with, and the code keeps every such word ever
@@ -527,8 +532,8 @@ written, so a card written by an older version is shown on the page and in the f
 the warnings its own version gave. A card with a word the code has never written cannot be read back,
 and is left out with its row, as any other such card is.
 
-The page holds every row of the log. On 8 December 2026 it was 349,649 bytes with 454 rows; its size is
-the measure to watch as the log grows.
+The page holds every row of the log, so it grows with the log; its size is the measure to watch as the
+log grows.
 
 **Technical detail.** The data travels in one JSON block inside the page, with every `<` written as its
 escape, so no text from a card or the log can end the script. The page holds no date of the build, so
@@ -537,6 +542,13 @@ the reader's own day; a deadline's own day is still open, as the fetch keeps a g
 the log can hold belongs to one group, errors, results, set aside or other, and a status in no group
 stops the build with the status named, so a new status cannot pass unseen. A link from a source is
 clickable only when it is http or https.
+
+A report shows the format of the copy its text was read from: its own, or that of the document it was
+found in, which for an EU call is the portal's record of the call. When the format cannot be told,
+because no saved row names that copy or its saved copies are of more than one kind, the page says it is
+not stated and every calls run that meets the report writes a `no format stated` row with the reason,
+so the reader sees why and the run goes on. Two meanings given to one word stop the build with the word named;
+a topic a card keeps that is no longer on the list is shown by its key, which is such a word.
 
 The daily run hands the page to GitHub Pages only after the step that commits the data succeeds, so
 the page never shows what the `data` branch lacks. A second job then publishes it. The first job reads
@@ -773,9 +785,10 @@ did not already keep.
 the cancelling names, the other sectors and the names not matched as phrases, such as "governance", and for
 funded projects only the general words, the starts of the sector codes of CLI's field, 151, 16062 and 220,
 and the codes whose names are left out of the titles, 15150, Democratic participation and civil society),
-then one table per topic with its mark and, for most topics, its words. It is read whole, and a
-missing list, a mark other than primary or secondary or a key it does not know is refused, naming
-where. A topic a source names that is not on the list, a weak or general word that is not a phrase of
+then one table per topic, under its name, with the words the dashboard shows it by, its mark and, for most
+topics, its words, and for some the examples and the note the dashboard's help gives. It is read whole, and
+a missing list, a topic with no words to be shown by, a mark other than primary or secondary or a key it does
+not know is refused, naming where. A topic a source names that is not on the list, a weak or general word that is not a phrase of
 the list and a name not matched that is not a topic's name are refused when the list is read, after the calls
 are collected, or in a projects run before anything is collected. A code left out of the titles is also left
 out of the codes the general words are weighed by. IATI's names for the codes are read from

@@ -22,10 +22,11 @@ import pytest
 from field_monitoring_pipeline.data import iati
 from field_monitoring_pipeline.data.models import Topic
 from field_monitoring_pipeline.data.projects import subject
-from field_monitoring_pipeline.data.tags import Kept, SetAside, check, grade, read_sectors, read_topic_list
+from field_monitoring_pipeline.data.tags import Kept, SetAside, check, grade, read_sectors
+from tests.samples import judged_list
 
 JUDGED = Path(__file__).parent / "judged"
-LISTED = read_topic_list(JUDGED / "projects-topic-list.toml", ())
+LISTED = judged_list(JUDGED / "projects-topic-list.toml")
 NAMES = read_sectors(JUDGED / "iati-sectors.json")
 PROJECTS: list[dict[str, Any]] = json.loads((JUDGED / "projects.json").read_text(encoding="utf-8"))
 
@@ -46,12 +47,9 @@ def test_the_judged_projects_are_all_there() -> None:
 
 @pytest.mark.parametrize("project", PROJECTS, ids=[f"{each['set']} {each['number']}" for each in PROJECTS])
 def test_each_judged_project_gets_the_measured_answer(project: dict[str, Any]) -> None:
+    # The topics as kept, in their order, each once: the list's order is the check's own.
     expected = (
-        Kept(
-            topics=tuple(
-                Topic(name=name, mark=entry.mark) for name, entry in LISTED.topics.items() if name in project["topics"]
-            )
-        )
+        Kept(topics=tuple(Topic(name=name, mark=LISTED.topics[name].mark) for name in project["topics"]))
         if project["topics"]
         else SetAside(reason=project["reason"])
     )

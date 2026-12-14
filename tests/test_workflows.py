@@ -19,7 +19,13 @@ from tests.samples import ROOT
 
 WORKFLOWS = ROOT / ".github" / "workflows"
 COMMAND = "uv run --locked --no-dev python -m field_monitoring_pipeline.calls calls "
-OTHERS = ("reports.yml", "strategies.yml", "projects.yml", "events.yml")
+# Every workflow in the folder, the calls one first; each other one runs one kind.
+# GitHub runs a workflow written with either ending.
+NAMES = sorted(
+    (path.name for path in WORKFLOWS.iterdir() if path.suffix in {".yml", ".yaml"}),
+    key=lambda name: name != "calls.yml",
+)
+OTHERS = tuple(NAMES[1:])
 
 
 def parsed(name: str) -> dict[str, Any]:
@@ -79,7 +85,7 @@ def test_the_page_is_cleared_first_and_handed_over_only_by_the_step_after_the_sa
 
 def test_every_run_waits_for_the_one_before_and_every_job_has_a_time_limit() -> None:
     # One group for the five, and no cancel-in-progress: a run started while another pushes waits for it.
-    for name in ("calls.yml", *OTHERS):
+    for name in NAMES:
         workflow = parsed(name)
         assert workflow["concurrency"] == {"group": "data"}
         assert [job["timeout-minutes"] for job in workflow["jobs"].values()] == [60] * len(workflow["jobs"])

@@ -202,6 +202,7 @@ dependencies = [
 dev = [
     { name = "basedpyright" },
     { name = "commitizen" },
+    { name = "nodejs-wheel-binaries" },
     { name = "pytest" },
     { name = "pytest-xdist" },
     { name = "pyyaml" },
@@ -222,6 +223,7 @@ requires-dist = [
 dev = [
     { name = "basedpyright", specifier = ">=1.31.4" },
     { name = "commitizen", specifier = ">=4.9.1" },
+    { name = "nodejs-wheel-binaries", specifier = "==24.16.0" },
     { name = "pytest", specifier = ">=9" },
     { name = "pytest-xdist", specifier = ">=3.6.0" },
     { name = "pyyaml", specifier = ">=6.0.3" },

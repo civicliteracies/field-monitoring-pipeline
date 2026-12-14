@@ -7,7 +7,7 @@ from pydantic import BaseModel, ValidationError
 
 from field_monitoring_pipeline.data.settings import EuSearch, EventPage, TopicEntry, TopicList, WatchList
 
-ENTRY: dict[str, Any] = {"mark": "primary", "words": ["AI"]}
+ENTRY: dict[str, Any] = {"shown": "AI and civic life", "mark": "primary", "words": ["AI"]}
 # Every list the topic list holds, each empty, taken from the record itself.
 LISTS: dict[str, Any] = {name: [] for name in TopicList.model_fields if name != "topics"}
 
@@ -47,11 +47,48 @@ def test_a_topic_list_key_it_does_not_know_is_refused(shape: type[BaseModel], kn
     ],
 )
 def test_a_word_the_check_cannot_match_is_refused_naming_it(lists: dict[str, Any], refusal: str) -> None:
-    topics = {"AI-and-civic": ENTRY | {"words": ["artificial intelligence"]}, "governance": {"mark": "secondary"}}
+    topics = {
+        "AI-and-civic": ENTRY | {"words": ["artificial intelligence"]},
+        "governance": {"shown": "Governance", "mark": "secondary"},
+    }
     TopicList.model_validate(LISTS | {"names_not_matched": ["governance"], "topics": topics})
     # The sentence is followed by the error's type, so a name left off its end would fail.
     with pytest.raises(ValidationError, match=re.escape(f"{refusal} [type=value_error")):
         TopicList.model_validate(LISTS | lists | {"topics": topics})
+
+
+def test_a_topic_without_the_words_it_is_shown_by_is_refused() -> None:
+    with pytest.raises(ValidationError, match="shown"):
+        TopicEntry.model_validate({"mark": "primary"})
+    # Words of only spaces would show the topic by nothing.
+    for blank in ("", " ", "\t \n"):
+        with pytest.raises(ValidationError, match="shown"):
+            TopicEntry.model_validate(ENTRY | {"shown": blank})
+
+
+def test_an_example_that_is_not_another_phrase_of_its_own_topic_or_is_given_twice_is_refused_naming_it() -> None:
+    def listed(examples: list[str], name: str = "governance", *, matched: bool = True) -> dict[str, Any]:
+        governance = {"shown": "Governance", "mark": "secondary", "words": ["good governance", name.replace("-", " ")]}
+        topics = {"AI-and-civic": ENTRY, name: governance | {"examples": examples}}
+        return LISTS | {"names_not_matched": [] if matched else [name], "topics": topics}
+
+    assert TopicList.model_validate(listed(["Good-Governance"])).topics["governance"].examples == ("Good-Governance",)
+    # A name not matched is no phrase of its topic, so the help does not name it and it can be an example when it is
+    # also one of the topic's words.
+    unmatched = TopicList.model_validate(listed(["governance"], matched=False))
+    assert unmatched.topics["governance"].examples == ("governance",)
+    assert (unmatched.named("governance"), unmatched.named("AI-and-civic")) == ((), ("AI-and-civic",))
+    # "AI" is a phrase of the list, but of another topic; "governance" is the topic's name, a phrase of its own that
+    # the help names beside its examples; "good governance" is given twice, once in other letters.
+    refusal = (
+        "examples that are not other phrases of their own topic, or given twice: governance: AI, "
+        "governance: Good-Governance, governance: governance"
+    )
+    with pytest.raises(ValidationError, match=re.escape(f"{refusal} [type=value_error")):
+        TopicList.model_validate(listed(["good governance", "governance", "AI", "Good-Governance"]))
+    # A name written with a hyphen is the phrase with a space.
+    with pytest.raises(ValidationError, match=re.escape("given twice: public-governance: public governance [")):
+        TopicList.model_validate(listed(["public governance"], "public-governance"))
 
 
 def test_a_topic_entry_mark_other_than_the_two_is_refused() -> None:

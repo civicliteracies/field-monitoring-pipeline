@@ -24,43 +24,56 @@ def test_the_topic_list_is_read_whole_in_its_order(tmp_path: Path) -> None:
     path = tmp_path / "tags.toml"
     path.write_text(TOPIC_LIST, encoding="utf-8")
     assert read_topic_list(path, ()) == TOPICS
-    assert TOPICS.topics["AI-and-civic"] == TopicEntry(mark="primary", words=("artificial intelligence", "AI"))
-    assert TOPICS.topics["civic-tech"] == TopicEntry(mark="primary")
+    assert TOPICS.topics["AI-and-civic"] == TopicEntry(
+        shown="AI and civic life", mark="primary", words=("artificial intelligence", "AI"), examples=("AI",)
+    )
+    assert TOPICS.topics["civic-tech"] == TopicEntry(shown="Civic tech", mark="primary")
     assert list(TOPICS.topics) == ["AI-and-civic", "data-journalism", "civic-tech", "civic-space", "governance"]
     assert (TOPICS.weak_words, TOPICS.cancelling_names) == (("civil society organisations",), ("democratic republic",))
     assert (TOPICS.other_sectors, TOPICS.names_not_matched) == (("farmers",), ("governance",))
 
 
 @pytest.mark.parametrize(
-    ("text", "refusal"),
+    ("text", "refused"),
     [
         pytest.param(
-            LISTS + '[topics.governance]\nmark = "Secondary"\n',
-            "topics.governance.mark",
+            LISTS + '[topics.governance]\nshown = "Governance"\nmark = "Secondary"\n',
+            ["topics.governance.mark"],
             id="a mark other than the two",
         ),
         pytest.param(
-            LISTS + '[topics.governance]\nmark = "secondary"\nword = ["state"]\n',
-            "topics.governance.word",
+            LISTS + '[topics.governance]\nshown = "Governance"\nmark = "secondary"\nword = ["state"]\n',
+            ["topics.governance.word"],
             id="an unknown key",
         ),
-        pytest.param(LISTS + '[topic.governance]\nmark = "secondary"\n', "topic\n", id="a misspelt table name"),
-        pytest.param("", "topics\n", id="an empty file"),
+        pytest.param(
+            LISTS + '[topics.governance]\nname = "Governance"\nmark = "secondary"\n',
+            ["topics.governance.name", "topics.governance.shown"],
+            id="the words it is shown by under another key",
+        ),
+        pytest.param(
+            LISTS + '[topic.governance]\nshown = "Governance"\nmark = "secondary"\n',
+            ["topic", "topics"],
+            id="a misspelt table name",
+        ),
+        pytest.param("", sorted(TopicList.model_fields), id="an empty file"),
         *(
-            pytest.param(
-                "\n".join(line for line in TOPIC_LIST.splitlines() if not line.startswith(key)), f"{key}\n", id=key
-            )
+            pytest.param("\n".join(line for line in TOPIC_LIST.splitlines() if not line.startswith(key)), [key], id=key)
             # Every list the topic list holds, taken from the record itself.
             for key in TopicList.model_fields
             if key != "topics"
         ),
     ],
 )
-def test_a_list_that_breaks_its_rules_is_refused_naming_what_was_found(tmp_path: Path, text: str, refusal: str) -> None:
+def test_a_list_that_breaks_its_rules_is_refused_naming_what_was_found(
+    tmp_path: Path, text: str, refused: list[str]
+) -> None:
     path = tmp_path / "tags.toml"
     path.write_text(text, encoding="utf-8")
-    with pytest.raises(ValidationError, match=re.escape(refusal)):
+    with pytest.raises(ValidationError) as refusal:
         read_topic_list(path, ())
+    # Each input breaks the one rule it is here for: every place the refusal names, and no other.
+    assert sorted(".".join(str(part) for part in error["loc"]) for error in refusal.value.errors()) == refused
 
 
 def test_a_topic_a_source_names_that_is_not_on_the_list_is_refused(tmp_path: Path) -> None:

@@ -20,7 +20,9 @@ from tests.samples import (
     EITI_TOPICS,
     FETCHED,
     IDENTIFIER,
+    ITEM,
     KEY,
+    LINK,
     NEXT_DAY,
     NO_MATCH,
     NOTE,
@@ -85,9 +87,9 @@ def test_each_saved_call_without_a_card_is_read_once_and_in_order(
     assert len(read) == 4
     assert all(f"Title: {title}".encode() in body for title, body in zip(CURRENT.values(), read, strict=True))
     rows = log(data)
-    assert [row[2] for row in rows if row[STATUS] == "card written"] == list(CURRENT)
+    assert [row[ITEM] for row in rows if row[STATUS] == "card written"] == list(CURRENT)
     assert [row[REASON] for row in rows if row[STATUS] == "card written"] == [NOTE] * 3 + [f"{NOTE}; {WHERE}"]
-    reading_rows = [(row[2], row[STATUS]) for row in rows if row[STATUS] in {"first answer", "card written"}]
+    reading_rows = [(row[ITEM], row[STATUS]) for row in rows if row[STATUS] in {"first answer", "card written"}]
     assert reading_rows == [(each, status) for each in CURRENT for status in ("first answer", "card written")]
     assert [row[REASON] for row in rows if row[STATUS] == "first answer"] == [REPLY] * 3 + [no_area]
     cards = sorted(name for name in files(data) if name.startswith("calls/"))
@@ -185,7 +187,7 @@ def test_a_reading_that_fails_is_logged_counted_and_read_again_the_next_run(
     [failed] = [row for row in log(data) if row[CODE] and row[STATUS] == "failed"]
     assert failed[:STATUS] == ROW
     assert failed[REASON].startswith(reason)
-    assert [row[STATUS] for row in log(data) if row[2] == IDENTIFIER] == ["saved", *answers, "failed"]
+    assert [row[STATUS] for row in log(data) if row[ITEM] == IDENTIFIER] == ["saved", *answers, "failed"]
     assert f"{IDENTIFIER}: {failed[REASON]}\n" in out
     assert not any(name.endswith(f"{code(IDENTIFIER)[:10]}.md") for name in files(data))
     assert len(ET.fromstring(files(data)["feed.xml"]).findall("channel/item")) == 3
@@ -196,7 +198,7 @@ def test_a_reading_that_fails_is_logged_counted_and_read_again_the_next_run(
         "\nRead: 1 call, 1 card written, 0 set aside, 0 failed\nFeed: 4 cards, 0 left out\n"
         f"Page: 4 calls, 0 reports, {len(log(data)) - 1} log rows\n"
     )
-    assert log(data)[-1] == [*ROW[:5], NEXT_DAY, "card written", NOTE]
+    assert log(data)[-1] == [*ROW[: LINK + 1], NEXT_DAY, "card written", NOTE]
     assert HERITAGE_CARD in files(data)
 
 
@@ -212,9 +214,9 @@ def test_any_other_error_in_a_reading_stops_the_run_and_keeps_what_was_written(
     ):
         run("calls", data, watch_list, topic_list, client, FETCHED, KEY)
     rows = log(data)
-    assert [row[2] for row in rows if row[STATUS] == "card written"] == [IDENTIFIER]
+    assert [row[ITEM] for row in rows if row[STATUS] == "card written"] == [IDENTIFIER]
     assert [name for name in files(data) if name.startswith("calls/")] == [HERITAGE_CARD]
-    assert rows[-1][2] == IDENTIFIER
+    assert rows[-1][ITEM] == IDENTIFIER
     assert "feed.xml" not in files(data)
     assert not (tmp_path / SITE).exists()
 
@@ -250,7 +252,7 @@ def test_the_calls_are_read_by_source_then_identifier(tmp_path: Path, watch_list
     store(data, "calls", "zz-source", Fetched(own, PAGES + own, title, record), b"", FETCHED)
     with portal() as client:
         assert run("calls", data, watch_list, topic_list, client, FETCHED, KEY) == 0
-    assert [row[2] for row in log(data) if row[STATUS] == "card written"] == [*CURRENT, own]
+    assert [row[ITEM] for row in log(data) if row[STATUS] == "card written"] == [*CURRENT, own]
     # Its source is not on the watch list, so its card has only the topics its titles and description give.
     [card] = [text for name, text in files(data).items() if name.endswith(f"{code(own)[:10]}.md")]
     assert [topic.name for topic in read_card("calls", card.decode("utf-8")).topics] == [
@@ -275,7 +277,7 @@ def test_a_reply_with_no_text_twice_is_two_empty_answers_then_a_failed_row_and_t
     democracy = "HORIZON-CL2-2027-02-DEMOCRACY-09-two-stage"
     with portal(reading_of(democracy, httpx2.Response(200, json=reply))) as client:
         assert run("calls", data, watch_list, topic_list, client, FETCHED, KEY) == 1
-    rows = [row for row in log(data) if row[2] == democracy]
+    rows = [row for row in log(data) if row[ITEM] == democracy]
     assert [(row[STATUS], row[REASON]) for row in rows[1:5]] == [
         ("no text", lacked),
         ("first answer", ""),
@@ -345,7 +347,7 @@ def test_a_record_with_no_description_is_read_from_its_conditions_with_the_note_
     # The model is sent the call's conditions, whose text begins with its admissibility rules.
     [first, *_] = [content for content in sent if f"Title: {CURRENT[IDENTIFIER]}\n" in content]
     assert "Admissibility Conditions: Proposal page limit and layout" in first
-    notes = {row[2]: row[REASON] for row in log(data) if row[STATUS] == "card written"}
+    notes = {row[ITEM]: row[REASON] for row in log(data) if row[STATUS] == "card written"}
     # The stand-in model quotes the description, so the call's own note also says that sentence was not found.
     assert notes.pop(IDENTIFIER).endswith("; description: empty, because the source's record has none")
     assert notes == {identifier: NOTE for identifier in CURRENT if identifier != IDENTIFIER}
@@ -400,7 +402,7 @@ def test_an_eiti_call_is_saved_as_its_page_alone_and_read_from_it_with_its_sourc
         f"raw/eiti/{code(link)}.html" for link in (VIEWS, STUDY)
     )
     written = [row for row in log(data) if row[STATUS] == "card written"]
-    assert [row[2] for row in written] == [VIEWS, STUDY, *CURRENT]
+    assert [row[ITEM] for row in written] == [VIEWS, STUDY, *CURRENT]
     assert written[0][REASON].startswith(
         "opening date: empty, because this source's page has no field for it; "
         "budget: empty, because this source's page has no field for it"

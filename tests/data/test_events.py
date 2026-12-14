@@ -189,8 +189,10 @@ FOUND = (
     "--registration-not-stated --proposal-not-stated --summary-not-stated"
 )
 CALL = "https://example.org/call"
+# The call's link is not its identifier, as for a page named by its address and the code of its words.
+SAVED_CALL = Saved("eiti", f"{CALL}#as-saved", "A call", CALL, TODAY)
 # The first event found in a held call, named as the run names it.
-FIRST = found_item(Saved("eiti", CALL, "A call", CALL, TODAY), "events", 1, TITLE, TODAY)
+FIRST = found_item(SAVED_CALL, "events", 1, TITLE, TODAY)
 
 
 def test_an_event_found_in_a_held_document_is_checked_on_its_title_and_its_quoted_sentences() -> None:
@@ -271,9 +273,10 @@ def test_an_event_s_facts_are_one_list_its_reading_its_record_and_its_card_share
     # is held, and the record adds what our code gives.
     dated = {name for name, field in Event.model_fields.items() if field.annotation in {Opening, Opening | None}}
     assert set(events.DATES) == dated
-    assert set(events.FACTS) == set(events.NAMES) - set(events.DATES)
+    assert set(events.FACTS) == {
+        name for name, field in Event.model_fields.items() if field.annotation == Quoted | None
+    }
     read = {flag for flag in events.QUOTED if not flag.endswith("-quote")}
-    assert read == {*events.NAMES, "type", "attendance"}
     ours = {"title", "topics", "link", "identifier", "model", "instructions"}
     assert set(Event.model_fields) == read | ours
     # The card shows every fact of an event that gives them all.

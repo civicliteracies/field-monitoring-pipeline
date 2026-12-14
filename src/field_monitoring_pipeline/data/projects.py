@@ -18,7 +18,15 @@ from collections.abc import Mapping
 from pydantic import TypeAdapter
 
 from field_monitoring_pipeline.data.iati import in_dac, link
-from field_monitoring_pipeline.data.models import Activity, FoundProject, IatiProject, Opening, Quoted, Topic
+from field_monitoring_pipeline.data.models import (
+    Activity,
+    FoundProject,
+    IatiProject,
+    Opening,
+    ProjectInstructions,
+    Quoted,
+    Topic,
+)
 from field_monitoring_pipeline.data.reading import (
     FOUND_IN,
     MODEL,
@@ -92,7 +100,7 @@ def notes(made: IatiProject, listed: TopicList, names: Mapping[str, str]) -> lis
     ]
 
 
-HELD = "projects-held-v1"
+HELD: ProjectInstructions = "projects-held-v1"
 # The facts the model names as a value with its sentence, and the two dates, in the record's own order.
 DATES = ("start", "end")
 NAMES = {

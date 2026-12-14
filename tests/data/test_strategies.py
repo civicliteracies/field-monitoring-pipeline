@@ -162,9 +162,11 @@ def test_a_file_that_cannot_be_read_fails_the_strategy_before_any_request() -> N
 
 
 DOCUMENT = f"The trust announced a new plan. {IS} {YEARS} {GOAL}"
-# The first strategy found in a held call, named as the run names it.
 CALL = "https://example.org/call"
-FIRST = found_item(Saved("eiti", CALL, "A call", CALL, TODAY), "strategies", 1, "Example Trust strategy", TODAY)
+# The call's link is not its identifier, as for a page named by its address and the code of its words.
+SAVED_CALL = Saved("eiti", f"{CALL}#as-saved", "A call", CALL, TODAY)
+# The first strategy found in a held call, named as the run names it.
+FIRST = found_item(SAVED_CALL, "strategies", 1, "Example Trust strategy", TODAY)
 FOUND = (
     f'fieldbook --title "Example Trust strategy" --type "institutional" --organisation "Example Trust" '
     f'--organisation-quote "{IS}" {PERIOD} --aims "a responsive government" --aims-quote "{GOAL}" '
@@ -183,11 +185,12 @@ def test_a_strategy_found_in_a_held_document_is_checked_on_its_title_and_its_quo
     )
     assert found.subject.body == f"{IS} {YEARS} {GOAL}"
     made = found.record(FIRST, TOPICS)
-    assert (made.title, made.type, made.instructions, made.identifier) == (
+    assert (made.title, made.type, made.instructions, made.identifier, made.link) == (
         "Example Trust strategy",
         "institutional",
         HELD,
         FIRST.identifier,
+        CALL,
     )
     assert made.period == Period(start=2025, end=2029, quote=YEARS, found=True)
     assert found.notes == ["what it will work on: empty, because the model marked it not stated", *EMPTY]
@@ -275,7 +278,8 @@ def test_the_strategy_instructions_write_only_flags_the_code_offers_and_their_ex
 
 def test_a_strategy_s_facts_are_one_list_its_reading_and_its_record_share() -> None:
     # Every named fact but the period is a value with its sentence; the record adds the type and what our code gives.
-    assert set(strategies.FACTS) == set(strategies.NAMES) - {strategies.PERIOD}
+    quoted = {name for name, field in Strategy.model_fields.items() if field.annotation == Quoted | None}
+    assert (set(strategies.FACTS), set(strategies.NAMES) - quoted) == (quoted, {strategies.PERIOD})
     ours = {"title", "topics", "link", "identifier", "model", "instructions"}
     assert set(Strategy.model_fields) == {*strategies.NAMES, "type"} | ours
 

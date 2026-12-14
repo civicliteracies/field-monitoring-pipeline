@@ -1,149 +1,167 @@
 """Build the dashboard page from the call cards, the report cards and the log.
 
 The page is one HTML file: the template beside this module, with one JSON block whose shape is `Block`. Python
-decides every word, label, address, order and group the page shows and writes it into the block; the page's script
-only draws what it is given, and its own names (a call's states, the views, the mark styles) are the ones the
-types here declare. The page's own words are in `page_words.py`. Each fact comes from the code that writes the
-cards, with its label, its sentence and its warning, so the page and the card say the same words. Each log row
-carries its group, given by `group` from the status words `store.py` and `layout.py` define: errors, results, set
-aside, or other, which shows only under everything. A held document's status has the group of its word, and a held
-document read is a result. A status in no group stops the build with the status named. A link is clickable only
-when it is an http or https address; any other, or one that cannot be read as an address, is shown as text. A
-call's open, forthcoming and closed days are written here, each state from its day on, and a call that opens after
-its deadline is never open; the script picks the state that holds on the reader's own day. In the block every `<`
-is written as its JSON escape, so no card or log text can end the script element. No date of the build goes in, so
-the same cards and log give the same page.
+decides the words, labels, names, meanings, addresses, numbers, orders and groups the page shows and writes them
+into the block: the choices each filter offers, in order, how much a closed card shows, and how a report's age is
+worded among them. The script keeps four forms of its own: a card's topics past its limit, written "+" and their
+number; a tile's line, "last run" and the run's time joined by a comma; the budget filter's two choices, stated and
+not stated; and the "not stated" choice of the funder, budget, organisation, year and format filters, offered when
+an item does not state the value. The page's script draws what it is given, and its own names (a call's states, the
+views, the groups, the mark styles) are the ones the types here declare. What depends on the reader's own day is the
+script's to decide, from the block's days and limits: a call's state, the days to its deadline, the deadline
+filter's counts, whether a report is new and how long ago it was published. What it counts depends on that day and
+on the reader's filters, so the script words each count itself, with the words the block gives: a count of things
+the one way the run's own counts are worded, and the count beside a filter's choice in the block's own form for it.
+The page's own words are in `page_words.py`, what they mean in `page_help.py`, and the log's groups in `groups.py`.
+Each fact comes from the code that writes the cards, with its label, its sentence and its warning, so the page and
+the card say the same words; the block holds each fact once, and a call's heading, a card's brief facts, the facts
+its filters choose by and the facts its search searches are their places among its facts. A log row holds its status
+as it was written and as it is shown, and its run's time is held once, by the run. A card shows its heading (a
+call's summary; a report's title), its dated row, two of its facts, and its topics; opened, every fact. A report
+shows the format of the copy its text was read from: its own, or that of the call it was found in, the source's
+record of the call when one is kept. A link is clickable only when it is an http or https address; any other, or one
+that cannot be read as an address, is shown as text. A call's open, forthcoming and closed days are written here,
+each state from its day on, and a call that opens after its deadline is never open. In the block every `<` is
+written as its JSON escape, so no card or log text can end the script element. No date of the build goes in, so the
+same cards, log and topic list give the same page.
 """
 
 import dataclasses
 import datetime as dt
 import json
+from collections.abc import Mapping
 from pathlib import Path
-from typing import Literal, TypedDict, cast, get_args, get_type_hints
+from typing import NewType, TypedDict
 from urllib.parse import urlsplit
 
-from field_monitoring_pipeline.data.layout import SavedWord, Written, counted, layout
-from field_monitoring_pipeline.data.models import Call, Kind, Report
+from field_monitoring_pipeline.data.layout import counted, layout
+from field_monitoring_pipeline.data.models import Call, Report
 from field_monitoring_pipeline.data.reports import SEARCHED
-from field_monitoring_pipeline.data.store import (
-    LOG,
-    AnswerWord,
-    HeldWord,
-    LeftOut,
-    LogRow,
-    NoText,
-    RequestWord,
-    TurnedAway,
-    held_status,
-)
+from field_monitoring_pipeline.data.settings import TopicList
+from field_monitoring_pipeline.data.store import LOG, Copy, LogRow
+from field_monitoring_pipeline.presentation.groups import GROUP_ENTRIES, KINDS, WRITTEN, Group, GroupEntry, group
+from field_monitoring_pipeline.presentation.page_help import Help, help_panel, meanings, topic_meanings
 from field_monitoring_pipeline.presentation.page_words import (
+    AGES,
+    CALL_FIELDS,
     CALL_SEARCHED,
+    FRESH,
+    LIMITS,
+    LOG_SEARCHED,
+    REPORT_FIELDS,
     REPORT_SEARCHED,
     SITE,
+    SOON,
     STATES,
+    TYPE_NAMES,
     VIEWS,
+    WINDOWS,
     WORDS,
+    Limits,
     State,
     StateEntry,
+    Style,
     View,
     Words,
+    format_name,
+    topic_shown,
 )
 from field_monitoring_pipeline.presentation.publish import address
-from field_monitoring_pipeline.presentation.write import CALL, Fact, call_facts, published, report_facts
-
-type Group = Literal["errors", "results", "set aside", "other"]
-# The mark styles the template's style sheet defines.
-type Style = Literal["nv", "ok", "wa", "er"]
+from field_monitoring_pipeline.presentation.write import (
+    CALL,
+    PUBLISHED,
+    Fact,
+    call_facts,
+    label,
+    published,
+    report_facts,
+)
 
 TEMPLATE = Path(__file__).parent / "dashboard.html"
 # The place in the template where the data goes.
 DATA = "/*FIELDBOOK DATA*/"
-KINDS: tuple[Kind, ...] = get_args(Kind.__value__)
-SAVED: tuple[SavedWord, ...] = get_args(SavedWord.__value__)
-WRITTEN: tuple[Written, ...] = get_args(Written.__value__)
-ANSWERS: tuple[AnswerWord, ...] = get_args(AnswerWord.__value__)
-TURNED_AWAY: tuple[TurnedAway, ...] = get_args(TurnedAway.__value__)
-NO_TEXT: tuple[NoText, ...] = get_args(NoText.__value__)
-LEFT_OUT: tuple[LeftOut, ...] = get_args(LeftOut.__value__)
 # The links a reader can open: those of the web. Any other link is shown as text.
 WEB = ("http", "https")
-
-
-def _words(alias: object) -> tuple[str, ...]:
-    # The words of a type made of literal types, through the aliases it is made of.
-    value: object = getattr(alias, "__value__", alias)
-    parts: tuple[object, ...] = get_args(value)
-    return tuple(word for part in parts for word in ((part,) if isinstance(part, str) else _words(part)))
-
-
-# Every word a held document's status can carry: the words `held_status` takes.
-HELD = cast("tuple[RequestWord | HeldWord, ...]", _words(get_type_hints(held_status)["word"]))
-# The held words that are a result though no row holds them alone.
-HELD_RESULTS: tuple[HeldWord, ...] = ("read",)
-# Each group's words, a held word among them; a held document's status has the group of its word.
-_PLAIN: dict[Group, frozenset[str]] = {
-    "errors": frozenset({"failed", *TURNED_AWAY, *NO_TEXT, *LEFT_OUT}),
-    "results": frozenset({*SAVED, *WRITTEN, "edition carded", "successful", *HELD_RESULTS}),
-    "set aside": frozenset({"set aside"}),
-    "other": frozenset({"nothing new", *ANSWERS, "ended", "no date stated", "edition already carded"}),
-}
-GROUPS: dict[Group, frozenset[str]] = {
-    name: (words - set(HELD_RESULTS)) | {held_status(word, kind) for word in HELD if word in words for kind in KINDS}
-    for name, words in _PLAIN.items()
-}
-
-
-class GroupEntry(TypedDict):
-    # A group: its name, the style of its marks, and whether it has its own filter and tile.
-    key: Group
-    name: str
-    style: Style
-    tile: bool
+# Where a fact stands among a card's facts.
+Place = NewType("Place", int)
 
 
 class Entry(TypedDict):
-    # What a call and a report both show.
+    # What a call and a report both show: closed, its heading, its type, its dated row, its brief facts, by their
+    # places among its facts, and its topics; opened, every fact. The facts its search searches are named by their
+    # places too. A report's heading is its title.
     title: str
     type: str
     identifier: str
+    brief: list[Place]
     facts: list[Fact]
+    searched: list[Place]
     topics: list[str]
     href: str | None
     open: str
     card: str
-    search: str
 
 
 class CallEntry(Entry):
+    # Its heading is its summary, by its place among its facts, so its title is shown once the card is opened.
+    head: Place
+    # Its dated row is its deadline, by its place among its facts.
+    date: Place
     # From each day on, the call's state; the first holds from the start.
     states: list[tuple[str | None, State]]
     deadline: str | None
-    due: str | None
-    opens: str | None
+    # The facts the call filters choose by, by their places among its facts.
+    funder: Place
+    budget: Place
 
 
 class ReportEntry(Entry):
+    # Its dated row is the day it was published, which is not among its facts.
+    date: Fact
     published: str | None
+    # The fact the report filters choose by, by its place among its facts, and the values they choose by; a format is
+    # not stated when it cannot be told from the copy the report's text was read from.
+    organisation: Place
+    year: str | None
+    format: str | None
+
+
+class Choices(TypedDict):
+    # The values each filter offers, in the order it offers them; a filter of a value an item may not state also
+    # offers "not stated" when an item does not state it.
+    call_types: list[str]
+    call_topics: list[str]
+    funders: list[str]
+    report_types: list[str]
+    report_topics: list[str]
+    organisations: list[str]
+    years: list[str]
+    formats: list[str]
 
 
 class RowEntry(TypedDict):
+    # A row's status as it was written, and as it is shown: with a capital letter, as a fact's label is.
     status: str
+    shown: str
     group: Group
     text: str
     href: str | None
     reason: str
     identifier: str
-    time: str
 
 
 class Run(TypedDict):
+    # The time is the run's, held once for all its rows.
     time: str
     rows: list[RowEntry]
 
 
 class LastRun(TypedDict):
     time: str
+    # What the run wrote and its rows in error, each a count in words.
     parts: list[str]
+    # How many of its rows each group holds.
+    counts: dict[Group, int]
 
 
 class Block(TypedDict):
@@ -153,9 +171,25 @@ class Block(TypedDict):
     groups: list[GroupEntry]
     # A deadline this many days away or fewer is marked in this style; the first that holds is used.
     soon: list[tuple[int, Style]]
+    # A report published this many days ago or fewer is new, marked in this style.
+    fresh: tuple[int, Style]
+    # The deadline filter's choices.
+    windows: list[tuple[int, str]]
+    # How long ago a report was published, by the first that holds: under this many days (none for any number), in
+    # units of this many days, with the word for one and for any other number.
+    ages: list[tuple[int | None, float, str, str]]
+    limits: Limits
+    choices: Choices
+    # The fields each search searches: a call's and a report's own, beside the facts each names by their places,
+    # and the log rows'.
+    call_searched: list[str]
+    report_searched: list[str]
+    log_searched: list[str]
+    # Each word a reader can point at, in small letters, with its meaning, and each listed topic by its shown words.
+    meanings: dict[str, str]
+    topic_meanings: dict[str, str]
+    help: Help
     calls: list[CallEntry]
-    # The calls' places in `calls`, by opening date, the earliest first; calls with no opening are not in it.
-    by_opening: list[int]
     reports: list[ReportEntry]
     runs: list[Run]
     last_run: LastRun | None
@@ -163,22 +197,7 @@ class Block(TypedDict):
     site: str
 
 
-GROUP_ENTRIES: list[GroupEntry] = [
-    {"key": "errors", "name": "Errors", "style": "er", "tile": True},
-    {"key": "results", "name": "Results", "style": "ok", "tile": True},
-    {"key": "set aside", "name": "Set aside", "style": "wa", "tile": True},
-    {"key": "other", "name": "Other", "style": "nv", "tile": False},
-]
-SOON: list[tuple[int, Style]] = [(7, "er"), (30, "wa")]
 ONE_DAY = dt.timedelta(days=1)
-
-
-def group(status: str) -> Group:
-    for name, words in GROUPS.items():
-        if status in words:
-            return name
-    message = f"The log's status {status!r} has no group on the dashboard."
-    raise ValueError(message)
 
 
 def href(link: str) -> str | None:
@@ -208,44 +227,55 @@ def _states(call: Call) -> list[tuple[str | None, State]]:
     return states
 
 
-def _search(*texts: str | None) -> str:
-    return " ".join(text for text in texts if text).lower()
+def _at(facts: dict[str, Fact], *names: str) -> list[Place]:
+    # Where facts stand among a card's facts, by their names.
+    return [Place(list(facts).index(name)) for name in names]
 
 
-def _call(path: str, call: Call) -> CallEntry:
+def _call(path: str, call: Call, listed: TopicList) -> CallEntry:
     facts = call_facts(call)
     deadline = call.deadline.date
+    [head, date, funder, budget] = _at(facts, "summary", "deadline", "funder", "budget")
     return {
         "title": call.title,
-        "type": call.type,
+        "head": head,
+        "type": TYPE_NAMES[call.type],
         "identifier": call.identifier,
+        "date": date,
+        "brief": [funder, budget],
         "states": _states(call),
         "deadline": None if deadline is None else deadline.isoformat(),
-        "due": facts["deadline"].value,
-        "opens": facts["opening"].value,
+        "funder": funder,
+        "budget": budget,
         "facts": list(facts.values()),
-        "topics": [topic.name for topic in call.topics],
+        "searched": _at(facts, *CALL_SEARCHED),
+        "topics": [topic_shown(topic.name, listed) for topic in call.topics],
         "href": href(call.link),
         "open": f"Open the {CALL}",
         "card": address(path),
-        "search": _search(call.title, call.identifier, *(facts[name].value for name in CALL_SEARCHED)),
     }
 
 
-def _report(path: str, report: Report) -> ReportEntry:
+def _report(path: str, report: Report, kept: Copy | None, listed: TopicList) -> ReportEntry:
     facts = report_facts(report)
+    [organisation] = _at(facts, "organisation")
     return {
         "title": report.title,
-        "type": report.type,
+        "type": TYPE_NAMES[report.type],
         "identifier": report.identifier,
-        "published": published(report),
+        "date": Fact(PUBLISHED, published(report)),
+        "brief": [organisation, *_at(facts, "audience")],
+        "published": None if report.published is None else report.published.isoformat(),
+        "organisation": organisation,
+        "year": None if report.published is None else str(report.published.year),
+        "format": None if kept is None else format_name(kept),
         "facts": list(facts.values()),
-        "topics": [topic.name for topic in report.topics],
+        "searched": _at(facts, *REPORT_SEARCHED),
+        "topics": [topic_shown(topic.name, listed) for topic in report.topics],
         "href": href(report.link),
         # The link opens the text the report's sentences were searched in: the report, or the document it was found in.
         "open": f"Open the {SEARCHED[report.instructions]}",
         "card": address(path),
-        "search": _search(report.title, *(facts[name].value for name in REPORT_SEARCHED)),
     }
 
 
@@ -263,7 +293,7 @@ def _by_published(entry: tuple[str, Report]) -> tuple[bool, int, str]:
 
 def when(fetched: str) -> str:
     time = dt.datetime.fromisoformat(fetched).astimezone(dt.UTC)
-    return f"{time.day} {time:%b %Y, %H:%M} UTC"
+    return f"{time.day} {time:%B %Y, %H:%M} UTC"
 
 
 def _row(row: LogRow) -> RowEntry:
@@ -271,12 +301,12 @@ def _row(row: LogRow) -> RowEntry:
     text = row["title"] or row["identifier"] or link or row["source"]
     return {
         "status": row["status"],
+        "shown": label(row["status"]),
         "group": group(row["status"]),
         "text": text,
         "href": href(link),
         "reason": row["reason"],
         "identifier": row["identifier"],
-        "time": when(row["fetched"]),
     }
 
 
@@ -289,8 +319,9 @@ def _runs(rows: list[LogRow]) -> list[Run]:
 
 
 def _last_run(runs: list[Run]) -> LastRun | None:
-    # The newest run's time, with its count of each thing it wrote, a card or a record, and of rows in error. A thing
-    # the run wrote none of is left out; a run that wrote nothing shows the first, as "0 cards written".
+    # The newest run's time, with its count of each thing it wrote, a card or a record, and of rows in error, in the
+    # errors group's own words, and how many of its rows each group holds. A thing the run wrote none of is left out;
+    # a run that wrote nothing shows the first, as "0 cards written".
     if not runs:
         return None
     rows = runs[0]["rows"]
@@ -298,23 +329,71 @@ def _last_run(runs: list[Run]) -> LastRun | None:
     counts = [(word, sum(row["status"] == word for row in rows)) for word in WRITTEN]
     shown = [(word, number) for word, number in counts if number] or counts[:1]
     written = [counted(number, word, printed[word]) for word, number in shown]
-    errors = counted(sum(row["group"] == "errors" for row in rows), "error", "errors")
-    return {"time": runs[0]["time"], "parts": [*written, errors]}
+    held: dict[Group, int] = {
+        entry["key"]: sum(row["group"] == entry["key"] for row in rows) for entry in GROUP_ENTRIES
+    }
+    [errors] = [
+        counted(held[entry["key"]], entry["one"], entry["many"]) for entry in GROUP_ENTRIES if entry["key"] == "errors"
+    ]
+    return {"time": runs[0]["time"], "parts": [*written, errors], "counts": held}
 
 
-def page(calls: list[tuple[str, Call]], reports: list[tuple[str, Report]], rows: list[LogRow]) -> str:
-    ordered = sorted(((_call(path, call), call) for path, call in calls), key=lambda pair: _by_deadline(pair[0]))
-    opening = {place: call.opening.date for place, (_, call) in enumerate(ordered) if call.opening is not None}
+def _sorted(values: list[str | None]) -> list[str]:
+    # Each value stated, once, in the order of its letters.
+    return sorted({value for value in values if value is not None})
+
+
+def _value(entry: Entry, at: Place) -> str | None:
+    return entry["facts"][at].value
+
+
+def _choices(calls: list[CallEntry], reports: list[ReportEntry]) -> Choices:
+    # The newest year first, as the reports come.
+    return {
+        "call_types": _sorted([call["type"] for call in calls]),
+        "call_topics": _sorted([topic for call in calls for topic in call["topics"]]),
+        "funders": _sorted([_value(call, call["funder"]) for call in calls]),
+        "report_types": _sorted([report["type"] for report in reports]),
+        "report_topics": _sorted([topic for report in reports for topic in report["topics"]]),
+        "organisations": _sorted([_value(report, report["organisation"]) for report in reports]),
+        "years": _sorted([report["year"] for report in reports])[::-1],
+        "formats": _sorted([report["format"] for report in reports]),
+    }
+
+
+def page(
+    calls: list[tuple[str, Call]],
+    reports: list[tuple[str, Report]],
+    rows: list[LogRow],
+    kept: Mapping[str, Copy | None],
+    listed: TopicList,
+) -> str:
+    # `kept` names, by each report's identifier, how the copy its text was read from is kept, or none when that
+    # cannot be told; a report it does not name stops the build.
     runs = _runs(rows)
+    shown_calls = sorted((_call(path, call, listed) for path, call in calls), key=_by_deadline)
+    shown_reports = [
+        _report(path, report, kept[report.identifier], listed) for path, report in sorted(reports, key=_by_published)
+    ]
     data: Block = {
         "words": WORDS,
         "views": VIEWS,
         "states": STATES,
         "groups": GROUP_ENTRIES,
         "soon": SOON,
-        "calls": [entry for entry, _ in ordered],
-        "by_opening": sorted(opening, key=lambda place: opening[place]),
-        "reports": [_report(path, report) for path, report in sorted(reports, key=_by_published)],
+        "fresh": FRESH,
+        "windows": WINDOWS,
+        "ages": AGES,
+        "limits": LIMITS,
+        "choices": _choices(shown_calls, shown_reports),
+        "call_searched": list(CALL_FIELDS),
+        "report_searched": list(REPORT_FIELDS),
+        "log_searched": list(LOG_SEARCHED),
+        "meanings": meanings(),
+        "topic_meanings": topic_meanings(listed),
+        "help": help_panel(listed),
+        "calls": shown_calls,
+        "reports": shown_reports,
         "runs": runs,
         "last_run": _last_run(runs),
         "log": address(LOG.as_posix()),

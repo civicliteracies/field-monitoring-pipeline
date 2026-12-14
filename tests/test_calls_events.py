@@ -7,6 +7,7 @@ any other, so a run that fetched a call, report or strategy source would fail.
 
 import datetime as dt
 import json
+import tomllib
 from collections.abc import Mapping
 from pathlib import Path
 
@@ -15,12 +16,13 @@ import pytest
 
 from field_monitoring_pipeline.calls import run
 from field_monitoring_pipeline.data import events as reader
-from field_monitoring_pipeline.data.fetch import NO_RECORD, Fetched, code, page_words
+from field_monitoring_pipeline.data.fetch import NO_RECORD, Fetched, one_event
 from field_monitoring_pipeline.data.models import Event
-from field_monitoring_pipeline.data.reading import ADDRESS, Usable
+from field_monitoring_pipeline.data.reading import ADDRESS
 from field_monitoring_pipeline.data.record import read_card
+from field_monitoring_pipeline.data.settings import EventPage, WatchList
 from field_monitoring_pipeline.data.store import Saved, cards, edition_key, saved, store, store_answer, store_card
-from field_monitoring_pipeline.data.tags import Kept, check, read_topic_list
+from field_monitoring_pipeline.data.store import edition as edition_of
 from field_monitoring_pipeline.presentation.write import event_card
 from tests.samples import (
     FETCHED,
@@ -33,6 +35,8 @@ from tests.samples import (
     model_answer,
     opens_with,
     rows_from,
+    rows_stored,
+    scripted,
 )
 
 SITE = "https://example.org/"
@@ -93,8 +97,9 @@ FOUND = f'fieldbook --title "Data journalism forum" --type "workshop or training
 # The held call's page, which names an event; a held report and a held strategy, which name none.
 CALLED = page("The trust announced its plans.", HOST)
 REPORT, STRATEGY = SITE + "reports/annual/", SITE + "strategy/"
-REPORTED = page("The annual report counts the year's grants.")
-PLANNED = page("The strategy sets the trust's aims for five years.")
+# The held report and the held strategy name no event.
+NAMING_NONE = ("The annual report counts the year's grants.", "The strategy sets the trust's aims for five years.")
+REPORTED, PLANNED = (page(sentence) for sentence in NAMING_NONE)
 ANSWERS = {
     RUNS: line("2027-03-12", RUNS),
     HELD_ON: line("2026-05-03", HELD_ON),
@@ -107,10 +112,12 @@ ANSWERS = {
 def answer(content: str) -> str:
     # The model's scripted answer, by the instructions the request opens with and the text it holds.
     if content.startswith("You read one web page about an event"):
+        scripted(content, *ANSWERS)
         [reply] = [reply for sentence, reply in ANSWERS.items() if sentence in content]
         return reply
     # A held document is read with the held instructions' own text.
     assert opens_with(content, reader.HELD)
+    scripted(content, "The trust announced its plans.", *NAMING_NONE)
     return FOUND if "The trust announced its plans." in content else NONE
 
 
@@ -157,7 +164,7 @@ def held(folder: Path) -> Path:
 
 
 # The first row an events run writes: the log's rows before it are its header and the documents stored for these tests.
-FIRST_ROW = 4
+FIRST_ROW = rows_stored(held)
 # The answers leave out how each event is held, which has no flag of its own, so it is noted last.
 NOTES = (
     empty("end date", "place", "organiser", "deadline to register", "deadline to propose a session", "summary")
@@ -295,25 +302,17 @@ def test_an_edition_whose_card_was_written_before_its_row_gets_that_row_and_no_s
 ) -> None:
     # The state a stop leaves: the page saved and its answer logged, then the edition's card, and no row after it.
     summit = PAGES[SUMMIT]
-    store(
-        data,
-        "events",
-        "summit",
-        Fetched(f"{SUMMIT}#{code(page_words(summit))}", SUMMIT, "Example Summit", NO_RECORD, summit),
-        summit,
-        FETCHED,
-    )
+    source = WatchList.model_validate(tomllib.loads(lists[0].read_text(encoding="utf-8"))).routes("events")["summit"]
+    assert isinstance(source, EventPage)
+    with service([], []) as client:
+        store(data, "events", "summit", one_event(source, client), summit, FETCHED)
     page_item = summit_page(data)
     store_answer(data, page_item, FETCHED, "first answer", ANSWERS[SUMMIT_ON])
-    # The edition's card, as the reading made it before the stop.
-    kept = check(read_topic_list(lists[1], ()), reader.subject(page_item, summit), ("civic-tech",))
-    assert isinstance(kept, Kept)
-    answer = reader.prepare(FETCHED.date(), page_item, summit, kept.topics).use(ANSWERS[SUMMIT_ON])
-    assert isinstance(answer, Usable)
-    assert isinstance(answer.record, Event)
+    # The edition's card, as a whole run in another folder writes it.
+    first_run(data.parent / "whole", lists)
     edition = edition_key(SUMMIT, dt.date(2027, 6, 1))
-    card = event_card(answer.record.model_copy(update={"identifier": edition}))
-    store_card(data, "events", Saved("summit", edition, "Example Summit", SUMMIT, page_item.day), edition, card)
+    [card] = [text for _, text in cards(data.parent / "whole", "events") if edition in text]
+    store_card(data, "events", edition_of(page_item, dt.date(2027, 6, 1)), edition, card)
     before = len(rows_from(data, 0))
     with service([], []) as client:
         assert run("events", data, *lists, client, FETCHED, KEY) == 0

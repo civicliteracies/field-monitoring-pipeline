@@ -129,16 +129,54 @@ def markup_strings() -> list[str]:
     return [made for _, text in script().strings if (made := closed(text)) is not None]
 
 
-def plain_strings() -> list[str]:
-    return [text for _, text in script().strings if closed(text) is None]
+# What ends a run of strings joined into one piece of markup: the end of a statement, an argument, a block, or an
+# assignment.
+UNJOINED = re.compile(r"[;,{}\[\]]|(?<![=!<>])=(?![=>])")
 
 
-def reads() -> list[tuple[str | None, str]]:
-    # Each name the script reads after a dot, with the name it is read from, or None when it is read from a call's
-    # result or an element of a list.
-    code = script().code
+def in_class(whole: Script, at: int) -> bool:
+    # Whether the string that starts here is joined onto markup whose class attribute is still open, so its words
+    # are classes: the nearest string before it that holds a quotation mark, among those joined to it, ends inside
+    # a class attribute.
+    for start, text in reversed([each for each in whole.strings if each[0] < at]):
+        if UNJOINED.search(whole.code[start + 1 : at].strip(" '\"")):
+            return False
+        if '"' in text:
+            return re.search(r'class="[^"]*$', text) is not None
+    return False
+
+
+def plain_strings() -> list[tuple[str, str, bool]]:
+    # Each string that holds no markup, with the script's code just before it, which says what it is used for, and
+    # whether it is written inside a class attribute.
+    whole = script()
+    return [(whole.code[:at].rstrip(), text, in_class(whole, at)) for at, text in whole.strings if closed(text) is None]
+
+
+def taken_apart(code: str) -> list[str]:
+    # The names read by taking a value apart: braces a "const", "let" or "var" declares, in a statement or a loop,
+    # and braces among a function's arguments, wherever they stand among them.
+    found: list[str] = []
+    for each in re.finditer(r"\{([^{}]*)\}", code):
+        before, after = code[: each.start()], code[each.end() :]
+        declared = re.search(r"(?:const|let|var)\s*$", before)
+        argument = re.match(r"[^(){}]*\)\s*=>", after) or re.search(r"function\s*[\w$]*\s*\([^(){}]*$", before)
+        if declared or argument:
+            names = each.group(1).split(",")
+            found += [name.split(":")[0].split("=")[0].strip() for name in names if name.strip()]
+    return found
+
+
+def reads(code: str | None = None) -> list[tuple[str | None, str]]:
+    # Each name the script reads after a dot, with the name it is read from: "$" when it is read from an element the
+    # script finds by its id, and None when it is read from another call's result or an element of a list. A name
+    # read by taking it apart, as in "({published})=>published", is read from None too, since nothing says what it
+    # is read from.
+    code = script().code if code is None else code
     found: list[tuple[str | None, str]] = []
     for each in re.finditer(r"(?<!\.)\.\s*([A-Za-z_]\w*)", code):
-        root = re.search(r"([A-Za-z_$][\w$]*)\s*$", code[: each.start()])
-        found.append((None if root is None else root.group(1), each.group(1)))
-    return found
+        before = code[: each.start()]
+        root = re.search(r"([A-Za-z_$][\w$]*)\s*$", before)
+        by_id = re.search(r"(?<![\w$])\$\([^()]*\)\s*$", before)
+        found.append(("$" if by_id else None if root is None else root.group(1), each.group(1)))
+    return found + [(None, name) for name in taken_apart(code)]

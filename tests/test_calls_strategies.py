@@ -46,6 +46,8 @@ from tests.samples import (
     opens_with,
     pdf,
     rows_from,
+    rows_stored,
+    scripted,
 )
 
 SITE = "https://example.org/"
@@ -102,6 +104,7 @@ CIVIC_SPACE = Topic(name="civic-space", mark="secondary")
 def answer(content: str) -> str:
     # The model's scripted answer, by the instructions the request opens with and the text it holds.
     if content.startswith("You read one strategy"):
+        scripted(content, PRESS, LEARN)
         return OWN if PRESS in content else BARE
     assert opens_with(content, strategies.HELD)
     if "The trust announced a plan." in content:
@@ -136,22 +139,25 @@ def lists(tmp_path: Path) -> tuple[Path, Path]:
     return watch_list, topic_list
 
 
-@pytest.fixture
-def data(tmp_path: Path) -> Path:
+def held(folder: Path) -> Path:
     # Two documents already held: a call's page that names a strategy, and a report stored as a PDF.
-    folder = tmp_path / "data"
     store(folder, "calls", "eiti", Fetched(CALL, CALL, "A call", NO_RECORD), PAGE, FETCHED)
     report = Fetched(TRAINING, TRAINING, "Data journalism training", NO_RECORD)
     store(folder, "reports", "field-files", report, binary(pdf(TRAINED)), FETCHED)
     return folder
 
 
+@pytest.fixture
+def data(tmp_path: Path) -> Path:
+    return held(tmp_path / "data")
+
+
 WORK = "what it will work on"
 LAST = ("where", "for whom", "how", "with whom", "what changed since the last one")
 
 
-# The first row a strategies run writes: the log's rows before it are the documents stored for these tests.
-FIRST_ROW = 3
+# The first row a strategies run writes: the log's rows before it are its header and the documents stored for these tests.
+FIRST_ROW = rows_stored(held)
 
 
 def test_a_strategies_run_reads_its_own_strategies_and_each_held_call_and_report_once(
@@ -226,7 +232,9 @@ def test_a_found_strategy_whose_file_was_written_before_its_row_gets_that_row_an
     store_held_answer(data, "strategies", document, FETCHED, "first answer", FOUND)
     # The run stopped after the found strategy's file, before its row: the file is its own record.
     first = found_item(document, "strategies", 1, "A strategy for democracy", FETCHED.date())
-    record = record_text(found_record(strategies.prepare_held(extract.held_text(PAGE), ()), FOUND, first, lists[1]))
+    record = record_text(
+        found_record(strategies.prepare_held(extract.held_text(PAGE), ()), FOUND, first, "strategies", lists[1])
+    )
     store_card(data, "strategies", first, item_key(first), record)
     before = len(log(data))
     asked: list[str] = []
@@ -272,3 +280,21 @@ def test_a_document_read_or_stopped_for_reports_is_read_for_strategies_with_its_
         (f"{CALL}#strategies-1", "record written", empty("what it aims to achieve", WORK, *LAST)),
         (CALL, "read for strategies", "1 found"),
     ]
+
+
+@pytest.mark.parametrize("other", ["a-first", "z-last"])
+def test_an_address_one_source_sets_aside_is_read_from_a_source_that_names_its_topic(
+    tmp_path: Path, other: str
+) -> None:
+    # A source that names no topic gives the framework too, sorted before or after the framework's own source.
+    watch_list, topic_list, data = tmp_path / "sources.toml", tmp_path / "tags.toml", tmp_path / "data"
+    again = (
+        f'\n[source.{other}]\nname = "Another list"\nurl = "{FRAMEWORK}"\nhow = "report-links"\nkind = "strategies"\n'
+        f'links = [{{ url = "{FRAMEWORK}", title = "Example Framework 2025-2029" }}]\n'
+    )
+    watch_list.write_text(WATCH_LIST + STRATEGIES + again, encoding="utf-8")
+    topic_list.write_text(TOPIC_LIST, encoding="utf-8")
+    with service([], []) as client:
+        assert run("strategies", data, watch_list, topic_list, client, FETCHED, KEY) == 0
+    # The other source's copy is set aside; the framework's own copy, with its topic, still gets its record.
+    assert sum(FRAMEWORK in text for _, text in cards(data, "strategies")) == 1

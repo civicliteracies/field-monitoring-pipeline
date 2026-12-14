@@ -19,7 +19,7 @@ on its line's title and the sentences its line quotes. Its notes speak of the do
 from pydantic import TypeAdapter
 
 from field_monitoring_pipeline.data.fetch import Posted
-from field_monitoring_pipeline.data.models import Period, Quoted, Strategy, StrategyType, Topic
+from field_monitoring_pipeline.data.models import Period, Quoted, Strategy, StrategyInstructions, StrategyType, Topic
 from field_monitoring_pipeline.data.reading import (
     AGAIN,
     FOUND_IN,
@@ -44,7 +44,7 @@ from field_monitoring_pipeline.data.reading import (
 from field_monitoring_pipeline.data.reports import Stored, stored_copy
 from field_monitoring_pipeline.data.store import Downloaded, Saved
 
-INSTRUCTIONS = "strategies-v1"
+INSTRUCTIONS: StrategyInstructions = "strategies-v1"
 # The period is two years with one sentence, so it has flags of its own.
 PERIOD = "period"
 YEARS = ("start", "end")
@@ -136,7 +136,7 @@ def prepare(item: Saved, kept: Posted | Downloaded, topics: tuple[Topic, ...]) -
     )
 
 
-HELD = "strategies-held-v1"
+HELD: StrategyInstructions = "strategies-held-v1"
 # A found strategy's title is the model's, so only a held document's line gives one.
 HELD_QUOTED = QUOTED | {"title"}
 # What one line gives of a strategy is checked by the record's own types before the topic check, each by its name.

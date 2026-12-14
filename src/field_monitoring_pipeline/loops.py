@@ -19,7 +19,7 @@ the edition or an earlier one had, with the edition's key and this reading's not
 import datetime as dt
 import functools
 from collections import Counter
-from collections.abc import Callable, Collection
+from collections.abc import Callable, Collection, Iterator
 from pathlib import Path
 
 import httpx2
@@ -31,10 +31,10 @@ from field_monitoring_pipeline.data.models import Event, Held, Kind, Topic
 from field_monitoring_pipeline.data.reading import Found, Prepared, read
 from field_monitoring_pipeline.data.settings import TopicList
 from field_monitoring_pipeline.data.store import (
+    CardKey,
     Saved,
     carded,
     earlier,
-    edition_key,
     ended,
     found_item,
     held_read,
@@ -48,6 +48,9 @@ from field_monitoring_pipeline.data.store import (
     store_reading,
     stored,
     unread,
+)
+from field_monitoring_pipeline.data.store import (
+    edition as edition_of,
 )
 from field_monitoring_pipeline.data.tags import Kept, SetAside, Subject, check
 
@@ -80,11 +83,13 @@ def read_own[K, R](
     prepare: Callable[[Saved, K], Prepared[R] | SetAside],
     end: Callable[[Saved, R, list[str]], Written | Finished],
 ) -> int:
-    items = unread(data, kind)
+    read_now: set[CardKey] = set()
+    tried = 0
     ends: Counter[Written | Finished] = Counter()
     aside = 0
     failures: list[str] = []
-    for item in items:
+    for item in unread_now(unread(data, kind), read_now):
+        tried += 1
         # Outside the item's try: a stored copy that cannot be read at all is our own fault and stops the run.
         kept = load(item)
         keep = functools.partial(store_answer, data, item, fetched)
@@ -102,7 +107,19 @@ def read_own[K, R](
             failures.append(f"{item.identifier}: {reason}")
             continue
         ends[end(item, made, notes)] += 1
-    return print_read(kind, len(items), ends, aside, failures)
+        read_now.add(item_key(item))
+    return print_read(kind, tried, ends, aside, failures)
+
+
+def unread_now(items: list[Saved], read_now: set[CardKey]) -> Iterator[Saved]:
+    return (item for item in items if not skipped(item, read_now))
+
+
+def skipped(item: Saved, read_now: set[CardKey]) -> bool:
+    # An item counts as read once it has its card or a row that ends it, within a run as in a later one: a copy
+    # another source saved of an address read earlier in this run is skipped, and tried when that reading
+    # failed or set it aside, since each source names its own topics.
+    return item_key(item) in read_now
 
 
 def print_read(kind: Kind, items: int, ends: Counter[Written | Finished], aside: int, failures: list[str]) -> int:
@@ -144,17 +161,21 @@ def read_held_documents[R](
 ) -> int:
     read_before = held_read(data, kind)
     words = layout(kind)
+    # A document read for the kind in an earlier run is left out, whatever source saved it.
     documents: list[tuple[Held, Saved]] = [
         (holds, document)
         for holds in words.holds
         for document in sorted(saved(data, holds), key=lambda document: (document.source, document.identifier))
-        if (document.source, document.identifier) not in read_before and document.source not in sources
+        if document.identifier not in read_before and document.source not in sources
     ]
+    read_now: set[CardKey] = set()
     written = 0
     failures: list[str] = []
     # The log and the kind's folder are read once: an item found in one document is never found in another.
     answers, done, has = earlier(data, kind), ended(data), carded(data, kind)
     for holds, document in documents:
+        if skipped(document, read_now):
+            continue
         text = _document(data, holds, document)
         keep = functools.partial(store_held_answer, data, kind, document, fetched)
         given = answers.get((document.source, document.identifier), ())
@@ -183,8 +204,9 @@ def read_held_documents[R](
                         written += 1
         # The document's own row comes after its items' cards and rows, so a run that stops between them reads it again.
         store_held(data, kind, document, fetched, "read", "; ".join([f"{len(found)} found", *notes]))
+        read_now.add(item_key(document))
     cards = counted(written, words.written, words.printed)
-    print(f"Held documents: {len(documents) - len(failures)} read, {cards}, {len(failures)} failed")
+    print(f"Held documents: {len(read_now)} read, {cards}, {len(failures)} failed")
     for failure in failures:
         print(failure)
     return len(failures)
@@ -226,8 +248,8 @@ def event_end(
                 store_reading(data, item, fetched, "card written", reason)
                 return "card written"
             case Event():
-                key = edition_key(item.link, made.start.date)
-                edition = Saved(item.source, key, item.title, item.link, item.day)
+                edition = edition_of(item, made.start.date)
+                key = item_key(edition)
                 if carded(data, "events")(key):
                     if key not in ended(data):
                         store_reading(data, edition, fetched, "card written", reason)

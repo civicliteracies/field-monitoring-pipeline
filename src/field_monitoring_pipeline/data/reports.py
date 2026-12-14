@@ -34,7 +34,7 @@ import datetime as dt
 import io
 from dataclasses import dataclass, replace
 from html.parser import HTMLParser
-from typing import Any, cast, override
+from typing import Any, cast, get_args, override
 
 import docx
 import openpyxl
@@ -192,9 +192,25 @@ def file_text(file: Downloaded) -> str:
 
 INSTRUCTIONS: ReportInstructions = "reports-v1"
 HELD: ReportInstructions = "reports-held-v1"
+
+
+def found_in_held(instructions: ReportInstructions) -> bool:
+    # A report was found in a document already held when it was read with a held reading's instructions word. A
+    # word stays here when its version is replaced, since its cards are kept.
+    match instructions:
+        case "reports-held-v1":
+            return True
+        case "reports-v1":
+            return False
+
+
 # The text a report's sentences were searched in, named by each instructions word a report card can hold, for its
-# notes, its card and the dashboard. A word stays here when its version is replaced, since its cards are kept.
-SEARCHED: dict[ReportInstructions, str] = {"reports-v1": "report", "reports-held-v1": FOUND_IN}
+# notes, its card and the dashboard: the report itself, or the document it was found in.
+SEARCHED: dict[ReportInstructions, str] = {
+    word: FOUND_IN if found_in_held(word) else "report" for word in get_args(ReportInstructions.__value__)
+}
+
+
 # How a note names each fact the model names, each a value with its sentence, in the record's own order.
 NAMES = {
     "organisation": "organisation",

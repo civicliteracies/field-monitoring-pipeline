@@ -16,6 +16,7 @@ from tests.samples import (
     HERITAGE,
     IDENTIFIER,
     KEY,
+    LINK,
     LOG,
     NEXT_DAY,
     NO_CONNECTION,
@@ -208,7 +209,7 @@ def test_a_link_that_cannot_be_read_is_logged(tmp_path: Path, watch_list: Path, 
     )
     assert [row for row in rows if not row[CODE]] == [[*RUN, STAMP, "failed", "4 calls, 3 new, 1 failed"]]
     failed = next(row for row in rows if row[STATUS] == "failed" and row[CODE])
-    assert failed[:STATUS] == [*ROW[:4], HERITAGE + "\n", STAMP]
+    assert failed[:STATUS] == [*ROW[:LINK], HERITAGE + "\n", STAMP]
     assert failed[REASON].startswith("httpx2.InvalidURL: ")
 
 
