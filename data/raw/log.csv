@@ -5005,3 +5005,7 @@ fieldbook --none"
 
 fieldbook --none"
 62fce57cc62a5330c6f657a17da32eb5ff1d49effb20d712ebca0db46570f879,eu-funding-tenders,HORIZON-CL2-2027-01-DEMOCRACY-08,Global Human Rights and EU values,https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL2-2027-01-DEMOCRACY-08,2026-12-17T01:25:58+00:00,read for projects,0 found
+bff1df5d818af05fd1841e4b8a6d2634723a263327989753b977a9b6b28e38bc,eu-funding-tenders,CERV-2027-CITIZENS-TOWN-NT,Networks of Towns,https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/CERV-2027-CITIZENS-TOWN-NT,2026-12-17T12:57:21+00:00,saved,
+,eu-funding-tenders,,,https://api.tech.ec.europa.eu/search-api/prod/rest/search?apiKey=SEDIA,2026-12-17T12:57:21+00:00,successful,"50 calls, 1 new, 0 failed"
+,eiti,,,https://eiti.org/consultancy-opportunities,2026-12-17T12:57:21+00:00,nothing new,"2 calls, 0 new, 0 failed"
+bff1df5d818af05fd1841e4b8a6d2634723a263327989753b977a9b6b28e38bc,eu-funding-tenders,CERV-2027-CITIZENS-TOWN-NT,Networks of Towns,https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/CERV-2027-CITIZENS-TOWN-NT,2026-12-17T12:57:21+00:00,set aside,"no phrase of the topic list in the titles; in the description, no two different phrases that are not weak within ten words of each other"
