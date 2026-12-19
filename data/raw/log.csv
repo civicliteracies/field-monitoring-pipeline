@@ -5285,3 +5285,5 @@ fieldbook --none"
 2f08884690dd1862806307400d83a8c7a42f8a49efd7c828f52bcd0ed78b8ae3,transparency-international,https://fundingawards.nihr.ac.uk/award/NIHR157754,NIHR Funding and Award Page,https://fundingawards.nihr.ac.uk/award/NIHR157754,2026-12-17T23:40:19+00:00,read for events,0 found
 ,eu-funding-tenders,,,https://api.tech.ec.europa.eu/search-api/prod/rest/search?apiKey=SEDIA,2026-12-18T12:39:03+00:00,nothing new,"50 calls, 0 new, 0 failed"
 ,eiti,,,https://eiti.org/consultancy-opportunities,2026-12-18T12:39:03+00:00,nothing new,"2 calls, 0 new, 0 failed"
+,eu-funding-tenders,,,https://api.tech.ec.europa.eu/search-api/prod/rest/search?apiKey=SEDIA,2026-12-19T11:58:24+00:00,nothing new,"50 calls, 0 new, 0 failed"
+,eiti,,,https://eiti.org/consultancy-opportunities,2026-12-19T11:58:24+00:00,nothing new,"2 calls, 0 new, 0 failed"
