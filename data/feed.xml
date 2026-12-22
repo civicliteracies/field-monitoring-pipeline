@@ -169,5 +169,15 @@
       <category domain="mark">secondary</category>
       <guid isPermaLink="false">8e019feaedc3ecd04bf3b6ea39d9953346689f38f32767f53f2be58106df97d6</guid>
     </item>
+    <item>
+      <title>NIHR Funding and Award Page (published: not stated)</title>
+      <link>https://github.com/civicliteracies/field-monitoring-pipeline/blob/data/data/reports/2026-12-10-nihr-funding-and-award-page-2f08884690.md</link>
+      <description>Organisation: not stated. Who it was for: not stated. Results: not stated.</description>
+      <category domain="topic">transparency</category>
+      <category domain="topic">civic-space</category>
+      <category domain="mark">primary</category>
+      <category domain="mark">secondary</category>
+      <guid isPermaLink="false">2f08884690dd1862806307400d83a8c7a42f8a49efd7c828f52bcd0ed78b8ae3</guid>
+    </item>
   </channel>
 </rss>
