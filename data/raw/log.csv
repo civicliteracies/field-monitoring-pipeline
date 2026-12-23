@@ -5303,3 +5303,15 @@ bff1df5d818af05fd1841e4b8a6d2634723a263327989753b977a9b6b28e38bc,eu-funding-tend
 For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/503"
 ,eu-funding-tenders,,,https://api.tech.ec.europa.eu/search-api/prod/rest/search?apiKey=SEDIA,2026-12-22T13:55:42+00:00,nothing new,"50 calls, 0 new, 0 failed"
 ,eiti,,,https://eiti.org/consultancy-opportunities,2026-12-22T13:55:42+00:00,nothing new,"2 calls, 0 new, 0 failed"
+,idrc-strategy,,,https://idrc-crdi.ca/sites/default/files/sp/strategy2030.pdf,2026-12-23T00:29:50+00:00,nothing new,"1 strategy, 0 new, 0 failed"
+,tai-strategy,,,https://api.transparency-initiative.org/uploads/Strategic_Framework_Final_dcda60f41f.pdf,2026-12-23T00:29:50+00:00,nothing new,"1 strategy, 0 new, 0 failed"
+,hewlett-strategy,,,https://hewlett.org/wp-content/uploads/2022/04/Inclusive-Governance-Strategy-ENG.pdf,2026-12-23T00:29:50+00:00,nothing new,"1 strategy, 0 new, 0 failed"
+,publish-what-you-fund-strategy,,,https://www.publishwhatyoufund.org/download/publish-what-you-fund-strategy-2025-2030,2026-12-23T00:29:50+00:00,nothing new,"1 strategy, 0 new, 0 failed"
+bff1df5d818af05fd1841e4b8a6d2634723a263327989753b977a9b6b28e38bc,eu-funding-tenders,CERV-2027-CITIZENS-TOWN-NT,Networks of Towns,https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/CERV-2027-CITIZENS-TOWN-NT,2026-12-23T00:29:50+00:00,first answer for strategies,"In the proposal pass, we examine the text provided, which is a document related to a funding call titled ""Networks of Towns"" with an opening date, deadline, budget, expected impacts, objectives, policy priorities, and conditions for application. A reader might look at this and wonder if it names a strategy. 
+
+In the challenge pass, we evaluate whether this document is a strategy. A strategy is a published plan in which an organisation sets out what it aims to achieve and how, over several years. The text provided describes a specific funding call, complete with deadlines, a budget for 2027, and eligibility conditions. It is a call for proposals rather than an organisation's multi-year strategy document. Therefore, it does not name any strategy.
+
+In the confirm pass, having determined that the text contains no strategy, we conclude that the final answer requires the mandatory fallback line indicating the absence of any strategy.
+
+fieldbook --none"
+bff1df5d818af05fd1841e4b8a6d2634723a263327989753b977a9b6b28e38bc,eu-funding-tenders,CERV-2027-CITIZENS-TOWN-NT,Networks of Towns,https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/CERV-2027-CITIZENS-TOWN-NT,2026-12-23T00:29:50+00:00,read for strategies,0 found
