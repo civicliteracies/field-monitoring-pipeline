@@ -5368,3 +5368,5 @@ fieldbook --type ""conference"" --start ""2027-03-11"" --start-quote ""Our next 
 ,eiti,,,https://eiti.org/consultancy-opportunities,2026-12-26T12:57:06+00:00,nothing new,"2 calls, 0 new, 0 failed"
 ,eu-funding-tenders,,,https://api.tech.ec.europa.eu/search-api/prod/rest/search?apiKey=SEDIA&text=transparency+AND+accountability&pageSize=100&pageNumber=1,2026-12-27T13:09:31+00:00,failed,httpx2.ReadTimeout: The read operation timed out
 ,eiti,,,https://eiti.org/consultancy-opportunities,2026-12-27T13:09:31+00:00,nothing new,"2 calls, 0 new, 0 failed"
+,eu-funding-tenders,,,https://api.tech.ec.europa.eu/search-api/prod/rest/search?apiKey=SEDIA,2026-12-28T16:30:32+00:00,nothing new,"50 calls, 0 new, 0 failed"
+,eiti,,,https://eiti.org/consultancy-opportunities,2026-12-28T16:30:32+00:00,nothing new,"2 calls, 0 new, 0 failed"
