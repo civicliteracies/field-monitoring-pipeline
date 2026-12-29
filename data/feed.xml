@@ -179,5 +179,14 @@
       <category domain="mark">secondary</category>
       <guid isPermaLink="false">2f08884690dd1862806307400d83a8c7a42f8a49efd7c828f52bcd0ed78b8ae3</guid>
     </item>
+    <item>
+      <title>We Lead ETE International Report (published: not stated)</title>
+      <link>https://github.com/civicliteracies/field-monitoring-pipeline/blob/data/data/reports/2026-12-10-we-lead-ete-international-report-286629656e.md</link>
+      <description>Organisation: Hivos and consortium partners. Who it was for: young women from marginalized groups. Results: improved capacities and campaign outcomes.</description>
+      <category domain="topic">civic-space</category>
+      <category domain="topic">data-journalism</category>
+      <category domain="mark">secondary</category>
+      <guid isPermaLink="false">286629656ed66db03ecf39e05a28239d12fc0ac4b6feeb435571b6046d2ec1a4</guid>
+    </item>
   </channel>
 </rss>
