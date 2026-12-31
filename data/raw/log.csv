@@ -5403,3 +5403,5 @@ bff1df5d818af05fd1841e4b8a6d2634723a263327989753b977a9b6b28e38bc,eu-funding-tend
 ,hivos,,,https://bulk-data.iatistandard.org/datasets-minimal,2026-12-31T01:04:36+00:00,nothing new,"23 projects, 0 new, 0 files failed; stichting_hivos-hivos-historical: IATI holds no copy, so it is not read"
 ,irex,,,https://bulk-data.iatistandard.org/datasets-minimal,2026-12-31T01:04:36+00:00,nothing new,"14 projects, 0 new, 0 files failed"
 ,transparency-international,,,https://bulk-data.iatistandard.org/datasets-minimal,2026-12-31T01:04:36+00:00,nothing new,"42 projects, 0 new, 0 files failed; tib-pacta-june-2025-iati: IATI holds no copy, so it is not read; tib-pacta-march-2025-iati: IATI holds no copy, so it is not read"
+,eu-funding-tenders,,,https://api.tech.ec.europa.eu/search-api/prod/rest/search?apiKey=SEDIA,2026-12-31T14:27:37+00:00,nothing new,"50 calls, 0 new, 0 failed"
+,eiti,,,https://eiti.org/consultancy-opportunities,2026-12-31T14:27:37+00:00,nothing new,"2 calls, 0 new, 0 failed"
